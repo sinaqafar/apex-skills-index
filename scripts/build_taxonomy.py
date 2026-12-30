@@ -248,7 +248,15 @@ def build_categories() -> list[str]:
         seen.append(cat)
     from classify import canonical_category
     canonical: list[str] = []
-    for cat in seen + ["app", "agent", "skill"]:
+    extra_general = """learning intelligence language voice tool search quality style
+        color sound art visual novel card board party battle city farming dating
+        indie vr ar technology machine detection recognition evaluation vector
+        semantic anomaly medical drug discovery material weather fraud spam
+        moderation maintenance inspection motion graphic concept digital pixel
+        palette quest engine behavior monetization tower defense speed manager
+        planner trainer owner creator analyst cookie trie headache potato
+        tomato mango wolf cactus alzheimer tree""".split()
+    for cat in seen + ["app", "agent", "skill"] + extra_general:
         canon = canonical_category(cat)
         if canon and canon not in canonical:
             canonical.append(canon)

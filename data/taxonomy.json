@@ -2,7 +2,7 @@
   "version": 4,
   "structure": "flat",
   "note": "General main topics only (like game, ui), flat, no subcategories, no compound topics. A skill may belong to many categories at once (multi-label): a game-UI skill is in both 'game' and 'ui'.",
-  "count": 1709,
+  "count": 1580,
   "categories": [
     {
       "id": "ui"
@@ -198,24 +198,6 @@
     },
     {
       "id": "recruiting"
-    },
-    {
-      "id": "legaltech"
-    },
-    {
-      "id": "fintech"
-    },
-    {
-      "id": "edtech"
-    },
-    {
-      "id": "healthtech"
-    },
-    {
-      "id": "agritech"
-    },
-    {
-      "id": "foodtech"
     },
     {
       "id": "realestate"
@@ -749,7 +731,7 @@
       "id": "healthcare"
     },
     {
-      "id": "pharmaceutical"
+      "id": "pharmaceuticals"
     },
     {
       "id": "biotechnology"
@@ -924,9 +906,6 @@
     },
     {
       "id": "marketer"
-    },
-    {
-      "id": "salesperson"
     },
     {
       "id": "recruiter"
@@ -1292,9 +1271,6 @@
       "id": "storyboard"
     },
     {
-      "id": "animatic"
-    },
-    {
       "id": "audiobook"
     },
     {
@@ -1607,7 +1583,7 @@
       "id": "session"
     },
     {
-      "id": "cooky"
+      "id": "cookie"
     },
     {
       "id": "queue"
@@ -1721,7 +1697,7 @@
       "id": "heap"
     },
     {
-      "id": "try"
+      "id": "trie"
     },
     {
       "id": "graph"
@@ -2030,43 +2006,7 @@
       "id": "procurement"
     },
     {
-      "id": "artificialintelligence"
-    },
-    {
-      "id": "machinelearning"
-    },
-    {
-      "id": "deeplearning"
-    },
-    {
       "id": "diffusion"
-    },
-    {
-      "id": "generativeai"
-    },
-    {
-      "id": "computervision"
-    },
-    {
-      "id": "objectdetection"
-    },
-    {
-      "id": "facerecognition"
-    },
-    {
-      "id": "texttospeech"
-    },
-    {
-      "id": "voicecloning"
-    },
-    {
-      "id": "naturallanguage"
-    },
-    {
-      "id": "namedentityrecognition"
-    },
-    {
-      "id": "textclassification"
     },
     {
       "id": "summarization"
@@ -2075,73 +2015,10 @@
       "id": "translation"
     },
     {
-      "id": "questionanswering"
-    },
-    {
-      "id": "multiagent"
-    },
-    {
-      "id": "toolcalling"
-    },
-    {
-      "id": "functioncalling"
-    },
-    {
       "id": "mcp"
     },
     {
-      "id": "finetuning"
-    },
-    {
-      "id": "modeldeployment"
-    },
-    {
-      "id": "modelevaluation"
-    },
-    {
-      "id": "vectorsearch"
-    },
-    {
-      "id": "semanticsearch"
-    },
-    {
-      "id": "anomalydetection"
-    },
-    {
-      "id": "reinforcementlearning"
-    },
-    {
       "id": "drone"
-    },
-    {
-      "id": "medicalimaging"
-    },
-    {
-      "id": "drugdiscovery"
-    },
-    {
-      "id": "materialsscience"
-    },
-    {
-      "id": "weatherforecasting"
-    },
-    {
-      "id": "frauddetection"
-    },
-    {
-      "id": "spamdetection"
-    },
-    {
-      "id": "contentmoderation"
-    },
-    {
-      "id": "dynamicpricing"
-    },
-    {
-      "id": "predictivemaintenance"
-    },
-    {
-      "id": "qualityinspection"
     },
     {
       "id": "generation"
@@ -2154,12 +2031,6 @@
     },
     {
       "id": "outpainting"
-    },
-    {
-      "id": "styletransfer"
-    },
-    {
-      "id": "backgroundremoval"
     },
     {
       "id": "transcription"
@@ -2201,57 +2072,6 @@
       "id": "rigging"
     },
     {
-      "id": "motioncapture"
-    },
-    {
-      "id": "graphicdesign"
-    },
-    {
-      "id": "appdesign"
-    },
-    {
-      "id": "leveldesign"
-    },
-    {
-      "id": "characterdesign"
-    },
-    {
-      "id": "worlddesign"
-    },
-    {
-      "id": "interiordesign"
-    },
-    {
-      "id": "productdesign"
-    },
-    {
-      "id": "industrialdesign"
-    },
-    {
-      "id": "textiledesign"
-    },
-    {
-      "id": "packagingdesign"
-    },
-    {
-      "id": "editorialdesign"
-    },
-    {
-      "id": "printdesign"
-    },
-    {
-      "id": "posterdesign"
-    },
-    {
-      "id": "logodesign"
-    },
-    {
-      "id": "icondesign"
-    },
-    {
-      "id": "fontdesign"
-    },
-    {
       "id": "videography"
     },
     {
@@ -2274,18 +2094,6 @@
     },
     {
       "id": "screenwriting"
-    },
-    {
-      "id": "conceptart"
-    },
-    {
-      "id": "digitalart"
-    },
-    {
-      "id": "pixelart"
-    },
-    {
-      "id": "vectorart"
     },
     {
       "id": "watercolor"
@@ -2360,9 +2168,6 @@
       "id": "lettering"
     },
     {
-      "id": "colorpalette"
-    },
-    {
       "id": "layout"
     },
     {
@@ -2426,12 +2231,6 @@
       "id": "beatmaking"
     },
     {
-      "id": "sounddesign"
-    },
-    {
-      "id": "voiceacting"
-    },
-    {
       "id": "radio"
     },
     {
@@ -2480,24 +2279,6 @@
       "id": "gameplay"
     },
     {
-      "id": "questdesign"
-    },
-    {
-      "id": "physicsengine"
-    },
-    {
-      "id": "proceduralgeneration"
-    },
-    {
-      "id": "npcbehavior"
-    },
-    {
-      "id": "gamemonetization"
-    },
-    {
-      "id": "gameart"
-    },
-    {
       "id": "action"
     },
     {
@@ -2505,48 +2286,6 @@
     },
     {
       "id": "roleplaying"
-    },
-    {
-      "id": "visualnovel"
-    },
-    {
-      "id": "idlegame"
-    },
-    {
-      "id": "towerdefense"
-    },
-    {
-      "id": "cardgame"
-    },
-    {
-      "id": "boardgame"
-    },
-    {
-      "id": "partygame"
-    },
-    {
-      "id": "battleroyale"
-    },
-    {
-      "id": "citybuilder"
-    },
-    {
-      "id": "farmingsim"
-    },
-    {
-      "id": "datingsim"
-    },
-    {
-      "id": "indiegame"
-    },
-    {
-      "id": "browsergame"
-    },
-    {
-      "id": "vrgame"
-    },
-    {
-      "id": "argame"
     },
     {
       "id": "multiplayer"
@@ -2594,9 +2333,6 @@
       "id": "mod"
     },
     {
-      "id": "speedrunning"
-    },
-    {
       "id": "tournament"
     },
     {
@@ -2612,49 +2348,13 @@
       "id": "communications"
     },
     {
-      "id": "contentmarketing"
-    },
-    {
-      "id": "emailmarketing"
-    },
-    {
-      "id": "affiliatemarketing"
-    },
-    {
-      "id": "growthhacking"
-    },
-    {
-      "id": "customersupport"
-    },
-    {
-      "id": "leadgeneration"
-    },
-    {
       "id": "conversion"
     },
     {
       "id": "pricing"
     },
     {
-      "id": "productmanagement"
-    },
-    {
-      "id": "projectmanagement"
-    },
-    {
-      "id": "programmanagement"
-    },
-    {
       "id": "operations"
-    },
-    {
-      "id": "supplychain"
-    },
-    {
-      "id": "qualityassurance"
-    },
-    {
-      "id": "qualitycontrol"
     },
     {
       "id": "compensation"
@@ -2691,9 +2391,6 @@
     },
     {
       "id": "compliance"
-    },
-    {
-      "id": "intellectualproperty"
     },
     {
       "id": "trademark"
@@ -2738,67 +2435,7 @@
       "id": "entertainment"
     },
     {
-      "id": "lawenforcement"
-    },
-    {
-      "id": "productmanager"
-    },
-    {
-      "id": "projectmanager"
-    },
-    {
-      "id": "dataanalyst"
-    },
-    {
-      "id": "mlengineer"
-    },
-    {
-      "id": "qaengineer"
-    },
-    {
-      "id": "securityanalyst"
-    },
-    {
-      "id": "uxresearcher"
-    },
-    {
-      "id": "hrmanager"
-    },
-    {
-      "id": "operationsmanager"
-    },
-    {
-      "id": "realestateagent"
-    },
-    {
-      "id": "insuranceagent"
-    },
-    {
-      "id": "travelagent"
-    },
-    {
-      "id": "eventplanner"
-    },
-    {
-      "id": "fitnesstrainer"
-    },
-    {
-      "id": "agencyowner"
-    },
-    {
-      "id": "contentcreator"
-    },
-    {
-      "id": "leveldesigner"
-    },
-    {
-      "id": "sounddesigner"
-    },
-    {
       "id": "actor"
-    },
-    {
-      "id": "actress"
     },
     {
       "id": "director"
@@ -2897,9 +2534,6 @@
       "id": "firefighter"
     },
     {
-      "id": "policeofficer"
-    },
-    {
       "id": "soldier"
     },
     {
@@ -2931,48 +2565,6 @@
     },
     {
       "id": "sysadmin"
-    },
-    {
-      "id": "networkengineer"
-    },
-    {
-      "id": "databaseadmin"
-    },
-    {
-      "id": "solutionarchitect"
-    },
-    {
-      "id": "enterprisearchitect"
-    },
-    {
-      "id": "businessanalyst"
-    },
-    {
-      "id": "systemsanalyst"
-    },
-    {
-      "id": "qualityanalyst"
-    },
-    {
-      "id": "testengineer"
-    },
-    {
-      "id": "embeddedengineer"
-    },
-    {
-      "id": "quantumcomputing"
-    },
-    {
-      "id": "publichealth"
-    },
-    {
-      "id": "cognitivescience"
-    },
-    {
-      "id": "behavioralscience"
-    },
-    {
-      "id": "politicalscience"
     },
     {
       "id": "anatomy"
@@ -3050,127 +2642,7 @@
       "id": "biomechanics"
     },
     {
-      "id": "environmentalscience"
-    },
-    {
-      "id": "earthscience"
-    },
-    {
-      "id": "planetaryscience"
-    },
-    {
       "id": "wellness"
-    },
-    {
-      "id": "mentalhealth"
-    },
-    {
-      "id": "mealplanning"
-    },
-    {
-      "id": "groceryshopping"
-    },
-    {
-      "id": "homeorganization"
-    },
-    {
-      "id": "plantcare"
-    },
-    {
-      "id": "petcare"
-    },
-    {
-      "id": "dogtraining"
-    },
-    {
-      "id": "catcare"
-    },
-    {
-      "id": "babycare"
-    },
-    {
-      "id": "weddingplanning"
-    },
-    {
-      "id": "birthdayplanning"
-    },
-    {
-      "id": "flightbooking"
-    },
-    {
-      "id": "hotelbooking"
-    },
-    {
-      "id": "itinerarydesign"
-    },
-    {
-      "id": "languagelearning"
-    },
-    {
-      "id": "exampreparation"
-    },
-    {
-      "id": "memorytraining"
-    },
-    {
-      "id": "speedreading"
-    },
-    {
-      "id": "publicspeaking"
-    },
-    {
-      "id": "conflictresolution"
-    },
-    {
-      "id": "strengthtraining"
-    },
-    {
-      "id": "firstaid"
-    },
-    {
-      "id": "personalfinance"
-    },
-    {
-      "id": "taxplanning"
-    },
-    {
-      "id": "estateplanning"
-    },
-    {
-      "id": "careerchange"
-    },
-    {
-      "id": "resumewriting"
-    },
-    {
-      "id": "interviewpreparation"
-    },
-    {
-      "id": "salarynegotiation"
-    },
-    {
-      "id": "remotework"
-    },
-    {
-      "id": "digitalnomad"
-    },
-    {
-      "id": "timemanagement"
-    },
-    {
-      "id": "taskmanagement"
-    },
-    {
-      "id": "notetaking"
-    },
-    {
-      "id": "habitbuilding"
-    },
-    {
-      "id": "goalsetting"
-    },
-    {
-      "id": "selfimprovement"
     },
     {
       "id": "relationship"
@@ -3186,9 +2658,6 @@
     },
     {
       "id": "football"
-    },
-    {
-      "id": "soccer"
     },
     {
       "id": "basketball"
@@ -3207,9 +2676,6 @@
     },
     {
       "id": "squash"
-    },
-    {
-      "id": "tabletennis"
     },
     {
       "id": "golf"
@@ -3707,9 +3173,6 @@
       "id": "australia"
     },
     {
-      "id": "zealand"
-    },
-    {
       "id": "fiji"
     },
     {
@@ -3893,9 +3356,6 @@
       "id": "haiti"
     },
     {
-      "id": "dominican"
-    },
-    {
       "id": "bahamas"
     },
     {
@@ -4046,9 +3506,6 @@
       "id": "usa"
     },
     {
-      "id": "america"
-    },
-    {
       "id": "europe"
     },
     {
@@ -4068,9 +3525,6 @@
     },
     {
       "id": "cartography"
-    },
-    {
-      "id": "cellbiology"
     },
     {
       "id": "climatology"
@@ -4235,7 +3689,7 @@
       "id": "allergy"
     },
     {
-      "id": "alzheimers"
+      "id": "alzheimer"
     },
     {
       "id": "anxiety"
@@ -4254,9 +3708,6 @@
     },
     {
       "id": "cardiovascular"
-    },
-    {
-      "id": "chronic"
     },
     {
       "id": "dementia"
@@ -4301,7 +3752,7 @@
       "id": "fracture"
     },
     {
-      "id": "headach"
+      "id": "headache"
     },
     {
       "id": "hearing"
@@ -4619,7 +4070,7 @@
       "id": "eagle"
     },
     {
-      "id": "wolve"
+      "id": "wolf"
     },
     {
       "id": "bear"
@@ -4670,7 +4121,7 @@
       "id": "orchid"
     },
     {
-      "id": "cacti"
+      "id": "cactus"
     },
     {
       "id": "mushroom"
@@ -4700,10 +4151,10 @@
       "id": "corn"
     },
     {
-      "id": "potatoe"
+      "id": "potato"
     },
     {
-      "id": "tomatoe"
+      "id": "tomato"
     },
     {
       "id": "onion"
@@ -4739,7 +4190,7 @@
       "id": "lemon"
     },
     {
-      "id": "mangoe"
+      "id": "mango"
     },
     {
       "id": "pineapple"
@@ -4794,9 +4245,6 @@
     },
     {
       "id": "cake"
-    },
-    {
-      "id": "icecream"
     },
     {
       "id": "ethics"
@@ -4919,7 +4367,7 @@
       "id": "deposit"
     },
     {
-      "id": "derivative"
+      "id": "derivatif"
     },
     {
       "id": "discount"
@@ -5130,6 +4578,171 @@
     },
     {
       "id": "warranty"
+    },
+    {
+      "id": "learning"
+    },
+    {
+      "id": "intelligence"
+    },
+    {
+      "id": "language"
+    },
+    {
+      "id": "voice"
+    },
+    {
+      "id": "tool"
+    },
+    {
+      "id": "search"
+    },
+    {
+      "id": "quality"
+    },
+    {
+      "id": "style"
+    },
+    {
+      "id": "color"
+    },
+    {
+      "id": "sound"
+    },
+    {
+      "id": "art"
+    },
+    {
+      "id": "visual"
+    },
+    {
+      "id": "card"
+    },
+    {
+      "id": "board"
+    },
+    {
+      "id": "party"
+    },
+    {
+      "id": "battle"
+    },
+    {
+      "id": "city"
+    },
+    {
+      "id": "farming"
+    },
+    {
+      "id": "indie"
+    },
+    {
+      "id": "vr"
+    },
+    {
+      "id": "ar"
+    },
+    {
+      "id": "technology"
+    },
+    {
+      "id": "machine"
+    },
+    {
+      "id": "evaluation"
+    },
+    {
+      "id": "vector"
+    },
+    {
+      "id": "semantic"
+    },
+    {
+      "id": "anomaly"
+    },
+    {
+      "id": "medical"
+    },
+    {
+      "id": "drug"
+    },
+    {
+      "id": "discovery"
+    },
+    {
+      "id": "material"
+    },
+    {
+      "id": "weather"
+    },
+    {
+      "id": "fraud"
+    },
+    {
+      "id": "spam"
+    },
+    {
+      "id": "moderation"
+    },
+    {
+      "id": "maintenance"
+    },
+    {
+      "id": "inspection"
+    },
+    {
+      "id": "motion"
+    },
+    {
+      "id": "graphic"
+    },
+    {
+      "id": "concept"
+    },
+    {
+      "id": "digital"
+    },
+    {
+      "id": "pixel"
+    },
+    {
+      "id": "palette"
+    },
+    {
+      "id": "engine"
+    },
+    {
+      "id": "behavior"
+    },
+    {
+      "id": "monetization"
+    },
+    {
+      "id": "tower"
+    },
+    {
+      "id": "defense"
+    },
+    {
+      "id": "speed"
+    },
+    {
+      "id": "manager"
+    },
+    {
+      "id": "planner"
+    },
+    {
+      "id": "trainer"
+    },
+    {
+      "id": "owner"
+    },
+    {
+      "id": "creator"
+    },
+    {
+      "id": "analyst"
     }
   ]
 }

@@ -71,7 +71,7 @@ _KEEP_PLURAL = {
     "databricks", "nagios", "postgres", "jenkins", "teams", "pilates",
     "maldives", "laos", "philippines", "netherlands", "honduras", "bahamas",
     "barbados", "seychelles", "comoros", "alzheimers", "diabetes", "measles",
-    "securities", "savings", "futures", "options", "operations",
+    "securities", "savings", "futures", "options", "operations", "pharmaceuticals",
     "microservices", "communications", "news", "physics", "mathematics",
     "statistics", "economics", "linguistics", "robotics", "analytics",
     "ethics", "aesthetics", "dynamics", "series", "species", "business",
@@ -85,6 +85,11 @@ _ALIASES = {
     "rendering": "render", "podcasting": "podcast",
     "storyboarding": "storyboard", "humanresources": "hr",
     "publicrelations": "communications", "apis": "api",
+    "cooky": "cookie", "cookies": "cookie", "tries": "trie", "try": "trie",
+    "headach": "headache", "potatoe": "potato", "tomatoe": "tomato",
+    "mangoe": "mango", "wolve": "wolf", "cacti": "cactus",
+    "alzheimers": "alzheimer", "soccer": "football", "america": "usa",
+    "actress": "actor", "pharmaceutical": "pharmaceuticals",
 }
 _DROP = {
     "neuralnetworks", "virtualassistants", "knowledgegraphs",
@@ -96,6 +101,54 @@ _DROP = {
     "sentimentanalysis", "motiongraphics", "infographics",
     "customersuccess", "fluiddynamics", "particlephysics",
     "emergencypreparedness", "investingbasics",
+    "artificialintelligence", "machinelearning", "deeplearning",
+    "generativeai", "computervision", "objectdetection", "facerecognition",
+    "texttospeech", "voicecloning", "naturallanguage",
+    "namedentityrecognition", "textclassification", "questionanswering",
+    "multiagent", "toolcalling", "functioncalling", "finetuning",
+    "modeldeployment", "modelevaluation", "vectorsearch", "semanticsearch",
+    "anomalydetection", "reinforcementlearning", "medicalimaging",
+    "drugdiscovery", "materialsscience", "weatherforecasting",
+    "frauddetection", "spamdetection", "contentmoderation", "dynamicpricing",
+    "predictivemaintenance", "qualityinspection", "styletransfer",
+    "backgroundremoval", "motioncapture", "graphicdesign", "appdesign",
+    "leveldesign", "characterdesign", "worlddesign", "interiordesign",
+    "productdesign", "industrialdesign", "textiledesign", "packagingdesign",
+    "editorialdesign", "printdesign", "posterdesign", "logodesign",
+    "icondesign", "fontdesign", "conceptart", "digitalart", "pixelart",
+    "vectorart", "colorpalette", "sounddesign", "voiceacting", "questdesign",
+    "physicsengine", "proceduralgeneration", "npcbehavior",
+    "gamemonetization", "gameart", "visualnovel", "idlegame", "towerdefense",
+    "cardgame", "boardgame", "partygame", "battleroyale", "citybuilder",
+    "farmingsim", "datingsim", "indiegame", "browsergame", "vrgame",
+    "argame", "speedrunning", "contentmarketing", "emailmarketing",
+    "affiliatemarketing", "growthhacking", "customersupport",
+    "leadgeneration", "productmanagement", "projectmanagement",
+    "programmanagement",
+    "supplychain", "qualityassurance", "qualitycontrol",
+    "intellectualproperty", "lawenforcement", "productmanager",
+    "projectmanager", "dataanalyst", "mlengineer", "qaengineer",
+    "securityanalyst", "uxresearcher", "hrmanager", "operationsmanager",
+    "realestateagent", "insuranceagent", "travelagent", "eventplanner",
+    "fitnesstrainer", "agencyowner", "contentcreator", "leveldesigner",
+    "sounddesigner", "policeofficer", "networkengineer", "databaseadmin",
+    "solutionarchitect", "enterprisearchitect", "businessanalyst",
+    "systemsanalyst", "qualityanalyst", "testengineer", "embeddedengineer",
+    "quantumcomputing", "publichealth", "cognitivescience",
+    "behavioralscience", "politicalscience", "environmentalscience",
+    "earthscience", "planetaryscience", "mentalhealth", "mealplanning",
+    "groceryshopping", "homeorganization", "plantcare", "petcare",
+    "dogtraining", "catcare", "babycare", "weddingplanning",
+    "birthdayplanning", "flightbooking", "hotelbooking", "itinerarydesign",
+    "languagelearning", "exampreparation", "memorytraining", "speedreading",
+    "publicspeaking", "conflictresolution", "strengthtraining", "firstaid",
+    "personalfinance", "taxplanning", "estateplanning", "careerchange",
+    "resumewriting", "interviewpreparation", "salarynegotiation",
+    "remotework", "digitalnomad", "timemanagement", "taskmanagement",
+    "notetaking", "habitbuilding", "goalsetting", "selfimprovement",
+    "tabletennis", "cellbiology", "legaltech", "fintech", "edtech",
+    "healthtech", "agritech", "foodtech", "salesperson", "animatic",
+    "icecream", "chronic", "zealand", "dominican",
 }
 
 
@@ -107,13 +160,18 @@ def canonical_category(word: str) -> str | None:
         return _ALIASES[word]
     if word in _KEEP_PLURAL:
         return word
+    singular = word
     if word.endswith("ies") and len(word) > 4:
-        return word[:-3] + "y"
-    if word.endswith(("ches", "shes", "xes", "zes", "sses")):
-        return word[:-2]
-    if word.endswith("s") and not word.endswith(("ss", "us", "is", "ics")):
-        return word[:-1]
-    return word
+        singular = word[:-3] + "y"
+    elif word.endswith("ves"):
+        singular = word[:-3] + "f"
+    elif word.endswith("oes"):
+        singular = word[:-2]
+    elif word.endswith(("ches", "shes", "xes", "zes", "sses")):
+        singular = word[:-2]
+    elif word.endswith("s") and not word.endswith(("ss", "us", "is", "ics")):
+        singular = word[:-1]
+    return _ALIASES.get(singular, singular)
 
 
 def classify(name: str, description: str = "", topics: list[str] | None = None) -> list[str]:

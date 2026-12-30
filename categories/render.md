@@ -1,6 +1,6 @@
 # render
 
-1370 skill(s) in this category.
+1373 skill(s) in this category.
 
 - [.github](https://github.com/use-brian/.github) — use-brian org profile. Renders at github.com/use-brian (`use-brian/.github`, ★0, UNKNOWN)
 - [2d-character-sketch](https://github.com/yenceesanjeev/2d-character-sketch) — Agent skill: build simple 2D cartoon characters, make them talk, and render short sketch videos. Drawn in code, rendered locally. (`yenceesanjeev/2d-character-sketch`, ★29, MIT)
@@ -155,6 +155,7 @@
 - [axon-creative-agent](https://github.com/bg-vc/axon-creative-agent) — DIRECT — Codex directs ComfyUI workflows. Cloud GPUs render. (`bg-vc/axon-creative-agent`, ★1, Apache-2.0)
 - [azure-sketch-diagrams](https://github.com/roy2392/azure-sketch-diagrams) — Codex skill for editable Azure architecture diagrams: pastel layers, handwritten labels, official SVG icons, and local PNG rendering. (`roy2392/azure-sketch-diagrams`, ★0, NOASSERTION)
 - [babylon-motion](https://github.com/agussaputrasijabat/babylon-motion) — Type one sentence, get a narrated 3D short video. A Claude Code skill that researches, scripts, builds, checks and renders vertical or landscape MP4s with Babyl (`agussaputrasijabat/babylon-motion`, ★0, NOASSERTION)
+- [backyard-design-skill](https://github.com/palermomia/backyard-design-skill) — AI skill that takes a homeowner from yard photos to a backyard renovation plan: design options, photoreal renderings, a drawing set, budget, bid form and permit (`palermomia/backyard-design-skill`, ★1, MIT)
 - [bagent](https://github.com/Hassan-ach/bagent) — Universal Agent Toolkit: define coding-agent capabilities once in a catalog and render them for Claude Code, Cursor, OpenCode, Codex, Gemini, or a portable gene (`Hassan-ach/bagent`, ★1, MIT)
 - [baimo-workshop](https://github.com/QifUI/baimo-workshop) — AI Agent Skill for industrial design: turn product photos/sketches into 5-view orthographic clay renders & 1:1 mm CAD reference kits for Rhino/Blender | 工业设计三视图 (`QifUI/baimo-workshop`, ★3, MIT)
 - [banner-loop](https://github.com/opskill/banner-loop) — Hero banner motion design for websites: 10 free (CC0) seamless 32:9 Blender loop videos, a ChatGPT prompt for your hero section, and a Claude Code / OpenAI Code (`opskill/banner-loop`, ★0, MIT)
@@ -928,6 +929,7 @@
 - [proseguard](https://github.com/Rvin-zh/proseguard) — Source-verified, sentence-by-sentence de-AI writing system combining Sepia, Humanizer, and ligature-safe PDF rendering for Codex, Claude Code, and Cursor. (`Rvin-zh/proseguard`, ★1, NOASSERTION)
 - [prospect-draft](https://github.com/chituqionggui/prospect-draft) — An evidence-driven B2B outreach skill that turns prospect research and approved product data into validated, human-reviewed email drafts. (`chituqionggui/prospect-draft`, ★0, MIT)
 - [proveo](https://github.com/kaigeliang/proveo) — End-to-end TikTok Shop AIGC video production system: product intake, CloneCast recipe mining, agent-guided storyboard editing, Seedance rendering, Video Passpor (`kaigeliang/proveo`, ★0, UNKNOWN)
+- [provision-sitecore-ai-component](https://github.com/verndale/provision-sitecore-ai-component) — Provision Sitecore XM Cloud components from one reviewed manifest — templates, fields, renderings, and placeholder settings via the Authoring API, plus the matc (`verndale/provision-sitecore-ai-component`, ★1, UNKNOWN)
 - [psd-native-text-kit](https://github.com/SJLH2004/psd-native-text-kit) — Turn bitmap text baked into a layered PSD into real, editable Photoshop text layers - created inside Photoshop itself, positions calibrated against the actual r (`SJLH2004/psd-native-text-kit`, ★1, MIT)
 - [public-domain-match-cut](https://github.com/arm-pz/public-domain-match-cut) — Agent skill that builds a short match-cut video from public-domain and CC0 museum and archive images. One shape stays in the same spot while the picture changes (`arm-pz/public-domain-match-cut`, ★0, MIT-0)
 - [PuraMarkdown](https://github.com/ANNNgellalala/PuraMarkdown) — High-performance read-only Markdown renderer for Avalonia: Markdig parsing, incremental streaming, block virtualization, pluggable rendering, agent UI component (`ANNNgellalala/PuraMarkdown`, ★0, MIT)
@@ -1151,6 +1153,7 @@
 - [sticker-collage-video](https://github.com/gugugaga188/sticker-collage-video) — Agent skill: turn Chinese scripts into sticker-collage / picture-book animated shorts (1920x1080). Deterministic HTML frame rendering + ffmpeg, full pipeline wi (`gugugaga188/sticker-collage-video`, ★0, MIT)
 - [stickman-kino](https://github.com/dsauce/stickman-kino) — Stickman films, directed by your coding agent, rendered as code. No video-generation model, no video API, renders locally. (`dsauce/stickman-kino`, ★30, MIT)
 - [StickTadka](https://github.com/satyasanatan989/StickTadka) — Turn Hinglish and English scripts into animated stick-figure Shorts. An agent skill with 22 example shots, an offline storyboard player, captions, voiceovers an (`satyasanatan989/StickTadka`, ★0, MIT)
+- [stocking-forge](https://github.com/ZHLiYang/stocking-forge) — Structured Agent Skill for legwear design — one spec, anime + photoreal renderings. 69 preset specs, live preview, cross-model prompt adapters. (`ZHLiYang/stocking-forge`, ★0, MIT)
 - [stocking-texture-optimize](https://github.com/AnSleeper/stocking-texture-optimize) — AI skill for stocking fabric texture: auto-segments stocking areas with SAM, confirms via mask preview, renders 6 texture styles. Runs fully offline with stocki (`AnSleeper/stocking-texture-optimize`, ★6, MIT)
 - [stopframe](https://github.com/Anshmamgain/stopframe) — A Claude Code skill that turns a brief into a studio-grade film: script, voice, music, SFX, scenes and a frame-exact 60 fps render. (`Anshmamgain/stopframe`, ★2, MIT)
 - [store-screenshots](https://github.com/meth0xy/store-screenshots) — End-to-end App Store and Google Play screenshots: capture from iOS simulators and Android emulators, compose on an HTML canvas, render every locale and device.  (`meth0xy/store-screenshots`, ★0, MIT)
