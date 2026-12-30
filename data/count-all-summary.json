@@ -1,7 +1,6 @@
 {
-  "repositories_counted": 116048,
-  "skill_md_total": 2047202,
-  "repositories_with_skill_md": 87733,
-  "failed": 68,
-  "note": "Union of topics skill,skills,agent,agent-skills; forks/archived excluded; counted 2026-12-29 via 256 Actions shards plus local recount of dense days 2026-12-02 and 2026-12-17."
+  "repositories_counted": 149899,
+  "skill_md_total": 2297747,
+  "repositories_with_skill_md": 118946,
+  "failed": 1165
 }
