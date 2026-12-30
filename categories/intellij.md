@@ -1,0 +1,26 @@
+# intellij
+
+22 skill(s) in this category.
+
+- [agenteca-jetbrains](https://github.com/Agenteca/agenteca-jetbrains) — Agenteca plugin for JetBrains IDEs (`Agenteca/agenteca-jetbrains`, ★0, Apache-2.0)
+- [AgenticIntelliJ](https://github.com/WamBamBoozle/AgenticIntelliJ) — Run many Claude Code sessions in IntelliJ IDEA: shared sbt/BSP server, session restore, and an IDE health-check skill (`WamBamBoozle/AgenticIntelliJ`, ★0, MIT)
+- [ai-instructions](https://github.com/DasRed/ai-instructions) — Rules, code guidelines and design style guides for working with AI agents like Claude – plus skills and building blocks for project docs. (`DasRed/ai-instructions`, ★0, MIT)
+- [Artha](https://github.com/claretaqueenlike475/Artha) — Analyze financial data with an AI agent for stock research, forecasts, summaries, and visual insights using FastAPI and LangGraph (`claretaqueenlike475/Artha`, ★0, UNKNOWN)
+- [claude-idea-debug-skill](https://github.com/Dimoniada/claude-idea-debug-skill) — Claude Code skill that triggers an IntelliJ IDEA test/debug run from your Claude conversation, captures the log and JUnit results, and pipes them back to Claude (`Dimoniada/claude-idea-debug-skill`, ★1, Unlicense)
+- [cursor-rules](https://github.com/noobgaminghard/cursor-rules) — Provide ready-to-use .cursorrules files to customize Cursor IDE’s AI coding assistant for framework-specific code conventions and patterns. (`noobgaminghard/cursor-rules`, ★1, MIT)
+- [dev-agent-skills](https://github.com/shijianjs/dev-agent-skills) — Personal Agent Skills collection for Claude Code, Codex, Cursor and OpenCode: coding preferences, UI style, IntelliJ MCP plugins, task tracking and Kotlin/JS ty (`shijianjs/dev-agent-skills`, ★0, MIT)
+- [devchat-intellij](https://github.com/devchat-ai/devchat-intellij) — DevChat IntelliJ plugin (`devchat-ai/devchat-intellij`, ★7, Apache-2.0)
+- [flowmarks](https://github.com/Kai-Junhan/flowmarks) — FlowMarks · 完全本地的 IntelliJ IDEA 代码链路书签插件。Agent 用 Skill 读代码生成书签，插件导入、分组展示并一键跳转。Local-first JetBrains plugin for AI-generated code workflow bookmarks. (`Kai-Junhan/flowmarks`, ★0, Apache-2.0)
+- [hotswap](https://github.com/GGGGGHT/hotswap) — for hotswap and traffic replay (`GGGGGHT/hotswap`, ★2, GPL-3.0)
+- [hyperframes-community-skills](https://github.com/dyannesquashy6652/hyperframes-community-skills) — Discover and share community-built HyperFrames skills for specialized workflows, tools, and use cases. (`dyannesquashy6652/hyperframes-community-skills`, ★1, UNKNOWN)
+- [idea-intellij-cli](https://github.com/Haehnchen/idea-intellij-cli) — Allow Agents to access JetBrains IDE intelligence to find errors and warnings, analyze code, find usages, run diagnostics, refactor, navigate codebases, and not (`Haehnchen/idea-intellij-cli`, ★1, UNKNOWN)
+- [ij-format](https://github.com/Yunie9/ij-format) — Format Java and Kotlin with IntelliJ IDEA’s native formatter and your IDE-wide code style. The project provides a Go CLI and a local Streamable HTTP MCP server. (`Yunie9/ij-format`, ★1, Apache-2.0)
+- [java-software-engineer-ai-toolkit](https://github.com/rlNkoo/java-software-engineer-ai-toolkit) — AI-powered Java development toolkit with agent skills, custom instructions, and prompt templates for GitHub Copilot, OpenAI Codex, and Claude Code. (`rlNkoo/java-software-engineer-ai-toolkit`, ★1, NOASSERTION)
+- [jetbrains-plugin-development-skill](https://github.com/Prihod/jetbrains-plugin-development-skill) — Agent Skill for IntelliJ Platform plugin development — IDEA, PhpStorm, WebStorm, PyCharm, GoLand. Verifies every API claim against platform sources, IDE jars an (`Prihod/jetbrains-plugin-development-skill`, ★0, Apache-2.0)
+- [Llamatik-Code](https://github.com/llamatik/Llamatik-Code) — AI coding assistant for Kotlin Multiplatform, built for IntelliJ-based IDEs. Local inference by default — GGUF models, 70+ agent tools, MCP support, and autonom (`llamatik/Llamatik-Code`, ★1, NOASSERTION)
+- [refio](https://github.com/shadoq/refio) — Refio – open source, local-first coding companion for IntelliJ (`shadoq/refio`, ★9, MIT)
+- [skill-kotlin-intellij-plugin-gradle](https://github.com/keygenqt/skill-kotlin-intellij-plugin-gradle) — Example plugin for intellij in kotlin + gradle (`keygenqt/skill-kotlin-intellij-plugin-gradle`, ★0, Apache-2.0)
+- [Skillcheck](https://github.com/devinammar/Skillcheck) — SkillCheck is a game application designed to develop skills and dexterity through various interactive games (`devinammar/Skillcheck`, ★0, UNKNOWN)
+- [skillOps-intellij](https://github.com/spmisha134/skillOps-intellij) — IntelliJ plugin for creating and validating Codex, Claude and Gemini skills inside a project. (`spmisha134/skillOps-intellij`, ★1, NOASSERTION)
+- [spec-binder-skills](https://github.com/dmytro-stasyuk/spec-binder-skills) — Claude Code and Codex skills for SpecBinder: review Gherkin specs against your own guidelines, turn them into JUnit 5 tests, and keep the spec folders tidy. (`dmytro-stasyuk/spec-binder-skills`, ★0, GPL-3.0)
+- [varro-openjet](https://github.com/koltyakov/varro-openjet) — 🤖 An OpenCode workbench for IntelliJ with project-aware AI chat and parallel agent sessions (`koltyakov/varro-openjet`, ★6, MIT)

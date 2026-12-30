@@ -31,7 +31,7 @@ def load_taxonomy() -> list[str]:
 
 def build(skills: list[dict], out_dir: Path | None = None,
           taxonomy: list[str] | None = None) -> dict[str, int]:
-    """Generate one page per main category (all 3,000, flat, no subcategories)."""
+    """Generate one page per main category (all general topics, flat, no subcategories)."""
     out_dir = out_dir or ROOT / "categories"
     out_dir.mkdir(parents=True, exist_ok=True)
     if taxonomy is None:

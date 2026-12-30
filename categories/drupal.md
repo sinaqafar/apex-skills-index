@@ -1,0 +1,28 @@
+# drupal
+
+24 skill(s) in this category.
+
+- [ai-fe-skills](https://github.com/aldunchev/ai-fe-skills) — Agent skills for frontend development — Drupal, AEM, performance optimization. Cross-compatible SKILL.md format for Claude Code, Codex, Gemini CLI, Cursor, and  (`aldunchev/ai-fe-skills`, ★0, UNKNOWN)
+- [CA_MJane](https://github.com/creoaurea-devlab/CA_MJane) — Evidence-first developer skills for PHP, Drupal, HTML, CSS, JavaScript, CMS delivery, web performance, audits, and defensive security. (`creoaurea-devlab/CA_MJane`, ★0, MIT)
+- [claude-migration-skills](https://github.com/JMAILLY/claude-migration-skills) — Claude Code plugin: skills for migrating and modernizing Dockerized, Makefile-driven web projects — Drupal 10→11, PHP/Docker bumps, Gulp→Vite, Sass, jQuery 4, P (`JMAILLY/claude-migration-skills`, ★0, MIT)
+- [claude-plugins](https://github.com/siva01c/claude-plugins) — Claude Code plugin marketplace: Drupal development, DDEV, Docker, CI/CD, git workflows, and OWASP ASVS security (`siva01c/claude-plugins`, ★17, MIT)
+- [claude-skills](https://github.com/camoa/claude-skills) — Claude Code plugin marketplace: AIDA, a spec-driven, test-first development process for AI coding agents, plus plugins for Drupal contribution, code quality aud (`camoa/claude-skills`, ★34, MIT)
+- [cms-cultivator](https://github.com/kanopi/cms-cultivator) — A comprehensive Claude Code plugin providing specialized slash commands for Drupal and WordPress development. (`kanopi/cms-cultivator`, ★18, GPL-2.0)
+- [codex-skills](https://github.com/olegiv/codex-skills) — Public-safe Codex skills repository with manifest-driven install/update, sanitization, and validation tooling. (`olegiv/codex-skills`, ★2, GPL-3.0)
+- [dap-outreach-engine](https://github.com/drupalpune/dap-outreach-engine) — A repeatable monthly motion for running a community meetup: find a venue, find speakers, tell people. Claude Skills + a CSV pipeline. The system drafts, you sen (`drupalpune/dap-outreach-engine`, ★0, MIT)
+- [drupal-ai-kit](https://github.com/slivorezka/drupal-ai-kit) — Role-based subagents, skills and coding rules for AI assistants on Drupal 10/11 — one source for Claude Code, Codex and GitHub Copilot. (`slivorezka/drupal-ai-kit`, ★11, MIT)
+- [drupal-claude-skills](https://github.com/joehahndev/drupal-claude-skills) — Claude Code skills that keep an AI agent writing modern, standards-compliant Drupal: coding standards and drupal.org rules, current-core patterns (OOP hooks, at (`joehahndev/drupal-claude-skills`, ★0, MIT)
+- [drupal-development-skill](https://github.com/ru5iru/drupal-development-skill) — AI agent skill for Drupal development, code reviews, refactoring, and analysis using Drupal coding standards and Sonar way rules. (`ru5iru/drupal-development-skill`, ★0, MIT)
+- [drupal-issue-md-skills](https://github.com/abderrahimghazali/drupal-issue-md-skills) — Agent skills for reading Drupal.org issues as clean Markdown. Works with Claude Code, Cursor, Copilot & 40+ AI agents. (`abderrahimghazali/drupal-issue-md-skills`, ★1, UNKNOWN)
+- [drupal-to-sanity-migration](https://github.com/focusreactive/drupal-to-sanity-migration) — Migrate a published Drupal site into a Sanity project - an end-to-end pipeline that scans a live site and generates a working Sanity Studio + Next.js app with c (`focusreactive/drupal-to-sanity-migration`, ★0, MIT)
+- [drupalcon-chicago-26-ckeditor-ai-playground](https://github.com/Simply007/drupalcon-chicago-26-ckeditor-ai-playground) — Agent skill for building CKEditor 5 plugins as Drupal modules (Drupal 10.1/11) + working timestamp example. (`Simply007/drupalcon-chicago-26-ckeditor-ai-playground`, ★0, NOASSERTION)
+- [llmstxt-pro-skill](https://github.com/getcited/llmstxt-pro-skill) — The only Claude Code skill for llms.txt. Generate and deploy spec-compliant files on 26 CMS platforms. Covers ChatGPT, Claude, Gemini, Perplexity, and 6 more AI (`getcited/llmstxt-pro-skill`, ★1, MIT)
+- [mstack](https://github.com/mglaman/mstack) — Agent skills for Drupal and Drupal.org contribution, by Matt Glaman (`mglaman/mstack`, ★5, MIT)
+- [notes](https://github.com/theodorosploumis/notes) — Personal notes regarding Drupal, Project management, Tools, Skills and more. (`theodorosploumis/notes`, ★27, CC0-1.0)
+- [periplus](https://github.com/camoa/periplus) — A deterministic, framework-aware semantic code graph, for people and AI agents. YAML rutters teach it any stack. (`camoa/periplus`, ★2, Apache-2.0)
+- [skills](https://github.com/drupaltools/skills) — Drupal related skills and agents for AI work (`drupaltools/skills`, ★18, NOASSERTION)
+- [skills](https://github.com/hussainweb/skills) — Skills from hussainweb (`hussainweb/skills`, ★3, MIT)
+- [somu-kit](https://github.com/abhisekmazumdar/somu-kit) — My layered Claude Code skills: core, drupal, drupal-contrib (`abhisekmazumdar/somu-kit`, ★0, MIT)
+- [tip-generator](https://github.com/drupaltools/tip-generator) — A Drupal tips generator script, SKILL and service together (`drupaltools/tip-generator`, ★0, NOASSERTION)
+- [vibe-config](https://github.com/camoa/vibe-config) — Agent skills that give your Next.js app a real backend your AI agent configures instead of codes. Works with Claude Code, Codex, Cursor and others. (`camoa/vibe-config`, ★3, MIT)
+- [vuln-watchdog](https://github.com/ilovefiniki/vuln-watchdog) — Quiet daily check for critical security holes in the software your sites run on. Telegram alert only when it concerns you. Claude Code skill. (`ilovefiniki/vuln-watchdog`, ★0, MIT)

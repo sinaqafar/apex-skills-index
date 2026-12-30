@@ -1,6 +1,6 @@
 # ui
 
-5319 skill(s) in this category.
+5317 skill(s) in this category.
 
 - [.github](https://github.com/parserdata/.github) — Intelligent Document Processing engine for financial documents. Extract structured data from invoices, receipts, and statements via API or UI. (`parserdata/.github`, ★0, UNKNOWN)
 - [10x-interface](https://github.com/Dragoon0x/10x-interface) — Interface intelligence for agents that design, engineer, critique, and ship exceptional interfaces. Eleven Claude Code skills across intent, architecture, craft (`Dragoon0x/10x-interface`, ★0, MIT)
@@ -654,7 +654,6 @@
 - [award-ui-architect](https://github.com/ShreyashPoddar/award-ui-architect) — Autonomous Agent Skill & 6-part design-engineering playbook for Web and Native Mobile UI (254 categories, 1,080 concepts, OKLCH 3-color token engine, Playwright (`ShreyashPoddar/award-ui-architect`, ★0, MIT)
 - [awesome-agent-avatars](https://github.com/Stitchable-ai/awesome-agent-avatars) — Hot-swappable, animated avatars for AI agent interfaces: one open-source motion engine, 58 agent states, any avatar style. React, Next.js, Remix, Tauri, Electro (`Stitchable-ai/awesome-agent-avatars`, ★3, MIT)
 - [awesome-agent-protocols](https://github.com/ianwieds/awesome-agent-protocols) — The open protocols and conventions agents speak: tool access, agent-to-agent messaging, agent UIs, payments and instruction files. (`ianwieds/awesome-agent-protocols`, ★1, CC0-1.0)
-- [awesome-agent-skills](https://github.com/MertGedik35/awesome-agent-skills) — Open discovery index for Agent Skills: individual skills across upstream repositories and categories, index-only with links to original publishers. (`MertGedik35/awesome-agent-skills`, ★0, UNKNOWN)
 - [awesome-ai-design](https://github.com/jangtrinh/awesome-ai-design) — A curated list of AI design tools, design MCP servers and agent skills for Claude Code, Codex and Cursor: UI generation, design to code, design systems, 3D and  (`jangtrinh/awesome-ai-design`, ★11, CC0-1.0)
 - [awesome-ai-design-repos](https://github.com/RichardHuang24/awesome-ai-design-repos) — A curated list of 71 open-source repos that help AI coding agents build well-designed interfaces: design skills, components, motion, loaders and visual assets (`RichardHuang24/awesome-ai-design-repos`, ★0, UNKNOWN)
 - [awesome-ai-design-skills](https://github.com/LinklyAI/awesome-ai-design-skills) — Find design skills for Claude Code, Codex and Cursor. Try live demos before you install. 11 categories, updated weekly. (`LinklyAI/awesome-ai-design-skills`, ★131, CC0-1.0)
@@ -4420,7 +4419,6 @@
 - [tiktok-account-operations](https://github.com/AlexBloch-IA/tiktok-account-operations) — Operating doctrine for safe TikTok automation — role separation, business-suite ops, human-like UI flow, anti-shadowban quotas, recovery. (`AlexBloch-IA/tiktok-account-operations`, ★0, MIT-0)
 - [timeline-ui](https://github.com/Simon-He95/timeline-ui) — Vue 3 timeline component for AI agent transcripts. Fixed layout, host-owned content, CSS variable theming, TypeScript. (`Simon-He95/timeline-ui`, ★2, MIT)
 - [tinkercad-agent-skill](https://github.com/dulithdivisekara/tinkercad-agent-skill) — AI agent skill (SKILL.md) and browser UI mapping to design, wire, compile-verify, simulate, and test Arduino Uno circuits in Tinkercad Circuits. (`dulithdivisekara/tinkercad-agent-skill`, ★0, MIT)
-- [tinte](https://github.com/Railly/tinte) — Compile your design system into an Agent Plugin. Extract an identity from any reference, emit SKILL.md + tokens.css, lint what bypasses your tokens. (`Railly/tinte`, ★642, MIT)
 - [tinted-ui-tokens-skills](https://github.com/truman-t3/tinted-ui-tokens-skills) — tinted-ui-tokens-skills（品牌色 UI 设计 Token skills）— a cross-agent skill that turns one brand color into a complete brand-tinted design-token system (CSS). (`truman-t3/tinted-ui-tokens-skills`, ★2, MIT)
 - [tirar-cara-de-ia](https://github.com/fabriciopmkt/tirar-cara-de-ia) — Skill do Claude Code pra tirar a cara de IA de apps, painéis e sites: auditoria por script, tokens OKLCH, base de componentes e textos. (`fabriciopmkt/tirar-cara-de-ia`, ★3, MIT)
 - [TitanSkills](https://github.com/avivgerz-hue/TitanSkills) — Open-source Agent Skills for every AI agent, from coding agents like Claude Code, Codex, Cursor, Grok Build and OpenCode to chat assistants like Grok Bot. Task  (`avivgerz-hue/TitanSkills`, ★5, MIT)

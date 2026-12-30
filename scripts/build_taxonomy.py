@@ -1,7 +1,7 @@
-"""Build the flat taxonomy: exactly 3,000 main categories, NO subcategories,
+"""Build the flat taxonomy: general main categories, NO subcategories,
 and NO compound topics.
 
-Owner requirements (2026-12-29, expanded 2026-12-30): 3,000 main categories, flat, and no compound
+Owner requirements (2026-12-29; corrected 2026-12-30 to correct GENERAL topics like game/ui): flat main categories, no compound
 category such as "game-testing". If a skill's topic is compound, it is placed
 in BOTH single categories (game AND testing) via multi-label classification.
 Every category here is therefore a single word with no hyphen.
@@ -228,31 +228,36 @@ portability interoperability extensibility modularity reusability testability de
 """.split()
 
 
-def build_categories(target: int = 3000) -> list[str]:
+def build_categories() -> list[str]:
+    """Base facets + curated general topics; compound concatenations removed."""
+    from taxonomy_general import GENERAL
     seen: list[str] = []
-    from taxonomy_expansion import EXPANSION
-    for facet in FACETS + [EXTRA_SINGLE, EXPANSION]:
+    for facet in FACETS:
         for cat in facet:
-            # No compound topics: skip anything hyphenated. A compound skill
-            # topic is classified into BOTH single categories instead.
             if "-" in cat or "/" in cat:
                 continue
             if cat not in seen:
                 seen.append(cat)
-            if len(seen) >= target:
-                return seen[:target]
-    raise ValueError(f"Only {len(seen)} single-word categories available, need {target}")
+    words = set(seen) | set(GENERAL)
+    def is_compound(w: str) -> bool:
+        return any(w[:i] in words and w[i:] in words
+                   for i in range(3, len(w) - 2))
+    for cat in GENERAL:
+        if "-" in cat or "/" in cat or cat in seen or is_compound(cat):
+            continue
+        seen.append(cat)
+    return seen
 
 
 def main() -> None:
-    categories = build_categories(3000)
-    assert len(categories) == 3000, len(categories)
-    assert len(set(categories)) == 3000
+    categories = build_categories()
+    assert len(categories) >= 1500, len(categories)
+    assert len(set(categories)) == len(categories)
     assert all("/" not in c for c in categories), "flat only: no subcategories"
     out = {
-        "version": 3,
+        "version": 4,
         "structure": "flat",
-        "note": "Exactly 3,000 main categories, no subcategories. A skill may belong "
+        "note": "General main topics only (like game, ui), flat, no subcategories, no compound topics. A skill may belong "
                 "to many categories at once (multi-label): a game-UI skill is in "
                 "both 'game' and 'ui'.",
         "count": len(categories),

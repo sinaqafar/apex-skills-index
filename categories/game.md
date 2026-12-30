@@ -1,6 +1,6 @@
 # game
 
-2624 skill(s) in this category.
+2623 skill(s) in this category.
 
 - [-Simulating-different-strategies-for-Coronavirus-spread-with-game-theory-approach](https://github.com/erenarkangil/-Simulating-different-strategies-for-Coronavirus-spread-with-game-theory-approach) — agent based modelling of corona in terms of population dynamics (`erenarkangil/-Simulating-different-strategies-for-Coronavirus-spread-with-game-theory-approach`, ★0, UNKNOWN)
 - [.github](https://github.com/DotHarness/.github) —  (`DotHarness/.github`, ★0, UNKNOWN)
@@ -263,7 +263,6 @@
 - [avig](https://github.com/heloIJS/avig) — Anything Video Into Game — adaptive agent skill and CLI for building playable games from reference video (`heloIJS/avig`, ★0, MIT)
 - [Avnac-Studio](https://github.com/Standard-anthologist637/Avnac-Studio) — Create layouts, posters, and graphics with this native desktop design canvas. (`Standard-anthologist637/Avnac-Studio`, ★0, UNKNOWN)
 - [awesome-3d-skills](https://github.com/zhuyansen/awesome-3d-skills) — MCP servers and skills that let AI agents work in 3D: Blender, Unity, Godot, Unreal, CAD, Three.js and 3D model generation. By type, each security-graded. Engli (`zhuyansen/awesome-3d-skills`, ★75, NOASSERTION)
-- [awesome-agent-skills](https://github.com/MertGedik35/awesome-agent-skills) — Open discovery index for Agent Skills: individual skills across upstream repositories and categories, index-only with links to original publishers. (`MertGedik35/awesome-agent-skills`, ★0, UNKNOWN)
 - [awesome-ai](https://github.com/YusufStar/awesome-ai) — Curated, weekly-updated directory of AI tools, MCP servers, agent skills and open models, with checked copy-paste setup commands. Also an MCP server. (`YusufStar/awesome-ai`, ★10, CC0-1.0)
 - [awesome-ai-game-dev-skills-and-frameworks](https://github.com/Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks) — 27 short skills, six small frameworks and a starter that turns one text file into a playable game, a brand sheet and a plan. Games, music, films, clothing: one  (`Amarel-Taylor-Scott/awesome-ai-game-dev-skills-and-frameworks`, ★0, MIT)
 - [awesome-chinese-folk-game](https://github.com/momozi1996/awesome-chinese-folk-game) — Awesome Chinese folk game collection — Chinese folk-horror detective game. 9 playable cases, zero dependencies. (`momozi1996/awesome-chinese-folk-game`, ★86, UNKNOWN)

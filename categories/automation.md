@@ -1,6 +1,6 @@
 # automation
 
-17756 skill(s) in this category.
+17755 skill(s) in this category.
 
 - [-cumcm-AI-workflow-](https://github.com/star1342354/-cumcm-AI-workflow-) — 面向 CUMCM 的数模全流程工作流：建模 → 方案评审 → 代码实现/检测 → 复盘 → 国赛论文，含 Codex 技能与安装器 (`star1342354/-cumcm-AI-workflow-`, ★7, MIT)
 - [-lesson-plan-workflow-](https://github.com/XinyanW/-lesson-plan-workflow-) — AI agent skill for university lesson-plan generation: syllabus + schedule + course materials → Markdown lesson plans → formatted │ Word documents (`XinyanW/-lesson-plan-workflow-`, ★1, MIT)
@@ -2912,7 +2912,6 @@
 - [awesome-agent-skills-mcp](https://github.com/shadowrootdev/awesome-agent-skills-mcp) — MCP server providing 100+ AI agent skills from Anthropic, Vercel, Trail of Bits, Hugging Face & more. Works with Claude, GitHub Copilot, and any MCP client. (`shadowrootdev/awesome-agent-skills-mcp`, ★28, MIT)
 - [awesome-agent-toolkit](https://github.com/romanticamaj/awesome-agent-toolkit) — Task-indexed list of open-source AI agents and agent infrastructure: coding agents, harnesses, multi-agent orchestration, agent skills, computer/browser use, me (`romanticamaj/awesome-agent-toolkit`, ★9, CC0-1.0)
 - [awesome-agent-toolkit](https://github.com/Bosh-Kuo/awesome-agent-toolkit) — My personal collection of essential MCP configs, agent skills, and prompts, accumulated from daily dev work and the open-source community. Optimized for any AI  (`Bosh-Kuo/awesome-agent-toolkit`, ★3, UNKNOWN)
-- [awesome-agent-tools](https://github.com/sagara-ds/awesome-agent-tools) — AI-readable directory of open-source AI agent skills, MCP servers & tools — 2,000+ auto-discovered repos, hidden gems, comparisons & security ratings (llms.txt  (`sagara-ds/awesome-agent-tools`, ★1, MIT)
 - [awesome-agent-workflows](https://github.com/Richicinschi/awesome-agent-workflows) — How one person runs up to ten coding agents at once, what broke, and the checks that catch it now. Workflow cards and a Claude Code plugin. (`Richicinschi/awesome-agent-workflows`, ★7, MIT)
 - [awesome-agent-workflows](https://github.com/alainux/awesome-agent-workflows) — A curated list of tools, frameworks, workflow kits, protocols, examples, and learning resources for coordinating multiple AI agents or parallel agent tasks towa (`alainux/awesome-agent-workflows`, ★0, UNKNOWN)
 - [awesome-agentic-devops](https://github.com/adventurewave-labs/awesome-agentic-devops) — A curated list of Agentic DevOps resources — AI agents, MCP servers, SRE agents, frameworks, talks, and research for the autonomous software lifecycle (`adventurewave-labs/awesome-agentic-devops`, ★0, MIT)

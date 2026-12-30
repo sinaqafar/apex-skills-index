@@ -1,6 +1,6 @@
 # testing
 
-8531 skill(s) in this category.
+8530 skill(s) in this category.
 
 - [-Skills-for-Agents](https://github.com/Rahulchaube1/-Skills-for-Agents) — Production-grade AI agent workflow system for coding, planning, testing, reviewing, and shipping software faster with advanced developer-focused skills. (`Rahulchaube1/-Skills-for-Agents`, ★2, NOASSERTION)
 - [.github](https://github.com/rolecraft-sh/.github) — RoleCraft organization profile — The Security-First Skill Manager for AI Agents. Install, test, publish, and manage skills & MCP servers across 86+ agents. (`rolecraft-sh/.github`, ★2, UNKNOWN)
@@ -1125,7 +1125,6 @@
 - [awesome-qa-skills](https://github.com/naodeng/awesome-qa-skills) — Bilingual Agent Skills for software testing and QA workflows from requirements through release. Independently installable for Codex, Claude Code, Cursor, and co (`naodeng/awesome-qa-skills`, ★358, NOASSERTION)
 - [awesome-react-native-skills](https://github.com/maikotrindade/awesome-react-native-skills) — A curated collection of AI skills for building production React Native apps — core, ecosystem, Expo, performance, testing, and reusable UI. (`maikotrindade/awesome-react-native-skills`, ★16, GPL-3.0)
 - [awesome-showreels](https://github.com/dr-jun/awesome-showreels) — Agent skill for Claude Code, Codex & Gemini CLI that turns any repo, paper, or idea into a styled MP4 showreel. (`dr-jun/awesome-showreels`, ★11, MIT)
-- [awesome-skills](https://github.com/Sagargupta16/awesome-skills) — A curated, CI-checked list of Agent Skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI and Copilot (`Sagargupta16/awesome-skills`, ★98, CC0-1.0)
 - [awesome-skills](https://github.com/johnqtcg/awesome-skills) — A curated system of production-ready Claude Code skills with quantitative evaluation reports, golden test fixtures, and engineering workflow integration. (`johnqtcg/awesome-skills`, ★32, MIT)
 - [Awesome-Skills](https://github.com/atom2028/Awesome-Skills) — 590+ AI agent skills for Claude Code & Codex — each evaluated and scored with a published rationale, plus an open adversarial injection-test dataset (CC BY 4.0) (`atom2028/Awesome-Skills`, ★0, CC-BY-4.0)
 - [awesome-skills-security](https://github.com/Eyadkelleh/awesome-skills-security) — Security testing toolkit for AI Agent: curated SecLists wordlists, injection payloads, and expert agents for authorized pentesting, CTFs, and bug bounties (`Eyadkelleh/awesome-skills-security`, ★433, UNKNOWN)
