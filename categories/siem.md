@@ -1,4 +1,25 @@
 # siem
 
-0 skill(s) in this category.
+21 skill(s) in this category.
 
+- [agentscope-sift](https://github.com/SNAPKITTYWEST/agentscope-sift) — Security Intelligence and Forensic Triage with AgentScope (`SNAPKITTYWEST/agentscope-sift`, ★3, NOASSERTION)
+- [armadito-prelude](https://github.com/armadito/armadito-prelude) — Armadito Prelude agent (`armadito/armadito-prelude`, ★3, UNKNOWN)
+- [cybersecurity-ai-skills-pack](https://github.com/SSatti38/cybersecurity-ai-skills-pack) — 12 defensive cybersecurity AI skills for SOC work: alert triage, phishing analysis, incident response, threat intel, SIEM, cloud & IAM review, CCTV security. (`SSatti38/cybersecurity-ai-skills-pack`, ★0, NOASSERTION)
+- [detection-rule-bypass-analyzer](https://github.com/DetectEng-SOCLabs/detection-rule-bypass-analyzer) — SKILL is designed specifically for security professionals such as detection engineers and SOC analysts. It helps detection engineers identify blind spots in det (`DetectEng-SOCLabs/detection-rule-bypass-analyzer`, ★6, MIT)
+- [drover](https://github.com/jusso-dev/drover) — Bulk Microsoft Sentinel content manager in C# and PowerShell: analytic rules, Content Hub, Sigma & YARA to KQL, STIX 2.1 threat intel, watchlists, GitOps drift  (`jusso-dev/drover`, ★0, MIT)
+- [govsec-agent-skills](https://github.com/aliyeW/govsec-agent-skills) — OWASP ASVS 5.0, hardened Nginx/WAF/SIEM templates, UN EGDI / WCAG 2.1 AA, and CISA KEV security skill for Claude Code, Codex, and Gemini CLI (`aliyeW/govsec-agent-skills`, ★0, Apache-2.0)
+- [lsadra](https://github.com/tsmanral/lsadra) — LSADRA - Local Security Anomaly Detection & Risk Assessment: open-source, explainable SIEM with multi-source ingestion, ML ensemble detection, SHAP explainabili (`tsmanral/lsadra`, ★2, AGPL-3.0)
+- [physical-hermes](https://github.com/Agungagr/physical-hermes) — Turn an ESP32-S3 AI robot toy into a local voice device for Hermes Agent—no vendor cloud. (`Agungagr/physical-hermes`, ★0, NOASSERTION)
+- [siem-rule-tuner](https://github.com/ToritsejuBoyo/siem-rule-tuner) — Deterministic false-positive rule tuning engine and SOC alert noise reduction toolkit for Wazuh SIEM and Microsoft Defender XDR. (`ToritsejuBoyo/siem-rule-tuner`, ★0, Apache-2.0)
+- [sigma-rule-writer](https://github.com/garag0l/sigma-rule-writer) — Turn a plain-English detection idea into a valid Sigma rule: logsource, selections with field modifiers, condition, severity and MITRE ATT&CK tags. A Claude ski (`garag0l/sigma-rule-writer`, ★0, MIT)
+- [SOC-Copilot](https://github.com/G4rb3n/SOC-Copilot) — SOC子引擎，基于agent-skills技术通过AI赋能SOC平台，对SOC告警进行研判、调查、响应。 (`G4rb3n/SOC-Copilot`, ★8, MIT)
+- [soc-ready-logging](https://github.com/jusso-dev/soc-ready-logging) — High-value, low-noise, OWASP & ACSC ISM aligned security logging guidance, schemas, scripts, diagrams, SIEM detections, and AI agent skills for custom software  (`jusso-dev/soc-ready-logging`, ★0, MIT)
+- [Splunk_UF](https://github.com/mortuja001/Splunk_UF) — A complete solution to monitor and manage Splunk Universal Forwarder deployments in an on-premises SOC environment. This project includes a UF auto-installation (`mortuja001/Splunk_UF`, ★1, MIT)
+- [vasu-siem-xdr](https://github.com/nlkguy/vasu-siem-xdr) — Vasu - A lightweight, open-source SIEM & XDR system inspired by Wazuh. (`nlkguy/vasu-siem-xdr`, ★0, Apache-2.0)
+- [wazuh-5-docker-ops](https://github.com/hbrob5215/wazuh-5-docker-ops) — Agent skill: operate, migrate and extend a single-node Wazuh 5.0 on Docker (incl. Synology DSM) (`hbrob5215/wazuh-5-docker-ops`, ★0, MIT)
+- [Wazuh-Autopilot](https://github.com/alokemajumder/Wazuh-Autopilot) — Agentic SOC for Wazuh built on Strands Agents: a 13-agent swarm with 37 Wazuh-verified skills triages, investigates and plans response through the Wazuh MCP Ser (`alokemajumder/Wazuh-Autopilot`, ★84, MIT)
+- [wazuh-mcp](https://github.com/MoisesTapia/wazuh-mcp) — mcp for Wazuh (`MoisesTapia/wazuh-mcp`, ★0, UNKNOWN)
+- [wazuh-skill](https://github.com/xezpeleta/wazuh-skill) — Agent Skill for operating Wazuh: agents, rules & decoders (4.x/5.x), alert investigation, dashboards, agent.conf/FIM/SCA (`xezpeleta/wazuh-skill`, ★6, MIT)
+- [WAZUH_Home_Lab](https://github.com/mahmoudrostom87/WAZUH_Home_Lab) — Home SOC lab using Wazuh SIEM (`mahmoudrostom87/WAZUH_Home_Lab`, ★0, UNKNOWN)
+- [yara-l-skill](https://github.com/ajaynyayapathi/yara-l-skill) — Agent Skill for writing, reviewing, tuning, and converting Google SecOps YARA-L 2.0 detection rules, with an offline linter (`ajaynyayapathi/yara-l-skill`, ★6, MIT)
+- [zentinel-agent-audit-logger](https://github.com/zentinelproxy/zentinel-agent-audit-logger) — Structured audit logging agent for Zentinel proxy - compliance-focused logging with PII redaction (`zentinelproxy/zentinel-agent-audit-logger`, ★1, Apache-2.0)

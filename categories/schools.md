@@ -1,4 +1,18 @@
 # schools
 
-0 skill(s) in this category.
+14 skill(s) in this category.
 
+- [agent-kit](https://github.com/trucker101hq/agent-kit) — Agent skills and MCP servers for finding US CDL schools, checking FMCSA registry status and practicing for CDL tests (`trucker101hq/agent-kit`, ★0, MIT)
+- [ai-film-production](https://github.com/nileshkr9919/ai-film-production) — Agent skill: make short AI films the way film schools grade them. Screenwriting, acting, cinematography, editing, sound and continuity for local AI video (FLUX  (`nileshkr9919/ai-film-production`, ★0, MIT)
+- [college-list](https://github.com/nradawg/college-list) — you are building or sanity checking a list of schools and you need the tiering to rest on numbers somebody can (`nradawg/college-list`, ★0, MIT)
+- [dishi](https://github.com/rocsun00/dishi) — 帝师 Imperial Preceptor：融会诸子百家的 AI 军师，附可追溯的离线原典库。Bilingual AI counsel across China's Hundred Schools of Thought, with a traceable offline corpus. By Roc Sun. (`rocsun00/dishi`, ★0, NOASSERTION)
+- [english-reading-material-search](https://github.com/mengliuveronica/english-reading-material-search) — Verified English reading material search and teacher-ready delivery for Chinese high schools (`mengliuveronica/english-reading-material-search`, ★0, UNKNOWN)
+- [expert](https://github.com/xtompie/expert) — Domain experts skill for Claude Code — summon 1-3 opinionated experts (fields, schools of thought, named people) from a growing 138-expert base (`xtompie/expert`, ★1, MIT)
+- [hermes-islamic-knowledge](https://github.com/CyberSirensSea/hermes-islamic-knowledge) — A comprehensive Islamic knowledge reference skill for Hermes Agent - Quran (114 surahs), Hadith, Fiqh (4 Sunni schools), Tafsir (`CyberSirensSea/hermes-islamic-knowledge`, ★0, MIT)
+- [hotpads-rental-scraper-skill](https://github.com/benthepythondev00/hotpads-rental-scraper-skill) — Agent Skill (SKILL.md + CLI) for scraping US Hotpads.com rental listings through the Hotpads Scraper Apify Actor by city with price, bedroom and pet filters or  (`benthepythondev00/hotpads-rental-scraper-skill`, ★0, MIT)
+- [magetech-school-report-skills](https://github.com/magetech904/magetech-school-report-skills) — Open-source skills and agents that build automated, print-ready Excel report cards for schools: student register, broadsheet, report sheet and Word class regist (`magetech904/magetech-school-report-skills`, ★1, MIT)
+- [property-deep-dive](https://github.com/soreavis/property-deep-dive) — Pre-purchase property due-diligence across 126 countries × 41 user-invocable sections + 4 cross-cutting layers — tax, risks, yield, visa, mortgage, schools, sca (`soreavis/property-deep-dive`, ★4, MIT)
+- [psychology-lenses](https://github.com/pairclear/psychology-lenses) — See one relationship situation through Freud, Jung, CBT, attachment and 4 more schools of psychology. Explains the school, never judges the person. RU + EN, run (`pairclear/psychology-lenses`, ★0, MIT)
+- [relocation-logistics-orchestrator](https://github.com/satishTheLegend/relocation-logistics-orchestrator) — Plan a cross-state or international move end to end: housing, healthcare/records transfer, licenses, taxes, schools, and a dated checklist. (`satishTheLegend/relocation-logistics-orchestrator`, ★0, MIT)
+- [school-applications](https://github.com/alicanrowe/school-applications) — Claude skill for applying to graduate programs, art and design MFAs and craft schools: researched deadlines and requirements, one tracker, reminders, recommenda (`alicanrowe/school-applications`, ★0, MIT)
+- [student-data-protection](https://github.com/siberius/student-data-protection) — Praktický průvodce ochranou dat žáků ve školních aplikacích (CZ/EN). GDPR, AI Act a technická pravidla. (`siberius/student-data-protection`, ★4, MIT)

@@ -1,4 +1,20 @@
 # trainers
 
-0 skill(s) in this category.
+16 skill(s) in this category.
 
+- [chuonglife](https://github.com/chuonglife/chuonglife) — Free Claude Skills (Agent Skills) for teachers, trainers and course creators: curriculum, lesson content, slides, narrated video, assessments, and education app (`chuonglife/chuonglife`, ★0, UNKNOWN)
+- [claude-skills-for-education](https://github.com/ThomasAiluminated/claude-skills-for-education) — Open Claude skills for teachers, lecturers, trainers and L&D: prompts, lessons, rubrics, test questions, feedback, inclusive materials and training programs. NL (`ThomasAiluminated/claude-skills-for-education`, ★0, NOASSERTION)
+- [creative-business-skills](https://github.com/glynch70/creative-business-skills) — Free AI skills for content creators and trainers. Plan several posts from one shoot, check video edit timings and build interactive offline workshops. (`glynch70/creative-business-skills`, ★0, MIT)
+- [curriculum-designer-skill](https://github.com/chuonglife/curriculum-designer-skill) — Free Claude Skill (Agent Skill) for teachers, trainers and course creators: designs a complete competency-based curriculum or training program from a course ide (`chuonglife/curriculum-designer-skill`, ★5, MIT)
+- [enfurbish](https://github.com/nullphase-net/enfurbish) — Claude Code plugins: session continuity (/wrap + /next), instruction-file affirmation+hashing, and ambient language learning. (`nullphase-net/enfurbish`, ★1, MIT)
+- [fitcoach-pro](https://github.com/danilogj/fitcoach-pro) — Prescription methodology for personal trainers as an AI skill for Claude and ChatGPT — with deterministic tools instead of model arithmetic. (`danilogj/fitcoach-pro`, ★2, Apache-2.0)
+- [lesson-assessment-designer-skill](https://github.com/chuonglife/lesson-assessment-designer-skill) — Free Claude Skill (Agent Skill) that writes quizzes, tests and rubrics from learning objectives: a Bloom's taxonomy test blueprint, multiple choice and 4 more i (`chuonglife/lesson-assessment-designer-skill`, ★2, MIT)
+- [lesson-content-writer-skill](https://github.com/chuonglife/lesson-content-writer-skill) — Free Claude Skill (Agent Skill) that writes one complete, teachable lesson from a syllabus line: measurable learning objectives, a one-page lesson plan, a word- (`chuonglife/lesson-content-writer-skill`, ★4, MIT)
+- [lesson-slide-designer-skill](https://github.com/chuonglife/lesson-slide-designer-skill) — Free Claude Skill (Agent Skill) that turns a lesson into a teaching slide deck: PowerPoint .pptx with 24 pt minimum text, icons, native charts and speaker notes (`chuonglife/lesson-slide-designer-skill`, ★1, MIT)
+- [lesson-video-producer-skill](https://github.com/chuonglife/lesson-video-producer-skill) — Free Claude Skill (Agent Skill) that turns lesson slides into a narrated 1080p teaching video: free local text-to-speech (Kokoro, VieNeu), reveals in sync with  (`chuonglife/lesson-video-producer-skill`, ★2, MIT)
+- [Mck-skill-hub](https://github.com/actionpotentialplacebo701/Mck-skill-hub) — Build and share AI skills to turn knowledge workers into AI trainers and assemble complete AI digital employees (`actionpotentialplacebo701/Mck-skill-hub`, ★1, MIT)
+- [Paralives-Mod-Forge](https://github.com/fiyinjj123-lang/Paralives-Mod-Forge) — Paralives Studio Suite 2026: Ultimate Mod Hub for Infinite Money and Building (`fiyinjj123-lang/Paralives-Mod-Forge`, ★54, UNKNOWN)
+- [Paralives-Studio-Suite](https://github.com/nhatanh12a/Paralives-Studio-Suite) — Paralives Cheat Engine 2026: Ultimate Mod Hub for Infinite Money & Building (`nhatanh12a/Paralives-Studio-Suite`, ★0, UNKNOWN)
+- [Paralives-Utopia-Forge](https://github.com/jimpcompany-svg/Paralives-Utopia-Forge) — Paralives Ultimate Studio Suite 2026: Infinite Money & Creative Building Hub (`jimpcompany-svg/Paralives-Utopia-Forge`, ★57, UNKNOWN)
+- [SeaOf-Cheats](https://github.com/BenefactorPrevail/SeaOf-Cheats) — SeaOf Cheats — open-source project with focused tooling and clear documentation. Keeps trainers simple and predictable. (`BenefactorPrevail/SeaOf-Cheats`, ★0, UNKNOWN)
+- [trainer-skills-for-claude](https://github.com/ParthShuklaa/trainer-skills-for-claude) — Open-source Claude Agent Skills for L&D teams and technical trainers (`ParthShuklaa/trainer-skills-for-claude`, ★0, MIT)

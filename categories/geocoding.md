@@ -1,4 +1,26 @@
 # geocoding
 
-0 skill(s) in this category.
+22 skill(s) in this category.
 
+- [acuris-agent-context](https://github.com/Acuris-GmbH/acuris-agent-context) — Acuris Address Validation & Geocoding agent context — Claude Code plugin, Cursor rules/docs, and open Agent Skill (agentskills.io) packaged from one source of t (`Acuris-GmbH/acuris-agent-context`, ★0, MIT)
+- [addressflow](https://github.com/airshell/addressflow) — AddressFlow helps reduce location infrastructure costs while adding smart address processing and intelligence across different map providers. Use providers like (`airshell/addressflow`, ★2, MIT)
+- [agent-plugins](https://github.com/maptec-api/agent-plugins) — Maptec Maps plugin for AI Agent. Quickly add map rendering, place search, route planning, geocoding, and more. (`maptec-api/agent-plugins`, ★4, MIT)
+- [ai-mapbox-tool](https://github.com/symfony/ai-mapbox-tool) — Mapbox AI tool bridge for Symfony applications. (`symfony/ai-mapbox-tool`, ★3, MIT)
+- [amap-agent-skill](https://github.com/henrywen98/amap-agent-skill) — 高德地图 Agent Skill（无需 MCP）— geocoding/POI/weather/route planning for Claude Code · pi · any shell agent, pure curl. AMap (Gaode) maps, no MCP server. (`henrywen98/amap-agent-skill`, ★0, MIT)
+- [amap-map-agent-skills](https://github.com/AMap-Web/amap-map-agent-skills) — Agent Skills for AMap Map — geocoding, routing, places, migration guides and more. Install: npx skills add AMap-Web/amap-map-agent-skills | 高德地图 Agent Skills 合集 (`AMap-Web/amap-map-agent-skills`, ★4, MIT)
+- [caiyun-weather](https://github.com/zhdsmy/caiyun-weather) — Structured Caiyun Weather API skill for AI agents and automation. Provides same-request weather bundles, geocoding, rain-risk signals, alerts, lifestyle indices (`zhdsmy/caiyun-weather`, ★0, NOASSERTION)
+- [geo-data-collector](https://github.com/xuworker98/geo-data-collector) — 地理数据采集器：地址转经纬度 / POI 采集 / 坐标纠偏 / 交叉验真（四源降级 + 四坐标系归一 + 四层质检） (`xuworker98/geo-data-collector`, ★0, MIT)
+- [geocode-plugins](https://github.com/MeterApp/geocode-plugins) — Geocode AI plugin for Claude Code, Codex and Cursor: administrative boundaries and areas as polygons (`MeterApp/geocode-plugins`, ★1, MIT)
+- [google-mymaps-import-builder](https://github.com/Suzumeco/google-mymaps-import-builder) — Build a Google My Maps travel map whose pins actually land in the right place. Agent skill for Claude Code, Codex, Claude Cowork and ChatGPT — turns hotel, rest (`Suzumeco/google-mymaps-import-builder`, ★1, MIT)
+- [mapon-skills](https://github.com/maptable/mapon-skills) — MapOn Agent Skill — turn tabular data (CSV / Excel / Google Sheets / Notion, or any spreadsheet) into a shareable interactive map (`maptable/mapon-skills`, ★0, Apache-2.0)
+- [mapview-skills](https://github.com/maptable/mapview-skills) — 地图视图 Agent Skill —— 把 CSV / Excel 表格数据变成可分享的交互地图：区域统计图、点图层、热力图，支持地理编码与区域匹配 (`maptable/mapview-skills`, ★0, Apache-2.0)
+- [mcp-google-map](https://github.com/cablate/mcp-google-map) — 18 Google Maps tools and 3 Agent Skills for place search, routes, travel planning, and local SEO—via MCP or standalone CLI. (`cablate/mcp-google-map`, ★525, MIT)
+- [openapi-skills](https://github.com/openapi/openapi-skills) — 🧠 A powerful collection of agent skills to interact with the @Openapi® API marketplace — company data, official documents, KYC/risk, e-signatures, invoicing, SM (`openapi/openapi-skills`, ★17, MIT)
+- [opencage-skills](https://github.com/OpenCageData/opencage-skills) — Agent skills for using OpenCage services (`OpenCageData/opencage-skills`, ★12, MIT)
+- [poi-precision-map](https://github.com/delicious-hml/poi-precision-map) — Agent Skill: turn "find every X in region Y and pin them one by one" into a verified, point-by-point interactive HTML map - no API keys, no proxy, no runtime ge (`delicious-hml/poi-precision-map`, ★1, MIT)
+- [pontofato](https://github.com/wrpbr/pontofato) — Find Brazilian addresses and the companies around them: CEP with IBGE coordinates (CNEFE 2022) and census data, street search, nearest address, CEPs within a ra (`wrpbr/pontofato`, ★1, MIT-0)
+- [skills](https://github.com/mailwoman/skills) — Official Agent Skills for integrating Mailwoman — the offline address intelligence platform. (`mailwoman/skills`, ★0, MIT)
+- [tmaps](https://github.com/morellodev/tmaps) — OpenStreetMap in your terminal, drawn in braille. Search places, plan routes by car, bike, or foot, and get JSON for scripts and AI agents. (`morellodev/tmaps`, ★3, MIT)
+- [uk-postcodes-scraper-skill](https://github.com/benthepythondev00/uk-postcodes-scraper-skill) — Agent Skill (SKILL.md) for looking up UK postcodes and exporting WGS84 coordinates and ONS, NHS and census geographies through the UK Postcodes Scraper Apify Ac (`benthepythondev00/uk-postcodes-scraper-skill`, ★0, MIT)
+- [ultraprospect](https://github.com/maxgfr/ultraprospect) — Turn a location into a sourced prospect list using OpenStreetMap, company registers and business websites. No API keys. (`maxgfr/ultraprospect`, ★0, MIT)
+- [x402-agent-skills](https://github.com/tbs-digital/x402-agent-skills) — Skills that let AI agents fetch weather, company registers, sanctions screening, SEC filings, crypto and DeFi data, geocoding, YouTube transcripts and domain wh (`tbs-digital/x402-agent-skills`, ★0, MIT-0)

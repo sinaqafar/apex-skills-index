@@ -1,4 +1,28 @@
 # programmers
 
-0 skill(s) in this category.
+24 skill(s) in this category.
 
+- [97](https://github.com/oribarilan/97) — Agent skills distilled from the hard-won lessons of world-renowned programmers, in the spirit of "97 Things Every Programmer Should Know" (`oribarilan/97`, ★26, NOASSERTION)
+- [claude-power-modes](https://github.com/kirti/claude-power-modes) — A reusable library of named prompt "modes" (SECURITYMODE, STAFFENGINEER, TESTMODE, etc.) for getting consistent, high-quality responses from Claude and Claude C (`kirti/claude-power-modes`, ★2, MIT)
+- [claude-skill-library](https://github.com/gamaalice/claude-skill-library) — A curated collection of Claude skills for frontend design, job evaluation, and interview preparation. (`gamaalice/claude-skill-library`, ★1, NOASSERTION)
+- [claude-skills](https://github.com/FearlessCookiee/claude-skills) — Claude skills for non-programmers and solo founders: start-here setup in one sitting, project hub, supervisor, right skills first, idea analyst and more. (`FearlessCookiee/claude-skills`, ★1, MIT)
+- [duoyiMed](https://github.com/BrightHZz/duoyiMed) — duoyiMed一个医生和程序员合作的项目，别人只帮你写论文，而本项目帮你造论文工厂。/This is a joint project by doctors and programmers. While others merely write papers for you, our project builds a f (`BrightHZz/duoyiMed`, ★1, GPL-3.0)
+- [Exercises_for_Programmers](https://github.com/Silentgraphic/Exercises_for_Programmers) —  (`Silentgraphic/Exercises_for_Programmers`, ★0, UNKNOWN)
+- [how-to-drive-ai](https://github.com/ZTYZZ/how-to-drive-ai) — 不学写代码，但要把 AI 训得服服帖帖：非程序员的 AI 时代必修课（角色认知 · 产品解剖常识 · 上下文管理 · Skill/MCP 三件套 · Git 存档排错 · 验货与安全上线） (`ZTYZZ/how-to-drive-ai`, ★0, MIT)
+- [Lednik7](https://github.com/Lednik7/Lednik7) — My profile README (`Lednik7/Lednik7`, ★2, Apache-2.0)
+- [llm](https://github.com/r-uby-dev/llm) — An agentic runtime for system programmers - in Ruby. (`r-uby-dev/llm`, ★142, MIT)
+- [lucky-break](https://github.com/EdgarBarrantes/lucky-break) — A free job-search helper that Claude runs for you. Download a folder, open it in Claude, say hello: it writes your CV and letters, tracks applications and helps (`EdgarBarrantes/lucky-break`, ★0, MIT)
+- [math-for-programmers](https://github.com/CodingWithKim/math-for-programmers) — Math for programmers with zero math background, plus a Claude skill: from "Σ is just a for loop" to optimizing algorithms with math (English and Chinese) (`CodingWithKim/math-for-programmers`, ★1, MIT)
+- [mcd-1024-skill](https://github.com/zhuxian518/mcd-1024-skill) — McDonald's China MCP innovation skill - entry for MCD Developer Innovation Challenge 2026 (1024 Programmers' Day) (`zhuxian518/mcd-1024-skill`, ★457, MIT)
+- [mcd-asset-butler](https://github.com/mark-zhaofei/mcd-asset-butler) — 🍔 麦当劳积分 & 优惠券资产管家：资产体检 / 保值策略（积分处置EV·临期券最优用法）/ 一键执行 / 可视化报告 — 1024 程序员节参赛作品 (`mark-zhaofei/mcd-asset-butler`, ★1, MIT)
+- [no-bs-skills](https://github.com/MK27MK/no-bs-skills) — Agent skills for pragmatic programmers. (`MK27MK/no-bs-skills`, ★14, MIT)
+- [PersonalAgents](https://github.com/farjadp/PersonalAgents) — Reusable Claude Code agents for SEO and competitor research. Generic agents, private per-project profiles, one-line install. (`farjadp/PersonalAgents`, ★1, MIT)
+- [rundeer](https://github.com/nicolaiprodromov/rundeer) — rundeer is a visual workbench for AI image and video generation, suitable for artists, programmers and visual hackers (`nicolaiprodromov/rundeer`, ★6, MIT)
+- [simple-brain](https://github.com/lidpoex/simple-brain) — Turn a messy brain dump into a tested, visually explained system design and build it safely — an Agent Skill for non-programmers. (`lidpoex/simple-brain`, ★0, MIT)
+- [skills-constitution](https://github.com/jiabaobei/skills-constitution) — Skills Constitution — meta-rule governing all skill invocations across agent platforms (`jiabaobei/skills-constitution`, ★220, MIT)
+- [smart-workflow](https://github.com/AlexChemChain/smart-workflow) — Zero-bloat task orchestration for Claude Code, Cursor, Codex & Antigravity: 495-byte Size Gate (Tier S/M/L), scripts-before-LLM, tiered model routing & Decision (`AlexChemChain/smart-workflow`, ★0, MIT)
+- [superpowersplus](https://github.com/rodrigopaitach/superpowersplus) — Spec-driven development for coding agents where every claim carries a file:line citation and verifiers re-run the search. For developers and non-programmers ali (`rodrigopaitach/superpowersplus`, ★0, MIT)
+- [trust-but-verify](https://github.com/algibbawi-m/trust-but-verify) — Trust the AI, but verify. Four skills for people who build with Claude Code or Codex but don't read the code: a safe, sized way to change software, a fresh revi (`algibbawi-m/trust-but-verify`, ★1, MIT)
+- [unofficial-claude-skill-examples](https://github.com/RichardMcQuiston01/unofficial-claude-skill-examples) — Example skills for Claude to assist Developers, Engineers, Programmers, and more. (`RichardMcQuiston01/unofficial-claude-skill-examples`, ★2, Apache-2.0)
+- [wayd](https://github.com/ferdinandobons/wayd) — The coffee break for programmers using AI coding agents. 30 seconds to post a vibe, scroll a random feed of devs stuck on the same bugs, react with emoji, get b (`ferdinandobons/wayd`, ★8, MIT)
+- [YourWordsToPrompt](https://github.com/Moeeryani/YourWordsToPrompt) — Turn everyday words into powerful AI prompts. Free, adaptive prompt generator for ChatGPT, Claude & more. (`Moeeryani/YourWordsToPrompt`, ★0, MIT)

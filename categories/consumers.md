@@ -1,4 +1,16 @@
 # consumers
 
-0 skill(s) in this category.
+12 skill(s) in this category.
 
+- [ab-test-review](https://github.com/antocci/ab-test-review) — Agent Skill that reviews A/B test designs and results: a verdict, the findings that matter, and concrete fixes. Works with Claude Code and other Agent Skills co (`antocci/ab-test-review`, ★15, MIT)
+- [api-contract-governor](https://github.com/satishTheLegend/api-contract-governor) — Governs API evolution across producer and consumers: detects breaking changes, blocks them at the gate, and orchestrates a versioned deprecation lifecycle nobod (`satishTheLegend/api-contract-governor`, ★0, MIT)
+- [api-contracts](https://github.com/aruntito/api-contracts) — Agent Skill: design and change APIs without breaking consumers. SKILL.md for Muse, ChatGPT, Codex, Cursor, Grok Bot. (`aruntito/api-contracts`, ★0, MIT)
+- [dotnet-backend-agent-skills](https://github.com/deveshk80/dotnet-backend-agent-skills) — Agent skills for Claude Code, GitHub Copilot, Codex and Cursor that prevent reliability bugs in .NET and ASP.NET Core backends: message consumers, worker servic (`deveshk80/dotnet-backend-agent-skills`, ★1, MIT)
+- [dvo-message-broker-kafka-rabbitmq](https://github.com/vbc-official/dvo-message-broker-kafka-rabbitmq) — Operating Kafka and RabbitMQ Partitions, Consumers, and DLQs | Vận hành Kafka và RabbitMQ: Partition, Consumer và Dead Letter Queue - Thiết kế và vận hành hệ th (`vbc-official/dvo-message-broker-kafka-rabbitmq`, ★0, MIT)
+- [furry-mcp](https://github.com/Sunny-Tangetsu/furry-mcp) — AI Companion MCP Runtime for agent presence events over stdio MCP plus local IPC for UI consumers. (`Sunny-Tangetsu/furry-mcp`, ★0, UNKNOWN)
+- [propagate](https://github.com/AntreasAntoniou/propagate) — Identify where a reusable improvement belongs and which consumers need it. Review the propagation plan, apply only approved changes and verify each destination  (`AntreasAntoniou/propagate`, ★0, MIT)
+- [sk043-outbox-idempotency](https://github.com/Trysac/sk043-outbox-idempotency) — Review messaging code and config for the transactional outbox, idempotent consumers, retries, DLQ and offset commits (Kafka and similar). Works on Kotlin/Java s (`Trysac/sk043-outbox-idempotency`, ★0, MIT)
+- [source-audit](https://github.com/perhapsspy/source-audit) — Read-only audits of authoritative sources, direct consumers, and evidence parity. (`perhapsspy/source-audit`, ★0, MIT)
+- [ssr-market-research](https://github.com/leonardofrito/ssr-market-research) — Agent Skill for synthetic market research & purchase intent prediction using Semantic Similarity Rating (SSR, arXiv:2510.08338) with an interactive HTML Heatmap (`leonardofrito/ssr-market-research`, ★1, MIT)
+- [synthetic-consumer-panel](https://github.com/drox1o1/synthetic-consumer-panel) — Claude skill that tests product ideas on simulated customers, using the SSR method from arXiv:2510.08338 (`drox1o1/synthetic-consumer-panel`, ★0, MIT)
+- [synthetic-consumers](https://github.com/artificialguybr/synthetic-consumers) — Synthetic consumer panel as an agent skill. Persona-conditioned LLM respondents write purchase intent in words; Semantic Similarity Rating (SSR) maps the text t (`artificialguybr/synthetic-consumers`, ★2, NOASSERTION)

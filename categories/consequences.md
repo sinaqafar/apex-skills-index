@@ -1,4 +1,22 @@
 # consequences
 
-0 skill(s) in this category.
+18 skill(s) in this category.
 
+- [adr-record](https://github.com/Arshadiqball/adr-record) — Requires context, decision, and consequences. Superseded status requires a replacement id. Use when writing an ADR or an architecture decision. (`Arshadiqball/adr-record`, ★0, MIT)
+- [adr-writer](https://github.com/mrigankad/adr-writer) — Writes numbered Architecture Decision Records with context, options weighed, the decision and its consequences. (`mrigankad/adr-writer`, ★1, MIT)
+- [agent-guardian](https://github.com/NeoSkillFactory/agent-guardian) — Automatically sets memory limits and monitors AI agent behavior to prevent runaway processes and unintended consequences (`NeoSkillFactory/agent-guardian`, ★0, MIT)
+- [agent-human-layer](https://github.com/human-layer-labs/agent-human-layer) — A human layer for AI coding agents — Claude Code, Codex, and others. Surfaces wrong assumptions, silent goal drift, and green checks that prove less than they s (`human-layer-labs/agent-human-layer`, ★0, MIT)
+- [alphagenome-variant-visualization-skill](https://github.com/terravic/alphagenome-variant-visualization-skill) — Multi-modal AI agent skill and interactive HTML5/WebGL dashboard workbench for quantifying, visualizing, and interpreting regulatory consequences of human genet (`terravic/alphagenome-variant-visualization-skill`, ★0, UNKNOWN)
+- [architecture-decisions](https://github.com/robfold/architecture-decisions) — Write small, evidence-backed architecture decision records with explicit context, trade-offs, consequences, and review triggers. (`robfold/architecture-decisions`, ★0, MIT)
+- [butterfly-effect](https://github.com/himanshu5trpth/butterfly-effect) — One small change. A whole lot of consequences. Neurosymbolic dependency impact, SCC condensation, and causal sensitivity analysis. (`himanshu5trpth/butterfly-effect`, ★8, MIT)
+- [calibrated-judgment-gate](https://github.com/batman12-debug/calibrated-judgment-gate) — Agent skill that makes AI coding agents score confidence and consequences before risky actions, and escalate to a human when needed. (`batman12-debug/calibrated-judgment-gate`, ★0, MIT)
+- [ChomView](https://github.com/tonnestate/ChomView) — Bounded second-thought peer for AI agents that catches premature local closure by projecting local consequences before the primary moves on. (`tonnestate/ChomView`, ★0, Apache-2.0)
+- [claude-fidelity-translator](https://github.com/Tasdax123/claude-fidelity-translator) — A Claude skill for translating documents where mistranslation has consequences — terminology consistency, self-critique on safety-critical content, back-transla (`Tasdax123/claude-fidelity-translator`, ★2, MIT)
+- [clear-interface](https://github.com/m1nga/clear-interface) — Design or simplify web and product interfaces with clear information hierarchy, concise UI copy, and visible consequences and recovery paths. (`m1nga/clear-interface`, ★0, MIT)
+- [consequences](https://github.com/arbhlabs/consequences) — A skill that helps AI coding agents test a deliverable and turn past mistakes into checks. (`arbhlabs/consequences`, ★0, MIT)
+- [grill-me-skill](https://github.com/luchasarie/grill-me-skill) — 🔥 /grill-me for Claude Code: decide together on one page. Every open question with options, pictures, consequences and a recommendation. Pick, paste back, and t (`luchasarie/grill-me-skill`, ★1, MIT)
+- [maios-project-kernel](https://github.com/GrazianoGuiducci/maios-project-kernel) — Evolving semantic kernel for AI agents: maintain orientation, form and compose competences, learn how to learn, and carry sources, reasons and consequences acro (`GrazianoGuiducci/maios-project-kernel`, ★1, MIT)
+- [res-second-order-consequences-map](https://github.com/vbc-official/res-second-order-consequences-map) — Mapping Second- and Third-Order Consequences of Major Decisions | Lập bản đồ hệ quả bậc hai và bậc ba cho các quyết định lớn - Truy vết có hệ thống các hiệu ứng (`vbc-official/res-second-order-consequences-map`, ★0, MIT)
+- [scenario-skill](https://github.com/b-urge/scenario-skill) — Claude skill that turns a learning objective into a branching decision scenario with consequences and corrective feedback. (`b-urge/scenario-skill`, ★1, UNKNOWN)
+- [skills](https://github.com/likamrat/skills) — Agent Skills for work with real decisions, evidence, systems, and consequences. (`likamrat/skills`, ★21, MIT)
+- [theory-skills](https://github.com/theory-skills/theory-skills) — Claude Code skills for design review and code review: named design and engineering principles, explained as plain-language consequences. CC BY 4.0. (`theory-skills/theory-skills`, ★0, NOASSERTION)

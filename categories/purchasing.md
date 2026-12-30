@@ -1,4 +1,20 @@
 # purchasing
 
-0 skill(s) in this category.
+16 skill(s) in this category.
 
+- [agent-commerce-guard](https://github.com/fxjim/agent-commerce-guard) — Free checkout idempotency test for AI shopping agents. Did a payment retry after a timeout cause a duplicate charge or order? Use local mock logs to distinguish (`fxjim/agent-commerce-guard`, ★0, NOASSERTION)
+- [appstore-ppp-pricing-agent-skill](https://github.com/duceum/appstore-ppp-pricing-agent-skill) — PPP pricing for App Store apps — bulk-update IAP & subscription prices in 175+ countries by purchasing power. Free CLI, agent-friendly (Claude Code, Codex). (`duceum/appstore-ppp-pricing-agent-skill`, ★53, MIT)
+- [asistente-erp](https://github.com/alejandrocimentada/asistente-erp) — Pregunta cómo hacer algo en SAP MM (inventario y compras) y recibe la transacción, los pasos y las tablas, verificados contra help.sap.com. Agent skill para Cla (`alejandrocimentada/asistente-erp`, ★0, MIT)
+- [ImranParthiib.github.io](https://github.com/mdimranhs/ImranParthiib.github.io) — This repository was created after purchasing a domain from Namecheap. I will add other files to showcase my portfolio and online presence. (`mdimranhs/ImranParthiib.github.io`, ★2, UNKNOWN)
+- [open-erp](https://github.com/Attri-Inc/open-erp) — Local-first ERP for agents — purchasing, inventory and sales over a double-entry ledger, exposed as MCP. (`Attri-Inc/open-erp`, ★0, Apache-2.0)
+- [openshell-integration](https://github.com/Metamynd/openshell-integration) — MetaMynd authorization for OpenShell sandboxes: a fail-closed supervisor middleware, a purchasing gateway, and a Claude Code / Codex skill that adds it to your  (`Metamynd/openshell-integration`, ★0, MIT)
+- [opensilk-erp-kit](https://github.com/hoanganh8389/opensilk-erp-kit) — Build ERP with AI: sales, purchasing, inventory, accounting and customers as connected apps on open-silk, open-ketoan and open-cake. Multi-tenant ERP starter ki (`hoanganh8389/opensilk-erp-kit`, ★0, MIT)
+- [order-split-skills](https://github.com/vvsilky/order-split-skills) — Order Split purchasing skills for small businesses. Spot a hidden unit price increase, compare supplier quotes including freight, and prepare a price-match requ (`vvsilky/order-split-skills`, ★0, UNKNOWN)
+- [print-supply-agent](https://github.com/suhrobnabiev87-create/print-supply-agent) — Навык Claude: снабженец типографии. Purchasing agent skill for printing houses (`suhrobnabiev87-create/print-supply-agent`, ★0, MIT)
+- [procurement-skills](https://github.com/Iabot-io/procurement-skills) — Compras y proveedores: skills para empleados y agentes IA · IAbot.io (`Iabot-io/procurement-skills`, ★1, MIT)
+- [product-pick](https://github.com/jolenliang/product-pick) — AI Agent skill for product selection — MCDA scoring, ROC weights, Pareto frontier, sensitivity analysis. 产品选型：算出该买哪个、多花的钱买到了什么。 (`jolenliang/product-pick`, ★0, MIT)
+- [project-factory-skill](https://github.com/theparkoursim-wq/project-factory-skill) — Claude Code skill that turns a niche into a project factory: interview, prior-art check, original design, tested calculators, dashboards, games and tools. (`theparkoursim-wq/project-factory-skill`, ★0, MIT)
+- [selat-metamask-skills](https://github.com/SELAT-AI/selat-metamask-skills) — Agent skills: MetaMask Agent Wallet x SELAT rail-abstracted purchasing (discovery, gasless Gateway funding, routed payments) (`SELAT-AI/selat-metamask-skills`, ★0, MIT)
+- [skills](https://github.com/aftercard/skills) — Aftercard Agent Skills and native MCP integrations for purchasing, payments and saved details. (`aftercard/skills`, ★0, MIT)
+- [supplier-quote-skills](https://github.com/KanoKeine/supplier-quote-skills) — Prepare Shopify and WooCommerce product CSVs offline. Compare supplier quotes, case sizes, minimum orders, price breaks and shipping in Python or with an Agent  (`KanoKeine/supplier-quote-skills`, ★0, MIT)
+- [valuethen-cli](https://github.com/Rising-Throne/valuethen-cli) — CLI and SDK for the free ValueThen purchasing-power API: convert money across years and currencies using official inflation data. (`Rising-Throne/valuethen-cli`, ★0, MIT)

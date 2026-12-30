@@ -1,4 +1,24 @@
 # meals
 
-0 skill(s) in this category.
+20 skill(s) in this category.
 
+- [agentic-air-frying](https://github.com/EthanSK/agentic-air-frying) — Agentic Air Frying plans single- and dual-drawer meals from recent grocery orders. (`EthanSK/agentic-air-frying`, ★0, NOASSERTION)
+- [arbor-guardian](https://github.com/gorshunovr/arbor-guardian) — Python stdlib CLI + agent skill for the Arbor UK parent portal: messages, attendance, homework, meals (basket only, no checkout) → JSON (`gorshunovr/arbor-guardian`, ★0, MIT)
+- [calories-estimates-agent](https://github.com/dnazmije/calories-estimates-agent) — Agent that estimates calories of food, drinks, or meals. (`dnazmije/calories-estimates-agent`, ★0, UNKNOWN)
+- [comfortable-roadtrip-planner](https://github.com/CrazyRiceMaker/comfortable-roadtrip-planner) — Comfort-first road trip / 自驾路书 Agent Skill: interactive HTML maps, A/B/C stops, pregnancy-friendly pacing, weather, meals, Apple/Google Maps, calendar .ics. For (`CrazyRiceMaker/comfortable-roadtrip-planner`, ★2, MIT)
+- [homechefharness](https://github.com/vanithe/homechefharness) — Weekly meals, shopping lists and recipes for the people you cook for, your chosen family included. Free AI skills for ChatGPT and Claude. (`vanithe/homechefharness`, ★0, MIT)
+- [iam360-mcp-connector](https://github.com/iam360-ai/iam360-mcp-connector) — IAM360 agent skills and hosted MCP connector for fitness progress, wearable data, meals, workouts, habits and journaling. (`iam360-ai/iam360-mcp-connector`, ★0, MIT)
+- [life-dashboard-maker-skill](https://github.com/linhships/life-dashboard-maker-skill) — A Claude skill with a ready-to-run starter app for a private life dashboard on your own computer: calendar, meals, briefing, photo updates, lists and money. (`linhships/life-dashboard-maker-skill`, ★0, MIT)
+- [mcd-women-fitness-meals-skill](https://github.com/hachiday/mcd-women-fitness-meals-skill) — 面向力量训练/增肌期女性的麦当劳配餐 Skill。基于官方 MCP 营养数据，用「钠效率=钠÷蛋白」重排 160 条餐品：同样一份蛋白，钠可以差 6.5 倍。产出可截图分享的 HTML 配餐卡。纯 Python 零依赖。 (`hachiday/mcd-women-fitness-meals-skill`, ★0, NOASSERTION)
+- [Meal-App-Find-Your-Meal](https://github.com/Akshay0326/Meal-App-Find-Your-Meal) — Simple app that allows user to search for meals and get recipes. Project made for Coding Ninjas Skill Test. (`Akshay0326/Meal-App-Find-Your-Meal`, ★3, UNKNOWN)
+- [mealplan-md](https://github.com/isatimur/mealplan-md) — Plan the week's meals with your agent, get a fridge planner, a shopping list sorted by aisle and recipe cards. Agent skill and zero-dependency Node CLI. (`isatimur/mealplan-md`, ★0, MIT)
+- [meals-agent](https://github.com/scurry/meals-agent) — Claude or other agent skills to help plan, make, and shop for meals (`scurry/meals-agent`, ★0, MIT)
+- [neis-school-cli](https://github.com/techkwon/neis-school-cli) — AI-friendly CLI for Korean school search, meals, and timetables via the NEIS OpenAPI, with Codex, Claude Code, and OpenClaw integrations. (`techkwon/neis-school-cli`, ★2, MIT)
+- [nomtiq](https://github.com/OakcoderX/nomtiq) — Personalized AI restaurant finder skill for nearby dining, date night, business meals and local taste memory. (`OakcoderX/nomtiq`, ★0, MIT-0)
+- [openclaw-skylight](https://github.com/joshuaswarren/openclaw-skylight) — OpenClaw skill to read & manage a Skylight Calendar household (calendar, chores, lists, Meals) via the skylight CLI (`joshuaswarren/openclaw-skylight`, ★0, MIT)
+- [pantry-meals](https://github.com/Arshadiqball/pantry-meals) — Every ingredient is in the pantry or on the shop list, never both, and every shop item is used by a meal. Use when planning meals or a grocery list from a pantr (`Arshadiqball/pantry-meals`, ★0, MIT)
+- [real-deal-meals](https://github.com/Rahul-Innv/real-deal-meals) — Free skills that help Claude, ChatGPT, Gemini and other AI assistants find food app orders that truly cost less than the restaurant, and plan meals around them. (`Rahul-Innv/real-deal-meals`, ★0, MIT)
+- [Shopping](https://github.com/FarnoodF/Shopping) — Plan meals, turn portions and pantry stock into a grocery list, and prepare a verified Provigo cart with a meal-by-meal PDF. (`FarnoodF/Shopping`, ★0, AGPL-3.0)
+- [skill](https://github.com/aaj-kya-bana/skill) — Agent skill for Aaj Kya Bana: plans meals, fills the Instamart or Zepto cart, writes the cook card. Works with any MCP agent. (`aaj-kya-bana/skill`, ★0, MIT)
+- [trip-guide-skill](https://github.com/Anirudhhat61/trip-guide-skill) — Claude Code skill that plans trips like a local guide: re-solves the whole trip on every change and checks reviews, drive times, meals and insurance. (`Anirudhhat61/trip-guide-skill`, ★0, MIT)
+- [weekly-meal-planner](https://github.com/marklavine-mlv/weekly-meal-planner) — A Claude Skill that plans a week of meals around your staples — editable plan, grouped grocery list, prep notes, optional macros. (`marklavine-mlv/weekly-meal-planner`, ★2, MIT)

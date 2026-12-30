@@ -1,4 +1,24 @@
 # equities
 
-0 skill(s) in this category.
+20 skill(s) in this category.
 
+- [alva-portfolio-watch](https://github.com/mingwen1022/alva-portfolio-watch) — An Alva Skill that turns one sentence about your holdings into a running Portfolio Watch Playbook: a four-tab dashboard, four scheduled jobs, and phone alerts.  (`mingwen1022/alva-portfolio-watch`, ★0, MIT)
+- [autotrader](https://github.com/analyticalmonk/autotrader) — Self-editing AI paper-trading agent on Indian equities (`analyticalmonk/autotrader`, ★3, MIT)
+- [awesome-quant-skills](https://github.com/JerryLiu369/awesome-quant-skills) — Agent skills, quant MCP servers & skill-native systems for quantitative finance: A-shares, crypto, global equities. Works with Claude Code, OpenCode, Codex, Cur (`JerryLiu369/awesome-quant-skills`, ★20, MIT)
+- [claw-quant](https://github.com/yuyang-rgb094/claw-quant) — Multi-layer investment agent framework for A-share equities | A股多层投资智能体框架 — Fisher → Sharpe-Fama-Merton → Graham → Markowitz + Damodaran (`yuyang-rgb094/claw-quant`, ★2, MIT)
+- [drillr-mcp-server](https://github.com/Little-Grebe-Inc/drillr-mcp-server) — drillr — the financial data and research MCP for AI agents: filings with full-text and fact search, statements as reported, earnings, ownership, corporate event (`Little-Grebe-Inc/drillr-mcp-server`, ★10, MIT)
+- [drillr-skill](https://github.com/Little-Grebe-Inc/drillr-skill) — Agent skill for drillr — financial data and research API for US, China and Japan equities: filings with full-text search, statements as reported, earnings, owne (`Little-Grebe-Inc/drillr-skill`, ★2, MIT)
+- [equities-helper](https://github.com/huangzichen457-sketch/equities-helper) — A data-source-neutral Codex skill for global equity research, including China A-shares. (`huangzichen457-sketch/equities-helper`, ★1, UNKNOWN)
+- [gpt6-us-equity-research-skills](https://github.com/shizi2077/gpt6-us-equity-research-skills) — 美股投研局：GPT-6 Astra / Codex 专用的机构级美股研究 Skill Stack，覆盖财报、同业、DCF、反向 DCF 与 point-in-time 证据纪律。 (`shizi2077/gpt6-us-equity-research-skills`, ★0, Apache-2.0)
+- [Indian-stock-market](https://github.com/Aryan-lakhotia99/Indian-stock-market) — AI Agent Skill for Indian Stock Market (NSE/BSE/AMFI): 30-Point Unified Fundamental (20-pt) + Classical Technical & SMC (10-pt) Nifty 500 Scanner, Intraday Cand (`Aryan-lakhotia99/Indian-stock-market`, ★1, MIT)
+- [investment-analyst-toolkit](https://github.com/ShirjanKhadka1/investment-analyst-toolkit) — Free, open research engine. NEPSE, native: sourced frictions, effective-dated rules, Time Machine, zero-LLM rules mode. World: global equities, ETFs, FX, crypto (`ShirjanKhadka1/investment-analyst-toolkit`, ★0, MIT)
+- [investment-scanner-agent-rag](https://github.com/mkgraiitr/investment-scanner-agent-rag) — An educational example agent built with LangChain, LangGraph, a local Ollama model, RAG using Chroma DB, and one MCP tool. It scans news and price data for a na (`mkgraiitr/investment-scanner-agent-rag`, ★0, MIT)
+- [japan-financial-watch](https://github.com/andoseiryu-atlassupport/japan-financial-watch) — Japanese stock earnings and Japan financial data for AI agents. Codex and Claude Code plugins with MCP. EDINET stock screener, company analysis from financial s (`andoseiryu-atlassupport/japan-financial-watch`, ★0, UNKNOWN)
+- [neurobro-skills](https://github.com/axioma-ai-labs/neurobro-skills) — Collection of Neurobro agent skills for financial market research (`axioma-ai-labs/neurobro-skills`, ★2, MIT)
+- [PortfolioAnalyzer](https://github.com/Mohit-Dhawan98/PortfolioAnalyzer) — Personal portfolio data pipeline for Indian equities and mutual funds: fetch, store, score, sheet. Every number traceable to a source and an as-of date. (`Mohit-Dhawan98/PortfolioAnalyzer`, ★0, MIT)
+- [quill-trading-agent](https://github.com/yogeshg665/quill-trading-agent) — Quill - Deterministic, risk-governed multi-agent trading engine for US equities. A strategy swarm proposes orders; an independent risk guardian has final say. P (`yogeshg665/quill-trading-agent`, ★0, MIT)
+- [skills](https://github.com/elfa-ai/skills) — Agent skill for Elfa. Get events, answers, verdicts and alerts from social and web data. (`elfa-ai/skills`, ★11, MIT)
+- [superior-skills](https://github.com/Superior-Trade/superior-skills) — Open agent skills and tool schemas for Superior Trade — build, backtest, and deploy trading strategies on Hyperliquid (`Superior-Trade/superior-skills`, ★232, MIT)
+- [ticker-universe-builder](https://github.com/bitpunklabs/ticker-universe-builder) — Auditable ticker universes for global markets and crypto, exported as TradingView watchlists. (`bitpunklabs/ticker-universe-builder`, ★1, MIT)
+- [trading-agent](https://github.com/carboncmdr/trading-agent) — AI day-trading Agent that watches markets, emits structured trade signals, and auto-executes trades across HK / US / A-share equities | AI 日内交易智能体：覆盖港股 / 美股 / A (`carboncmdr/trading-agent`, ★8, NOASSERTION)
+- [us-crowding-radar](https://github.com/lionman888/us-crowding-radar) — Local-first, explainable US equity crowding-risk monitor | 本地优先的美股拥挤风险雷达 (`lionman888/us-crowding-radar`, ★2, MIT)

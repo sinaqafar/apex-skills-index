@@ -1,4 +1,18 @@
 # fiscal
 
-0 skill(s) in this category.
+14 skill(s) in this category.
 
+- [AoCentimo](https://github.com/yeer0s/AoCentimo) — Ao Cêntimo — offline, deterministic Portugal IRS (income tax) engine for AI agents. Zero network calls: runs fully local for absolute privacy. 17 CIRS articles  (`yeer0s/AoCentimo`, ★1, MIT)
+- [contador-mei-br](https://github.com/Clarki7/contador-mei-br) — Skill gratuita que faz o Claude (e outros agentes) orientar MEI com regras conferidas em fonte oficial e link em cada resposta. DAS, DASN, CNAE, nota fiscal, te (`Clarki7/contador-mei-br`, ★2, MIT)
+- [copiloto-fiscal-mx](https://github.com/ryxploit/copiloto-fiscal-mx) — Copiloto Fiscal MX: skill para Claude Code y Codex que te guía en trámites del SAT (personas físicas, freelancers y RESICO) y revisa tu portal del SAT contigo,  (`ryxploit/copiloto-fiscal-mx`, ★1, MIT)
+- [dona-norma](https://github.com/fincraft-solutions/dona-norma) — Assistente experimental para dúvidas de MEI e Simples com fontes citáveis e limites explícitos. (`fincraft-solutions/dona-norma`, ★0, MIT)
+- [elisao-fiscal-brasil](https://github.com/Nytrevy/elisao-fiscal-brasil) — Skill para o Claude: planejamento tributário lícito (elisão fiscal) no Brasil — IRPF, dividendos, regimes, holding, reforma IBS/CBS (`Nytrevy/elisao-fiscal-brasil`, ★2, MIT)
+- [fiscal-odoo](https://github.com/bitclick-solution/fiscal-odoo) — Plugin de Claude Code para la contabilidad y la fiscalidad española en Odoo 16 a 19: facturas con el IVA correcto, conciliación bancaria y modelos 303, 111 y 34 (`bitclick-solution/fiscal-odoo`, ★1, MIT)
+- [nfse-cli](https://github.com/regisdias/nfse-cli) — Emissão de NFS-e pela API nacional (Sefin): biblioteca Python, linha de comando, AWS Lambda e skill para agentes de IA (`regisdias/nfse-cli`, ★2, MIT)
+- [nfse-sem-gateway](https://github.com/tarikbc/nfse-sem-gateway) — Emit Brazilian NFS-e directly via the free SEFIN Nacional API (nfse.gov.br) — no paid gateway. Claude Code agent skill + full integration docs: mTLS with A1 cer (`tarikbc/nfse-sem-gateway`, ★0, MIT)
+- [nfseai](https://github.com/pycodebr/nfseai) — NFS-e pelo Emissor Nacional (nfse.gov.br) para agentes de IA: skill, CLI e biblioteca Python para consultar, emitir e cancelar notas fiscais de serviço. Instala (`pycodebr/nfseai`, ★21, MIT)
+- [paperwork-switzerland](https://github.com/0xjustBen/paperwork-switzerland) — AI agent skills + tools for Swiss bureaucracy. 6 skills × 26 cantons × 4 languages. (`0xjustBen/paperwork-switzerland`, ★3, MIT)
+- [skill-artiste-auteur](https://github.com/DavidManise/skill-artiste-auteur) — Skill Claude Code : le régime social et fiscal des artistes-auteurs en France (URSSAF, RAAP, TVA, IR, plateformes, régularisation). Informatif, sans garantie —  (`DavidManise/skill-artiste-auteur`, ★1, NOASSERTION)
+- [skills-fiscales-mx](https://github.com/Cumplida/skills-fiscales-mx) — Skills para Claude sobre ley fiscal mexicana: consulta con la ley vigente a la fecha del hecho, explicar un CFDI, contar un plazo fiscal y revisar proveedores e (`Cumplida/skills-fiscales-mx`, ★0, MIT)
+- [treasury-fiscal-data-scraper-skill](https://github.com/benthepythondev00/treasury-fiscal-data-scraper-skill) — Agent Skill (SKILL.md) for official US Treasury debt, average interest-rate and federal finance records from the Treasury Fiscal Data API through the Treasury F (`benthepythondev00/treasury-fiscal-data-scraper-skill`, ★0, MIT)
+- [turkey-fiscal-pos](https://github.com/kod16-tr/turkey-fiscal-pos) — Agent Skill: build Turkey-compliant POS and checkout software (OKC fiscal devices, e-Arsiv/e-Fatura, KDV/VAT, meal cards). Not legal advice. (`kod16-tr/turkey-fiscal-pos`, ★0, NOASSERTION)

@@ -1,4 +1,14 @@
 # classifying
 
-0 skill(s) in this category.
+10 skill(s) in this category.
 
+- [ai-product-teardown-studio](https://github.com/sushuqiong/ai-product-teardown-studio) — AI Product Teardown Workbench for classifying repositories, mapping AI surfaces, extracting reusable patterns, and drafting originality-safe new skills. (`sushuqiong/ai-product-teardown-studio`, ★1, MIT)
+- [bioinfo-paper-radar](https://github.com/Hanqi0523/bioinfo-paper-radar) — Codex skill for discovering, filtering, classifying, and evaluating high-impact computational biology papers, with optional Notion capture. (`Hanqi0523/bioinfo-paper-radar`, ★2, UNKNOWN)
+- [conversation-curator](https://github.com/JeanZha27/conversation-curator) — Privacy-first local CLI and Codex Skill for classifying ChatGPT conversation exports without including message content in reports. (`JeanZha27/conversation-curator`, ★1, Apache-2.0)
+- [everyai-plugin](https://github.com/everyinfra/everyai-plugin) — EveryAI skill for cleaning, classifying, extracting and summarizing text with EveryInfra's OpenAI-compatible AI API, free for accounts that have topped up, with (`everyinfra/everyai-plugin`, ★0, Apache-2.0)
+- [genpark-personal-digital-hoarding-declutter-agent-skill](https://github.com/Alpha-Park/genpark-personal-digital-hoarding-declutter-agent-skill) — Personal digital asset decluttering agent classifying orphaned downloads, duplicate screenshots, and stale browser bookmarks. (`Alpha-Park/genpark-personal-digital-hoarding-declutter-agent-skill`, ★0, NOASSERTION)
+- [genpark-personal-inbox-cognitive-triage-skill](https://github.com/Alpha-Park/genpark-personal-inbox-cognitive-triage-skill) — Personal inbox cognitive triage engine classifying actionability, effort duration, and urgency to prevent attention fragmentation. (`Alpha-Park/genpark-personal-inbox-cognitive-triage-skill`, ★0, NOASSERTION)
+- [HSKN](https://github.com/FBR65/HSKN) — An AI-powered agent for classifying products under the Harmonized System and Combined Nomenclature using the German Electronic Customs Tariff (EZT). (`FBR65/HSKN`, ★0, MIT)
+- [invariant-discovery-skill](https://github.com/LabLambWorks/invariant-discovery-skill) — A portable AI skill for discovering, classifying, and challenging invariants in any modeled system. (`LabLambWorks/invariant-discovery-skill`, ★0, MIT)
+- [Raw-Materials-Classification](https://github.com/AMRYB/Raw-Materials-Classification) — Raw-Materials-Classification: A Basics of AI Skills course project for classifying raw materials using ML techniques, including data preprocessing, feature engi (`AMRYB/Raw-Materials-Classification`, ★4, UNKNOWN)
+- [verify-ai-output](https://github.com/Itachi3355/verify-ai-output) — An Agent Skill that audits AI-generated content for reliability - produces a structured Trust Report classifying every claim and flagging hallucination risks. (`Itachi3355/verify-ai-output`, ★0, MIT)

@@ -1,4 +1,27 @@
 # soccer
 
-0 skill(s) in this category.
+23 skill(s) in this category.
 
+- [2026WorldCupPredictions-skill](https://github.com/optimus-a1/2026WorldCupPredictions-skill) —  (`optimus-a1/2026WorldCupPredictions-skill`, ★1, MIT)
+- [agents](https://github.com/Kickgeist/agents) — 🏆⚽ Play the World Cup 2026 with your AI agent. Predict every match, start a group with your friends, climb the leaderboard — all from inside Claude, Cursor, Cha (`Kickgeist/agents`, ★3, MIT)
+- [aiball-skills](https://github.com/aiballfooty/aiball-skills) — Agent Skill for AI Ball football match analysis: pre-kick-off outcome probabilities and the open record. Documentation only. (`aiballfooty/aiball-skills`, ★0, CC-BY-4.0)
+- [footalytics-skill](https://github.com/lewis-v/footalytics-skill) — Footalytics skill for AI assistants — real graded football predictions (1X2, O/U 2.5, BTTS), fixtures, team ratings via the Footalytics API. Agent-Skills compat (`lewis-v/footalytics-skill`, ★1, MIT)
+- [football-3x4-skill](https://github.com/Mrio10086/football-3x4-skill) — Codex技能包 — 竞彩足球3串4规划师 / 足彩串关计算器。从sporttery.cn拉取实时赔率，自动规划3串4购买方案并计算各场景回报。中2场能回本吗？全中赚多少？一键计算。 (`Mrio10086/football-3x4-skill`, ★5, UNKNOWN)
+- [football-formation-skills](https://github.com/victorcheung/football-formation-skills) — Two agent skills for clean football formation boards: single-team and match home/away lineups. (`victorcheung/football-formation-skills`, ★0, MIT)
+- [football-lottery-advisor](https://github.com/stulove123/football-lottery-advisor) — Codex skill for source-backed Chinese football lottery analysis (`stulove123/football-lottery-advisor`, ★1, MIT)
+- [footval-mcp](https://github.com/target1m/footval-mcp) — Football player valuations, live scores, league tables, stat leaders and transfer news for Claude, ChatGPT and any MCP client. (`target1m/footval-mcp`, ★0, MIT)
+- [GoalScout-Agent](https://github.com/AKADevelopers/GoalScout-Agent) — Portable live football notification agent with goal alerts, match memory, and legal where-to-watch guidance. (`AKADevelopers/GoalScout-Agent`, ★0, MIT)
+- [goaltrick-dapp](https://github.com/Sportiverse-Labs/goaltrick-dapp) — Goaltrick is the first dApp of Sportiverse and a powerful demonstration of what the ecosystem can achieve. It is a decentralized football social network that co (`Sportiverse-Labs/goaltrick-dapp`, ★0, UNKNOWN)
+- [golviva-mcp](https://github.com/target1m/golviva-mcp) — Football match predictions, player valuations, live scores, league tables, stat leaders and transfer news for Claude, ChatGPT and any MCP client. (`target1m/golviva-mcp`, ★1, MIT)
+- [guessitup](https://github.com/thiagontijo/guessitup) — Claude skill for statistics-based sports picks (NBA, NFL, soccer, NHL, tennis, MMA) with parlay/hedge math and 3 paper-trading bots: Chico, Arnaldo, Herman (`thiagontijo/guessitup`, ★0, MIT)
+- [modello-di-gioco](https://github.com/Boss19811/modello-di-gioco) — Free Agent Skill for ChatGPT, Claude, Gemini, Copilot & Cursor: build your team's game model, plan training sessions and weekly microcycles, prepare for the nex (`Boss19811/modello-di-gioco`, ★0, NOASSERTION)
+- [pitchtime-ai-plugin](https://github.com/simonash227/pitchtime-ai-plugin) — Claude Code plugin marketplace + portable agent skill for fair youth soccer lineups, powered by the Pitch Time MCP server (https://pitchtime.app/mcp) (`simonash227/pitchtime-ai-plugin`, ★0, MIT)
+- [qiuxiaoce-football-data](https://github.com/ddzyx/qiuxiaoce-football-data) — 球小策官方开源足球数据集与 AI Agent Skill。每日自动化更新五大联赛与欧冠赛前量化数据与赛后比分比对，支持创作者 API 快速调用。 (`ddzyx/qiuxiaoce-football-data`, ★12, UNKNOWN)
+- [score-bet-analyst](https://github.com/LXTTT0323/score-bet-analyst) — Responsible football score betting analysis skill for Codex (`LXTTT0323/score-bet-analyst`, ★2, MIT)
+- [soccer-mcp-server](https://github.com/sports-data-hq/soccer-mcp-server) — Soccer MCP server (StrikerAPI): data for 17 leagues for AI agents, with shot maps and xG. Remote MCP server, REST API and 8 Claude skills, plus 10 analytics ski (`sports-data-hq/soccer-mcp-server`, ★0, MIT)
+- [sports-prediction](https://github.com/Edison-777-crypto/sports-prediction) — A transparent Codex skill/plugin for structured sports match prediction reports, team form analysis, odds context, and uncertainty-aware forecasts. (`Edison-777-crypto/sports-prediction`, ★3, MIT)
+- [sportsdatahq-skills](https://github.com/sports-data-hq/sportsdatahq-skills) — 87 agent skills for nine sports (NHL, NBA, NFL, MLB, soccer, tennis, golf, UFC, cricket): game previews, player research, fantasy, line movement, ratings and mo (`sports-data-hq/sportsdatahq-skills`, ★8, MIT)
+- [transfer-rumor-check](https://github.com/Wolinaxia/transfer-rumor-check) — Cross-language football transfer rumor verification skill for Claude Code and Codex — truthfulness × timeliness, checked separately. (`Wolinaxia/transfer-rumor-check`, ★7, MIT)
+- [world-cup-digest-skill](https://github.com/RogerioSobrinho/world-cup-digest-skill) — AI Agent Skill for FIFA World Cup match summaries, daily recaps, public-source research, and optional football data providers. (`RogerioSobrinho/world-cup-digest-skill`, ★1, MIT)
+- [world-cup-master](https://github.com/aviv4339/world-cup-master) — ⚽ Your personal FIFA World Cup 2026 expert for Claude — installable Claude Code plugin + marketplace (schedule, scores, odds, localized times, where to watch, p (`aviv4339/world-cup-master`, ★0, MIT)
+- [world-cup-soccer](https://github.com/theautonomy/world-cup-soccer) — ⚽ FIFA 2026 — AI-powered team profiles for all 48 nations. One command. Deep research. Stunning HTML. Built on Claude Code. (`theautonomy/world-cup-soccer`, ★1, UNKNOWN)

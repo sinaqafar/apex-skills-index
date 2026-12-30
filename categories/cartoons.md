@@ -1,4 +1,18 @@
 # cartoons
 
-0 skill(s) in this category.
+14 skill(s) in this category.
 
+- [acting-for-ai-video-skill](https://github.com/YangGao2023/acting-for-ai-video-skill) — Free Claude Code & Codex skill: Write expressions, gaze, tears, dialogue delivery and body action into AI video prompts so people look like real people instead  (`YangGao2023/acting-for-ai-video-skill`, ★0, MIT)
+- [ai-cartoon-maker-skill](https://github.com/mowgli45730-cmyk/ai-cartoon-maker-skill) — Free Claude skill to make AI cartoons with characters that stay the same from shot to shot: story, shot list, character sheets, video prompts. English + French. (`mowgli45730-cmyk/ai-cartoon-maker-skill`, ★0, MIT)
+- [BB-Video](https://github.com/BubbleBrainBB/BB-Video) — An agent skill that makes videos in pure code — narrated explainers and product promos in 47 visual styles (whiteboard, ink-wash, shadow puppets, pixel art, iso (`BubbleBrainBB/BB-Video`, ★357, MIT)
+- [cartoon-studio](https://github.com/skullkon/cartoon-studio) — Cartoon Studio — open-source Codex skill for making 2D cartoons with recurring characters in Remotion. Мультстудия для Codex — от сценария до мультсериала с озв (`skullkon/cartoon-studio`, ★9, MIT)
+- [claude-svg-skill](https://github.com/SyedBahjat/claude-svg-skill) — 🎬 Animated cartoons with real voices, written as code in ONE SVG file. Claude Code skill: SVG animation + audio (CodeAudio), TTS lip-sync, character rig, callig (`SyedBahjat/claude-svg-skill`, ★3, MIT)
+- [code-cartoon](https://github.com/famfamfam/code-cartoon) — Claude Code skill that makes animated videos by writing code: cartoons, explainers, music clips. Every frame is drawn by a program (canvas, three.js) and render (`famfamfam/code-cartoon`, ★10, MIT)
+- [dedraw](https://github.com/itsdep/dedraw) — Claude animation skill: Claude Code draws cartoons and animated videos in code. Characters who act and talk, light, music, 12 styles. One sentence in, MP4 out.  (`itsdep/dedraw`, ★0, MIT)
+- [drama-series-agent](https://github.com/Rushi98500/drama-series-agent) — Turn a one-line idea into a chained vertical short-drama episode: develop, write, cast, and Ref2VA render in one series-scoped agent. (`Rushi98500/drama-series-agent`, ★0, UNKNOWN)
+- [etimotin-skill](https://github.com/etiram95/etimotin-skill) — Yeti 2.0 + eti-motion — AI agent skills for generating animated cartoons, game-style fairy tales, narrated stories, and vertical reels with one command (`etiram95/etimotin-skill`, ★0, MIT)
+- [gamsat-figure-gen](https://github.com/parsapynfr/gamsat-figure-gen) — Claude skills that write original GAMSAT-style practice questions with graphs, diagrams and cartoons (`parsapynfr/gamsat-figure-gen`, ★0, MIT)
+- [gen-gemini-extension](https://github.com/poweredbyGEN/gen-gemini-extension) — Connect Gemini CLI to GEN over MCP with OAuth or PAT: create ads, cartoons, AI UGC and microdramas, edit video, and publish social content. (`poweredbyGEN/gen-gemini-extension`, ★0, UNKNOWN)
+- [legit2cloud-skill](https://github.com/legit2click/legit2cloud-skill) — Agent Skill and Claude Code plugin: music, voice, images, video, Shorts and holiday cartoons from one legit2cloud API key (`legit2click/legit2cloud-skill`, ★0, UNKNOWN)
+- [photo-to-cartoon-skill](https://github.com/monipix/photo-to-cartoon-skill) — Transform uploaded photos into anime, 3D animated, comic book, watercolor, painterly, or flat vector cartoons while preserving likeness via Monipix. (`monipix/photo-to-cartoon-skill`, ★0, MIT)
+- [thinking-radio-skill](https://github.com/2boysfromtown/thinking-radio-skill) — Make your own episode of The Thinking Radio: a Claude Code skill for 1930s rubber-hose cartoons drawn entirely in code. Made with just a Claude subscription. (`2boysfromtown/thinking-radio-skill`, ★0, NOASSERTION)

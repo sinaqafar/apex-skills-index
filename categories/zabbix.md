@@ -1,4 +1,26 @@
 # zabbix
 
-0 skill(s) in this category.
+22 skill(s) in this category.
 
+- [active_directory_tools](https://github.com/adrianojiu/active_directory_tools) — Microsoft Active Directory SysAdmin tools. (`adrianojiu/active_directory_tools`, ★2, MIT)
+- [AdGuard_Home_Zabbix_Template](https://github.com/diasdmhub/AdGuard_Home_Zabbix_Template) — Zabbix template to monitor your AdGuard Home instance (`diasdmhub/AdGuard_Home_Zabbix_Template`, ★23, GPL-3.0)
+- [ansible-role-zabbix_agent](https://github.com/robertdebock/ansible-role-zabbix_agent) — Install and configure zabbix_agent on your system. (`robertdebock/ansible-role-zabbix_agent`, ★11, Apache-2.0)
+- [ansible_zabbix](https://github.com/wanghy8166/ansible_zabbix) — ansible deploy zabbix agent (`wanghy8166/ansible_zabbix`, ★0, UNKNOWN)
+- [Asus_Merlin_Zabbix_agent](https://github.com/diasdmhub/Asus_Merlin_Zabbix_agent) — Script for Zabbix Agent installation on Asus WRT router with Merlin firmware (`diasdmhub/Asus_Merlin_Zabbix_agent`, ★9, MIT)
+- [Asus_Merlin_Zabbix_Template](https://github.com/diasdmhub/Asus_Merlin_Zabbix_Template) — Template for Asus WRT router with Merlin firmware (`diasdmhub/Asus_Merlin_Zabbix_Template`, ★15, GPL-3.0)
+- [falcon-agent](https://github.com/ljw4010/falcon-agent) — 支持向zabbix和kafka吐监控数据的小米监控agent (`ljw4010/falcon-agent`, ★1, Apache-2.0)
+- [hertzbeat](https://github.com/apache/hertzbeat) — An AI-powered next-generation open source real-time observability system. (`apache/hertzbeat`, ★7707, Apache-2.0)
+- [hertzbeat-helm-chart](https://github.com/apache/hertzbeat-helm-chart) — An AI-powered next-generation open source real-time observability system. (`apache/hertzbeat-helm-chart`, ★9, Apache-2.0)
+- [Intelbras_NVR_Zabbix_Template](https://github.com/diasdmhub/Intelbras_NVR_Zabbix_Template) — Zabbix template to monitor SNMP data from your Intelbras/Dahua NVR (`diasdmhub/Intelbras_NVR_Zabbix_Template`, ★50, GPL-3.0)
+- [Monitoring-AIops](https://github.com/AIops-tools/Monitoring-AIops) — Governed SolarWinds Orion + PRTG ops: canned SWQL, alert rollup, 31 MCP tools (preview) (`AIops-tools/Monitoring-AIops`, ★0, MIT)
+- [senhub-agent](https://github.com/senhub-io/senhub-agent) — OpenTelemetry agent that also speaks Zabbix, PRTG and Nagios. Host metrics, logs, traces, SNMP and network topology, collected once and served to OTLP, Promethe (`senhub-io/senhub-agent`, ★4, Apache-2.0)
+- [wgcloud](https://github.com/tianshiyeben/wgcloud) — Linux运维监控工具，支持系统硬件信息，内存，CPU，温度，磁盘空间及IO，硬盘smart，GPU，防火墙，网络流量速率等监控，服务接口监测，大屏展示，拓扑图，端口监控，进程监控，docker监控，日志监控，文件防篡改，数据库监控，指令批量下发执行，web ssh，Linux面板(探针)，告警，SNMP监测，K8S， (`tianshiyeben/wgcloud`, ★5211, Apache-2.0)
+- [zabbix](https://github.com/lgtoroe/zabbix) —  (`lgtoroe/zabbix`, ★0, UNKNOWN)
+- [zabbix-agent](https://github.com/izobretatel9/zabbix-agent) —  (`izobretatel9/zabbix-agent`, ★0, UNKNOWN)
+- [zabbix-agent-ansible](https://github.com/kenftt/zabbix-agent-ansible) — Ansible playbooks and configuration templates to deploy and configure a Zabbix Agent on Linux. (`kenftt/zabbix-agent-ansible`, ★1, Apache-2.0)
+- [zabbix-agent-shell-script](https://github.com/dhwark/zabbix-agent-shell-script) — zabbix agent安装脚本5.0 LTS (`dhwark/zabbix-agent-shell-script`, ★0, UNKNOWN)
+- [zabbix-agent-vib-format](https://github.com/aleks-spv/zabbix-agent-vib-format) —  (`aleks-spv/zabbix-agent-vib-format`, ★5, UNKNOWN)
+- [zabbix-ai-skills](https://github.com/initMAX/zabbix-ai-skills) — 46 Agent Skills for operating Zabbix with AI through the Zabbix MCP Server: status, incident history, investigation, graphs, reports, capacity, audits, maintena (`initMAX/zabbix-ai-skills`, ★35, Apache-2.0)
+- [zabbix-veeam-linux-free-agent-template](https://github.com/databloat/zabbix-veeam-linux-free-agent-template) — Zabbix template to monitor Veeam Agent for Linux Free backup job status. (`databloat/zabbix-veeam-linux-free-agent-template`, ★3, UNKNOWN)
+- [ZabbixPassiveWifi](https://github.com/levicm/ZabbixPassiveWifi) — Arduino/ESP/ESP8266 Zabbix agent in passive mode (`levicm/ZabbixPassiveWifi`, ★0, UNKNOWN)
+- [zorka](https://github.com/jitlogic/zorka) — Sophisticated monitoring agent for Java (`jitlogic/zorka`, ★191, GPL-3.0)

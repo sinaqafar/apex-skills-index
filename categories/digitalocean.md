@@ -1,4 +1,20 @@
 # digitalocean
 
-0 skill(s) in this category.
+16 skill(s) in this category.
 
+- [agent-local-cloud-sync](https://github.com/cobibean/agent-local-cloud-sync) — Push-to-deploy for agent builders and vibe coders. Auto-pull your repo on a single cloud host when you git push. Python 3 stdlib + systemd + HMAC. Claude Code s (`cobibean/agent-local-cloud-sync`, ★2, MIT)
+- [agentdaddie](https://github.com/agentdaddie/agentdaddie) — Deploy Open Claw to your own server in just a click. (`agentdaddie/agentdaddie`, ★8, MIT)
+- [claude-registry](https://github.com/Goodsmileduck/claude-registry) — Community marketplace of Claude Code plugins: DevOps skill packs (Terraform, Kubernetes, CI/CD, cloud platforms, DigitalOcean), CLAUDE.md optimization, and diag (`Goodsmileduck/claude-registry`, ★1, MIT)
+- [digitaloceanapp](https://github.com/DangerMouseUK/digitaloceanapp) — Connect Claude, ChatGPT, Codex, Cursor and other AI assistants to DigitalOcean's official MCP servers, with 15 skills for inventory, deployment troubleshooting  (`DangerMouseUK/digitaloceanapp`, ★0, MIT)
+- [do-agent](https://github.com/digitalocean/do-agent) — Collects system metrics from DigitalOcean Droplets (`digitalocean/do-agent`, ★619, Apache-2.0)
+- [do-app-platform-skills](https://github.com/digitalocean-labs/do-app-platform-skills) — Claude/Agent Skills for DigitalOcean App Platform - deployment, migration, networking, database configuration, and troubleshooting (`digitalocean-labs/do-app-platform-skills`, ★38, MIT)
+- [hermes-on-digitalocean](https://github.com/cobibean/hermes-on-digitalocean) — Claude Code / agent skill: deploy a Hermes Agent to a DigitalOcean droplet (Ubuntu 24.04, gateway-as-systemd, OAuth caveats included). (`cobibean/hermes-on-digitalocean`, ★4, MIT)
+- [levelsio-vps-setup-skill](https://github.com/Avanderheyde/levelsio-vps-setup-skill) — A Claude Code skill to deploy and operate a web app on a single cheap, hardened VPS the levels.io way — Hetzner/DigitalOcean + Next.js + SQLite + Caddy + system (`Avanderheyde/levelsio-vps-setup-skill`, ★48, MIT)
+- [library_html_chatbot](https://github.com/elizabethsiegle/library_html_chatbot) — Gradient AI chatbot floating bottom-right as a chat widget (`elizabethsiegle/library_html_chatbot`, ★0, UNKNOWN)
+- [nba-chat-knowledgebase-youtube-video](https://github.com/elizabethsiegle/nba-chat-knowledgebase-youtube-video) —  (`elizabethsiegle/nba-chat-knowledgebase-youtube-video`, ★1, UNKNOWN)
+- [openclaw-deployer](https://github.com/cerebrovascular-arcadian597/openclaw-deployer) — Deploy OpenClaw AI agents on Windows with a zero-code, visual tool that automates setup, environment checks, and service management. (`cerebrovascular-arcadian597/openclaw-deployer`, ★2, MIT)
+- [paperclip](https://github.com/alphasecio/paperclip) — Deployment templates for Paperclip, the open-source AI agent orchestration platform: a one-click Railway template and a Docker Compose setup for a DigitalOcean  (`alphasecio/paperclip`, ★0, UNKNOWN)
+- [secure-droplet-bootstrap](https://github.com/mirogate/secure-droplet-bootstrap) — Lockout-safe baseline hardening scripts and Codex skill for DigitalOcean Ubuntu droplets. (`mirogate/secure-droplet-bootstrap`, ★1, MIT)
+- [sfchronicle-top-100-restaurants2026](https://github.com/elizabethsiegle/sfchronicle-top-100-restaurants2026) — Explorer of SF Chronicle top 100 restaurants comparing the data across years and interactive map and charts with filters. Feat. AI chatbot powered by Opus 4 on  (`elizabethsiegle/sfchronicle-top-100-restaurants2026`, ★5, UNKNOWN)
+- [skills-from-expertise](https://github.com/asad95867/skills-from-expertise) — Turn scattered expertise into actionable skills by extracting the decisions behind any expert's knowledge. (`asad95867/skills-from-expertise`, ★0, MIT)
+- [thedeployer-plugins](https://github.com/Avinash147-1193/thedeployer-plugins) — Skills, a Claude Code plugin, a Cursor plugin and an MCP server that check, deploy and migrate apps into your own cloud. (`Avinash147-1193/thedeployer-plugins`, ★0, MIT)

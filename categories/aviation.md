@@ -1,4 +1,26 @@
 # aviation
 
-0 skill(s) in this category.
+22 skill(s) in this category.
 
+- [acars-decoder-claude-skill](https://github.com/WPTK/acars-decoder-claude-skill) — Use AI to decode raw ACARS/VDLM2 messages (`WPTK/acars-decoder-claude-skill`, ★1, CC-BY-SA-4.0)
+- [adsb-api](https://github.com/flyitalyadsb/adsb-api) — ADS-B flight data API: live aircraft positions as JSON from about 3,200 community receivers worldwide, any radius up to the whole world in one request (Pro). Fr (`flyitalyadsb/adsb-api`, ★5, MIT)
+- [aerotab-ai](https://github.com/iNiKe/aerotab-ai) — Aeronautical data for developers and AI agents · Python SDK, REST/OpenAPI, MCP & agent skill. Аэронавигационные данные AeroTab для разработчиков и ИИ-агентов. (`iNiKe/aerotab-ai`, ★1, MIT)
+- [agent-tools](https://github.com/deepskyai/agent-tools) — Aviation agent toolkit: free MCP server + skills for CASA/FAA/EASA/ICAO regulations search. By Deepsky (The Compliance Team — audit automation for aviation oper (`deepskyai/agent-tools`, ★3, MIT)
+- [aviation-weather-kit](https://github.com/Appforge-Solution/aviation-weather-kit) — Zero-dependency TypeScript aviation weather toolkit & CLI: offline METAR/TAF parser, resilient NOAA/OGIMET/AVWX failover chain, runway crosswind, exact ISA dens (`Appforge-Solution/aviation-weather-kit`, ★0, MIT)
+- [aviation-weather-skill](https://github.com/pasniak/aviation-weather-skill) — Mycroft skill to check current weather at an airport (a METAR) (`pasniak/aviation-weather-skill`, ★0, Apache-2.0)
+- [captains-box](https://github.com/adelattef/captains-box) — Premise interlocks for AI-era build plans — byte-checked citations, evidence admissibility by claim class, and builds blocked by exit code on unproven assumptio (`adelattef/captains-box`, ★0, MIT)
+- [czib-route-guard](https://github.com/Appforge-Solution/czib-route-guard) — Fail-closed EASA CZIB conflict-zone overflight route screener with great-circle geometry, altitude safety & CLI (zero-dep TypeScript) (`Appforge-Solution/czib-route-guard`, ★0, MIT)
+- [flight-delay-recovery-mcp](https://github.com/gusgordon/flight-delay-recovery-mcp) — Compare historical U.S. flight delays by route and local arrival time. Browser lookup, CSV and offline MCP tools for 1.81 million Q3 2026 flights. (`gusgordon/flight-delay-recovery-mcp`, ★0, MIT)
+- [flight-doc-translate](https://github.com/yzyboeing/flight-doc-translate) — Codex skill for source-faithful aviation document translation with bilingual terminology and DOCX QA (`yzyboeing/flight-doc-translate`, ★0, MIT)
+- [flight-mcp-server](https://github.com/xiaohe9/flight-mcp-server) — 航空货运追踪MCP Server：生产系统能力封装为标准Agent工具（JSON-RPC 2.0） (`xiaohe9/flight-mcp-server`, ★0, UNKNOWN)
+- [frequent-flyer](https://github.com/seventhmoon/frequent-flyer) — Frequent Flyer Flight Advisor plugin: aircraft & AeroLOPA seat-map intelligence, Where-to-Credit tier arbitrage, OTP delay risk, award CPM math, and alliance el (`seventhmoon/frequent-flyer`, ★0, MIT)
+- [grib2-winds-ts](https://github.com/Appforge-Solution/grib2-winds-ts) — Zero-dependency pure TypeScript WMO GRIB2 binary decoder (Templates 5.0/5.2/5.3, bit-exact with ecCodes), NOAA GFS .idx byte-range planner, bilinear winds aloft (`Appforge-Solution/grib2-winds-ts`, ★0, MIT)
+- [metar-taf-decoder-skill](https://github.com/WPTK/metar-taf-decoder-skill) — A skill to decode METAR (Meteorological Aerodrome Report) and TAF (Terminal Aerodrome Forecast) messages from airports around the world (`WPTK/metar-taf-decoder-skill`, ★1, MIT)
+- [notam-kit](https://github.com/Appforge-Solution/notam-kit) — Zero-dependency TypeScript ICAO Annex 15 & US Domestic NOTAM parser, Doc 8126 Q-code classifier, D) schedules, NOTAMR/C chain resolver, AIXM 5.1 & RFC 7946 GeoJ (`Appforge-Solution/notam-kit`, ★0, MIT)
+- [oneread](https://github.com/zorost/oneread) — A compiler for technical English. Type-check AI prose against ASD-STE100 Issue 9, then emit it to docs, OpenAPI, SARIF, skills, MCP, Slack, and aviation procedu (`zorost/oneread`, ★1, MIT)
+- [orc-SPE-skill](https://github.com/orcnd/orc-SPE-skill) — Simplified Prompt English: aviation-grade prompts for AI agents. A Claude skill + linter, inspired by ASD-STE100. -32% tokens, same behavior. (`orcnd/orc-SPE-skill`, ★0, MIT)
+- [osm-runway-kit](https://github.com/Appforge-Solution/osm-runway-kit) — Zero-dependency TypeScript library & CLI for reconstructing clean airport & runway geometry from OpenStreetMap Overpass, enriched with OurAirports/openAIP into  (`Appforge-Solution/osm-runway-kit`, ★0, MIT)
+- [rare-plane-spotter](https://github.com/XiaoZ-0218/rare-plane-spotter) — 检索当天值得拍摄的稀有/彩绘飞机 (`XiaoZ-0218/rare-plane-spotter`, ★0, UNKNOWN)
+- [skyintel](https://github.com/0xchamin/skyintel) — AI-queryable MCP server for unified real-time air, sea, and space tracking — 25+ tools, agent skills, guardrails, and a 3D globe (`0xchamin/skyintel`, ★19, Apache-2.0)
+- [us-airport-arrivals](https://github.com/gusgordon/us-airport-arrivals) — Explore domestic arrival delays at 260 U.S. airports by route and scheduled local time. Interactive cutoffs, minute counts and reproducible CSV data for Q3 2026 (`gusgordon/us-airport-arrivals`, ★0, MIT)
+- [usgs-volcano-notices-scraper-skill](https://github.com/benthepythondev00/usgs-volcano-notices-scraper-skill) — Agent Skill (SKILL.md + CLI) for fetching current USGS volcano alert levels, aviation color codes and CAP notice fields as flat JSON rows through the USGS Volca (`benthepythondev00/usgs-volcano-notices-scraper-skill`, ★0, MIT)

@@ -1,6 +1,6 @@
 # squid
 
-1 skill(s) in this category.
+2 skill(s) in this category.
 
-- [squid](https://github.com/iusztinpaul/squid) — The Software Factory
-  - Source: `iusztinpaul/squid` · License: Apache-2.0 · Categories: `ai`, `automation`, `skills`, `software`, `squid`
+- [manatee](https://github.com/kdamedhaar/manatee) — :squid: Unlock power of Ocean Protocol :ocean: right within your Slack workspace (`kdamedhaar/manatee`, ★1, UNKNOWN)
+- [squid](https://github.com/iusztinpaul/squid) — The Software Factory (`iusztinpaul/squid`, ★237, Apache-2.0)

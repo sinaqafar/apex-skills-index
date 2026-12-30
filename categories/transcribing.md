@@ -1,4 +1,17 @@
 # transcribing
 
-0 skill(s) in this category.
+13 skill(s) in this category.
 
+- [anti-ai-detector-skill](https://github.com/e1ysey/anti-ai-detector-skill) — A single-file, fully local skill that gets AI detectors to score writing produced with AI as human by transcribing real prose at a 1-2% edit rate instead of wri (`e1ysey/anti-ai-detector-skill`, ★1, MIT)
+- [audio-video-transcription](https://github.com/edinsonjim/audio-video-transcription) — Skill for transcribing audio and video with faster-whisper (`edinsonjim/audio-video-transcription`, ★0, MIT)
+- [Dataworks-Automation-Agent](https://github.com/singh-yash129/Dataworks-Automation-Agent) — DataWorks Agent is an automation tool powered by LLMs that parses task descriptions and executes actions like installing packages, formatting files, processing  (`singh-yash129/Dataworks-Automation-Agent`, ★1, MIT)
+- [genealogical-transcribing-skills](https://github.com/hedgehog-solutions-org/genealogical-transcribing-skills) — Agent skills that transcribe scans of archive books (civil registers, metric books, confession lists) into JSON and mark every uncertain reading. (`hedgehog-solutions-org/genealogical-transcribing-skills`, ★0, MIT)
+- [mnemotron-wiki-r](https://github.com/pwallace/mnemotron-wiki-r) — A Claude-powered knowledge base for managing a research corpus. Drop source documents into the ingest folder and Claude processes them into a structured, cross- (`pwallace/mnemotron-wiki-r`, ★1, NOASSERTION)
+- [music-transcription-skill](https://github.com/imxieyi/music-transcription-skill) — A Codex skill for transcribing recordings by ear into editable sheet music and MIDI. Compare short passages to refine instrumental parts, vocal harmonies and ly (`imxieyi/music-transcription-skill`, ★0, MIT)
+- [podcast-to-notes](https://github.com/xyzKIWI/podcast-to-notes) — Codex skill for downloading, verifying, transcribing, and summarizing public Apple Podcasts and SoundOn episodes. (`xyzKIWI/podcast-to-notes`, ★0, MIT)
+- [qa-digest](https://github.com/ShreddyKrueger75/qa-digest) — A Claude Code skill that lets Claude watch and digest a local video file — by transcribing its audio and exporting keyframes, so the model can actually read wha (`ShreddyKrueger75/qa-digest`, ★1, MIT)
+- [reel-native-transcriber](https://github.com/ameer-agent-dev/reel-native-transcriber) — Agent Skill for transcribing uploaded or Google Drive MP4 short-form videos natively with timestamps, on-screen text, hook analysis, and Sheets/Docs logging. (`ameer-agent-dev/reel-native-transcriber`, ★0, MIT)
+- [remotion-captions](https://github.com/lugasrmdhn/remotion-captions) — [video-production] Transcribing, displaying and animating captions (`lugasrmdhn/remotion-captions`, ★0, UNKNOWN)
+- [stereo-reels-public](https://github.com/stereosam/stereo-reels-public) — Agent skill that turns a long recording into short vertical clips, verifying every cut by transcribing it again. (`stereosam/stereo-reels-public`, ★1, MIT)
+- [video-subtitle-translator](https://github.com/oomol-lab/video-subtitle-translator) — AI agent skill for transcribing, translating, formatting, and delivering multilingual subtitles as burned-in MP4 or selectable MKV tracks. (`oomol-lab/video-subtitle-translator`, ★3, MIT)
+- [video2text](https://github.com/reynold-hu/video2text) — A tool for extracting and transcribing text from Redbook/Bilibili/Youtube videos, with LLM-powered summarization and structured export (`reynold-hu/video2text`, ★0, MIT)

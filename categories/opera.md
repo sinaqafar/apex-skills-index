@@ -1,4 +1,19 @@
 # opera
 
-0 skill(s) in this category.
+15 skill(s) in this category.
 
+- [ai-bookmark-organizer](https://github.com/dpfcarlos/ai-bookmark-organizer) — Free tool to clean up and organize browser bookmarks: web tool + MCP server and skill for AI assistants (Chrome, Edge, Brave, Opera, Vivaldi) (`dpfcarlos/ai-bookmark-organizer`, ★1, MIT)
+- [architecture-audit-111](https://github.com/dmarigliano/architecture-audit-111) — Agent Skill para Claude e Codex: auditoria read-only de aplicações SaaS contra 111 controles de arquitetura, segurança e operação (ARC-001 a ARC-111), com backl (`dmarigliano/architecture-audit-111`, ★2, MIT)
+- [browser-debugger](https://github.com/XFEstudio/browser-debugger) — 浏览器调试与抓包 Skill：Chrome / Edge / Chromium / Brave / Vivaldi / Opera，多浏览器自动化、CDP、HAR、WebSocket 与持久会话。 (`XFEstudio/browser-debugger`, ★0, MIT)
+- [central](https://github.com/matheusmongarde/central) — Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API pa (`matheusmongarde/central`, ★231, MIT)
+- [clickgravity](https://github.com/xbelkin/clickgravity) — ClickGravity — Zero-dependency, zero-debugger MCP server & browser extension (Chrome, Opera, Brave, Edge, Firefox) with AI cursor, Dynamic Notch HUD, Set-of-Mar (`xbelkin/clickgravity`, ★1, MIT)
+- [fprime-agent](https://github.com/cabelleirareal/fprime-agent) — FPOA 🤖⚡ — o funcionário que nunca dorme. Agente operacional-comercial para a F.PRIME (Felip Nunes): catálogo de 100+ fábricas, pedidos rastreados cotação→comiss (`cabelleirareal/fprime-agent`, ★1, UNKNOWN)
+- [intentum-skills](https://github.com/matheusallvarenga/intentum-skills) — Skills, plugins e workflows da INTENTUM para operação, produtividade e agentes de IA. (`matheusallvarenga/intentum-skills`, ★0, Apache-2.0)
+- [NeveLudens](https://github.com/Etamus/NeveLudens) — NeveLudens é um agente visual local para jogos que captura frames, interpreta o estado visual e executa ações por controle virtual. Usa memória temporal e super (`Etamus/NeveLudens`, ★1, NOASSERTION)
+- [nora-skill](https://github.com/valisoftconsulting/nora-skill) — NORA Skill — skill oficial de NORA (Robots Center de Valisoft) para Claude Code, Codex y Gemini: crea, migra (UiPath/Automation Anywhere) y opera robots RPA en  (`valisoftconsulting/nora-skill`, ★0, MIT)
+- [OPERA_docs](https://github.com/sancovp/OPERA_docs) — OPERA: The MetaFactory Orchestrator (An AI Agent That Runs A Factory Producing AI Agent Factories for AI Agent Factories for X. IE: OPERA makes a version of OPE (`sancovp/OPERA_docs`, ★0, UNKNOWN)
+- [palmiros-claude](https://github.com/palmiro72-coder/palmiros-claude) — Marketplace de plugins do Claude Code — 14 skills agrupadas em 5 plugins: operações clínicas BR (endo + derm), revenue cycle US, pesquisa científica (harmonia s (`palmiro72-coder/palmiros-claude`, ★0, Apache-2.0)
+- [PI-Agente_Urbano](https://github.com/Jean-Dalpra/PI-Agente_Urbano) — O Agente Urbano opera sob a filosofia de que o mapeamento aberto e comunitário é um direito fundamental para o desenvolvimento de cidades sustentáveis e intelig (`Jean-Dalpra/PI-Agente_Urbano`, ★1, GPL-3.0)
+- [piying-libretto](https://github.com/xasxhe-coder/piying-libretto) — 皮影戏唱词格律校验器：规则驱动的唱词格律检查（字数 / 上下句 / 十三辙押韵 / 平仄），引擎与规则分离，零运行时依赖 · Agent Skill (`xasxhe-coder/piying-libretto`, ★0, MIT)
+- [skill-ecommerce-diagnostico](https://github.com/estrategistaemgrowth/skill-ecommerce-diagnostico) — Skill multi-agente para Claude Code: 8 especialistas diagnosticam uma loja virtual (CRO, performance, SEO, catálogo, checkout, marketing, retenção, operação) e  (`estrategistaemgrowth/skill-ecommerce-diagnostico`, ★1, MIT)
+- [traditionalopera-video-prompt](https://github.com/programmerLiu0/traditionalopera-video-prompt) — 传统戏曲视频生成提示词 — Claude Code Skill，9步结构化流程，防AI跑偏 (`programmerLiu0/traditionalopera-video-prompt`, ★0, MIT)

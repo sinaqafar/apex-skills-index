@@ -1,4 +1,22 @@
 # ukraine
 
-0 skill(s) in this category.
+18 skill(s) in this category.
 
+- [chytalnia](https://github.com/mistok-wiki/chytalnia) — Як шукати, читати й перевіряти архівні документи про українські села: скіли для Claude, покажчики й тексти старих книжок. Напрацьовано для «Містка», викладено д (`mistok-wiki/chytalnia`, ★35, MIT)
+- [doslidy-svii-rid](https://github.com/olllesiiia/doslidy-svii-rid) — Skill для Claude, який допомагає знаходити предків в архівних документах і збирати родинне дерево (`olllesiiia/doslidy-svii-rid`, ★0, UNKNOWN)
+- [east-european-genealogy](https://github.com/serge-it-max/east-european-genealogy) — Metryka: a Claude skill for archival family history in Ukraine, Poland and Russia, 1600 to 1900 (`serge-it-max/east-european-genealogy`, ★2, MIT)
+- [ex-ussr-genealogy-research-skill](https://github.com/sourcedoradus/ex-ussr-genealogy-research-skill) — Agent skill for genealogy research in the former USSR and Russian Empire (`sourcedoradus/ex-ussr-genealogy-research-skill`, ★0, MIT)
+- [family-tree-research](https://github.com/valera-commits/family-tree-research) — Claude Code skill: ancestor research in Russian Empire / USSR / Ukraine archives and an interactive ancestor fan chart (`valera-commits/family-tree-research`, ★0, MIT)
+- [fit-gps-spoof-fix](https://github.com/msemitkin/fit-gps-spoof-fix) — Fix Strava/Garmin bike rides broken by GPS spoofing or jamming: track jumps to Lima, 200+ km/h spikes, fake km. Виправлення активностей Strava/Garmin після спуф (`msemitkin/fit-gps-spoof-fix`, ★1, MIT)
+- [frontline-maps](https://github.com/thefrontlinecompass/frontline-maps) — Free news-style conflict maps for video makers and AI assistants: Russia–Ukraine war, NATO's eastern flank, Black Sea, Baltics. PNG, MP4 zooms, Remotion, AI ski (`thefrontlinecompass/frontline-maps`, ★0, NOASSERTION)
+- [history](https://github.com/romkravets/history) — AI-powered template for launching local photo archives: Claude Code sorts raw photo folders, finds duplicates, writes sourced descriptions and maps every galler (`romkravets/history`, ★0, UNKNOWN)
+- [horoshop-claude-skill](https://github.com/IgorShutko/horoshop-claude-skill) — 🛠 Claude Code skill — полный SEO-аудит магазинов на Хорошоп через API + автоматические фиксы. От Target+ Agency (`IgorShutko/horoshop-claude-skill`, ★1, MIT)
+- [humanizer-ua](https://github.com/MADEVAL/humanizer-ua) — Редактура українського тексту: прибирає сліди ШІ, канцелярит, суржик і кальки, зберігаючи зміст і голос автора. 63 маркери, 30 заборон, сканер без залежностей. (`MADEVAL/humanizer-ua`, ★30, MIT)
+- [humanizer-uk](https://github.com/panchlab/humanizer-uk) — humanizer-uk: редактура українського тексту для AI-агентів. Прибирає ШІ-звороти, русизми, кальки з польської й англійської, канцелярит і не змінює фактів. Стави (`panchlab/humanizer-uk`, ★4, MIT)
+- [minius_codex_lab](https://github.com/sergeionlyart/minius_codex_lab) — Open-source Codex workspace, skills and verifiable-document tooling for evidence-grounded legal work (`sergeionlyart/minius_codex_lab`, ★6, Apache-2.0)
+- [olx-scraper-skill](https://github.com/benthepythondev00/olx-scraper-skill) — Agent Skill (SKILL.md + CLI) for scraping OLX classified listings across Poland, Portugal, Romania, Bulgaria, Ukraine, Kazakhstan and Uzbekistan through the OLX (`benthepythondev00/olx-scraper-skill`, ★0, MIT)
+- [photobooth](https://github.com/instabox-lviv/photobooth) — Як працює фотобудка з миттєвим друком: знання і скіл для ШІ-агентів від Instabox Lviv. Photo booth knowledge and an AI agent skill. (`instabox-lviv/photobooth`, ★0, NOASSERTION)
+- [semester-kit](https://github.com/DmytroBabarytskyi/semester-kit) — Claude Code skills that organize a university semester and help you learn it: Moodle sync, deadline calendar, GPA tracking, class reminders, assignment prep, cr (`DmytroBabarytskyi/semester-kit`, ★0, MIT)
+- [six-hats-investment](https://github.com/fintato/six-hats-investment) — Claude AI Skill для аналізу інвестицій методом 6 капелюхів (українська адаптація) (`fintato/six-hats-investment`, ★3, NOASSERTION)
+- [ua-fonts-skill](https://github.com/getFrontend/ua-fonts-skill) — Скіл, який вчить вашого ШІ агента, що є класні українські шрифти замість звичних Inter і Roboto, та показує, як їх правильно використовувати. (`getFrontend/ua-fonts-skill`, ★29, NOASSERTION)
+- [ukrainian-genealogy-skill](https://github.com/pavlo-kulyk/ukrainian-genealogy-skill) — Скіл для ШІ-помічника: пошук предків в українських архівних записах, від індексу до оригіналу. Agent skill for Ukrainian genealogy. Made with Claude. (`pavlo-kulyk/ukrainian-genealogy-skill`, ★0, MIT)

@@ -1,4 +1,17 @@
 # salaries
 
-0 skill(s) in this category.
+13 skill(s) in this category.
 
+- [apify-agent-skills](https://github.com/donmangudata-ops/apify-agent-skills) — Agent Skills (SKILL.md) that let Claude, Codex, Cursor and other AI agents run data tools on Apify: papers, transcription, H-1B salaries, domain authority, web  (`donmangudata-ops/apify-agent-skills`, ★0, MIT)
+- [ats-job-scraper](https://github.com/quicksloth-dev/ats-job-scraper) — Free Python scripts to export jobs and salaries from Greenhouse, Lever, Ashby and Remote OK to CSV, using their public job-board endpoints. No API key. (`quicksloth-dev/ats-job-scraper`, ★0, MIT)
+- [career-learning-roadmap-protocol](https://github.com/Khalil-M-Khalil/career-learning-roadmap-protocol) — An evidence-based protocol for validating career paths, researching job markets and real salaries, and generating 100% free, practical learning roadmaps. Includ (`Khalil-M-Khalil/career-learning-roadmap-protocol`, ★1, MIT)
+- [careerflow-cli](https://github.com/danialyermekov/careerflow-cli) — MCP server, Agent Skill and CLI for IT vacancies, salaries and skills in Kazakhstan and Russia (hh.kz, hh.ru, freehire, Himalayas, Remote OK). For Claude, Curso (`danialyermekov/careerflow-cli`, ★0, MIT)
+- [cv-job-market-research](https://github.com/alicekane437/cv-job-market-research) — Turn any CV into a researched, bilingual Excel shortlist of top-fit companies with salaries, scores, and next steps. (`alicekane437/cv-job-market-research`, ★0, MIT)
+- [indeed-skills](https://github.com/nikhonit/indeed-skills) — Agent skills for live Indeed job postings data. Search roles, salaries, and descriptions from Claude, ChatGPT, Cursor, or any agent loop via the RolesAPI REST A (`nikhonit/indeed-skills`, ★2, MIT-0)
+- [insuranceagentsalary.github.io](https://github.com/insuranceagentsalary/insuranceagentsalary.github.io) — Insurance Agent Salary: 2025 Guide to Earnings, Commissions & Career Growth. Discover how much insurance agents earn in 2025! Compare salaries by type (life, he (`insuranceagentsalary/insuranceagentsalary.github.io`, ★0, UNKNOWN)
+- [Israel-Research-Skills](https://github.com/danielrosehill/Israel-Research-Skills) — Israel-specific research skills for Claude and ChatGPT: Kol Zchut rights, Home Front Command guidelines, NSC travel warnings, medicines, offices, phone numbers, (`danielrosehill/Israel-Research-Skills`, ★0, MIT)
+- [JoblyticsDS](https://github.com/JennyonOort/JoblyticsDS) — JoblyticsDS is an interactive dashboard that visualizes trends in data analyst job postings across Canada, providing insights into skills, salaries, and industr (`JennyonOort/JoblyticsDS`, ★0, NOASSERTION)
+- [jobrona-mcp](https://github.com/lightsmite/jobrona-mcp) — Official Jobrona remote MCP server (44 tools, Streamable HTTP + OAuth 2.1 DCR): search 8M+ live ATS jobs, benchmark salaries, and match resumes in ChatGPT, Clau (`lightsmite/jobrona-mcp`, ★0, MIT)
+- [jobrona-plugin](https://github.com/lightsmite/jobrona-plugin) — Official Jobrona plugin for Claude Code, Cowork, and Claude apps: search 8M+ live direct company ATS jobs, benchmark salaries, and match resumes via remote MCP. (`lightsmite/jobrona-plugin`, ★0, MIT)
+- [RecruitKit](https://github.com/tal7aouy/RecruitKit) — RecruitKit is an AI recruiting and hiring for Claude Code. Optimize job descriptions, screen resumes, generate interview frameworks, benchmark salaries, create  (`tal7aouy/RecruitKit`, ★3, MIT)
+- [skill-salary-percentiles-global](https://github.com/Busineessfree/skill-salary-percentiles-global) — Global Salary Data by Skill & Role (620k jobs) — sample dataset, report and starter notebook (CC BY-NC 4.0) (`Busineessfree/skill-salary-percentiles-global`, ★0, NOASSERTION)

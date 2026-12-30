@@ -1,4 +1,25 @@
 # summarizing
 
-0 skill(s) in this category.
+21 skill(s) in this category.
 
+- [agent-skill-context-handoff](https://github.com/dante29964438/agent-skill-context-handoff) — Agent skill for summarizing long-running work into a resumable handoff with goal, decisions, blockers, next steps, and verification (`dante29964438/agent-skill-context-handoff`, ★0, MIT)
+- [Article-Ingest](https://github.com/wwb1942/Article-Ingest) — OpenClaw skill for extracting, cleaning, and summarizing long-form articles from WeChat, web, Feishu docs, and local files (`wwb1942/Article-Ingest`, ★1, MIT)
+- [chrome-paper-to-zotero](https://github.com/ycfhgryj/chrome-paper-to-zotero) — Codex skill for finding papers in Chrome, saving them to Zotero, and summarizing them (`ycfhgryj/chrome-paper-to-zotero`, ★1, UNKNOWN)
+- [codex-quota-lens](https://github.com/tsetsugekka/codex-quota-lens) — Codex skill for inspecting and summarizing quota usage signals. (`tsetsugekka/codex-quota-lens`, ★0, MIT)
+- [crab-fit](https://github.com/Tien-Cheng/crab-fit) — Agent Skill for creating Crab Fit scheduling polls and summarizing results (`Tien-Cheng/crab-fit`, ★2, Apache-2.0)
+- [dingtalk-chat-summary](https://github.com/iweb3insight/dingtalk-chat-summary) — DingTalk Chat Summary - MCP skill for collecting and summarizing DingTalk conversations (`iweb3insight/dingtalk-chat-summary`, ★0, UNKNOWN)
+- [epistemator](https://github.com/askarzh/epistemator) — Epistemic analysis plugin for Claude Code - examine ideas through philosophical frameworks instead of just summarizing them (`askarzh/epistemator`, ★3, MIT)
+- [everyai-plugin](https://github.com/everyinfra/everyai-plugin) — EveryAI skill for cleaning, classifying, extracting and summarizing text with EveryInfra's OpenAI-compatible AI API, free for accounts that have topped up, with (`everyinfra/everyai-plugin`, ★0, Apache-2.0)
+- [generating-conventional-commits](https://github.com/Claude-Booster/generating-conventional-commits) — Generates Conventional Commits messages and pull request descriptions by analyzing staged git diffs. Use when writing a commit message, summarizing staged chang (`Claude-Booster/generating-conventional-commits`, ★0, MIT)
+- [koubei-keyword-summary-skill](https://github.com/sh3rlockC/koubei-keyword-summary-skill) — OpenClaw skill for summarizing automotive review Excel files into keyword, direction, and business-summary workbooks. (`sh3rlockC/koubei-keyword-summary-skill`, ★0, MIT)
+- [leadbond-trend](https://github.com/lingbangkeji-sudo/leadbond-trend) — LeadBondTrend - A skill for discovering, searching and summarizing multi-platform trending hotlists, powered by Lingbang Tech. 领邦观潮：多平台热榜检索洞察 Skill (`lingbangkeji-sudo/leadbond-trend`, ★0, UNKNOWN)
+- [ljg-skill-xray-paper](https://github.com/AHANOV-CORPORATION/ljg-skill-xray-paper) — 📄 Analyze academic papers by extracting core ideas, summarizing logic, and generating clear Org-mode reports for easy understanding and critique. (`AHANOV-CORPORATION/ljg-skill-xray-paper`, ★1, UNKNOWN)
+- [podcast-to-notes](https://github.com/xyzKIWI/podcast-to-notes) — Codex skill for downloading, verifying, transcribing, and summarizing public Apple Podcasts and SoundOn episodes. (`xyzKIWI/podcast-to-notes`, ★0, MIT)
+- [Rag-Agent-Chatbot](https://github.com/Duygu-Jones/Rag-Agent-Chatbot) — An all-in-one AI assistant powered by LLMs, RAG pipelines, and agents for chatting, summarizing, searching, and answering questions. (`Duygu-Jones/Rag-Agent-Chatbot`, ★5, MIT)
+- [read-ai](https://github.com/PSkinnerTech/read-ai) — Codex skill for retrieving and summarizing Read.ai meeting reports through the Read.ai MCP server. (`PSkinnerTech/read-ai`, ★0, UNKNOWN)
+- [SnapMark-Pro_Skills](https://github.com/wolfdavy/SnapMark-Pro_Skills) — A lossless screenshot transcription skill for AI coding assistants — extracts text from screenshots exactly as-is. No summarizing, no rewriting, no additions. Z (`wolfdavy/SnapMark-Pro_Skills`, ★1, UNKNOWN)
+- [summarizing-git-work-by-author](https://github.com/a799923347/summarizing-git-work-by-author) — A Claude Code skill for summarizing Git commits by author across multiple repositories. (`a799923347/summarizing-git-work-by-author`, ★0, UNKNOWN)
+- [summarizing-meetings](https://github.com/vstlmkh/summarizing-meetings) — Agent skill that turns a raw meeting transcript (Granola, Zoom, Meet, any ASR output) into a clean readable record and a compact, quote-grounded follow-up with  (`vstlmkh/summarizing-meetings`, ★7, MIT)
+- [summarizing-meetings-to-actions](https://github.com/Claude-Booster/summarizing-meetings-to-actions) — Converts a meeting transcript or notes into a concise summary, decisions and assigned action items with owners and due dates, plus a ready-to-send recap. (`Claude-Booster/summarizing-meetings-to-actions`, ★0, MIT)
+- [wechat-summary-skill](https://github.com/Sixtimenight/wechat-summary-skill) — A Claude Code and Codex skill for searching and summarizing local Weixin chats through wxnext. (`Sixtimenight/wechat-summary-skill`, ★0, MIT)
+- [yt_summary](https://github.com/Mazako/yt_summary) — A Codex skill for summarizing YouTube videos with local GPU transcription. (`Mazako/yt_summary`, ★0, UNKNOWN)

@@ -1,4 +1,20 @@
 # netherlands
 
-0 skill(s) in this category.
+16 skill(s) in this category.
 
+- [aiexpatjobs-mcp](https://github.com/bprathamesh20/aiexpatjobs-mcp) — MCP server and agent skill: AI jobs in the UK, Netherlands and Germany, and employers on visa-sponsor registers. (`bprathamesh20/aiexpatjobs-mcp`, ★0, MIT)
+- [dutch-data](https://github.com/j3lte/dutch-data) — Dutch public data (CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat, data.overheid.nl) for LLM agents: MCP server, CLI and Claude skills (`j3lte/dutch-data`, ★144, MIT)
+- [gameprijs-mcp](https://github.com/Hatseflatsh/gameprijs-mcp) — MCP server of Gameprijs.nl: prices of games, consoles and gift cards in the Netherlands, checkout fees included. Remote, read-only, no key. (`Hatseflatsh/gameprijs-mcp`, ★0, MIT)
+- [JorttCLI](https://github.com/ig-shadow-walker/JorttCLI) — Unofficial CLI for the Jortt bookkeeping API, built for AI agents (Claude Code, Codex, Cursor). Covers the full v3 API with a plan-then-apply safety step for ev (`ig-shadow-walker/JorttCLI`, ★0, MIT)
+- [librejustice](https://github.com/librejustice/librejustice) — Moteur de recherche libre sur la jurisprudence et les textes de pays européens (France, Suisse, Belgique…) et africains (Sénégal, Maroc…), du Canada, de l'UE et (`librejustice/librejustice`, ★44, Apache-2.0)
+- [mcp-metadata-demo](https://github.com/DaveGold/mcp-metadata-demo) — Demo MCP server + MCP apps, and the evals that tested its metadata: what actually reaches the model, what changes answers, and a skill that applies it to new an (`DaveGold/mcp-metadata-demo`, ★11, MIT)
+- [netherlands-data-overheid-scraper-skill](https://github.com/benthepythondev00/netherlands-data-overheid-scraper-skill) — Agent Skill (SKILL.md) for querying data.overheid.nl, the Dutch government open data portal, through the Netherlands Data Overheid Scraper Apify Actor (`benthepythondev00/netherlands-data-overheid-scraper-skill`, ★0, MIT)
+- [nl-property-finder](https://github.com/danieltyukov/nl-property-finder) — Local-first agent that watches every Dutch rental site, messages landlords within a minute, sorts the replies and leaves you only the decisions. Claude and MCP  (`danieltyukov/nl-property-finder`, ★1, MIT)
+- [nl-tax-agent-skills](https://github.com/cyanxxy/nl-tax-agent-skills) — Claude & ChatGPT plugin that turns Dutch tax paperwork into a source-cited workpack and entry checklist for Mijn Belastingdienst: IB 2025, voorlopige aanslag 20 (`cyanxxy/nl-tax-agent-skills`, ★13, Apache-2.0)
+- [nmbrsCLI](https://github.com/ig-shadow-walker/nmbrsCLI) — Unofficial CLI for the Nmbrs Reporting (Visionplanner) public API, with a Claude skill. Safe for AI agents: every change is a plan you apply. (`ig-shadow-walker/nmbrsCLI`, ★1, MIT)
+- [onegov2-digital-assistents](https://github.com/govtechnl/onegov2-digital-assistents) — Open framework, skills catalogue and reference architecture for AI digital assistants in Dutch government. Part of OneGov #2 (`govtechnl/onegov2-digital-assistents`, ★0, Apache-2.0)
+- [rgs-skill](https://github.com/MaxSchoon/rgs-skill) — Teaches AI agents the Dutch standard chart of accounts (RGS) so every booking lands on the right ledger code and flows into annual accounts and tax filings with (`MaxSchoon/rgs-skill`, ★1, Apache-2.0)
+- [skills](https://github.com/ghuron/skills) — Agent skills (SKILL.md) for everyday services: Dutch school, transport, energy, water, mobile, banking and groceries (Magister, OVpay, HTM, Budget Thuis, Dunea, (`ghuron/skills`, ★1, MIT-0)
+- [stepstone-scraper-skill](https://github.com/benthepythondev00/stepstone-scraper-skill) — Agent Skill (SKILL.md + CLI) for scraping StepStone job listings across Germany, the UK, Austria, Belgium and the Netherlands through the StepStone Scraper Apif (`benthepythondev00/stepstone-scraper-skill`, ★0, MIT)
+- [this-should-be-illegal](https://github.com/pantalytics/this-should-be-illegal) — Open-source legal templates and AI skills for entrepreneurs, with real checks against the law. NL first, then Europe. (`pantalytics/this-should-be-illegal`, ★1, MIT)
+- [vink-plugin](https://github.com/mathijs-oord/vink-plugin) — Claude Code plugin for Dutch freelancers (ZZP'ers): invoices, receipts, quarterly VAT returns (BTW-aangifte) and year-end figures in plain CSV files. (`mathijs-oord/vink-plugin`, ★6, MIT)

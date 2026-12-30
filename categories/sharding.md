@@ -1,4 +1,16 @@
 # sharding
 
-0 skill(s) in this category.
+12 skill(s) in this category.
 
+- [blender-pipeline-automation](https://github.com/lugasrmdhn/blender-pipeline-automation) — [3d-blender] Automate Blender 5.3 at scale - headless CLI flags, batch convert/inventory/run-any-skill-script over folders of .blend/.fbx/.glb/.obj/.usd, shardi (`lugasrmdhn/blender-pipeline-automation`, ★0, UNKNOWN)
+- [claude-discord-bot-skills](https://github.com/Viprasol-Tech/claude-discord-bot-skills) — Discord bot skills for Claude Code: slash commands and the 3-second rule, intents, embeds and Components V2, a permissions calculator, rate limits, sharding, po (`Viprasol-Tech/claude-discord-bot-skills`, ★1, MIT)
+- [fullstack-perf-safety-kit](https://github.com/shamimwhois/fullstack-perf-safety-kit) — Zero-dependency Antigravity Plugin, 13-Tool Read-Only MCP Server, Runtime Distributed Primitives & Multi-IDE Package for Memory Safety, CAP/PACELC, Rate Limitin (`shamimwhois/fullstack-perf-safety-kit`, ★0, NOASSERTION)
+- [genpark-consistent-hash-ring-router-skill](https://github.com/Alpha-Park/genpark-consistent-hash-ring-router-skill) — Consistent hashing ring with virtual nodes for distributed LLM cache routing and agent state partitioning (`Alpha-Park/genpark-consistent-hash-ring-router-skill`, ★0, UNKNOWN)
+- [genpark-sql-ast-tenant-schema-sharding-engine-skill](https://github.com/Alpha-Park/genpark-sql-ast-tenant-schema-sharding-engine-skill) — Inspects SQL AST tokens to inject tenant isolation predicates, partition keys, and routes cross-shard distributed scatter-gather queries | GenPark: https://www. (`Alpha-Park/genpark-sql-ast-tenant-schema-sharding-engine-skill`, ★0, UNKNOWN)
+- [genpark-vector-index-sharding-and-approximate-knn-router-skill](https://github.com/Alpha-Park/genpark-vector-index-sharding-and-approximate-knn-router-skill) — Routes high-dimensional embedding search queries across partitioned vector index shards via centroid hashing | GenPark: https://www.genpark.ai | LinkedIn: https (`Alpha-Park/genpark-vector-index-sharding-and-approximate-knn-router-skill`, ★0, UNKNOWN)
+- [Lealone](https://github.com/lealone/Lealone) — 能安全适用于氛围编程和企业应用的全栈自进化通用智能体 (`lealone/Lealone`, ★2587, NOASSERTION)
+- [shard-count-lock](https://github.com/Arshadiqball/shard-count-lock) — Checks that the shard count is the number in the design note. Use when writing a sharding note. (`Arshadiqball/shard-count-lock`, ★0, MIT)
+- [sql-partitioning-sharding-archival](https://github.com/vbc-official/sql-partitioning-sharding-archival) — Table Partitioning, Retention Archival, and Sharding Readiness | Phân vùng Bảng, Lưu trữ Dữ liệu Cũ và Sẵn sàng Sharding - Thiết kế phân vùng bảng PostgreSQL kh (`vbc-official/sql-partitioning-sharding-archival`, ★0, MIT)
+- [system-design-skill](https://github.com/enzosrs/system-design-skill) — AI Agent Skill for 0-to-Hyperscale (1T+ records) System Design, Distributed Systems, Capacity Math, Sharding, Cloudflare Workers/DO & AI/RAG Architecture (`enzosrs/system-design-skill`, ★0, MIT)
+- [testing-qa-skills](https://github.com/saizul/testing-qa-skills) — Agent Skills for Claude Code and Codex that write, fix and speed up tests: risk-based test plans, unit tests (pytest, Vitest/Jest, PHPUnit), flaky test triage,  (`saizul/testing-qa-skills`, ★0, MIT)
+- [workbuddy-memory-sharding](https://github.com/AIR-pixel/workbuddy-memory-sharding) — WorkBuddy 长期记忆整理策略试验：把会静默截断的 MEMORY.md，改成主索引常驻 + 分片按需召回。含 hook 召回脚本与维护 skill。 (`AIR-pixel/workbuddy-memory-sharding`, ★1, UNKNOWN)

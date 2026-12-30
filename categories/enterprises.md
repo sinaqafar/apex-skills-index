@@ -1,4 +1,22 @@
 # enterprises
 
-0 skill(s) in this category.
+18 skill(s) in this category.
 
+- [360learning](https://github.com/api-evangelist/360learning) — 360Learning — independent third-party profile of a public API surface, by API Evangelist. 360Learning is a collaborative learning platform (LMS) that blends top (`api-evangelist/360learning`, ★0, UNKNOWN)
+- [AChat](https://github.com/AprilNEA/AChat) — 🌊 AChat - An open-source/self-hosted/local-first AI platform, designed for enterprises and teams, perfectly combining powerful local processing capabilities wit (`AprilNEA/AChat`, ★3252, NOASSERTION)
+- [agent-manager](https://github.com/wso2/agent-manager) — WSO2 AI Agent Manager is an open control plane designed for enterprises to deploy, manage, and govern AI agents at scale. (`wso2/agent-manager`, ★125, Apache-2.0)
+- [astron-rpa](https://github.com/iflytek/astron-rpa) — Agent-ready RPA suite with out-of-the-box automation tools. Built for individuals and enterprises. (`iflytek/astron-rpa`, ★5256, Apache-2.0)
+- [china-construction-fintax-skills](https://github.com/philip-wong2026/china-construction-fintax-skills) — AI Finance & Tax Skill Pack for Chinese Construction Enterprises (97 domain skills for trial balance, cost variance, VAT & contract settlements) | 中国施工企业财税 AI 技 (`philip-wong2026/china-construction-fintax-skills`, ★3, AGPL-3.0)
+- [Cognia](https://github.com/bao-cn/Cognia) — Cognia is a RAG knowledge base SaaS platform built specifically for universities, young teams and emerging enterprises. (`bao-cn/Cognia`, ★2, MIT)
+- [Commonstate](https://github.com/shivanshgupta365/Commonstate) — Every human. Every agent. Same state. A configurable operational context control plane for Enterprises. (`shivanshgupta365/Commonstate`, ★1, NOASSERTION)
+- [costrict](https://github.com/zgsm-ai/costrict) — Costrict - strict AI coder for enterprises, quality first, including AI Agent, AI CodeReview, AI Completion. (`zgsm-ai/costrict`, ★4474, Apache-2.0)
+- [enterprise-ai-transformation-skills](https://github.com/geledek/enterprise-ai-transformation-skills) — Agent skills for navigating AI transformations in enterprises. (`geledek/enterprise-ai-transformation-skills`, ★12, MIT)
+- [Enterprise-llmops-rag](https://github.com/AyorindeTayo/Enterprise-llmops-rag) — This project is an end-to-end modular system that enables enterprises to perform question-answering, document retrieval, and AI-powered analysis over large coll (`AyorindeTayo/Enterprise-llmops-rag`, ★0, MIT)
+- [gloat](https://github.com/api-evangelist/gloat) — Gloat — independent third-party profile of a public API surface, by API Evangelist. Gloat is an AI-native workforce orchestration and talent-marketplace platfor (`api-evangelist/gloat`, ★0, UNKNOWN)
+- [holaOS](https://github.com/holaboss-ai/holaOS) — Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local fil (`holaboss-ai/holaOS`, ★11261, NOASSERTION)
+- [ModelServerAndDevelopmentPlatform](https://github.com/LuxePlay/ModelServerAndDevelopmentPlatform) — This is a comprehensive large model service platform designed to facilitate rapid deployment and application of large model services in small and medium-sized e (`LuxePlay/ModelServerAndDevelopmentPlatform`, ★6, Apache-2.0)
+- [Scoria-AI](https://github.com/ScoriaAI/Scoria-AI) — Scoria AI is a decentralized AI agent framework on blockchain, enabling private, on-device Web3 intelligence for users and enterprises. (`ScoriaAI/Scoria-AI`, ★5, UNKNOWN)
+- [Scoria-AI](https://github.com/premkumar610/Scoria-AI) — Scoria AI is a decentralized AI agent framework on blockchain, enabling private, on-device Web3 intelligence for users and enterprises. (`premkumar610/Scoria-AI`, ★3, UNKNOWN)
+- [sira-seil-datahub](https://github.com/sandip-pathe/sira-seil-datahub) — SIRA helps enterprises select software for the environment they actually run (`sandip-pathe/sira-seil-datahub`, ★1, Apache-2.0)
+- [skillbase](https://github.com/oujingzhou/skillbase) — Self-hosted agent skill registry. Publish, version, and distribute agent skills across your organization — with a Web UI, REST API, and CLI client built on the  (`oujingzhou/skillbase`, ★17, UNKNOWN)
+- [skillhub](https://github.com/iflytek/skillhub) — Self-hosted, open-source agent skill registry for enterprises. Publish & version skill packages, govern with RBAC and audit logs, deploy on-premise with Docker  (`iflytek/skillhub`, ★5633, Apache-2.0)

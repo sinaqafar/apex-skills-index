@@ -1,4 +1,19 @@
 # portugal
 
-0 skill(s) in this category.
+15 skill(s) in this category.
 
+- [AoCentimo](https://github.com/yeer0s/AoCentimo) — Ao Cêntimo — offline, deterministic Portugal IRS (income tax) engine for AI agents. Zero network calls: runs fully local for absolute privacy. 17 CIRS articles  (`yeer0s/AoCentimo`, ★1, MIT)
+- [archivist-harness](https://github.com/raydeoliveira/archivist-harness) — Family history research with AI models, without invented ancestors: a start page for people and AI agents, checks before risky steps, lessons from real mistakes (`raydeoliveira/archivist-harness`, ★1, MIT)
+- [ciberlei-pt-ue](https://github.com/rec0des/ciberlei-pt-ue) — Skill para o Claude: a lei portuguesa e europeia da cibersegurança explicada a estudantes. O que mudou, o que podes testar e como praticar sem sair da lei. (`rec0des/ciberlei-pt-ue`, ★0, MIT)
+- [datacenter-data-remover-europe](https://github.com/yeer0s/datacenter-data-remover-europe) — Datacenter Data remover Europe — GDPR access, erasure and objection letters to EU data brokers, for one person, from their own mailbox. Offline, zero dependenci (`yeer0s/datacenter-data-remover-europe`, ★0, MIT)
+- [dealer-skills-portugal](https://github.com/fantasynexus/dealer-skills-portugal) — Open-source AI agent skills for car dealers in Portugal, by Onepilot. (`fantasynexus/dealer-skills-portugal`, ★0, MIT)
+- [empresa-online-portugal](https://github.com/hugo-alves/empresa-online-portugal) — Agent Skill for company formation in Portugal / criar empresa em Portugal. Empresa Online 2.0, Lda. and unipessoal. Portuguese & English; Claude Code and Codex. (`hugo-alves/empresa-online-portugal`, ★0, MIT)
+- [european-portuguese-skill](https://github.com/sirj0k3r/european-portuguese-skill) — Agent Skill for writing, translating and conversing in European Portuguese (pt-PT) as used in Portugal. (`sirj0k3r/european-portuguese-skill`, ★0, MIT)
+- [fiz-invoicing-skill](https://github.com/FIZ-co/fiz-invoicing-skill) — Emitir faturas em Portugal com IA — Claude Code / Agent skill for the FIZ invoicing API (IVA, isenção, CAE, NIF, AT) (`FIZ-co/fiz-invoicing-skill`, ★4, MIT)
+- [imovirtual-scraper-skill](https://github.com/benthepythondev00/imovirtual-scraper-skill) — Agent Skill (SKILL.md + CLI) for searching Imovirtual.com Portuguese property listings (buy or rent) through the Imovirtual Scraper Apify Actor, returning flat  (`benthepythondev00/imovirtual-scraper-skill`, ★0, MIT)
+- [olx-scraper-skill](https://github.com/benthepythondev00/olx-scraper-skill) — Agent Skill (SKILL.md + CLI) for scraping OLX classified listings across Poland, Portugal, Romania, Bulgaria, Ukraine, Kazakhstan and Uzbekistan through the OLX (`benthepythondev00/olx-scraper-skill`, ★0, MIT)
+- [pergunta-pt](https://github.com/marcelogdomingues/pergunta-pt) — AI agent that answers natural-language Portuguese questions about public data (fuel prices, weather, statistics, postal codes) via the mcp-pt tools — using a lo (`marcelogdomingues/pergunta-pt`, ★0, MIT)
+- [portugal-business-skills](https://github.com/rubensbmelo/portugal-business-skills) — Agent Skills em português para abrir negócio em Portugal — Finanças, IVA, Segurança Social. Foco em brasileiros e estrangeiros residentes. (`rubensbmelo/portugal-business-skills`, ★2, MIT)
+- [recibosegarantia](https://github.com/yeer0s/recibosegarantia) — Offline receipt capture, validation and guarantee tracking for Portugal. Decodes the mandatory QR code · reconciles against the tax authority's own worked examp (`yeer0s/recibosegarantia`, ★1, MIT)
+- [taxverde-portugal-tax-copilot](https://github.com/abdnaouri/taxverde-portugal-tax-copilot) — TaxVerde™ by Vext — Portuguese Tax Copilot & Statutory Shield for Claude (2026 Edition) (`abdnaouri/taxverde-portugal-tax-copilot`, ★1, UNKNOWN)
+- [usebebb-web-summit-week-lisbon-2026-companion-claude](https://github.com/patnorris/usebebb-web-summit-week-lisbon-2026-companion-claude) — Claude skill & plugin: expert navigator for Web Summit Lisbon 2026 and Web Summit Week (6–15 Nov). Week plans, first-timer logistics, side events by goal. Unoff (`patnorris/usebebb-web-summit-week-lisbon-2026-companion-claude`, ★0, MIT)

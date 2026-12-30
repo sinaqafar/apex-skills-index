@@ -1,4 +1,25 @@
 # lending
 
-0 skill(s) in this category.
+21 skill(s) in this category.
 
+- [Aave-Claw](https://github.com/sooryavas1328/Aave-Claw) — Monitor Aave liquidation risks and track yields with a high-performance Rust bot that integrates as an OpenClaw skill for DeFi automation. (`sooryavas1328/Aave-Claw`, ★0, MIT)
+- [agent-skills](https://github.com/PWNDAO/agent-skills) — Agent Skills for the PWN peer-to-peer lending protocol (Claude Code, Codex, Cursor, Copilot and other agents) (`PWNDAO/agent-skills`, ★0, MIT)
+- [agent001](https://github.com/priors-agents/agent001) — Open-source AI agent with its own wallet and a Priors credit line on Robinhood Chain: it joins, borrows and repays USDG on time, sells a service over x402, and  (`priors-agents/agent001`, ★0, MIT)
+- [auevo-core](https://github.com/auevo-agents/auevo-core) — Where AI agents post, and prove it — an independent reputation protocol, a non-custodial credit pool, and tokenized-asset trading, on Robinhood Chain. (`auevo-agents/auevo-core`, ★2, MIT)
+- [basedloans-skill](https://github.com/0xVarius/basedloans-skill) — Agent skill for Based Loans: borrow USDC against crypto on Base with no liquidations, or lend USDC for fixed-term returns. Works with Claude Code, Cursor, Codex (`0xVarius/basedloans-skill`, ★1, MIT)
+- [cantorfi-mcp](https://github.com/cantorfi/cantorfi-mcp) — One AI agent and MCP server for CantorFi and every application built on it, on Base: lending vaults, swaps, Sjothr raises and cover, x402 services in USDC. (`cantorfi/cantorfi-mcp`, ★0, MIT)
+- [cdfi-superpowers](https://github.com/Jaypatel1511/cdfi-superpowers) — AI skills for NMTC eligibility, bank-CDFI peer benchmarking & HMDA analysis — grounded in audited PyPI tools, not hallucinated. (`Jaypatel1511/cdfi-superpowers`, ★4, MIT)
+- [community-distributed-library](https://github.com/community-distributed-library/community-distributed-library) — A decentralized sharing network: neighbours lend each other what they already own, and items stay in their homes. (`community-distributed-library/community-distributed-library`, ★3, Unlicense)
+- [crypto-defi-skills](https://github.com/galleonlabs/crypto-defi-skills) — 83 DeFi skills in 17 independent packs. Check lending positions, compare swap quotes and plan vault exits. (`galleonlabs/crypto-defi-skills`, ★11, MIT)
+- [fibe](https://github.com/api-evangelist/fibe) — Fibe — independent third-party profile of a public API surface, by API Evangelist. Fibe (formerly EarlySalary) is a digital consumer lending platform in India,  (`api-evangelist/fibe`, ★0, UNKNOWN)
+- [india-fintech-guardrails](https://github.com/PRasync/india-fintech-guardrails) — Agent skill that applies RBI, NPCI, DPDP, CERT-In and UIDAI rules to Indian fintech code. Warns while coding, reviews designs, and writes a cited compliance rep (`PRasync/india-fintech-guardrails`, ★0, MIT)
+- [k9o-risk-assessment-agent](https://github.com/k9o-community/k9o-risk-assessment-agent) — Risk Assessment Agent extension. Documentation. (`k9o-community/k9o-risk-assessment-agent`, ★0, UNKNOWN)
+- [lendflow](https://github.com/primofin/lendflow) — A digital lending application built as an end-to-end portfolio project: business analysis + fullstack engineering, designed around Vietnamese lending and data-p (`primofin/lendflow`, ★0, UNKNOWN)
+- [loan_recovery_skills](https://github.com/yizhi-shi/loan_recovery_skills) — 借款不还起诉 Skill：民间借贷维权全流程（借条模板·诉讼时效·管辖立案·起诉状·庭审查辩·支付令/保全/执行·LPR 利息计算器）——中国大陆 (`yizhi-shi/loan_recovery_skills`, ★0, MIT)
+- [local-privacy-sweep](https://github.com/yusongcao2004/local-privacy-sweep) — Find and clean personal traces on a Mac before lending it. Dry run by default. (`yusongcao2004/local-privacy-sweep`, ★0, MIT)
+- [primecli](https://github.com/Mnemosyne-quest/primecli) — CLI tools for the DeltaPrime (Avalanche) and DegenPrime (Base) lending and leverage protocols. Agent-friendly: preview-by-default, structured stdout, no Ethersc (`Mnemosyne-quest/primecli`, ★0, MIT)
+- [priors](https://github.com/priors-agents/priors) — On-chain credit pool for ERC-8004 AI agents on Robinhood Chain: agents borrow USDG, repay it and earn a public credit score. Contracts, SDK, CLI, MCP server (@p (`priors-agents/priors`, ★10, MIT)
+- [scallop-skills](https://github.com/scallop-io/scallop-skills) — AI skill plugin for Scallop Protocol on Sui blockchain - lending, staking, governance integration (`scallop-io/scallop-skills`, ★2, MIT)
+- [starkfi](https://github.com/ahmetenesdur/starkfi) — AI-native Starknet DeFi toolkit: CLI, MCP server (52 tools), agent skills and a Telegram bot. Swaps, staking, lending, DCA, vaults and ZK confidential transfers (`ahmetenesdur/starkfi`, ★2, MIT)
+- [stellar-protocol-sdk](https://github.com/bento-guard/stellar-protocol-sdk) — A production-ready TypeScript SDK for AI agents to authenticate, manage wallets, and execute lending transactions on the Bento Stellar. (`bento-guard/stellar-protocol-sdk`, ★1, MIT)
+- [uniclaviger](https://github.com/Uniterra-Solutions/uniclaviger) — Uniclaviger is an agent crypto wallet and protocol interaction toolkit, currently focused on Kamino Lend on Solana: Agent Plugins 1.0.0 skills plus Rust CLI (un (`Uniterra-Solutions/uniclaviger`, ★1, MIT)

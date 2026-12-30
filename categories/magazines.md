@@ -1,4 +1,14 @@
 # magazines
 
-0 skill(s) in this category.
+10 skill(s) in this category.
 
+- [ayla-printworks-sdk](https://github.com/dialecticofdistraction/ayla-printworks-sdk) — Free browser SDK and agent skill for adding physical photo printing, custom framing, art prints, and magazines to web apps. (`dialecticofdistraction/ayla-printworks-sdk`, ★0, MIT)
+- [editorial-roundtable](https://github.com/amirrezaardebili/editorial-roundtable) — Local-first editorial review toolkit for articles, magazines, newsletters and academic defense. Five-language UI, evidence ledger, human review. (`amirrezaardebili/editorial-roundtable`, ★0, MIT)
+- [Fiction-book-agent-skills](https://github.com/lensetek/Fiction-book-agent-skills) — Fiction Book Agent Skills is a specialized collection of 23 AI agent skills designed for authoring novels, fiction books, manga & comic graphic novels, interact (`lensetek/Fiction-book-agent-skills`, ★5, MIT)
+- [Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine](https://github.com/stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine) — Claude Code plugin and Claude skill for print design: magazines, brochures, company profiles and posters for church services, Bible verses, sports and events. P (`stanesjenson11-lgtm/Folio---Claude-Design-Skill-For-Poster-Brochure-Magazine`, ★14, Apache-2.0)
+- [headline-match-cut](https://github.com/samuelbernardd/headline-match-cut) — Make text match cut videos: one word stays locked in place while newspapers, magazines and web pages change around it. Finds real headlines with sources or writ (`samuelbernardd/headline-match-cut`, ★0, MIT)
+- [magazine-director](https://github.com/BlueSoul2003/magazine-director) — Privacy-first Codex skill for turning local photo sets into polished multi-page editorial magazines. (`BlueSoul2003/magazine-director`, ★0, MIT)
+- [Magazine-writing-skill-v2](https://github.com/TABARC-Code/Magazine-writing-skill-v2) — A Claude skill for writing, structuring, pitching, revising, and understanding professional magazine and newspaper feature journalism. Also handles short fictio (`TABARC-Code/Magazine-writing-skill-v2`, ★0, MIT)
+- [print-studio](https://github.com/hussainnasser1996-stack/print-studio) — Print-grade document skills for Claude: investor teasers, annual reports and magazines as PDFs whose numbers you can audit. (`hussainnasser1996-stack/print-studio`, ★0, NOASSERTION)
+- [travelogue-editor](https://github.com/StuPeter/travelogue-editor) — 旅图编辑 · Travelogue Editor — turn travel photos into editorial magazines with stories, explainers and considered page design. (`StuPeter/travelogue-editor`, ★6, MIT)
+- [tripink](https://github.com/ryan11njr/tripink) — Your trip, in ink. — A cross-agent travel-planning skill (Claude Code · Codex · any SKILL.md agent) that verifies real-time data and turns itineraries into inte (`ryan11njr/tripink`, ★0, MIT)

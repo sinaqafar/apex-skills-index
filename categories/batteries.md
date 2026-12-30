@@ -1,4 +1,24 @@
 # batteries
 
-0 skill(s) in this category.
+20 skill(s) in this category.
 
+- [agentix-toolkit](https://github.com/skwijeratne/agentix-toolkit) — A generic, batteries-included, async-first agent toolkit — configurable loop, tools, security guards, streaming, persistence, and MCP. Import as 'agentix'. (`skwijeratne/agentix-toolkit`, ★4, MIT)
+- [claude-code-codex-strongest](https://github.com/liujiarui0918/claude-code-codex-strongest) — Batteries-included Claude Code setup: 33 skills / 22 agents / 25 commands / 11 hooks / 8 MCPs + one-click installer for Windows & macOS (`liujiarui0918/claude-code-codex-strongest`, ★1, NOASSERTION)
+- [claude-starter](https://github.com/sunnybhara/claude-starter) — Batteries-included Claude Code setup: durable operating rules (CLAUDE.md), five gated skills (spec before code, ship gates, research swarms), a read-only audito (`sunnybhara/claude-starter`, ★0, MIT)
+- [django-ai-sdk](https://github.com/django-ai-sdk/django-ai-sdk) — Build AI agents in Django. Batteries included. (`django-ai-sdk/django-ai-sdk`, ★7, BSD-3-Clause)
+- [eis-drt-batch-analysis-skill](https://github.com/R3ze959/eis-drt-batch-analysis-skill) — 数据优先的 EIS/DRT 批量分析 Skill：独立阻抗处理、模型比较、质量检查、可追溯导出与按需绘图。Local EIS/DRT analysis for Codex and Python. GPL-3.0-or-later. (`R3ze959/eis-drt-batch-analysis-skill`, ★8, GPL-3.0)
+- [EMolAgent](https://github.com/HayesYu/EMolAgent) — EMolAgent is an LLM-based computational chemistry AI assistant that integrates molecular cluster computation (structure construction & optimization + electronic (`HayesYu/EMolAgent`, ★6, NOASSERTION)
+- [expert-electrochemistry-public](https://github.com/R3ze959/expert-electrochemistry-public) — Privacy-safe Codex skill for battery evidence and mechanism audits | 电池与材料电化学证据、机理及论文结论审查 (`R3ze959/expert-electrochemistry-public`, ★16, MIT)
+- [fde-starter-kit](https://github.com/thecoderpanda/fde-starter-kit) — Batteries-included template for shipping a forward-deployed AI agent — Vercel AI SDK, typed tools, eval harness in CI, Langfuse tracing, one-command Fly.io depl (`thecoderpanda/fde-starter-kit`, ★2, MIT)
+- [GoalRoute](https://github.com/maincell1968-coder/GoalRoute) — Plan AI projects like a route: planning cost, execution cost, token batteries, route options, ETA and a Goal Fuel Score. Planning is fuel too — GoalRoute meters (`maincell1968-coder/GoalRoute`, ★0, MIT)
+- [gobatt](https://github.com/enzodevs/gobatt) — Batteries for agent-built Go backends: an owned scaffold, copy-in batteries and a locked, Rust-like quality gate. (`enzodevs/gobatt`, ★0, MIT)
+- [hard-carbon-c1s](https://github.com/xingyemaolei/hard-carbon-c1s) — Fit and review hard-carbon XPS C 1s spectra with shared constraints, residual checks, literature comparisons, and K 2p interference tests. (`xingyemaolei/hard-carbon-c1s`, ★0, MIT)
+- [hypercraft-skills](https://github.com/0xdevhero/hypercraft-skills) — ⚡ The unified, batteries-included engineering distribution for AI coding agents. Editorial visuals, design intelligence, anti-slop UI, TDD, and OWASP API harden (`0xdevhero/hypercraft-skills`, ★0, NOASSERTION)
+- [keyboard-handwiring-skill](https://github.com/ArisAlt/keyboard-handwiring-skill) — Claude Agent Skill for handwired mechanical keyboards: switch matrix, MCU pinouts, split/TRRS, LiPo batteries, QMK/Vial/ZMK config (`ArisAlt/keyboard-handwiring-skill`, ★0, MIT)
+- [lanshu-wiki-skill](https://github.com/cclank/lanshu-wiki-skill) — LLM Wiki skill for Claude Code — Karpathy LLM Wiki pattern, batteries included (`cclank/lanshu-wiki-skill`, ★23, MIT)
+- [metodo-agentic](https://github.com/joaoferrari12/metodo-agentic) — A working method for shipping production software with Claude Code, as 7 installable skills: guards that refuse, batteries that log right and wrong, verdicts me (`joaoferrari12/metodo-agentic`, ★1, Apache-2.0)
+- [nextjs-sanity-blog-skill](https://github.com/BuildShipGrowRepeat/nextjs-sanity-blog-skill) — Opinionated Claude Code skill for adding an SEO-first, translate-ready blog to a Next.js + Sanity site. 40-question intake, one-page plan, batteries-included sp (`BuildShipGrowRepeat/nextjs-sanity-blog-skill`, ★11, MIT)
+- [nianan-scientificfig-skills](https://github.com/NIANANRUO/nianan-scientificfig-skills) — 🔬 Fork of helloianneo/ian-xiaohei-illustrations — Scientific illustration skill tailored for Materials, Batteries, Energy Science & AI4S domains. Features Nian' (`NIANANRUO/nianan-scientificfig-skills`, ★1, UNKNOWN)
+- [nova-intello-skill](https://github.com/R3ze959/nova-intello-skill) — Codex skill for building and checking Metrohm Autolab NOVA and INTELLO procedures (`R3ze959/nova-intello-skill`, ★1, UNKNOWN)
+- [rcs-template](https://github.com/broomva/rcs-template) — A from-scratch, batteries-included template & testbed for Recursive Controlled Systems (RCS) / Recursive Self-Improvement (RSI). Fork it to start a provably-sta (`broomva/rcs-template`, ★2, MIT)
+- [steer](https://github.com/bh-rat/steer) — The batteries included framework for building Agent Skills. (`bh-rat/steer`, ★7, MIT)

@@ -1,4 +1,26 @@
 # tennis
 
-0 skill(s) in this category.
+22 skill(s) in this category.
 
+- [agent-skills](https://github.com/CleanScrape/agent-skills) — Free agent skills for 42 CleanScrape Apify Actors: reviews (app stores, Shopify, Steam), Google Trends, Jobs, News, Flights, Shopping and People Also Ask, Luma  (`CleanScrape/agent-skills`, ★0, MIT)
+- [bookandgo-skills](https://github.com/joaquinreyes/bookandgo-skills) — Agent skills for Book & Go — white-label booking apps for padel, tennis, pickleball and sports clubs (`joaquinreyes/bookandgo-skills`, ★0, UNKNOWN)
+- [clearstream](https://github.com/hashimsmokefilled3971/clearstream) — Watch free Football, Tennis, Cricket, and News channels plus paid IPTV in a Windows TV player with VLC playback. (`hashimsmokefilled3971/clearstream`, ★1, MIT)
+- [ClinicalTennis](https://github.com/heyJohnnyBuild/ClinicalTennis) — Build your own AI tennis assistant. Review match footage, understand why you lose points, and track your progress with a personalized dashboard. Open source. (`heyJohnnyBuild/ClinicalTennis`, ★0, Apache-2.0)
+- [guessitup](https://github.com/thiagontijo/guessitup) — Claude skill for statistics-based sports picks (NBA, NFL, soccer, NHL, tennis, MMA) with parlay/hedge math and 3 paper-trading bots: Chico, Arnaldo, Herman (`thiagontijo/guessitup`, ★0, MIT)
+- [opentennisdata](https://github.com/OpenTennisData/opentennisdata) — Free, open source MCP server and agent skills for AI tennis analysis: ATP and WTA singles since 1968. (`OpenTennisData/opentennisdata`, ★0, Apache-2.0)
+- [publicrecords-skills](https://github.com/GeminiGeorge22/publicrecords-skills) — Agent Skills and MCP plugin for official public records: SAM.gov, Grants.gov, USAspending, UK/EU tenders, council meetings, ATS jobs, company socials, Etsy, Goo (`GeminiGeorge22/publicrecords-skills`, ★1, MIT)
+- [rallyki-cli](https://github.com/fluctuat/rallyki-cli) — Zero-dependency CLI, local stdio MCP server & Agent Skill for Rallyki recurring sports groups (30+ sports, any currency) (`fluctuat/rallyki-cli`, ★0, MIT)
+- [rate-my-tennis-skill](https://github.com/dukesky/rate-my-tennis-skill) — Open-source AI agent skill: upload a tennis video, get an illustrated coaching report with scores, annotated frames, animated corrections and progress tracking. (`dukesky/rate-my-tennis-skill`, ★8, MIT)
+- [sports-video-coach](https://github.com/mariusCNN/sports-video-coach) — Film your own game or workout; your coding agent (Claude Code, Codex) gives a coach's review, drills, clips and an explained video. Any sport. (`mariusCNN/sports-video-coach`, ★2, MIT)
+- [sportsdatahq-skills](https://github.com/sports-data-hq/sportsdatahq-skills) — 87 agent skills for nine sports (NHL, NBA, NFL, MLB, soccer, tennis, golf, UFC, cricket): game previews, player research, fantasy, line movement, ratings and mo (`sports-data-hq/sportsdatahq-skills`, ★8, MIT)
+- [tennis-clip-coach](https://github.com/ZhenglunZhong/tennis-clip-coach) — AI tennis video analysis — stroke diagnosis from match clips (`ZhenglunZhong/tennis-clip-coach`, ★3, MIT)
+- [tennis-evolution](https://github.com/bobobo2026/tennis-evolution) — Open-source, local alternative to SwingVision highlights: turn a long tennis video into a highlight reel with hit counts burned in. Lossless cuts, iPhone HDR ke (`bobobo2026/tennis-evolution`, ★0, MIT)
+- [tennis-mcp-server](https://github.com/sports-data-hq/tennis-mcp-server) — Tennis MCP server (AcesAPI): ATP and WTA data for AI agents. Remote MCP server, REST API and 4 Claude skills, plus 10 analytics skills. (`sports-data-hq/tennis-mcp-server`, ★1, MIT)
+- [tennis-practice-skill](https://github.com/bor799/tennis-practice-skill) — 网球训练视频复盘 Skill：基于原片分析正手与双反，输出离线 HTML 报告与原声高光 (`bor799/tennis-practice-skill`, ★0, MIT)
+- [tennis-rally-cut](https://github.com/gongchensu/tennis-rally-cut) — Codex skill for cutting local tennis footage into complete points · 网球回合剪辑 (`gongchensu/tennis-rally-cut`, ★0, UNKNOWN)
+- [tennis-scout](https://github.com/clingsz/tennis-scout) — Turn tennis rosters into privacy-first, reviewable WTN scouting reports — as a Codex skill. (`clingsz/tennis-scout`, ★0, MIT)
+- [tennis-video-analysis-racket-recommendation](https://github.com/YiqiaoXu-Joe/tennis-video-analysis-racket-recommendation) — Open-source Codex skill for tennis video analysis, serve mechanics, footwork and tennis racket/racquet recommendations: Wilson, HEAD and Babolat. Timestamped ev (`YiqiaoXu-Joe/tennis-video-analysis-racket-recommendation`, ★0, NOASSERTION)
+- [tennis-video-analysis-skill](https://github.com/YangGuanyuhan/tennis-video-analysis-skill) — Agent skill for continuous-frame tennis review and offline bilingual HTML coaching reports. (`YangGuanyuhan/tennis-video-analysis-skill`, ★2, MIT)
+- [tennis-video-coach-report](https://github.com/Vivixiao980/tennis-video-coach-report) — Codex skill for tennis video coaching reports, rally segmentation, pose overlays, and HTML/PNG/PDF exports (`Vivixiao980/tennis-video-coach-report`, ★30, MIT)
+- [tennis-video-private-coach](https://github.com/zakezhang/tennis-video-private-coach) — A skill that reviews your tennis practice video: annotated slow-motion clips of your best and worst shots, technique and footwork checks, and a plan for your ne (`zakezhang/tennis-video-private-coach`, ★12, MIT)
+- [tennisprism](https://github.com/maxmax-hub/tennisprism) — TennisPrism · 网球复盘教练 — Open-source Agent Skill for evidence-based tennis video review, actionable training drills and optional interactive HTML reports. (`maxmax-hub/tennisprism`, ★1, MIT)

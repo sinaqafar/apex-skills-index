@@ -1,4 +1,21 @@
 # ipo
 
-0 skill(s) in this category.
+17 skill(s) in this category.
 
+- [ai-business-anatomy](https://github.com/lucyli-lpl/ai-business-anatomy) — AI Business Anatomy — A suite of three AI skills for deep company analysis: product teardown, IPO prospectus archaeology, and autonomous combined analysis. (`lucyli-lpl/ai-business-anatomy`, ★0, MIT)
+- [claude-stock-research-skills](https://github.com/shubhamsborkar/claude-stock-research-skills) — Six ready-made Claude Code skills for stock research: debt structure, IPO prospectus, selloff triage, earnings calendar tell, insider buying, forensic fraud scr (`shubhamsborkar/claude-stock-research-skills`, ★0, MIT)
+- [drhp-analysis](https://github.com/spidyspy700/drhp-analysis) — Claude Code skill that helps ordinary investors read Indian IPO documents (DRHP/RHP), with a page number for every fact (`spidyspy700/drhp-analysis`, ★0, MIT)
+- [forced-holding-screen](https://github.com/mikepesh/forced-holding-screen) — Claude skill: find where your index funds would force you to hold a stock (e.g. SpaceX/Anthropic/OpenAI IPOs) and what clean equivalents to swap to. (`mikepesh/forced-holding-screen`, ★0, MIT)
+- [halka-arz-skills](https://github.com/borx3a/halka-arz-skills) — Claude Code için Borsa İstanbul skill paketi: halka arz analizi, piyasa görünümü, hisse taraması ve KAP/haber analizi (`borx3a/halka-arz-skills`, ★0, UNKNOWN)
+- [ipo-offer-document-review](https://github.com/parinshahAIbuilder/ipo-offer-document-review) — Claude skill for forensic review of Indian IPO offer documents (DRHP/RHP) — disclosure gaps, reconciliation failures and SEBI ICDR/LODR, Companies Act, Ind AS c (`parinshahAIbuilder/ipo-offer-document-review`, ★1, MIT)
+- [ipo-skills-library](https://github.com/Rickyunhappy/ipo-skills-library) — 面向投行与 IPO 实务的 Agent Skills 技能库：招股书财务/法律/业务撰写、尽职调查与穿行核查、审核问询回复、材料初审与一致性校验（34 个技能） (`Rickyunhappy/ipo-skills-library`, ★0, MIT)
+- [laogu-ipo](https://github.com/laogu-caibao/laogu-ipo) — 【老谷拆财报出品】打新日历：本周新股申购与上市日历（代码/名称/申购日期/发行价/市盈率/上市日期），无新股明确说明不编造。 ｜ 一键安装：npx skills add laogu-caibao/laogu-ipo (`laogu-caibao/laogu-ipo`, ★0, MIT)
+- [quaoar](https://github.com/simon-derock/quaoar) — Check every IPO before you apply. Reads an Indian SME IPO prospectus, checks every claim against live search via SerpApi, and cites a source for every line. Two (`simon-derock/quaoar`, ★0, MIT)
+- [review-markup](https://github.com/parinshahAIbuilder/review-markup) — Claude skill for marking review findings into the client's own files: colour coded PDF highlights with comments, Word tracked changes, and Excel cell marking wi (`parinshahAIbuilder/review-markup`, ★0, MIT)
+- [skills](https://github.com/prashant-cr/skills) — Agent Skills for careers, scraping, markets, documents and health — make a resume survive ATS parsing, audit a site before you scrape it, parse any PDF into a s (`prashant-cr/skills`, ★1, MIT)
+- [skills-latex](https://github.com/kirklin/skills-latex) — Curated, compile-tested LaTeX templates for AI agents: Chinese official documents, statutes, IPO prospectus, law-firm and litigation filings, resume, academic p (`kirklin/skills-latex`, ★2, Apache-2.0)
+- [superdesk](https://github.com/superdesk-one/superdesk) — Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents. (`superdesk-one/superdesk`, ★2048, NOASSERTION)
+- [vc-playbook-suite](https://github.com/SousouGarden/vc-playbook-suite) — 把创投圈的博弈知识结构化到AI里的开源工具集 | 6 Claude skills covering the full spectrum of VC warfare from pitch to IPO (`SousouGarden/vc-playbook-suite`, ★0, NOASSERTION)
+- [virtual-card-usdt-anthropic-ipo-claude52-vcc-applepay](https://github.com/jaronhonda387-design/virtual-card-usdt-anthropic-ipo-claude52-vcc-applepay) — 借势 Anthropic 冲刺纳斯达克 1.4 万亿美元估值 IPO 与 Claude Fable 5.2 发布热点，深度剖析 Stripe Radar 风控底层逻辑与发卡行清算机制，用 CoreGold 商业虚拟卡（VCC）+ USDT + Apple Pay 彻底解决绑卡拒付与 Ghost Cancel 砍单。 (`jaronhonda387-design/virtual-card-usdt-anthropic-ipo-claude52-vcc-applepay`, ★111, UNKNOWN)
+- [whale-capital-tracker](https://github.com/DotaArtist/whale-capital-tracker) — 🐋 只记大钱：从官方稳定数据源(SEC EDGAR/HKEX)采集大额资本流向事件，输出统一契约 flows.json——IPO/增发/债券/回购/并购/SPAC 等 11 类，金额门槛制+契约校验器 (`DotaArtist/whale-capital-tracker`, ★0, NOASSERTION)
+- [zhang-securities](https://github.com/zhang-lawyer-org/zhang-securities) — 证券与资本市场AI助手-IPO、再融资、债券发行、上市公司 (`zhang-lawyer-org/zhang-securities`, ★0, MIT)

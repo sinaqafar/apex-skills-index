@@ -1,4 +1,21 @@
 # beliefs
 
-0 skill(s) in this category.
+17 skill(s) in this category.
 
+- [bdi-abm-integration](https://github.com/agentsoz/bdi-abm-integration) — BDI ABM Integration (`agentsoz/bdi-abm-integration`, ★9, LGPL-3.0)
+- [belief-check](https://github.com/discovery-to-delivery-katmoo/belief-check) — Test your product idea before you build it. A free tool for Claude Code or any AI chat: it turns your idea into beliefs that could be proven wrong, researches e (`discovery-to-delivery-katmoo/belief-check`, ★0, NOASSERTION)
+- [belief-identifier](https://github.com/AuroraX98/belief-identifier) — Instructions for ChatGPT, Claude, and Codex to help you explore beliefs behind your thoughts and feelings, one question at a time. Based on Bashar and Elan's te (`AuroraX98/belief-identifier`, ★0, NOASSERTION)
+- [belief-protocol](https://github.com/MikeyAnderson/belief-protocol) — A standardized method to give AI agents a persistent philosophical and ethical operating context. (`MikeyAnderson/belief-protocol`, ★5, Apache-2.0)
+- [blogger-dna](https://github.com/daxueren666/blogger-dna) — One command to distill any 小红书/抖音 blogger's creative DNA — core beliefs, viral title formulas, content matrix & audience profile. Open-standard Agent Skill: wor (`daxueren666/blogger-dna`, ★1, MIT)
+- [calibrated-thinking](https://github.com/m5rc238/calibrated-thinking) — A portable AI skill and cognitive framework to eliminate sycophancy, calibrate beliefs to evidence, and sharpen decision-making across all LLMs. (`m5rc238/calibrated-thinking`, ★0, UNKNOWN)
+- [claude-code-direct-skill](https://github.com/rhettcarillo/claude-code-direct-skill) — A Claude Code skill for autonomous work: act, prove every claim, stop for four named things, and learn from your own falsified beliefs. (`rhettcarillo/claude-code-direct-skill`, ★1, MIT)
+- [codex](https://github.com/GhostPawJS/codex) — Memory for AI agents: beliefs with a source, a certainty and a revision history. SQLite, zero deps, MCP server. (`GhostPawJS/codex`, ★4, MIT)
+- [DreamArbiter](https://github.com/unimaginative-artist/DreamArbiter) — Autonomous self-reflection engine for AI agents. Runs lucid dreaming cycles: replay memories, generate counterfactuals and threat simulations, distill universal (`unimaginative-artist/DreamArbiter`, ★0, UNKNOWN)
+- [dsh-soul](https://github.com/kagura-chen/dsh-soul) — DSH plugin: raise an evolving AI companion — soul DNA (SOUL/IDENTITY/USER/AGENTS/MEMORY) with beliefs pipeline, avatar, and one-click activation into the global (`kagura-chen/dsh-soul`, ★1, MIT)
+- [janus](https://github.com/HugoXK/janus) — Janus — memory and foresight for market beliefs. Point-in-time memory, probabilistic forecasts, and calibration. Look back to reason forward. (`HugoXK/janus`, ★2, Apache-2.0)
+- [logos-app-skill](https://github.com/enricoluchiari/logos-app-skill) — A Claude skill: a stoic mentor and relentless intellectual partner that challenges your beliefs, exposes flaws in your reasoning, and doesn't soften the truth.  (`enricoluchiari/logos-app-skill`, ★1, UNKNOWN)
+- [meml](https://github.com/mindon/meml) — MEML is an explainable, programmable memory runtime for agents. It organizes experiences, evidence, claims, beliefs, concepts, and procedures into a semantic gr (`mindon/meml`, ★0, UNKNOWN)
+- [mochalog-sarl-beliefs](https://github.com/mochalog/mochalog-sarl-beliefs) — Mochalog-based agent belief-reasoning framework designed for the SARL Agent-Oriented Programming Language (http://www.sarl.io/) (`mochalog/mochalog-sarl-beliefs`, ★2, Apache-2.0)
+- [res-bayesian-evidence-updating](https://github.com/vbc-official/res-bayesian-evidence-updating) — Updating Beliefs Proportionally Using Bayesian Base Rates and Evidence | Cập nhật nhận định theo xác suất Bayes và tỷ lệ nền Base Rate - Áp dụng định lý Bayes (`vbc-official/res-bayesian-evidence-updating`, ★0, MIT)
+- [trackinizer](https://github.com/rekursiv-ai/trackinizer) — Epistemological database for agent and human efforts, beliefs, and findings. (`rekursiv-ai/trackinizer`, ★134, Apache-2.0)
+- [worldview-synthesis](https://github.com/2389-research/worldview-synthesis) — Systematic worldview articulation - surface beliefs, identify tensions, generate narrative outputs for personal philosophy documentation (`2389-research/worldview-synthesis`, ★8, MIT)

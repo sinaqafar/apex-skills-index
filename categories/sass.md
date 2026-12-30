@@ -1,4 +1,24 @@
 # sass
 
-0 skill(s) in this category.
+20 skill(s) in this category.
 
+- [bootracer-boot-activity](https://github.com/aohfl/bootracer-boot-activity) — Measure Windows boot time, track startup processes, and analyze system performance metrics for version 9.10.0. (`aohfl/bootracer-boot-activity`, ★0, GPL-3.0)
+- [brand-foundation](https://github.com/kellyruthw/brand-foundation) — A Claude Code skill that turns a brand's design system into a coded foundation and keeps the build from drifting. (`kellyruthw/brand-foundation`, ★0, MIT)
+- [claude-migration-skills](https://github.com/JMAILLY/claude-migration-skills) — Claude Code plugin: skills for migrating and modernizing Dockerized, Makefile-driven web projects — Drupal 10→11, PHP/Docker bumps, Gulp→Vite, Sass, jQuery 4, P (`JMAILLY/claude-migration-skills`, ★0, MIT)
+- [claude-skill-bulma](https://github.com/Federicokalik/claude-skill-bulma) — Claude skill for building UIs with the Bulma CSS framework — covers v1.0.4, all classes, components, grid, Sass, themes, dark mode, extensions, and auto-update. (`Federicokalik/claude-skill-bulma`, ★2, NOASSERTION)
+- [cuda-xray](https://github.com/aktor-lab/cuda-xray) — CUDA kernel X-ray for NVIDIA Ampere, Ada & Blackwell — SASS/PTX analysis, CUPTI/nsys profiling, drift-gated ABBA bench, and agent skill for LLM inference optimi (`aktor-lab/cuda-xray`, ★29, NOASSERTION)
+- [developerportfolio](https://github.com/aphoenixtual/developerportfolio) — 🚀 Software Developer Portfolio (`aphoenixtual/developerportfolio`, ★0, UNKNOWN)
+- [devportfolio](https://github.com/RyanFitzgerald/devportfolio) — A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfect for developers looking to showcase their skills, experience, and projects in  (`RyanFitzgerald/devportfolio`, ★5017, MIT)
+- [devportfolio](https://github.com/iam-hassan/devportfolio) — A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfect for developers looking to showcase their skills, experience, and projects in  (`iam-hassan/devportfolio`, ★0, UNKNOWN)
+- [Huddle-landing-page](https://github.com/FranciscoImanolSuarez/Huddle-landing-page) — Frontend Mentor Challenge - Huddle landing page with a single introductory section (`FranciscoImanolSuarez/Huddle-landing-page`, ★1, UNKNOWN)
+- [my-cv-website](https://github.com/zandi-mgutshini/my-cv-website) — This repository hosts my personal portfolio website, a comprehensive showcase of my professional journey, skills, and projects. The website features detailed se (`zandi-mgutshini/my-cv-website`, ★1, UNKNOWN)
+- [omar11.sa](https://github.com/omarx11/omar11.sa) — My personal website and online portfolio showcase my projects, skills, tech stack, owned games, etc., featuring optimized performance and an attractive UI desig (`omarx11/omar11.sa`, ★3, NOASSERTION)
+- [professional-portfolio](https://github.com/bobsHack/professional-portfolio) — 📁 Showcase your skills and experience with a responsive React portfolio built for fast performance and smooth navigation across devices. (`bobsHack/professional-portfolio`, ★0, UNKNOWN)
+- [projects_drafts](https://github.com/LEO0331/projects_drafts) — Turn index.html, style.css, and script.js into reusable skills.md artifacts (`LEO0331/projects_drafts`, ★2, MIT)
+- [sass-kit](https://github.com/naviocean/sass-kit) — A multi-agent development team kit (`naviocean/sass-kit`, ★1, UNKNOWN)
+- [simple-price-grid-component](https://github.com/folathecoder/simple-price-grid-component) — This is a coding challenge from frontendmentor.io. I took up this challenge to sharpen my sass skills, which I just learned. I also used CSS Grid and Flexbox to (`folathecoder/simple-price-grid-component`, ★0, UNKNOWN)
+- [Swopzies](https://github.com/j-ack-bennett/Swopzies) — An online platform for exchanging skills and knowledge, through bartering goods and services without the need for money. (`j-ack-bennett/Swopzies`, ★3, UNKNOWN)
+- [testimonials-section](https://github.com/mrluisfer/testimonials-section) — 🌟This is a Frontend Mentor✨ page challenge, done with ✨HTML and ✨Sass as practice to improve my Frontend skills (`mrluisfer/testimonials-section`, ★2, UNKNOWN)
+- [Todo-app](https://github.com/NightClover-code/Todo-app) — Responsive todo web app with drag & drop functionnality using Sass and React JS (`NightClover-code/Todo-app`, ★0, UNKNOWN)
+- [uniapp-vue3-migrate-check](https://github.com/MsNan/uniapp-vue3-migrate-check) — uni-app Vue 2 → Vue 3 迁移自查 CLI + Agent Skill：new Vue 入口、Vue.prototype、CommonJS、过滤器、旧插槽 slot、.native、beforeDestroy/destroyed、this.$mp、同元素 v-if+v-for、缺少 index.htm (`MsNan/uniapp-vue3-migrate-check`, ★1, MIT)
+- [wp-starter](https://github.com/SnailTheme/wp-starter) — WordPress starter theme with an updateable core, Composer CLI toolkit, composable ACF blocks, Bare/Blueprint/Tailwind UI profiles, mega menu, schema helpers, an (`SnailTheme/wp-starter`, ★2, GPL-2.0)

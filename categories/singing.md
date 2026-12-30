@@ -1,4 +1,17 @@
 # singing
 
-0 skill(s) in this category.
+13 skill(s) in this category.
 
+- [aoding-pop-singing-agent](https://github.com/sunyin3399/aoding-pop-singing-agent) — 基于java的流行演唱教学agent项目，技术栈：Java21、Spring AI、Vue (`sunyin3399/aoding-pop-singing-agent`, ★0, MIT)
+- [arrange](https://github.com/htansetiawan/arrange) — Agent skills that add a singing voice to a composer's own piano recording, one readable step at a time (`htansetiawan/arrange`, ★0, Apache-2.0)
+- [Better-Vocaloid-Workflow-Assistant](https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant) — Open-source singing-voice synthesis workbench & local MCP server for AI agents (Synthesizer V, VOCALOID, OpenUtau, ACE Studio, TuneLab) — vocal separation, tran (`Transilent/Better-Vocaloid-Workflow-Assistant`, ★44, MIT)
+- [drifter-music-scope](https://github.com/Drifter07/drifter-music-scope) — Drifter Music Scope · Two open-source skills for annotated vocal videos and interactive listening reports. 跟着音高曲线听演唱，逐句对比同一段旋律的不同唱法。 (`Drifter07/drifter-music-scope`, ★2, MIT)
+- [lyrics-furigana](https://github.com/kano51985/lyrics-furigana) — Japanese song lyrics annotated with per-character furigana matching the actual sung pronunciation, rendered as print-ready PDF/HTML. A Codex skill for amateur s (`kano51985/lyrics-furigana`, ★0, MIT)
+- [muse-voice-forge](https://github.com/jinxuma07/muse-voice-forge) — Agent-first end-to-end voice & singing cloning pipeline (GPT-SoVITS v2Pro + so-vits-svc 5.0 Zero-HuBERT) packaged as offline 2-vCPU/8GB-RAM skills for Meta Muse (`jinxuma07/muse-voice-forge`, ★2, MIT)
+- [music-agent-skills](https://github.com/emdashsmoker/music-agent-skills) — Agent skills that turn a user request into a finished song through theory-based composition, arrangement, mixing and mastering, revisable by section and by trac (`emdashsmoker/music-agent-skills`, ★0, AGPL-3.0)
+- [music-transcription-skill](https://github.com/imxieyi/music-transcription-skill) — A Codex skill for transcribing recordings by ear into editable sheet music and MIDI. Compare short passages to refine instrumental parts, vocal harmonies and ly (`imxieyi/music-transcription-skill`, ★0, MIT)
+- [piano-from-video](https://github.com/Peresh/piano-from-video) — Sheet from Video turns solo singing, instrumental melodies and piano clips into editable sheet music. Local preview, MusicXML, MIDI and printable scores. (`Peresh/piano-from-video`, ★0, NOASSERTION)
+- [voxcpm-soulx-song](https://github.com/eureka-build/voxcpm-soulx-song) — Experimental local AI song workflow: VoxCPM2 + SoulX-Singer + Gemini, Mandarin tone & phrasing gates, real breath bank, Best-of-N reroll & native macOS GarageBa (`eureka-build/voxcpm-soulx-song`, ★0, MIT)
+- [xiaoxi-singer](https://github.com/wqy322516/xiaoxi-singer) — An agent that sings: RVC voice conversion + ACE-Step song generation. One sentence in, a finished cover or an original song out (CLI / HTTP / MCP / desktop). (`wqy322516/xiaoxi-singer`, ★0, MIT)
+- [xlights-sequence-skill](https://github.com/statico/xlights-sequence-skill) — Agent skill (Claude Code, Codex, Cursor) that turns any song into a beat-synced xLights light-show sequence: audio analysis, drum-driven hits, whisper lyrics fo (`statico/xlights-sequence-skill`, ★1, MIT)
+- [zundamon-vocal-skills](https://github.com/asa9874/zundamon-vocal-skills) — Local VOICEVOX Zundamon vocal tuning and Shorts production skills (`asa9874/zundamon-vocal-skills`, ★0, MIT)

@@ -1,4 +1,25 @@
 # partnerships
 
-0 skill(s) in this category.
+21 skill(s) in this category.
 
+- [1lev1-agent](https://github.com/Avi-ADAM/1lev1-agent) — 1lev1 for AI agents — run consent-based partnerships from Claude Code: mission timers, approvals, and income split by signed agreements. Skill + plugin marketpl (`Avi-ADAM/1lev1-agent`, ★0, MIT)
+- [affiliate-agent-skills](https://github.com/frankxai/affiliate-agent-skills) — Agent skill engine for AI-tool affiliate catalogs, monetization audits, partnership workflows, and revenue loops. (`frankxai/affiliate-agent-skills`, ★2, MIT)
+- [ai-ecosystem-partnerships](https://github.com/varunk130/ai-ecosystem-partnerships) — Partnerships from first need to renewal: a live demo of one AI and cloud deal in 16 steps, 27 skills with worked examples, 5 Claude Code plugins and a Python to (`varunk130/ai-ecosystem-partnerships`, ★0, MIT)
+- [commercial-term-trap-review](https://github.com/everest-an/commercial-term-trap-review) — Agent skill for auditing commercial term sheets, leases, pop-ups and partnerships for tax-inclusive traps, hidden fees and version drift. MIT. (`everest-an/commercial-term-trap-review`, ★0, MIT)
+- [creator-partnership-scorer](https://github.com/raneqbarber/creator-partnership-scorer) — Score creators on whether their audience is your audience, not on follower count and engagement rate. (`raneqbarber/creator-partnership-scorer`, ★0, MIT)
+- [creator-vetting](https://github.com/AceyTracy/creator-vetting) — Claude Skill: turns a YouTube channel URL into a scored CRM row + outreach draft (`AceyTracy/creator-vetting`, ★0, UNKNOWN)
+- [events-agent](https://github.com/lilianobennett-ai/events-agent) — An open-source agent template for Marketing growth teams. Stops you re-pasting your ICP into every Claude session. (`lilianobennett-ai/events-agent`, ★1, MIT)
+- [events-agent-skill](https://github.com/lilianobennett-ai/events-agent-skill) — A Claude Skill that turns Claude into a structured events research agent for B2B growth marketers. (`lilianobennett-ai/events-agent-skill`, ★1, UNKNOWN)
+- [github-partner-outreach](https://github.com/Leon-Drq/github-partner-outreach) — Agent skill for evidence-backed GitHub partner discovery, personalized outreach, and campaign tracking (`Leon-Drq/github-partner-outreach`, ★1, MIT)
+- [gtm-skills](https://github.com/eliasstravik/gtm-skills) — Open source skills for GTM (`eliasstravik/gtm-skills`, ★27, MIT)
+- [inbox-helper](https://github.com/Fluencrs/inbox-helper) — Free Claude Code plugin that drafts replies to your creator emails in Gmail or Outlook, in your voice. Never sends. (`Fluencrs/inbox-helper`, ★3, MIT)
+- [partnerships-manager-agent](https://github.com/bhaweshtibrewal/partnerships-manager-agent) — Partnerships Manager Agent: AI marketplace listing agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It keeps marketplace, (`bhaweshtibrewal/partnerships-manager-agent`, ★0, Apache-2.0)
+- [partnerships-skills](https://github.com/mbfinotti/partnerships-skills) — Agent Skills for partner ecosystem operations: affiliate programs, influencer partnerships, channel alliances, joint GTM, partner enablement, and ecosystem meas (`mbfinotti/partnerships-skills`, ★2, MIT)
+- [project-feasibility](https://github.com/sefxvn16/project-feasibility) — A skill for preliminary project financial feasibility (NPV, IRR, payback, sensitivity) for new investments, M&A and partnerships. Enforces assumption discipline (`sefxvn16/project-feasibility`, ★0, NOASSERTION)
+- [skills](https://github.com/saif-shines/skills) — Agent skills for people who help developers succeed: DevRel, DX, docs, partnerships, sales engineering and support. (`saif-shines/skills`, ★0, NOASSERTION)
+- [skills](https://github.com/transformer-gg/skills) — Agent skills for Transformer (transformer.gg): paid X creator partnerships for brands and creators (`transformer-gg/skills`, ★0, MIT)
+- [stakeholder-analysis-skill-for-developing-partnership-strategy](https://github.com/Musengimana/stakeholder-analysis-skill-for-developing-partnership-strategy) — Free AI skill that turns stakeholder analysis into a partnership strategy: stakeholder mapping matrix (impact vs influence), evidence-based alignment, mutual-va (`Musengimana/stakeholder-analysis-skill-for-developing-partnership-strategy`, ★0, NOASSERTION)
+- [supermacaw-plugin](https://github.com/heyalizaid/supermacaw-plugin) — SuperMacaw plugin for AI assistants, with remote MCP and ten partner program skills. (`heyalizaid/supermacaw-plugin`, ★0, MIT)
+- [technical-product-gtm](https://github.com/beingsmit/technical-product-gtm) — 11 go-to-market skills for AI and technical founders — positioning, pricing, partnerships, enterprise sales, PLG, AI GTM, and board communication. (`beingsmit/technical-product-gtm`, ★52, MIT)
+- [transformer-mcp](https://github.com/NBV-AppFactory/transformer-mcp) — Transformer.gg MCP server, CLI, agent skills and docs: paid X creator partnerships for brands and AI agents (`NBV-AppFactory/transformer-mcp`, ★0, MIT)
+- [youtube-sourcing](https://github.com/Fluencrs/youtube-sourcing) — Drop your website, get a vetted shortlist of YouTube creators with a first message drafted for each. Runs locally in Claude Code; never sends anything. (`Fluencrs/youtube-sourcing`, ★1, MIT)

@@ -1,4 +1,19 @@
 # captioning
 
-0 skill(s) in this category.
+15 skill(s) in this category.
 
+- [anima-style-lora-caption](https://github.com/Nana7mi0721/anima-style-lora-caption) — 用于指导agent进行style lora的打标/洗标工作 (`Nana7mi0721/anima-style-lora-caption`, ★0, NOASSERTION)
+- [arabic-video-subtitles-skill](https://github.com/arabic-ai-lab/arabic-video-subtitles-skill) — دليل معايير الترجمة المرئية والتفريغ النصي بالعربية (Netflix TTSG) مع ضبط جودة آلي — مهارة للوكلاء وإضافة Claude Code · Arabic subtitling standards with automat (`arabic-ai-lab/arabic-video-subtitles-skill`, ★2, MIT)
+- [auto-captions-skill](https://github.com/social-media-skills/auto-captions-skill) — Auto captions skill, free: Claude Code, Codex, Cursor and OpenClaw transcribe, proofread, burn in captions, write SRT subtitles, translate and schedule your vid (`social-media-skills/auto-captions-skill`, ★19, MIT)
+- [CapAgent](https://github.com/xin-ran-w/CapAgent) — From Simple to Professional - A Combinatorial Controllable Image Captioning Agent (`xin-ran-w/CapAgent`, ★7, Apache-2.0)
+- [caption-checker](https://github.com/markksantos/caption-checker) — Check SRT and WebVTT captions against Netflix, BBC and DCMP Captioning Key limits: reading speed, line length, lines, duration, gaps, overlaps. Zero-dependency  (`markksantos/caption-checker`, ★0, MIT)
+- [cerebro-subtitle-qa](https://github.com/danielconstante8-cyber/cerebro-subtitle-qa) — Offline SRT/WebVTT subtitle quality checker and AI agent skill for creators. Detect timing, overlaps and repeated captions. (`danielconstante8-cyber/cerebro-subtitle-qa`, ★0, MIT)
+- [demo-video-subtitler](https://github.com/heavenchenggong/demo-video-subtitler) — Agent skill: caption a screen-recorded product demo — analysis, copy, styling, focus-aware placement, ffmpeg burn-in (`heavenchenggong/demo-video-subtitler`, ★1, MIT)
+- [image-sight-skill](https://github.com/muhammadsami987123/image-sight-skill) — Image understanding for text-only language models via OCR, metadata extraction, captioning, and structured analysis (Claude skill). (`muhammadsami987123/image-sight-skill`, ★1, NOASSERTION)
+- [LingoFuse-Apps](https://github.com/PassByYou888/LingoFuse-Apps) — Curated showcase of real applications built on LingoFuse: agents, TTS, ASR, vision, decision engines, translation and community builds. 15 first-party projects  (`PassByYou888/LingoFuse-Apps`, ★0, MIT)
+- [live-course-notes](https://github.com/1361525226/live-course-notes) — 在电脑上实时旁听直播课，自动生成结构化笔记，并将课程知识蒸馏为可复用的 Agent Skill (`1361525226/live-course-notes`, ★2, MIT)
+- [LLM-Wiki-Multimodal-TWM-Agent-Skill](https://github.com/nknishio/LLM-Wiki-Multimodal-TWM-Agent-Skill) — A drop-in skill that turns PDFs, slide decks, spreadsheets, and images into a persistent, cross-linked Markdown knowledge base — captioning every embedded image (`nknishio/LLM-Wiki-Multimodal-TWM-Agent-Skill`, ★2, MIT)
+- [lora-dataset-prep](https://github.com/afloy011-spec/lora-dataset-prep) — Prepare image datasets for LoRA training (Ostris AI Toolkit / Z-Image Turbo): quality checks, captioning (templates / Claude Vision / Florence-2), 20+ validatio (`afloy011-spec/lora-dataset-prep`, ★4, MIT)
+- [opencodecli-mimo-image-describe](https://github.com/TimFIV/opencodecli-mimo-image-describe) — A skill that lets any agent describe local images via opencode's built-in multimodal model. Cross-platform, cross-agent, no extra API key. (`TimFIV/opencodecli-mimo-image-describe`, ★1, MIT)
+- [skill-ngon-ngu-human-tu-nhien](https://github.com/ciphile/skill-ngon-ngu-human-tu-nhien) — Skill tiếng Việt cho status Facebook, caption ảnh, tin Zalo, lời chúc, thư và tranh luận: đúng tuổi, đúng miền, đúng giọng của bạn. 100 dấu hiệu giọng AI. (`ciphile/skill-ngon-ngu-human-tu-nhien`, ★0, MIT)
+- [skills](https://github.com/vmake-labs/skills) — Official Vmake Labs agent skills for AI-powered video editing, image enhancement, watermark removal, and automatic captioning. (`vmake-labs/skills`, ★1, MIT)

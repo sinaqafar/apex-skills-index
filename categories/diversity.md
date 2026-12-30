@@ -1,4 +1,25 @@
 # diversity
 
-0 skill(s) in this category.
+21 skill(s) in this category.
 
+- [adproof](https://github.com/aijacob/adproof) — Ad copy linter for Meta, Google Ads, LinkedIn and TikTok. Limits, policy risk, hooks, CTA fit, Andromeda diversity. CLI, GitHub Action, MCP and Claude skill. (`aijacob/adproof`, ★5, Apache-2.0)
+- [agent-dna-rs](https://github.com/SuperInstance/agent-dna-rs) — Agent DNA — genetic traits, crossover, mutation, population diversity (`SuperInstance/agent-dna-rs`, ★1, MIT)
+- [agentic-starter](https://github.com/suna-kabo/agentic-starter) — Stack-agnostic AI coding starter template — 3-round Kickoff Grill-Me, Refero UI diversity, Emil design craft, Poteto guardrails & bundled .agents/skills. (`suna-kabo/agentic-starter`, ★0, MIT)
+- [board-meeting-skill](https://github.com/divisionseven/board-meeting-skill) — A structured multi-agent deliberation system that solves AI tunnel vision when managing complex tasks. (`divisionseven/board-meeting-skill`, ★1, MIT)
+- [creative-diversity-audit](https://github.com/raneqbarber/creative-diversity-audit) — Score how varied any brand's ad portfolio is across eight dimensions, from their public ad library. No account access needed. (`raneqbarber/creative-diversity-audit`, ★0, MIT)
+- [design-diversity](https://github.com/epoko77-ai/design-diversity) — 요즘은 발표도 HTML로 — 브라우저에서 바로 여는 움직이는 HTML 발표 32종을 포함한 디자인 팩 122종. HTML 발표 32(모션그래픽 단일 파일 덱) + PPT 60(편집 가능한 네이티브 .pptx) + 웹 30(단일 HTML 원페이지). AI가 만든 발표·웹이 다 비슷해 보이 (`epoko77-ai/design-diversity`, ★394, NOASSERTION)
+- [femboy-skill](https://github.com/KurosawaGeeker/femboy-skill) — 面向 MTF、crossdresser 与性别多元成年人的中文 Agent Skill，基于生如夏花知识库并加入医学安全护栏。 (`KurosawaGeeker/femboy-skill`, ★146, NOASSERTION)
+- [frontier-tracker](https://github.com/LiAngsong98/frontier-tracker) — A Codex skill for environment and ecology literature tracking, with ecosystem-diversity-focused filtering and Chinese journal support. (`LiAngsong98/frontier-tracker`, ★26, MIT)
+- [generative-output-diversity-gate](https://github.com/Kein-chronicle/generative-output-diversity-gate) — Stop a generator pipeline from shipping the same thing over and over: measure variety on several declared axes, not just one. (`Kein-chronicle/generative-output-diversity-gate`, ★0, MIT)
+- [Genome-diversity-model-Seed-Root](https://github.com/bohdandrahan/Genome-diversity-model-Seed-Root) — 🔵🔴🔵 (`bohdandrahan/Genome-diversity-model-Seed-Root`, ★0, MIT)
+- [genpark-agent-dynamic-few-shot-example-selector-skill](https://github.com/Alpha-Park/genpark-agent-dynamic-few-shot-example-selector-skill) — Dynamic few-shot in-context exemplar selector utilizing semantic token overlap, cosine similarity and Maximal Marginal Relevance (MMR) diversity ranking for pro (`Alpha-Park/genpark-agent-dynamic-few-shot-example-selector-skill`, ★0, NOASSERTION)
+- [genpark-dynamic-prompt-few-shot-selector-skill](https://github.com/Alpha-Park/genpark-dynamic-prompt-few-shot-selector-skill) — Dynamic prompt few-shot exemplar selector optimizing semantic relevance, diversity MMR, and token budgets (`Alpha-Park/genpark-dynamic-prompt-few-shot-selector-skill`, ★0, UNKNOWN)
+- [genpark-few-shot-mmr-diversity-selector-skill](https://github.com/Alpha-Park/genpark-few-shot-mmr-diversity-selector-skill) — Maximal Marginal Relevance (MMR) exemplar selector optimizing semantic relevance and diversity for LLM prompt engineering (`Alpha-Park/genpark-few-shot-mmr-diversity-selector-skill`, ★0, UNKNOWN)
+- [inclusive-job-ads](https://github.com/kevindavies/inclusive-job-ads) — A Claude skill that writes job ads, and reviews them the way a kind colleague would. (`kevindavies/inclusive-job-ads`, ★0, MIT)
+- [novelty-skills](https://github.com/argahv/novelty-skills) — 12 thinking patterns for AI agents that catch each other's blind spots. PRISM orchestrator fuses them into one adversarial reasoning pipeline. (`argahv/novelty-skills`, ★2, MIT)
+- [provenance-tracker](https://github.com/Thomaszhou22/provenance-tracker) — Track the source of every factual claim in AI agent output. Inline citations and source diversity scoring. Works with OpenClaw, Claude Code, Cursor, and any age (`Thomaszhou22/provenance-tracker`, ★1, MIT)
+- [random-persona](https://github.com/Moon-Tae-Kwon/random-persona) — Now and then, one randomly drawn fictional person joins your AI session as a second point of view, against the lean of your own data and thinking. Claude Code p (`Moon-Tae-Kwon/random-persona`, ★0, MIT)
+- [RecAgent](https://github.com/jerrylitech/RecAgent) — Agentic recommendation balancing relevance, diversity, freshness, and long-term value. (`jerrylitech/RecAgent`, ★0, UNKNOWN)
+- [skill-lsy-e12-strategy-diversity](https://github.com/quantskills/skill-lsy-e12-strategy-diversity) — 量枢院共创 Skill（LSY04-E12 · 作者：林木茂盛🌳）| AI策略同质化检测与多样性约束 (`quantskills/skill-lsy-e12-strategy-diversity`, ★0, GPL-3.0)
+- [spader](https://github.com/KhanCold/spader) — Reinforcement learning framework for tool-augmented multi-answer question answering with step-wise peer advantage and diversity-aware exploration rewards. (`KhanCold/spader`, ★134, Apache-2.0)
+- [url-notepad](https://github.com/cantzakas/url-notepad) — URL Notepad (`cantzakas/url-notepad`, ★1, UNKNOWN)

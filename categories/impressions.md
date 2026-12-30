@@ -1,4 +1,15 @@
 # impressions
 
-0 skill(s) in this category.
+11 skill(s) in this category.
 
+- [ad-delivery-diagnosis-skill](https://github.com/zxxxly8/ad-delivery-diagnosis-skill) — A reusable Codex Skill for diagnosing programmatic advertising delivery issues across requests, bids, wins, impressions, clicks, conversions, spend, and pacing. (`zxxxly8/ad-delivery-diagnosis-skill`, ★0, MIT)
+- [Anti-Autoresearch](https://github.com/wanshuiyin/Anti-Autoresearch) — Don't trust an autoresearch paper at face value. Reviewer-side integrity forensics (self-consistency + fabrication), deterministic verdict. 61 signals: 46 integ (`wanshuiyin/Anti-Autoresearch`, ★188, MIT)
+- [claude-ai-gsc-opportunity-finder](https://github.com/akifseospecialist-digitalmarketer/claude-ai-gsc-opportunity-finder) — Claude skill that analyzes Google Search Console data to find high-potential "striking distance" pages (high impressions, low CTR) and generates full keyword-ga (`akifseospecialist-digitalmarketer/claude-ai-gsc-opportunity-finder`, ★2, UNKNOWN)
+- [freelance-gig-proposal-writer](https://github.com/HunainDanish/freelance-gig-proposal-writer) — Win more freelance work on Fiverr and Upwork - write gigs that rank and get clicked (title, tags, packages, description, FAQ, thumbnail brief), fix low impressi (`HunainDanish/freelance-gig-proposal-writer`, ★0, MIT)
+- [github-readme-designer](https://github.com/cnidrs/github-readme-designer) — A portable Agent Skill for designing high-impact GitHub README layouts, opening viewports, and first impressions. (`cnidrs/github-readme-designer`, ★1, MIT)
+- [gsc-alchemist](https://github.com/BeGoodTool/gsc-alchemist) — Turn buried GSC impressions into traffic gold. Automatically hunts down your Golden Pages and optimizes them with real impression keywords. (`BeGoodTool/gsc-alchemist`, ★18, MIT)
+- [review-squad](https://github.com/2389-research/review-squad) — Dispatch panels of specialized subagents to review projects — expert audits, first-impression personas, task-completion flows, and pedantic nitpicks (`2389-research/review-squad`, ★15, MIT)
+- [seemore](https://github.com/Anshmamgain/seemore) — Seemore: the LinkedIn OS behind 50M impressions. 109 Claude Code skills for profiles, voice, hooks, posts, AI-slop removal, visuals, engagement, DMs and analyti (`Anshmamgain/seemore`, ★1, MIT)
+- [trackiq-amazon-dsp-performance](https://github.com/TrackIQ-HQ/trackiq-amazon-dsp-performance) — Breaks Amazon DSP down by audience, creative, inventory source, technology and geography to show which segments actually recruit customers and which burn impres (`TrackIQ-HQ/trackiq-amazon-dsp-performance`, ★0, MIT)
+- [yandex-webmaster-queries](https://github.com/prikotov/yandex-webmaster-queries) — Yandex.Webmaster skill for fetching search queries - popular queries, impressions, clicks, CTR, and positions (`prikotov/yandex-webmaster-queries`, ★2, UNKNOWN)
+- [youtube-small-channel-skill](https://github.com/YangGao2023/youtube-small-channel-skill) — Free Claude Code & Codex skill: Use when a new or small YouTube channel's videos get almost no impressions, when planning what to publish to grow subscribers, o (`YangGao2023/youtube-small-channel-skill`, ★0, MIT)

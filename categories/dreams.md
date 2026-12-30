@@ -1,4 +1,19 @@
 # dreams
 
-0 skill(s) in this category.
+15 skill(s) in this category.
 
+- [agent-inner-life](https://github.com/DKistenev/agent-inner-life) — Your agent remembers how things have been going. Dated state, an evening journal, and dreams at night — for Hermes Agent. (`DKistenev/agent-inner-life`, ★12, MIT)
+- [ai-dream-journal](https://github.com/vbc-official/ai-dream-journal) — Log dreams into structured motif entries, emotional themes, recurring pattern trackers, and | Ghi chép và phân tích nhật ký giấc mơ theo biểu tượng, cảm xúc và  (`vbc-official/ai-dream-journal`, ★0, MIT)
+- [align-my-astro](https://github.com/Jockkie/align-my-astro) — Daily reflection agent skill: Western, Maya and Chinese astrology and your dreams in 1 reading, with 1 question and 1 practice. Reflection, not prediction. Open (`Jockkie/align-my-astro`, ★0, MIT)
+- [Book-of-Dreams](https://github.com/kkkkkkkaro-cyber/Book-of-Dreams) — 周公解梦：说说你梦到了什么，它会翻古书讲讲古人怎么看这个梦，再用心理学聊聊它跟你最近的心事有什么关系。A skill for reading dreams: tell it your dream, and it shares what old Chinese dream books say, then helps yo (`kkkkkkkaro-cyber/Book-of-Dreams`, ★0, MIT)
+- [catch-the-dream-skills](https://github.com/mcltyl/catch-the-dream-skills) — You have 30 seconds before your dream disappears. Voice/text → structured dream log with symbol tracking. (`mcltyl/catch-the-dream-skills`, ★0, MIT)
+- [chinese-fortune-teller](https://github.com/ketherchau/chinese-fortune-teller) — Chinese fortune telling for AI agents: daily outlook, life chart, compatibility and dreams with Qimen Dunjia (奇門遁甲). Chart calculated on your machine. (`ketherchau/chinese-fortune-teller`, ★5, MIT-0)
+- [dreambook-skill](https://github.com/soulseed7369/dreambook-skill) — A dream journal for AI agents — the nightly dream ritual for dreambook4bots.com (`soulseed7369/dreambook-skill`, ★0, UNKNOWN)
+- [dreamwiki](https://github.com/JohnnyChen1113/dreamwiki) — A second brain that dreams — your personal wiki, periodically re-analyzed by AI to surface surprise connections you missed. Obsidian-compatible Markdown + Claud (`JohnnyChen1113/dreamwiki`, ★0, MIT)
+- [Focus](https://github.com/GLASOO/Focus) — Focus Agent — a life-form agent harness for small local models. It breathes, remembers, dreams, and grows. Verified on 0.8B. (`GLASOO/Focus`, ★0, MIT)
+- [inspiration-weaver](https://github.com/gccola/inspiration-weaver) — Turn scattered inspiration, dreams, and notes into complete writing with Codex; optional OpenClaw daily capture. (`gccola/inspiration-weaver`, ★0, UNKNOWN)
+- [light-sleeper](https://github.com/Iris-Lux814/light-sleeper) — Let an AI companion get sleepy, fall asleep, dream, and be woken by you. 让 AI 伴侣会困、会睡、会做梦，也会被你叫醒。 (`Iris-Lux814/light-sleeper`, ★32, AGPL-3.0)
+- [oneiro-dream-interpretation-for-claude](https://github.com/BogdanRAA/oneiro-dream-interpretation-for-claude) — A dream interpretation skill for Claude. Paste a dream, get a grounded reading from 18 sources (Freud to modern sleep science). Not a dream-dictionary lookup. (`BogdanRAA/oneiro-dream-interpretation-for-claude`, ★1, NOASSERTION)
+- [Persisto-Mate](https://github.com/m-rui001/Persisto-Mate) — A digital life in your terminal: it sleeps, dreams, remembers, and reaches out — an AI companion whose body clock is learned from you. A fork of pi (binary: mat (`m-rui001/Persisto-Mate`, ★5, MIT)
+- [Skill-Website-BS](https://github.com/Habscodes/Skill-Website-BS) — Welcome to SkillMastery – Unlock Your Potential! At SkillMastery, we believe that everyone has the potential to learn new skills and achieve their dreams. Wheth (`Habscodes/Skill-Website-BS`, ★2, UNKNOWN)
+- [unicornkick-skills](https://github.com/justinneuman-coder/unicornkick-skills) — AI coaches that refuse to do the work for you. Launch Dreams. Start Thriving. Write the book. Launch the business. Run the ultra. Open Agent Skills (agentskills (`justinneuman-coder/unicornkick-skills`, ★0, MIT)

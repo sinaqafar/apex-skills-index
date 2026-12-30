@@ -1,4 +1,18 @@
 # maui
 
-0 skill(s) in this category.
+14 skill(s) in this category.
 
+- [agent-skills](https://github.com/HorusSoftwareUY/agent-skills) — Agent skills we built for our own work and publish instead of charging for them. Each one is a single Markdown file you can read before you trust it. (`HorusSoftwareUY/agent-skills`, ★0, MIT)
+- [canvas-design](https://github.com/Yuezhiui/canvas-design) — A creative-direction skill for distinctive websites, web apps, mobile apps, and desktop interfaces: adaptive discovery, art direction, asset planning, master pr (`Yuezhiui/canvas-design`, ★4, MIT)
+- [csharp-engineering-playbook](https://github.com/riceAllergy/csharp-engineering-playbook) — Practical C# and modern .NET engineering knowledge, patterns, architecture guidance, and implementation examples. Designed for developers and AI coding agents a (`riceAllergy/csharp-engineering-playbook`, ★0, UNKNOWN)
+- [CSharpCleanCodeSkill](https://github.com/YELANDAOKONG/CSharpCleanCodeSkill) — A comprehensive C# clean code style guide and skill for AI coding assistants. Covers file-scoped namespaces, naming conventions, pattern matching, null handling (`YELANDAOKONG/CSharpCleanCodeSkill`, ★2, MIT)
+- [dotnet-skills](https://github.com/Postpartum-genushyacinthus29/dotnet-skills) — Teach AI agents modern .NET skills for ASP.NET Core, EF, Blazor, MAUI, and more with a growing community catalog (`Postpartum-genushyacinthus29/dotnet-skills`, ★14, MIT)
+- [dotnet10-whats-new-skill](https://github.com/airtaxi/dotnet10-whats-new-skill) — Agent skill with a complete, official-docs-based reference to everything new in .NET 10 (C# 14, runtime, BCL, SDK, ASP.NET Core 10, EF Core 10, MAUI, WinForms,  (`airtaxi/dotnet10-whats-new-skill`, ★0, MIT)
+- [DrawnUi.Skills](https://github.com/DrawnUi/DrawnUi.Skills) — AI agent skills that build cross-platform apps with DrawnUI: one codebase, same drawn UI on desktop, mobile and web, in Rust, C# / .NET or React. Works with Cla (`DrawnUi/DrawnUi.Skills`, ★0, MIT)
+- [maui-agent-skills](https://github.com/telerik/maui-agent-skills) — Telerik UI for .NET MAUI Agent Skills: AI-ready skills that help coding assistants such as GitHub Copilot, Cursor, and Claude Code generate accurate code for Te (`telerik/maui-agent-skills`, ★2, UNKNOWN)
+- [maui-ai-starter](https://github.com/malafronte/maui-ai-starter) — Repository a scopo didattico usabile come progetto starter per lo sviluppo di una applicazione .NET MAUI (Android First) con l'utilizzo del workflow "Man in the (`malafronte/maui-ai-starter`, ★0, MIT)
+- [maui-toolkit-ui-components-skills](https://github.com/syncfusion/maui-toolkit-ui-components-skills) — Skills for Syncfusion® Toolkit for .NET MAUI components. Enable AI-assisted development with comprehensive documentation, code examples, and best practices for  (`syncfusion/maui-toolkit-ui-components-skills`, ★39, UNKNOWN)
+- [maui-ui-components-skills](https://github.com/syncfusion/maui-ui-components-skills) — Skills for Syncfusion .NET MAUI components. Enable AI-assisted development with comprehensive documentation, code examples, and best practices for 100+ UI contr (`syncfusion/maui-ui-components-skills`, ★63, UNKNOWN)
+- [MAUIFlexSkills](https://github.com/erossini/MAUIFlexSkills) — This is a simple example for NET8 MAUI of using FlexLayout with different size of content. (`erossini/MAUIFlexSkills`, ★1, UNKNOWN)
+- [wizionic](https://github.com/Wizionic/wizionic) — Local-First AI harness with Local peer to peer data Sync between devices home automation integration. (`Wizionic/wizionic`, ★2, Apache-2.0)
+- [xamarin-maui-migration-skills](https://github.com/syncfusion/xamarin-maui-migration-skills) — AI-ready migration skills for moving Xamarin.Forms applications to .NET MAUI, including platform migration, renderer-to-handler migration, and Syncfusion contro (`syncfusion/xamarin-maui-migration-skills`, ★2, UNKNOWN)

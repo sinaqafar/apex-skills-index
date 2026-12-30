@@ -1,4 +1,26 @@
 # basketball
 
-0 skill(s) in this category.
+22 skill(s) in this category.
 
+- [ball-ranks-skills](https://github.com/Ollynov/ball-ranks-skills) — Ball Ranks fantasy basketball and football API skill for AI agents (`Ollynov/ball-ranks-skills`, ★0, MIT)
+- [balltalk](https://github.com/KeWang0622/balltalk) — Your AI basketball brain. Real NBA stats, player comparisons, fantasy advice, scouting reports, play breakdowns — talks ball like someone who watches games. (`KeWang0622/balltalk`, ★0, MIT)
+- [basketball-site](https://github.com/stu1612/basketball-site) — Self-initiated rebuild of a basketball club website. Astro and strict TypeScript, Hygraph headless CMS over GraphQL with generated types, Tailwind 4, built with (`stu1612/basketball-site`, ★0, UNKNOWN)
+- [BasketCoach](https://github.com/albertmartorell1975/BasketCoach) — BasketCoach is an Android app for youth basketball that uses game data to generate structured performance analysis and suggest training focus areas for coaches  (`albertmartorell1975/BasketCoach`, ★0, UNKNOWN)
+- [curry_skills](https://github.com/shuhaolin63-hash/curry_skills) — 库里投篮技术训练体系 (`shuhaolin63-hash/curry_skills`, ★2, MIT)
+- [d1standings](https://github.com/ticklayer/d1standings) — Remote MCP server, Glama metadata & Agent Skill for D1Standings.com (FBS, FCS, Men's & Women's D1 Basketball, D1 Baseball standings, polls, Quad-1-4 & archives) (`ticklayer/d1standings`, ★0, MIT)
+- [fantasy-nba-games-grid](https://github.com/dh-soft/fantasy-nba-games-grid) — Agent skill: fantasy NBA weekly games grid, back-to-backs and light days for streamers (SKILL.md + stdlib Python). (`dh-soft/fantasy-nba-games-grid`, ★0, MIT)
+- [fantasy-sports-skills](https://github.com/sports-data-hq/fantasy-sports-skills) — 13 Claude skills for fantasy football, basketball, baseball and hockey, DFS lineups and Fantasy Premier League, on live sports data. (`sports-data-hq/fantasy-sports-skills`, ★0, MIT)
+- [glueguy](https://github.com/oliverk2004/glueguy) — A role-aware basketball stats analyst for Claude: the library computes every number, the model only interprets. (`oliverk2004/glueguy`, ★0, MIT)
+- [guoke-basketball-edit](https://github.com/manny-wu/guoke-basketball-edit) — 果壳篮球剪辑 | Free local basketball highlights editor and Codex Skill. Player reels, Top 10 countdowns and slow-motion replays with Python + FFmpeg. (`manny-wu/guoke-basketball-edit`, ★1, MIT)
+- [infersports-skill](https://github.com/infersports/infersports-skill) — InferSports Agent Skill — live Asian-priced football & basketball odds + scores. Read-only, keyless. Claude Code / Codex / OpenClaw. (`infersports/infersports-skill`, ★34, MIT)
+- [lineup-md](https://github.com/isatimur/lineup-md) — Give your agent the squad, get lineup cards and a formation sheet to print. Agent skill and zero-dependency CLI for football, basketball, baseball, volleyball,  (`isatimur/lineup-md`, ★0, MIT)
+- [nba-mcp-server](https://github.com/sports-data-hq/nba-mcp-server) — NBA MCP server (DunkAPI): NBA, WNBA and college basketball data for AI agents. Remote MCP server, REST API and 12 Claude skills, plus 10 analytics skills. (`sports-data-hq/nba-mcp-server`, ★0, MIT)
+- [nba-player-analyst](https://github.com/hank14363-hub/nba-player-analyst) — 面向 Codex 的 NBA 球员分析 Skill：支持可追溯数据、高阶影响力指标、同角色比较与交互式投篮图，生成中文分析、球队主题色 HTML 研究册和结论长图。 A Codex skill for NBA player analysis with traceable data, advanced impact me (`hank14363-hub/nba-player-analyst`, ★5, MIT)
+- [ones](https://github.com/taylorryee/ones) — Revolutionizing ones. The game in its purest form - go to your local court and level up. In progress (`taylorryee/ones`, ★0, UNKNOWN)
+- [play-maker](https://github.com/dalerodr/play-maker) — 🏀 Web application for tracking ⛹️‍♀️ basketball game statistics in real time ⏰ (`dalerodr/play-maker`, ★0, UNKNOWN)
+- [rallyki-cli](https://github.com/fluctuat/rallyki-cli) — Zero-dependency CLI, local stdio MCP server & Agent Skill for Rallyki recurring sports groups (30+ sports, any currency) (`fluctuat/rallyki-cli`, ★0, MIT)
+- [skillz](https://github.com/mugoherick12-boop/skillz) — 🛠️ Enable skills in any MCP client with Skillz, a server converting Claude-style skills into callable tools for seamless integration. (`mugoherick12-boop/skillz`, ★4, MIT)
+- [Sports-Plugins](https://github.com/ahump20/Sports-Plugins) — Tested sports workflows for Claude Code and Codex: analytics, game-day packets, editorial evidence, roster comparisons and playoff scenarios. (`ahump20/Sports-Plugins`, ★2, MIT)
+- [sports-video-coach](https://github.com/mariusCNN/sports-video-coach) — Film your own game or workout; your coding agent (Claude Code, Codex) gives a coach's review, drills, clips and an explained video. Any sport. (`mariusCNN/sports-video-coach`, ★2, MIT)
+- [TimberwolfTracker-BoysBasketball](https://github.com/denisecase/TimberwolfTracker-BoysBasketball) — Custom Alexa Skill for Ely Memorial High School, Ely, Minnesota - Boys Basketball schedule information (`denisecase/TimberwolfTracker-BoysBasketball`, ★1, NOASSERTION)
+- [TimberwolfTracker-GirlsBasketball](https://github.com/denisecase/TimberwolfTracker-GirlsBasketball) — Custom Alexa Skill for Ely Memorial High School, Ely, Minnesota - Girls Basketball schedule information (`denisecase/TimberwolfTracker-GirlsBasketball`, ★0, NOASSERTION)

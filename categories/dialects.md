@@ -1,4 +1,26 @@
 # dialects
 
-0 skill(s) in this category.
+22 skill(s) in this category.
 
+- [2origin](https://github.com/dongsheng123132/2origin) — Benxiang (本象协议) — a persistent object representation layer for AI: agents submit semantic transactions, a deterministic compiler verifies them before anything l (`dongsheng123132/2origin`, ★6, NOASSERTION)
+- [arabic-dialect-tts](https://github.com/bnbawi/arabic-dialect-tts) — Make ElevenLabs speak real Arabic dialect (Saudi tested) with a hidden context — no audio cutting, no extra credits. عامية صح من ElevenLabs بسياق مخفي. (`bnbawi/arabic-dialect-tts`, ★0, MIT)
+- [aranjiyyah](https://github.com/Revxrsal/aranjiyyah) — A Claude skill that finds English and French hiding inside Arabic, and rewrites it the way Arabic would say it. (`Revxrsal/aranjiyyah`, ★0, UNKNOWN)
+- [avoid-ai-writing-arabic](https://github.com/fadiakkad/avoid-ai-writing-arabic) — Arabic adaptation of avoid-ai-writing: an agent skill that audits and rewrites Arabic text to remove AI writing patterns. MSA now, dialects planned. (`fadiakkad/avoid-ai-writing-arabic`, ★1, MIT)
+- [Bangla-voice-agent](https://github.com/T14Z-x/Bangla-voice-agent) — Bangla Voice Agent A specialized AI assistant focused on the Bengali language. This project aims to bridge the gap in voice AI by combining advanced Speech-to-T (`T14Z-x/Bangla-voice-agent`, ★1, UNKNOWN)
+- [claude-arabic-writing](https://github.com/ahmeddabak/claude-arabic-writing) — A Claude Agent Skill for writing and translating natural, grammatically correct Arabic — MSA plus Egyptian, Levantine, Gulf, and Maghrebi dialects — that avoids (`ahmeddabak/claude-arabic-writing`, ★21, MIT)
+- [creator-skills](https://github.com/mehbylabs/creator-skills) — Creator agent skills (image, video, voice incl. Arabic dialects, thumbnails, ads, explainers) that work with whatever you have — Higgsfield, Gemini, OpenAI, Ele (`mehbylabs/creator-skills`, ★11, MIT)
+- [cron-dialects](https://github.com/LeeGyeongPil/cron-dialects) — Agent skill that computes real cron run times per scheduler (crontab, Kubernetes, GitHub Actions, Spring, Quartz, EventBridge) with time zones and DST, and prov (`LeeGyeongPil/cron-dialects`, ★0, MIT)
+- [cronscope](https://github.com/sg9215/cronscope) — See every cron fire before it happens: an offline cron schedule auditor for AI agents - POSIX + Quartz dialects, DST-exact simulation, 21 evidence-backed findin (`sg9215/cronscope`, ★0, MIT)
+- [dialetto-bresciano](https://github.com/abottarelli/dialetto-bresciano) — Skill per Claude e altre AI: conversare, tradurre e imparare il dialetto bresciano, con grammatica, pronuncia, detti e varianti di città, Garda e valli · AI ski (`abottarelli/dialetto-bresciano`, ★0, CC-BY-SA-4.0)
+- [girias](https://github.com/leonardobissoli/girias) — Skill do Claude Code que ativa perfis linguísticos brasileiros nas respostas: 10 estados, modos epicos e personagens. (`leonardobissoli/girias`, ★2, MIT)
+- [humanizer-arabic](https://github.com/alhareth/humanizer-arabic) — Claude Skill that removes AI-writing tells from Arabic text (Fusha + dialects) (`alhareth/humanizer-arabic`, ★1, MIT)
+- [hybrid-catgirl-skill](https://github.com/ififi2017/hybrid-catgirl-skill) — 🐱 Hermes Agent skill: dual-mode AI assistant with a catgirl character — six languages (Chinese dialects, Taiwanese, Cantonese, Japanese, English, Korean), a sta (`ififi2017/hybrid-catgirl-skill`, ★5, MIT)
+- [Italian-Style](https://github.com/LuPaLa-Coder/Italian-Style) — Single skill with 18 Italian regional dialects. (`LuPaLa-Coder/Italian-Style`, ★0, MIT)
+- [ItalianAccent](https://github.com/vapor16/ItalianAccent) — Make your AI speak Italian dialects. A fun, irreverent Agent Skill with local humor, slang, profanity, proverbs and sarcasm. (`vapor16/ItalianAccent`, ★0, MIT)
+- [jedar-script-writer](https://github.com/imMamdouhaboammar/jedar-script-writer) — Influencer talking-head video scriptwriting agent skill in Gulf & Egyptian dialects for crisis management, PR defense, and Ping-Pong video rhythm. (`imMamdouhaboammar/jedar-script-writer`, ★1, MIT)
+- [nafas-script](https://github.com/ahmedmetwali1/nafas-script) — Nafas (نَفَس): video scripts that sound human. Agent skill for hooks, emotion curves, retention and endings, native in Arabic dialects. (`ahmedmetwali1/nafas-script`, ★0, MIT)
+- [Sinitic-Lexicon-Skills](https://github.com/HakkaCL/Sinitic-Lexicon-Skills) — 面向漢語方言計算語言學的通用 Agent Skills (`HakkaCL/Sinitic-Lexicon-Skills`, ★3, MIT)
+- [SpanishCaveMan](https://github.com/Mun1to/SpanishCaveMan) — Claude Code skill: caveman-style token efficiency, spoken with a real Spanish regional accent (`Mun1to/SpanishCaveMan`, ★2, MIT)
+- [tip-of-tongue](https://github.com/fangdididi/tip-of-tongue) — Agent skill that turns 'I can picture it but don't know what it's called' into a named, measured ask: look-alike questions, knobs, receiver dialects, house lexi (`fangdididi/tip-of-tongue`, ★0, MIT)
+- [vowel-crypt](https://github.com/Cruz1122/vowel-crypt) — A mumbling generator in nine languages for coding agents: recorded vowel banks, seeded WAV renders, dialect cadence and timing JSON. (`Cruz1122/vowel-crypt`, ★0, MIT)
+- [WAJEEH](https://github.com/shatha-alsaidy/WAJEEH) — Emotion-aware Arabic AI agent for customer support that understands dialects, detects sentiment, and automates support workflows. (`shatha-alsaidy/WAJEEH`, ★0, UNKNOWN)

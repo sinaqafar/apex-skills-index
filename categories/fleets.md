@@ -1,6 +1,28 @@
 # fleets
 
-1 skill(s) in this category.
+24 skill(s) in this category.
 
-- [avenoxskills](https://github.com/avenoxai/avenoxskills) — Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, monorepo review bundles, multi-chain explorer.
-  - Source: `avenoxai/avenoxskills` · License: MIT · Categories: `ai`, `bundles`, `code`, `fleets`, `media`, `production`, `skills`, `video`
+- [a-fable-of-codexes](https://github.com/jvogan/a-fable-of-codexes) — Claude Code skills that make Claude (Fable) the conductor of AI worker fleets: many parallel OpenAI Codex workers plus Opus design agents, organized into campai (`jvogan/a-fable-of-codexes`, ★57, MIT)
+- [agent-bus-mcp](https://github.com/ParaProServices/agent-bus-mcp) — Fail-closed local SQLite MCP bus for multi-LLM agent fleets. Install: pip install agent-bus-server (Apache-2.0) (`ParaProServices/agent-bus-mcp`, ★3, Apache-2.0)
+- [Agent-FleetOps](https://github.com/sherifican/Agent-FleetOps) — A harness for multi-agent AI fleets: a Stop hook that blocks unchecked claims about running jobs, guards tested with planted faults, dispatch templates with a t (`sherifican/Agent-FleetOps`, ★36, MIT)
+- [agent-ops-kit](https://github.com/minia2auk/agent-ops-kit) — Ops patterns for small agent fleets: script-first patrols, and a review gate bound to a source-tree hash. (`minia2auk/agent-ops-kit`, ★0, MIT)
+- [agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) — Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps. Supports Claude Code, Codex & 35+ codi (`OrchestratorInc/agent-orchestrator`, ★16313, Apache-2.0)
+- [agent-quota-broker](https://github.com/Retsumdk/agent-quota-broker) — Fair-share quota broker: weighted/priority budget splits, expiring leases, hash-chained journal for agent fleets (`Retsumdk/agent-quota-broker`, ★0, MIT)
+- [ai-agent-infrastructure](https://github.com/Retsumdk/ai-agent-infrastructure) — Governance, audit, document extraction, AI gateway and live news-wire services for autonomous agent fleets (`Retsumdk/ai-agent-infrastructure`, ★0, MIT)
+- [AIInfraTools](https://github.com/hardikashah-eng/AIInfraTools) — Open-source, agent-native intelligence and optimization for AI infrastructure, from agent workloads to GPU fleets . Only Node.js required. no other dependencies (`hardikashah-eng/AIInfraTools`, ★1, Apache-2.0)
+- [avenoxskills](https://github.com/avenoxai/avenoxskills) — Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, monorepo review bundles, multi-chain explorer. (`avenoxai/avenoxskills`, ★223, MIT)
+- [browser-gateway](https://github.com/browser-gateway/browser-gateway) — Control plane for browser fleets. One endpoint, any provider: failover, persistent profiles, session replay, REST API, MCP server, dashboard. OpenRouter for clo (`browser-gateway/browser-gateway`, ★20, MIT)
+- [ccc](https://github.com/lzhs1995/ccc) — Session-safe continuation, TUI supervisor, and offline topology recovery for macOS cmux + Herdr coding agent fleets (`lzhs1995/ccc`, ★0, MIT)
+- [code-sentinel-skills](https://github.com/AndreyBegma/code-sentinel-skills) — Code Sentinel: Claude Code plugin that reviews code and PRs, finds security and dead-code issues, and runs agent fleets (`AndreyBegma/code-sentinel-skills`, ★2, MIT)
+- [Endpoint-AIops](https://github.com/AIops-tools/Endpoint-AIops) — Governed AI-ops for managed-endpoint fleets (thin clients / VDI) — login-storm & drift analysis with built-in audit/budget/undo/risk-tier harness (`AIops-tools/Endpoint-AIops`, ★0, MIT)
+- [fleet-stack](https://github.com/austin-karren/fleet-stack) — A method for running fleets of coding agents: fleet, workflow, review, TDD, prototyping and engineering skills, with a pi extension. (`austin-karren/fleet-stack`, ★1, MIT)
+- [GaurdLoop](https://github.com/pisigmac/GaurdLoop) — Real-time governance, safety scoring, and execution guardrails for autonomous AI agent fleets. Detect infinite loops, redact PII/secrets, analyze DAG task depen (`pisigmac/GaurdLoop`, ★0, MIT)
+- [harness](https://github.com/majiayu000/harness) — Run fleets of parallel coding agents with governance — Rust control plane for Claude Code & Codex: orchestration, policy, cross-agent review, observability. (`majiayu000/harness`, ★100, MIT)
+- [hermes-production-playbook](https://github.com/CorpusIQ/hermes-production-playbook) — The manual for running Hermes Agent unattended in production: 8 documents on memory, cron fleets, guardrails, approval, model cost, observability and failure mo (`CorpusIQ/hermes-production-playbook`, ★3, MIT)
+- [maddock](https://github.com/MadJlzz/maddock) — Configure fleets of VMs using recipes! (`MadJlzz/maddock`, ★0, MIT)
+- [markspace](https://github.com/opinionated-systems/markspace) — Environment-mediated coordination protocol for agent fleets. Safety enforced at the boundary, not inside the agent. (`opinionated-systems/markspace`, ★20, NOASSERTION)
+- [open-fleet](https://github.com/ravidsrk/open-fleet) — Outcome-named autonomous fleets for coding agents across Orca, POSIX, and multi-runtime orchestrators — SHA-bound evidence definition of done, best-of-breed wor (`ravidsrk/open-fleet`, ★4, MIT)
+- [orca-orchestrator-mode](https://github.com/RakhimovY/orca-orchestrator-mode) — Orchestration policy skill for running fleets of coding agents (Claude Code, Codex) in the Orca IDE: execution matrix, tracked dispatch, permissions, budget rou (`RakhimovY/orca-orchestrator-mode`, ★1, MIT)
+- [skills](https://github.com/upbound/skills) — Agent Skills for the Upbound Platform — Kubernetes control plane fleets, starting with Claude Code. So your agent gets fleet state right instead of confidently  (`upbound/skills`, ★5, Apache-2.0)
+- [source-code](https://github.com/AgentCTL-dev/source-code) — A Kubernetes control plane for fleets of conformant AI agents. agentctl provisions, configures (intelligence, tools, instructions), scales, observes, secures, a (`AgentCTL-dev/source-code`, ★3, NOASSERTION)
+- [token-lean](https://github.com/hurttlocker/token-lean) — The decisions-only orchestration discipline for AI agent fleets. One markdown skill, any model — Claude Code, Codex, Cursor, anything that reads markdown. (`hurttlocker/token-lean`, ★8, MIT)

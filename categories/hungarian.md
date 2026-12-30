@@ -1,4 +1,17 @@
 # hungarian
 
-0 skill(s) in this category.
+13 skill(s) in this category.
 
+- [humanizer-hu](https://github.com/Dexxter182/humanizer-hu) — Magyar írásstílus-skill agenteknek: a kimenet ne hangozzon AI-nak. Írás közben ad szabályokat, nem a kész szöveget javítja utólag. Csak azt állítja, amit a forr (`Dexxter182/humanizer-hu`, ★8, MIT)
+- [interpreting-hungarian](https://github.com/forint573/interpreting-hungarian) — English to Hungarian translation skill for Claude. Idiomatic, native Hungarian instead of literal calque, built on the most common EN to HU translation mistakes (`forint573/interpreting-hungarian`, ★4, Apache-2.0)
+- [kkv-jogi-plugin](https://github.com/gergototh1/kkv-jogi-plugin) — KKV jogi csapat Claude-hoz: 10 jogi skill és egy router, amely a valódi magyar törvényszövegből válaszol. Claude Code, Claude Desktop és Claude.ai plugin, MCP s (`gergototh1/kkv-jogi-plugin`, ★19, MIT)
+- [kozerthetoseg-hu](https://github.com/zoltankis-arch/kozerthetoseg-hu) — Agent Skill, amely magyar szövegek közérthetőségét vizsgálja és javítja, forrásokkal alátámasztva. (`zoltankis-arch/kozerthetoseg-hu`, ★5, NOASSERTION)
+- [laravel-go-hu-carriers](https://github.com/Appforge-Solution/laravel-go-hu-carriers) — Unified Go & Laravel Go shipping SDK for Hungarian parcel carriers: GLS (MyGLS), MPL (Magyar Posta API v2), Foxpost, and Packeta. (`Appforge-Solution/laravel-go-hu-carriers`, ★0, MIT)
+- [laravel-hu-carriers](https://github.com/Appforge-Solution/laravel-hu-carriers) — Unified PHP 8.2–8.5 & Laravel 11/12/13 shipping SDK for Hungarian parcel carriers: GLS (MyGLS), MPL (Magyar Posta API v2), Foxpost, and Packeta. (`Appforge-Solution/laravel-hu-carriers`, ★0, MIT)
+- [laravel-rust-hu-carriers](https://github.com/Appforge-Solution/laravel-rust-hu-carriers) — Async Rust & Laravel for Rust shipping SDK for Hungarian parcel carriers: GLS (MyGLS), MPL (Magyar Posta API v2), Foxpost, and Packeta. (`Appforge-Solution/laravel-rust-hu-carriers`, ★0, MIT)
+- [magyar-elado-mcp](https://github.com/kukshaus/magyar-elado-mcp) — Sell anything on Hungarian marketplaces (Jófogás, HardverApró, FB Marketplace...) with AI: MCP server + skill for Claude Code, Codex and Copilot. Price research (`kukshaus/magyar-elado-mcp`, ★0, MIT)
+- [magyar-lektor](https://github.com/leoamros/magyar-lektor) — Magyar nyelvi lektor AI-ügynököknek: nyelvtan, tükörfordítás, félbemaradt mondatok. Hungarian proofreading and grammar skill for Claude Code and other AI agents (`leoamros/magyar-lektor`, ★0, MIT)
+- [mav_agent](https://github.com/lulwszabolcs/mav_agent) — An AI agent that buys Hungarian train tickets for you through Telegram and Grok API. Tell it where you want to go — it handles the rest. (`lulwszabolcs/mav_agent`, ★0, UNKNOWN)
+- [posty-agent](https://github.com/norbertlevente/posty-agent) — Posty CLI and agent skill: schedule and publish social media posts on 20 platforms from your terminal or an AI agent. npm i -g posty-cli (`norbertlevente/posty-agent`, ★0, AGPL-3.0)
+- [search-console-magyarazo](https://github.com/leoamros/search-console-magyarazo) — Google Search Console-képek és -exportok magyarázata magyarul AI-ügynököknek: baj-e, miért, és mi a teendő. API-kulcs nélkül. (`leoamros/search-console-magyarazo`, ★0, MIT)
+- [uzleti-pilota-hu-skills](https://github.com/uzletipilota/uzleti-pilota-hu-skills) — Hungarian business skills for AI agents: parcels, stock, CRM, invoicing (Üzleti Pilóta) (`uzletipilota/uzleti-pilota-hu-skills`, ★0, MIT)

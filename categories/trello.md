@@ -1,4 +1,26 @@
 # trello
 
-0 skill(s) in this category.
+22 skill(s) in this category.
 
+- [agent-ready](https://github.com/elmir-mammadli/agent-ready) — Wire an AI coding agent into any GitHub repo in 5 minutes (`elmir-mammadli/agent-ready`, ★0, UNKNOWN)
+- [AgentsBoard](https://github.com/Justmalhar/AgentsBoard) — Your Kanban Board for AI Agent Task Management (`Justmalhar/AgentsBoard`, ★12, MIT)
+- [appit-skills](https://github.com/Appit-labs/appit-skills) — Agent skills marketplace for pi, Claude Code, Codex and Cursor: browser QA, CI triage, Postgres, Trello, Blender (`Appit-labs/appit-skills`, ★0, MIT)
+- [assistify](https://github.com/DEV3L/assistify) — Assistify connects you with tailored AI assistants to boost productivity across programming, product management, content creation, and more. (`DEV3L/assistify`, ★1, NOASSERTION)
+- [atlassian-toolkit](https://github.com/racetozero/atlassian-toolkit) — Agent ready Swiss army knife for the entire Atlassian product suite (Jira, Confluence, BitBucket, etc.). CLI + MCP + SDK. Built in Rust. (`racetozero/atlassian-toolkit`, ★2, MIT)
+- [claude-code-studio](https://github.com/Lexus2016/claude-code-studio) — A fully functional web workspace for Claude Code CLI—chat, Kanban task board, task scheduling, multi-agent orchestration, MCP servers, skills, remote access (We (`Lexus2016/claude-code-studio`, ★148, UNKNOWN)
+- [claude-team-toolkit](https://github.com/tuannv14/claude-team-toolkit) — Team-ready Claude Code skill pack: 16 multi-account integrations for Rails + React Native + e-commerce. Trello, Linear, Azure DevOps, Heroku, Shopify, Firebase, (`tuannv14/claude-team-toolkit`, ★1, MIT)
+- [designer-kit](https://github.com/Khatab11/designer-kit) — Know your product first. A free kit for Claude Code and Codex that builds your product's context, then researches, writes the PRD, designs, reviews and hands of (`Khatab11/designer-kit`, ★0, MIT)
+- [is-it-moving](https://github.com/Pablo-aps/is-it-moving) — A read-only Agent Skill for founders, PMs, and operations leaders that turns Jira, YouTrack, Notion, Trello, and 17 more trackers into execution decisions. (`Pablo-aps/is-it-moving`, ★0, MIT)
+- [issue-flow](https://github.com/asanabrial/issue-flow) — Two-role workflow for AI coding agents (Claude Code, Codex) over GitHub Issues, Linear or Trello: an analyst files evidence-backed issues, a dev claims and ship (`asanabrial/issue-flow`, ★2, GPL-2.0)
+- [mvp-to-tasks](https://github.com/rckycls/mvp-to-tasks) — Turn your MVP into a step-by-step build plan that fits Claude's usage limits, then build it one small session at a time. (`rckycls/mvp-to-tasks`, ★0, MIT)
+- [skills](https://github.com/Enzo-Palavicino/skills) — Reusable Agent Skills for Codex and Claude Code · Skills reutilizables para revisión de PRs y desarrollo colaborativo. (`Enzo-Palavicino/skills`, ★4, MIT)
+- [skills](https://github.com/luizsiqueira-eng/skills) — Skills para agentes de IA (Claude Code): fluxos de engenharia neutros de empresa — npx @luizsiqueira/skills add <skill> (`luizsiqueira-eng/skills`, ★1, MIT)
+- [trello-claude-code](https://github.com/Sataker/trello-claude-code) — Claude Code skill for Trello with a local OAuth 2.0 flow and token refresh, standard-library Python only. (`Sataker/trello-claude-code`, ★0, MIT)
+- [trello-claude-mcp-kit](https://github.com/chaladshop/trello-claude-mcp-kit) — Safe read-only-by-default Trello CLI and 5-tool stdio MCP server for Claude and Cursor — meeting-notes-to-cards, due-date digests, fail-closed archive guard, TC (`chaladshop/trello-claude-mcp-kit`, ★0, MIT)
+- [trello-cli](https://github.com/tranch/trello-cli) — An LLM-friendly command-line interface for Trello. (`tranch/trello-cli`, ★1, MIT)
+- [trello-pm](https://github.com/tikidata-analytics/trello-pm) — Zero-dependency Trello Kanban sync engine & AI Coding Agent Skill with commit tracking and #futureimprovements DONE/NOT DONE scanner (`tikidata-analytics/trello-pm`, ★0, MIT)
+- [trello-skill](https://github.com/dbhq-uk/trello-skill) — Trello skill pack for Claude Code and Codex over the Trello REST API - boards, lists and cards end to end, a status digest for a board, and a radar for what is  (`dbhq-uk/trello-skill`, ★2, MIT)
+- [trello-skill](https://github.com/ashwaniarya/trello-skill) — Read any Trello card with Claude through the browser — no API key, no token, no MCP server. Claude Code plugin + agent skill. (`ashwaniarya/trello-skill`, ★0, MIT)
+- [trello-tickets](https://github.com/Appit-labs/trello-tickets) — Create and read Trello cards from seven baked-in ticket types, with the right sections, checklist, labels and cover color. (`Appit-labs/trello-tickets`, ★0, MIT)
+- [trello-trip-page](https://github.com/smallma/trello-trip-page) — Turn Trello travel boards into offline mobile itineraries with a travel planning skill, a Python renderer and examples in English, 繁體中文 and 日本語. (`smallma/trello-trip-page`, ★0, UNKNOWN)
+- [workingon-claude-skill](https://github.com/oliverjueguen/workingon-claude-skill) — Claude Code records what you work on into Jira, Linear, GitHub Issues, Trello or Vikunja, automatically (`oliverjueguen/workingon-claude-skill`, ★7, MIT)

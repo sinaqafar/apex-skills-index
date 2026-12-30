@@ -1,4 +1,26 @@
 # awards
 
-0 skill(s) in this category.
+22 skill(s) in this category.
 
+- [2026_Wrap_up](https://github.com/DreamDesignLive/2026_Wrap_up) — Your work year, brought to life. Turn emails, meetings and professional milestones into a personalized animated experience packed with surprising stats, playful (`DreamDesignLive/2026_Wrap_up`, ★0, UNKNOWN)
+- [award-ppt-skill](https://github.com/cstkn/award-ppt-skill) — AwardSlide · 评奖评优答辩 PPT Skill for Codex。面向奖学金、个人荣誉和集体评优，支持材料梳理、讲稿、HTML 动效预览与可编辑 PowerPoint 制作。 (`cstkn/award-ppt-skill`, ★0, UNKNOWN)
+- [caseboard-ppt](https://github.com/pansunian/caseboard-ppt) — A Codex-first Skill for award-entry Caseboard design and editable project case-study PPTs. 帮助设计奖项评选案例板，也可制作可编辑项目案例 PPT。 (`pansunian/caseboard-ppt`, ★0, MIT)
+- [claude-birthday-presentation](https://github.com/SameerJain/claude-birthday-presentation) — Turn a folder of photos into a birthday website with Claude Code: slides, music, a sing-along, an awards show and a photo gallery. Ten themes. Works in Codex an (`SameerJain/claude-birthday-presentation`, ★0, MIT)
+- [copy-that-sells](https://github.com/avectats7/copy-that-sells) — Claude skill that writes copy which sells: print ads, OOH, headlines, taglines, landing pages, emails, manifestos. D&AD Copy Book craft, Bly direct response, Ca (`avectats7/copy-that-sells`, ★31, MIT)
+- [design-judge-skills](https://github.com/SeanJ1ang/design-judge-skills) — Evidence-driven Agent Skills for design award research, evaluation, award matching, entry writing, and submission readiness. (`SeanJ1ang/design-judge-skills`, ★664, Apache-2.0)
+- [Effie](https://github.com/qomob/Effie) — An evidence-driven AI Skill for Effie Awards entry strategy, marketing effectiveness analysis, case development, attribution auditing, and human-in-the-loop sub (`qomob/Effie`, ★0, NOASSERTION)
+- [game-2](https://github.com/venediklee/game-2) — 2D topdown battle-royale game with skills and rage mechanic that awards players that have more kills (`venediklee/game-2`, ★2, NOASSERTION)
+- [hidden-achievements-skill](https://github.com/densmirnov/hidden-achievements-skill) — Sealed hidden daily achievements for team agents: anti-spam, prompt-injection safe, no retroactive awards. (`densmirnov/hidden-achievements-skill`, ★3, MIT)
+- [ios-design-awards](https://github.com/luzanovdm/ios-design-awards) — iOS design and UX audits, art direction, and visual verification of SwiftUI and UIKit against mockups. A skill for AI coding agents that support SKILL.md. (`luzanovdm/ios-design-awards`, ★0, UNKNOWN)
+- [office-drama](https://github.com/yehia-khalil/office-drama) — Make your AI agent team feel like a real office: characters, rivalries, a break room, an HR desk that escalates to you, and awards. The drama never changes the  (`yehia-khalil/office-drama`, ★3, MIT)
+- [open-it-learning](https://github.com/effexorxruser/open-it-learning) — Free IT courses with documented official outcomes: certificates, badges, diplomas, awards and benefits. Reusable learning prompts and skills. (`effexorxruser/open-it-learning`, ★1, UNKNOWN)
+- [photo-contest-finder](https://github.com/Hellotravisss/photo-contest-finder) — Beginner-friendly bilingual Codex skill for finding verified photography contests through guided choices (`Hellotravisss/photo-contest-finder`, ★0, MIT)
+- [pr-skills](https://github.com/Insightful-Pipe/pr-skills) — Free Claude skills for PR: press releases, press kits, media pitches and lists, coverage reports, crisis communications, events, awards and sponsorships. Instal (`Insightful-Pipe/pr-skills`, ★0, MIT)
+- [Sachintha-Samarathunga](https://github.com/Sachintha-Samarathunga/Sachintha-Samarathunga) — My Readme Profile (`Sachintha-Samarathunga/Sachintha-Samarathunga`, ★2, UNKNOWN)
+- [sea-power-naval-awards](https://github.com/elendil004/sea-power-naval-awards) — This claude skill will assist in building accurate and realistic award citations for your Sea Power: Naval Combat in the Missile Age campaign. (`elendil004/sea-power-naval-awards`, ★0, NOASSERTION)
+- [teach-ai](https://github.com/Henriquepb22/teach-ai) — Instead of writing comments, your coding agent asks you to explain the code it just wrote, then grades the answer and awards XP. Retrieval practice for AI-assis (`Henriquepb22/teach-ai`, ★0, MIT)
+- [the-staged-awards](https://github.com/MargaretThomas/the-staged-awards) — Lightweight awards ceremonies for software repositories. Part morale boost, part code archaeology, part developer theatre. (`MargaretThomas/the-staged-awards`, ★1, MIT)
+- [Tiger](https://github.com/qomob/Tiger) — Evidence-driven marketing value assessment and independent Tiger Roar Awards advisory Agent Skill. Built with SkillBuddy. (`qomob/Tiger`, ★0, MIT)
+- [vibe-awards](https://github.com/gdutxiaoxu/vibe-awards) — A private, bilingual AI coding recap. Turn five agents’ local histories into a quiz, personalized awards, posters and a short film. (`gdutxiaoxu/vibe-awards`, ★0, Apache-2.0)
+- [vibe-knowledge-awards-skill](https://github.com/xiaotian-freedom/vibe-knowledge-awards-skill) — 把知识科普短片写出来：竖屏/横屏 beat-synced 代码生成短片的手册 + 参考实现 + 量化验收脚本 (`xiaotian-freedom/vibe-knowledge-awards-skill`, ★1, MIT)
+- [ZiadMansourM.github.io](https://github.com/ZiadMansourM/ZiadMansourM.github.io) — My portfolio, blog, online resume (`ZiadMansourM/ZiadMansourM.github.io`, ★0, UNKNOWN)

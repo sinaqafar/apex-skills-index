@@ -1,4 +1,19 @@
 # buildings
 
-0 skill(s) in this category.
+15 skill(s) in this category.
 
+- [360-to-mesh-skills](https://github.com/1ksn1ks/360-to-mesh-skills) — Agent skills that turn drone 360 video into faithful, game-ready 3D buildings — drone data only, artifact-gated QA, works with any coding agent. (`1ksn1ks/360-to-mesh-skills`, ★0, MIT)
+- [agent-skill-blender-export-three.js](https://github.com/RNT56/agent-skill-blender-export-three.js) — Agent skill: verified Blender → three.js pipeline. Bake, LOD, meshopt + KTX2, validate, export & engine-check game-ready GLBs. Tileable PBR generator, procedura (`RNT56/agent-skill-blender-export-three.js`, ★1, MIT)
+- [agent-skills](https://github.com/elv3n12/agent-skills) — Agent Skills for BeatGrove isometric artist buildings and game character sprite animation, with export tools and visual QA (`elv3n12/agent-skills`, ★0, UNKNOWN)
+- [aibimtool-skills](https://github.com/MeltFlexDevs/aibimtool-skills) — AI agent skills for designing buildings as IFC4 BIM models with AIBIMTool. Brief in, BIM model out: Claude, ChatGPT, Cursor, Codex. (`MeltFlexDevs/aibimtool-skills`, ★1, MIT)
+- [arch-craft](https://github.com/nyxon-tech/arch-craft) — An agent skill: your coding agent draws buildings from one data file. Plans, axes and columns, sections, DXF, renders, walkthrough film, 3D models and boards, i (`nyxon-tech/arch-craft`, ★0, MIT)
+- [axonometric-plates](https://github.com/Theblackcat98/axonometric-plates) — Single-file Three.js axonometric drawings of buildings and wonders — flat ink-and-wash plates on drafting paper, each one self-contained HTML — plus the agent s (`Theblackcat98/axonometric-plates`, ★0, UNKNOWN)
+- [bg-cadastre](https://github.com/vbachev/bg-cadastre) — Agent skill for the Bulgarian cadastre (КАИС, kais.cadastre.bg): look up parcels, buildings and units, draw sketches and maps, fetch open data. For Claude Code, (`vbachev/bg-cadastre`, ★0, MIT)
+- [dealport](https://github.com/Dealport-HQ/dealport) — Official Dealport CLI, TypeScript SDK, MCP server & Agent Skills — 28M+ US private companies, commercial buildings, cited filings & owner contacts (`Dealport-HQ/dealport`, ★0, MIT)
+- [diorama](https://github.com/largish/diorama) — A Codex skill for reconstructing buildings from photos as editable 3D miniatures with Sculta and Blender Cycles. 建筑照片转微缩模型。 (`largish/diorama`, ★0, MIT)
+- [energy-ai-kit](https://github.com/AliHaider5577/energy-ai-kit) — Finds unusual electricity use in buildings from meter readings, on your own computer. Tested on 802 new buildings, with accuracy and false alarms published. Wor (`AliHaider5577/energy-ai-kit`, ★0, MIT)
+- [ganttfort](https://github.com/TiedeSv/ganttfort) — Your project plan as a fortified world: tasks become buildings, deadlines bring attackers. (`TiedeSv/ganttfort`, ★0, MIT)
+- [glb-buildings-skill](https://github.com/hec-ovi/glb-buildings-skill) — Procedural building GLB generator: a JSON document of floor bands becomes a validated, low poly glTF for Unreal, Unity and three.js, with a three.js blueprint e (`hec-ovi/glb-buildings-skill`, ★8, MIT)
+- [happy-palace](https://github.com/rmarji/happy-palace) — A walkable 3D world over your personal OS: a memory palace that is also a happy place. Life areas as buildings, projects as pedestals, focus quests, scorecards. (`rmarji/happy-palace`, ★0, MIT)
+- [minecraft-architect](https://github.com/paralelogramm43/minecraft-architect) — Agent-native Minecraft 26.3 / 1.21.1+ architecture skill: multi-volume buildings, Site Masterplans, Venice & fishing water cities, 14-archetype structure catalo (`paralelogramm43/minecraft-architect`, ★1, UNKNOWN)
+- [pixel-building-pipeline](https://github.com/2606156052/pixel-building-pipeline) — Agent Skill (SKILL.md) for modular side-scrolling pixel-art urban buildings with customizable pixel scales, perceptual color-harmony gating, and layered editabl (`2606156052/pixel-building-pipeline`, ★17, MIT)

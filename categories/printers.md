@@ -1,4 +1,21 @@
 # printers
 
-0 skill(s) in this category.
+17 skill(s) in this category.
 
+- [3d-print-field-notes](https://github.com/caoterry/3d-print-field-notes) — Why 3D prints come out bad, tested on real parts: thin walls that look cracked, ripples, overhangs. Evidence with models, G-code and photos; a toolpath check; a (`caoterry/3d-print-field-notes`, ★0, MIT)
+- [bambu-print-prep](https://github.com/calebrisc/bambu-print-prep) — Agent skill (Claude Code, Codex) for Bambu Lab printers: split statues into support-free parts with pins/magnets, slice headless with Bambu Studio, balance plat (`calebrisc/bambu-print-prep`, ★0, MIT)
+- [bambu-studio-claude-skills](https://github.com/superalex051/bambu-studio-claude-skills) — Agent skills for Bambu Lab printers: version-matched Bambu Studio settings reference, guides and playbook, plus read-only printer status (`superalex051/bambu-studio-claude-skills`, ★1, AGPL-3.0)
+- [brady-label-api-examples](https://github.com/obnauticus/brady-label-api-examples) — Prepare Brady barcode label requests from work orders with Claude Code, Codex or Python. Includes Spoolstead MCP tools and sample PDFs. (`obnauticus/brady-label-api-examples`, ★0, UNKNOWN)
+- [claude-code-print-skill](https://github.com/AdamPlatin123/claude-code-print-skill) — Claude Code skill for printing PDF files to Windows printers with duplex and color control (`AdamPlatin123/claude-code-print-skill`, ★0, UNKNOWN)
+- [creality-print-skill](https://github.com/KeWang0622/creality-print-skill) — Print-ready multi-colour 3MF for Creality (创想三维) printers — one object, N parts, one CFS slot per part — verified against Creality Print's own loader. Agent ski (`KeWang0622/creality-print-skill`, ★1, MIT)
+- [flashforge-usb-log-analysis](https://github.com/fullmetalsonic/flashforge-usb-log-analysis) — Offline USB log diagnostics and Codex skill for Flashforge printers (`fullmetalsonic/flashforge-usb-log-analysis`, ★0, MIT)
+- [hermes-skills](https://github.com/2fast4youu/hermes-skills) — Practical skills for Hermes Agent: Bambu printers via MQTT, Konica direct print, Shibboleth login, WhatsApp CLI (`2fast4youu/hermes-skills`, ★0, MIT)
+- [k2-3d-printing-skill](https://github.com/woliveiras/k2-3d-printing-skill) — Agent Skill for Creality K2-family printers, Creality Print, and FDM printing (`woliveiras/k2-3d-printing-skill`, ★6, MIT)
+- [multicolor-name-sign](https://github.com/spatchip/multicolor-name-sign) — Agent Skill and Python toolkit for generating multi-colour 3D-printed name signs and door hangers for Bambu Lab AMS printers. (`spatchip/multicolor-name-sign`, ★0, MIT)
+- [musecases](https://github.com/amanthakkar/musecases) — Muse put to work: gadget skills dogfooded on real hardware and contributed to Meta's muse-gadget-sdk — Tesla, Nest thermostats, Bambu Lab printers (`amanthakkar/musecases`, ★0, MIT)
+- [paperang-cli](https://github.com/wyrtensi/paperang-cli) — A standalone command-line tool for working with Paperang thermal printers from Python. (`wyrtensi/paperang-cli`, ★1, NOASSERTION)
+- [printerkit](https://github.com/addaix/printerkit) — Printers and scanners for AI agents, with guardrails: print only what the user asked, read ink and alerts, source ink, run maintenance, quote the manual, plan m (`addaix/printerkit`, ★0, MIT)
+- [printshop-mcp](https://github.com/ildargiv/printshop-mcp) — The print shop inside your AI agent: millimetre-accurate printing of badges, business cards, flyers and photos on paper printers (inkjet, laser, photo, dye-subl (`ildargiv/printshop-mcp`, ★0, MIT)
+- [starprint-rs](https://github.com/bcsongor/starprint-rs) — 🖨️ Desktop app and Rust library for Star Micronics receipt printers. Print task cards, note slips, QR codes and pictures over Ethernet. (`bcsongor/starprint-rs`, ★2, Apache-2.0)
+- [sticker-design-skill](https://github.com/dibyapp/sticker-design-skill) — Turn any brand kit into print-ready die-cut stickers. Claude Code skill + Python toolkit: 16 designs, auto cut lines (CutContour), flattened SVG, EPS/PDF for Cr (`dibyapp/sticker-design-skill`, ★1, MIT)
+- [thermal-printer-skill](https://github.com/NoeBrt/thermal-printer-skill) — Claude Code skill for pocket thermal printers (X6, CTP-500, cat printers): print QR codes, labels, notes and photos from Linux (`NoeBrt/thermal-printer-skill`, ★0, Apache-2.0)

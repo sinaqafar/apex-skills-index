@@ -1,4 +1,21 @@
 # websockets
 
-0 skill(s) in this category.
+17 skill(s) in this category.
 
+- [agent-platform](https://github.com/moltbot47/agent-platform) — Full-stack observability, ownership, and marketplace platform for autonomous AI agents. Django 5 + React 19 + TypeScript + WebSockets. 369k+ real trading events (`moltbot47/agent-platform`, ★0, MIT)
+- [agentsocket](https://github.com/KG-Strategist/agentsocket) — A Compute-Agnostic, WebSocket-first protocol for AI Agents. The high-performance alternative to MCP. Runs on Serverless or stateful servers with sub-30ms latenc (`KG-Strategist/agentsocket`, ★1, Apache-2.0)
+- [Axum-Claude-Skill-Package](https://github.com/FreekHeijting/Axum-Claude-Skill-Package) — Deterministic Claude skills for Axum: routing, extractors, middleware, tower stack, WebSockets, auth, sqlx. 29 skills, Axum 0.7 and 0.8. (`FreekHeijting/Axum-Claude-Skill-Package`, ★3, MIT)
+- [azu](https://github.com/azutoolkit/azu) — Type-safe web framework for Crystal: typed request and response contracts, OpenAPI from your types, live components, WebSockets and presence. (`azutoolkit/azu`, ★25, MIT)
+- [bhashini-api-examples](https://github.com/bhashini-ai/bhashini-api-examples) — Official Bhashini.ai REST and WebSocket API examples for speech synthesis, speech recognition, translation, transliteration and OCR. Includes multilingual sampl (`bhashini-ai/bhashini-api-examples`, ★2, Apache-2.0)
+- [Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor) — 🚀 A real-time monitoring dashboard for Claude Code & Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, & WebSockets. It tracks sessions, ag (`hoangsonww/Claude-Code-Agent-Monitor`, ★1288, MIT)
+- [elysia-skill](https://github.com/akhfhid/elysia-skill) — Complete Elysia 1.4.32 reference skill for AI coding agents - 11 dense topics covering routes, validation, lifecycle, plugins, Eden, WebSockets, OpenAPI, integr (`akhfhid/elysia-skill`, ★1, MIT)
+- [feedminer](https://github.com/dimafarer/feedminer) — Feedminer is nominally an app to let you analyze your own social media feeds to help you set goals for yourself. In reality, Feedminer is a working demo of how  (`dimafarer/feedminer`, ★1, NOASSERTION)
+- [GoBlockAgent](https://github.com/Aegisystem/GoBlockAgent) — Go agent that connects to a server over WebSockets and runs the commands it receives. (`Aegisystem/GoBlockAgent`, ★0, UNKNOWN)
+- [mentat-ai](https://github.com/emre-liang/mentat-ai) — Mentat AI is an AI assistant app that runs on Windows desktops. Includes multi-model chat, local file context and reusable prompt templates. (`emre-liang/mentat-ai`, ★517, NOASSERTION)
+- [mexc-agent-trading-skills](https://github.com/mncrftfrcnm/mexc-agent-trading-skills) — MEXC crypto trading tools for Claude Code and OpenAI Codex, based on official MEXC API , with support for spot trading, futures trading, getting information abo (`mncrftfrcnm/mexc-agent-trading-skills`, ★9, Apache-2.0)
+- [podcast-agent](https://github.com/jayesh-swami/podcast-agent) — Daily research briefings as podcasts. Pick a topic and a time, and LangChain agents search the last 24 hours of news and write a five-minute script, which Gnani (`jayesh-swami/podcast-agent`, ★0, UNKNOWN)
+- [resp-orderflow-terminal](https://github.com/fableentrack98906/resp-orderflow-terminal) — Personal options flow and fundamentals terminal on real, free data: CBOE options chain, gamma exposure, SEC EDGAR fundamentals, DCF valuation and AI summaries.  (`fableentrack98906/resp-orderflow-terminal`, ★0, UNKNOWN)
+- [sideband](https://github.com/sidebandtech/sideband) — Browser ↔ local daemon communication SDK for TypeScript, without WebSocket plumbing. (`sidebandtech/sideband`, ★7, Apache-2.0)
+- [swarm_classification_agent](https://github.com/minki-j/swarm_classification_agent) — An end‑to‑end system that helps you build, classify, and continuously evolve a taxonomy for unstructured text items. The backend orchestrates multi‑model parall (`minki-j/swarm_classification_agent`, ★6, UNKNOWN)
+- [undermountain](https://github.com/gvanderest/undermountain) — Python MUD Engine (`gvanderest/undermountain`, ★15, UNKNOWN)
+- [web-realtime-websocket-sse-ui](https://github.com/vbc-official/web-realtime-websocket-sse-ui) — Resilient Real-Time UI Updates via WebSockets and SSE | Cập nhật UI Thời gian Thực Bền bỉ qua WebSockets và SSE - Triển khai luồng dữ liệu thời gian thực ổn địn (`vbc-official/web-realtime-websocket-sse-ui`, ★0, MIT)

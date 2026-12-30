@@ -1,4 +1,26 @@
 # deno
 
-0 skill(s) in this category.
+22 skill(s) in this category.
 
+- [aion](https://github.com/aion-agent/aion) —  (`aion-agent/aion`, ★3, UNKNOWN)
+- [ARCHIE](https://github.com/petertubin-droid/ARCHIE) — ARCHIE Native Intelligence Engine — an independent, provider-agnostic cognitive engine (15 systems) with its own edge-function runtime, knowledge subsystems and (`petertubin-droid/ARCHIE`, ★0, UNKNOWN)
+- [cooper](https://github.com/montyanderson/cooper) — 🤖 Create AI agents with language models + tools. (`montyanderson/cooper`, ★5, UNKNOWN)
+- [deno-desktop-skill](https://github.com/TheElasticFolklore/deno-desktop-skill) — Documentation for `deno desktop` for your AI agent (`TheElasticFolklore/deno-desktop-skill`, ★0, UNKNOWN)
+- [gity-ai](https://github.com/AbmSourav/gity-ai) — GityAI is an AI assistant tool that can automate Git workflows. Developed using Deno runtime (`AbmSourav/gity-ai`, ★5, MIT)
+- [iceberg-typescript](https://github.com/Lakehouse-Typescript/iceberg-typescript) — Read, write, and manage Apache Iceberg tables in TypeScript across Node.js, Bun, Deno, browsers, and Cloudflare Workers. (`Lakehouse-Typescript/iceberg-typescript`, ★2, Apache-2.0)
+- [jt](https://github.com/owenoclee/jt) — Jira as a remote VCS. Enable your coding agents to do ticket management with confidence. (`owenoclee/jt`, ★0, MIT)
+- [loom](https://github.com/loombot-ai/loom) — A code-mode agent harness: the agent acts by writing code in a session-based runtime. (`loombot-ai/loom`, ★0, AGPL-3.0)
+- [mecha_agent](https://github.com/AbdulrhmanGoni/mecha_agent) — Mecha Agent is where users create their own AI agent chatbots, Give them custom instructions and knowledge as dataset, And publish them for the world to interac (`AbdulrhmanGoni/mecha_agent`, ★1, MIT)
+- [misto](https://github.com/ablunier/misto) — Convert any published website into a Lume static site (`ablunier/misto`, ★0, MIT)
+- [Nubase](https://github.com/OtterMind/Nubase) — 🔥🔥🔥 Turn AI-written code into real apps. Nubase is an open-source, AI-native backend platform for AI Coding, agentic applications, and modern product teams: Mem (`OtterMind/Nubase`, ★582, Apache-2.0)
+- [open-ptc](https://github.com/daly2211/open-ptc) — Open source implementation of Anthropic's Programmatic Tool Calling (`daly2211/open-ptc`, ★25, MIT)
+- [retiehe-deploy-skill](https://github.com/kaixuanjun/retiehe-deploy-skill) — 把静态站点安全部署到热铁盒（Retinbox）托管的 Agent 技能：走官方 API 增量写入共享站点的子目录，绕开整站镜像删除与 cdn 改写。 (`kaixuanjun/retiehe-deploy-skill`, ★0, MIT)
+- [reviewgrid](https://github.com/ishanavasthi/reviewgrid) — Backend code-review skill on Base44: POST a diff or PR URL, get a deterministic pass/needs_changes/fail verdict with line-anchored issues. Callable by any agent (`ishanavasthi/reviewgrid`, ★0, UNKNOWN)
+- [rullama-framework](https://github.com/Brainwires/rullama-framework) — A modular framework for building complete AI solutions. It's mostly a Rust framework with a subset of it ported to Deno. (`Brainwires/rullama-framework`, ★22, Apache-2.0)
+- [skills](https://github.com/denoland/skills) — Deno skills for AI coding assistants. Covers using Deno as a package manager and runtime, migrating from npm/yarn/pnpm/bun, Fresh, and Deno Deploy. (`denoland/skills`, ★103, MIT)
+- [snaprot](https://github.com/Anime5hka/snaprot) — Find the bugs your snapshot tests have accepted: [object Object], NaN, Invalid Date, class="undefined" in jest/vitest/bun/Deno/node:test snapshots. Zero deps, G (`Anime5hka/snaprot`, ★0, MIT)
+- [swamp-nats-agent](https://github.com/retr0h/swamp-nats-agent) — 🐊 Thin NATS (JetStream) agent for @retr0h/nats — runs on every target host, exposes exec/writeFile/readFile primitives. (`retr0h/swamp-nats-agent`, ★0, MIT)
+- [ts-cli-skills](https://github.com/aadilmallick/ts-cli-skills) — Agent skill: take an idea to a production-grade TypeScript/Deno CLI — command pattern, tests, releases, installers, docs, landing page, launch video. (`aadilmallick/ts-cli-skills`, ★0, MIT)
+- [two-loops](https://github.com/srdjan/two-loops) — Ralph and RLM Loops + one-shot and 2 Models battling (`srdjan/two-loops`, ★0, UNKNOWN)
+- [zuke](https://github.com/zuke-build/zuke) — 🥷 A code-first, strongly-typed build automation system. (`zuke-build/zuke`, ★54, MIT)
+- [zypher-agent](https://github.com/corespeed-io/zypher-agent) — A minimal yet powerful framework for creating AI agents with full control over tools, providers, and execution flow. (`corespeed-io/zypher-agent`, ★335, Apache-2.0)

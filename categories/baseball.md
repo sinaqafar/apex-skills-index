@@ -1,4 +1,14 @@
 # baseball
 
-0 skill(s) in this category.
+10 skill(s) in this category.
 
+- [baseball-skills](https://github.com/brandon-cypress/baseball-skills) — Give AI agents practical baseball knowledge. Explain rules and strategy, teach player movement, plan practices, analyze plays and create accurate baseball conte (`brandon-cypress/baseball-skills`, ★0, UNKNOWN)
+- [d1standings](https://github.com/ticklayer/d1standings) — Remote MCP server, Glama metadata & Agent Skill for D1Standings.com (FBS, FCS, Men's & Women's D1 Basketball, D1 Baseball standings, polls, Quad-1-4 & archives) (`ticklayer/d1standings`, ★0, MIT)
+- [fantasy-baseball-mcp](https://github.com/dingyiyi0226/fantasy-baseball-mcp) — Yahoo Fantasy Baseball skills and mcp for Claude and Codex — automated lineup adjustments, Statcast analytics, and free-agent scouting (`dingyiyi0226/fantasy-baseball-mcp`, ★0, MIT)
+- [fantasy-sports-skills](https://github.com/sports-data-hq/fantasy-sports-skills) — 13 Claude skills for fantasy football, basketball, baseball and hockey, DFS lineups and Fantasy Premier League, on live sports data. (`sports-data-hq/fantasy-sports-skills`, ★0, MIT)
+- [lineup-md](https://github.com/isatimur/lineup-md) — Give your agent the squad, get lineup cards and a formation sheet to print. Agent skill and zero-dependency CLI for football, basketball, baseball, volleyball,  (`isatimur/lineup-md`, ★0, MIT)
+- [live-pitching-analyst-chatgpt-plugin](https://github.com/moses-b-alexander/live-pitching-analyst-chatgpt-plugin) — A live pitching analyst plugin for ChatGPT: inning-by-inning statlines and summaries, plus formalized statistical testing of casual viewer observations. (`moses-b-alexander/live-pitching-analyst-chatgpt-plugin`, ★0, MIT)
+- [mlb-games-scraper-skill](https://github.com/benthepythondev00/mlb-games-scraper-skill) — Agent Skill (SKILL.md + CLI) for pulling one date of MLB games from the official MLB Stats API through the MLB Games Scraper Apify Actor, with status, teams, sc (`benthepythondev00/mlb-games-scraper-skill`, ★0, MIT)
+- [mlb-mcp-server](https://github.com/sports-data-hq/mlb-mcp-server) — MLB MCP server (FastballAPI): MLB and college baseball data for AI agents. Remote MCP server, REST API and 10 Claude skills, plus 10 analytics skills. (`sports-data-hq/mlb-mcp-server`, ★0, MIT)
+- [mlb-teams-api-scraper-skill](https://github.com/benthepythondev00/mlb-teams-api-scraper-skill) — Agent Skill (SKILL.md + CLI) for pulling all 30 MLB teams from the official MLB Stats API through the MLB Teams API Scraper Apify Actor, with team, venue, leagu (`benthepythondev00/mlb-teams-api-scraper-skill`, ★0, MIT)
+- [Sports-Plugins](https://github.com/ahump20/Sports-Plugins) — Tested sports workflows for Claude Code and Codex: analytics, game-day packets, editorial evidence, roster comparisons and playoff scenarios. (`ahump20/Sports-Plugins`, ★2, MIT)

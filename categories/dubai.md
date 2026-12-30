@@ -1,4 +1,17 @@
 # dubai
 
-0 skill(s) in this category.
+13 skill(s) in this category.
 
+- [9715-skill](https://github.com/azeemazeez/9715-skill) — Official 9715.ae agent skill: UAE restaurant recommendations from 9715's reviews (`azeemazeez/9715-skill`, ★0, UNKNOWN)
+- [arbab-skills](https://github.com/fahadhammadi83/arbab-skills) — Free ready-to-use Claude skills from Arbab AI Technologies, Dubai (Arabic + English) (`fahadhammadi83/arbab-skills`, ★0, NOASSERTION)
+- [bayut-api-skill](https://github.com/benthepythondev00/bayut-api-skill) — Agent Skill (SKILL.md + CLI) for searching live Bayut UAE property listings for rent or sale through the Bayut API Apify Actor by city or Bayut search URL, with (`benthepythondev00/bayut-api-skill`, ★0, MIT)
+- [discond-cursor-plugin](https://github.com/tigran-piloyan/discond-cursor-plugin) — Discond MCP server and agent skills: live UAE discounts at restaurants, gyms, spas, hotels and shops (`tigran-piloyan/discond-cursor-plugin`, ★0, MIT)
+- [dubai-alpha](https://github.com/QBe1n/dubai-alpha) — The open context graph of Dubai/UAE Web3 — for humans and AI agents. Drop into any agent runtime via AGENT.md. (`QBe1n/dubai-alpha`, ★0, MIT)
+- [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules) — Dubai purchase, mortgage and rent rules as data, each with its official source: DLD fees, CBUAE loan-to-value caps, Decree 43/2013 rent increases, Ejari, Golden (`taza-ae/dubai-property-rules`, ★0, NOASSERTION)
+- [dubai-property-skills](https://github.com/taza-ae/dubai-property-skills) — Agent skills that answer Dubai home purchase and rent questions from cited official rules: DLD fees, mortgage caps, rent increase, notices, move-in costs. By Ta (`taza-ae/dubai-property-skills`, ★0, NOASSERTION)
+- [dubaicarindex-plugin](https://github.com/dubaicarindex/dubaicarindex-plugin) — Dubai car prices for AI agents: UAE new-car list prices by trim, used values by year and mileage, and a fair-price check. Plugin and remote MCP server for Claud (`dubaicarindex/dubaicarindex-plugin`, ★0, MIT)
+- [dubaisetupindex-plugin](https://github.com/dubaisetupindex/dubaisetupindex-plugin) — Dubai and UAE company setup for AI agents: compare free zones and the mainland route, and check which free zones permit a business activity. Plugin and remote M (`dubaisetupindex/dubaisetupindex-plugin`, ★0, MIT)
+- [dubaiwealthindex-plugin](https://github.com/dubaiwealthindex/dubaiwealthindex-plugin) — Dubai property prices, rents and rental yields for AI agents, from registered Dubai Land Department sales and Ejari leases. Plugin and remote MCP server for Cla (`dubaiwealthindex/dubaiwealthindex-plugin`, ★0, MIT)
+- [know-your-rights-uae](https://github.com/SaifMHAlrefay/know-your-rights-uae) — Plain-language legal literacy for UAE residents: contracts, Dubai and Abu Dhabi tenancy, employment, consumer rights, privacy and complaint letters. (`SaifMHAlrefay/know-your-rights-uae`, ★0, MIT)
+- [ultimate-real-estate-calculator](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator) — Claude skills that turn Dubai / UAE property deals into client-ready evaluation reports — real market data, clear verdicts, every calculation shown. (`AbdullaAlzarooni/ultimate-real-estate-calculator`, ★41, NOASSERTION)
+- [vista-claude-skills](https://github.com/vistabylara-dev/vista-claude-skills) — Free Claude Skills for AI developers, Shopify experts, marketers, and businesses. Built by Vista by Lara. (`vistabylara-dev/vista-claude-skills`, ★0, MIT)

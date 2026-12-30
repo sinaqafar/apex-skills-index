@@ -1,4 +1,20 @@
 # nat
 
-0 skill(s) in this category.
+16 skill(s) in this category.
 
+- [alchemy-infra](https://github.com/Penneandertal876/alchemy-infra) — Provision cloud infrastructure from AI agents using TypeScript instead of manual dashboards. (`Penneandertal876/alchemy-infra`, ★0, UNKNOWN)
+- [claude-skill-multivendor-firewall-config](https://github.com/toton12345/claude-skill-multivendor-firewall-config) — AI-powered Claude Skill to generate, convert and audit firewall configs for FortiGate, Palo Alto, Cisco ASA, Juniper SRX and MikroTik, covering NAT, security po (`toton12345/claude-skill-multivendor-firewall-config`, ★1, MIT)
+- [dvo-aws-well-architected-vpc](https://github.com/vbc-official/dvo-aws-well-architected-vpc) — AWS VPC Networking, Subnets, NAT Cost Control, and Security Groups | Thiết kế mạng AWS VPC, Subnet, tối ưu chi phí NAT và Security Group - Kiến trúc mạng AWS VP (`vbc-official/dvo-aws-well-architected-vpc`, ★0, MIT)
+- [freesbc](https://github.com/rasonyang/freesbc) — One binary. One YAML. No DB, Redis or media daemon. SIP/WebRTC SBC with built-in RTP relay that keeps FreeSWITCH/Asterisk off the public internet. Your coding a (`rasonyang/freesbc`, ★495, Apache-2.0)
+- [fw-skills-share](https://github.com/JNPRAutomate/fw-skills-share) — 36 agent skills for firewall and network security work — parse, audit, convert and diff Cisco, Fortinet, Palo Alto, Juniper, Check Point, SonicWall and OPNsense (`JNPRAutomate/fw-skills-share`, ★13, MIT)
+- [fwskillsshare](https://github.com/mechubsec/fwskillsshare) — 36 skills for firewall and network security work — parse, audit, convert and diff Cisco, Fortinet, Palo Alto, Juniper, Check Point, SonicWall and OPNsense confi (`mechubsec/fwskillsshare`, ★13, MIT)
+- [Humanize-Writing](https://github.com/bybaochaule/Humanize-Writing) — Deutschsprachiger ChatGPT-Skill, der KI-typisch klingende Texte in natürliche, menschliche Sprache umschreibt – ohne Bedeutung, Fakten oder Ton zu verändern. Id (`bybaochaule/Humanize-Writing`, ★0, UNKNOWN)
+- [mc-server-deploy](https://github.com/BEAVER-fishcake/mc-server-deploy) — Battle-tested skill: deploy a Minecraft Java server on Linux with MCSManager - Java version detection, NAT ports, instance registration, troubleshooting (`BEAVER-fishcake/mc-server-deploy`, ★1, MIT)
+- [NAT](https://github.com/Reason-Wang/NAT) — [NAACL 2025] The official implementation of paper "Learning From Failure: Integrating Negative Examples when Fine-tuning Large Language Models as Agents" (`Reason-Wang/NAT`, ★28, UNKNOWN)
+- [Octact](https://github.com/Rowe1104/Octact) — Every machine, within your AI agent's reach. Multi-host remote control & MCP/Skills server for Windows & Linux (LAN + EasyTier mesh, GUI, headless CLI & compute (`Rowe1104/Octact`, ★39, Apache-2.0)
+- [paperless-ngx-ai-agent](https://github.com/GamboSY/paperless-ngx-ai-agent) — Intelligenter AI Agent für Paperless-NGX mit automatischer Dokumentenklassifizierung und natürlichsprachlichem Q&A-System. 100% lokal mit Ollama. (`GamboSY/paperless-ngx-ai-agent`, ★1, MIT)
+- [pfscene-manager](https://github.com/iding2959/pfscene-manager) — pfSense 端口转发管理 Agent Skill：GUI 表单 + REST API 双后端，纯标准库 CLI，含声明式同步 (`iding2959/pfscene-manager`, ★0, MIT)
+- [portal-tunnel](https://github.com/gosuda/portal-tunnel) — Publishes localhost services to the agentic web through self-hostable, trustless relays. (`gosuda/portal-tunnel`, ★397, MIT)
+- [sideband](https://github.com/sidebandtech/sideband) — Browser ↔ local daemon communication SDK for TypeScript, without WebSocket plumbing. (`sidebandtech/sideband`, ★7, Apache-2.0)
+- [VMware-NSX](https://github.com/vmware-skills/VMware-NSX) — MCP server and CLI for VMware NSX networking: segments, gateways, NAT, BGP, routes, IP pools and fabric health. (`vmware-skills/VMware-NSX`, ★5, MIT)
+- [vps-hybrid-networking](https://github.com/AnandaAp/vps-hybrid-networking) — Agent skill for running a VPS behind NAT/CGNAT with inbound 80/443 blocked: Tailscale for private admin access, Cloudflare Tunnel + Caddy with DNS-01 TLS for pu (`AnandaAp/vps-hybrid-networking`, ★0, MIT)

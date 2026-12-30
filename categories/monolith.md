@@ -1,4 +1,31 @@
 # monolith
 
-0 skill(s) in this category.
+27 skill(s) in this category.
 
+- [abp-skills](https://github.com/burakdmir/abp-skills) — ABP Framework skill files for Claude Code and OpenCode, production-ready code examples. (`burakdmir/abp-skills`, ★18, MIT)
+- [agent-nestjs-skills](https://github.com/BothSann/agent-nestjs-skills) — Agent skills for NestJS: 54 best-practice rules ranked by impact, learn-by-building lessons, and a modular monolith scaffold with enforced boundaries. (`BothSann/agent-nestjs-skills`, ★0, MIT)
+- [agent-skills](https://github.com/aedriansagap/agent-skills) — Production-grade AI Agent Skills (agentskills.io standard) for Expo/React Native APK releases, offline caching, GitHub Actions CI hardening, monolith refactorin (`aedriansagap/agent-skills`, ★0, MIT)
+- [api-legacy-monolith-strangler](https://github.com/vbc-official/api-legacy-monolith-strangler) — Incrementally Modernizing Legacy Monoliths via Strangler Fig Pattern | Hiện đại hóa Hệ thống Monolith Cũ bằng Mẫu Strangler Fig - Lập kế hoạch và thực thi di ch (`vbc-official/api-legacy-monolith-strangler`, ★0, MIT)
+- [architecture-legendary](https://github.com/moaazroushdy/architecture-legendary) — Boundaries before code: DDD, ABP/.NET, Python/FastAPI, database decisions, ripple analysis and agent council skills (`moaazroushdy/architecture-legendary`, ★0, NOASSERTION)
+- [disasterops-ai-engine](https://github.com/b3-competition/disasterops-ai-engine) — A Python/FastAPI monolith encapsulating all ML pipelines and agent workflows—damage assessment, resource-allocation recommendations, alert generation, and multi (`b3-competition/disasterops-ai-engine`, ★0, Unlicense)
+- [EAF](https://github.com/Hugo-DDT/EAF) — A modular monolith Agent platform for team workflows, combining persistent task execution, authorized knowledge, human collaboration, policy controls, and gover (`Hugo-DDT/EAF`, ★1, Apache-2.0)
+- [fastapi-skills](https://github.com/BothSann/fastapi-skills) — Agent skills for learning FastAPI and Python by typing real projects: guided lessons, best-practice rules, and modular monolith boundaries. (`BothSann/fastapi-skills`, ★0, MIT)
+- [frontend-design-flow](https://github.com/Lazarus893/frontend-design-flow) — Agent skill orchestrating a full frontend+design workflow: research → output → anti-slop review → stack/vocab reference. A router, not a monolith. (`Lazarus893/frontend-design-flow`, ★0, NOASSERTION)
+- [GYOS](https://github.com/mentealterne/GYOS) — Grow Your Own Software: from a simple product idea to an MVP or proof of concept that's ready to become a real product. GYOS asks the right questions to work ou (`mentealterne/GYOS`, ★1, Apache-2.0)
+- [laravel-skills](https://github.com/BothSann/laravel-skills) — Agent skills for scalable, maintainable Laravel API backends: modular monolith boundaries, API practices, guided lessons, and PR review. Builds on Laravel Boost (`BothSann/laravel-skills`, ★0, MIT)
+- [mm-architecture-guides](https://github.com/Geneblis/mm-architecture-guides) — A collection of AI-friendly architecture guides based on Modular Monolith, Feature-Based Design, and pragmatic Clean Architecture, promoting low coupling, simpl (`Geneblis/mm-architecture-guides`, ★2, Apache-2.0)
+- [modular-monolith-code-guide](https://github.com/Ardiyanto24/modular-monolith-code-guide) — Universal, product-agnostic AI coding guide for Go modular monolith backend, PostgreSQL, Next.js multi-domain + Atomic Design frontend, and Git/CI-CD strategy.  (`Ardiyanto24/modular-monolith-code-guide`, ★0, MIT)
+- [MonoBus](https://github.com/X39/MonoBus) — Simple message broker for when scaling is not yet a goal, but kept in mind (`X39/MonoBus`, ★0, LGPL-3.0)
+- [monolith-beta](https://github.com/exoad/monolith-beta) — A small base to build your own agent on. (`exoad/monolith-beta`, ★2, Apache-2.0)
+- [monolith-by-marvin](https://github.com/jaurdet-marvin/monolith-by-marvin) — switch me (`jaurdet-marvin/monolith-by-marvin`, ★0, UNKNOWN)
+- [monolith-decomposition-skill](https://github.com/dewyll/monolith-decomposition-skill) — Agent skill for Claude Code: phased, evidence-based monolith to microservices decomposition in any language, with architecture RFCs and fitness functions at eve (`dewyll/monolith-decomposition-skill`, ★1, MIT)
+- [nexa](https://github.com/viloris-org/nexa) — Team engineering automation agent orchestration platform — YAML workflows, governed tools/MCP, Rust modular monolith + React console (`viloris-org/nexa`, ★0, Apache-2.0)
+- [PHP](https://github.com/TidyFactor/PHP) — The Modern PHP Architecture track of the TidyFactor skill library (`TidyFactor/PHP`, ★2, NOASSERTION)
+- [project-architecture-skill](https://github.com/ihaith4m/project-architecture-skill) — Agent skill for software architecture: clean, layered, modular structure for AI coding assistants. PHP, Laravel, TypeScript, Electron, Python, Java, C#, Go. (`ihaith4m/project-architecture-skill`, ★0, MIT)
+- [python-ai-kit](https://github.com/the-momentum/python-ai-kit) — Python boilerplate for creating AI agents, MCP servers, API microservices and monolith services. All in one! (`the-momentum/python-ai-kit`, ★65, MIT)
+- [skill-architectural-linter-tach](https://github.com/j2h4u/skill-architectural-linter-tach) — Keep Python architecture enforceable: audit boundaries, adopt Tach, and stop dependency drift. (`j2h4u/skill-architectural-linter-tach`, ★1, NOASSERTION)
+- [skills](https://github.com/FlamesX-128/skills) — Agent skills I build and maintain, my own conventions and tooling. (`FlamesX-128/skills`, ★4, UNKNOWN)
+- [skills](https://github.com/Mrbaeksang/skills) — Tell baek what you want and it picks the skills step by step, from project setup to verified results. For Claude Code and Codex. (`Mrbaeksang/skills`, ★2, MIT)
+- [software-architecture-maestro](https://github.com/he8um/software-architecture-maestro) — Production-grade software and system architecture guidance for full-code, low-code, no-code, SaaS, workflow automation, distributed, cloud, data-intensive, and  (`he8um/software-architecture-maestro`, ★1, MIT)
+- [swiss-neo-monolith](https://github.com/joxinyks/swiss-neo-monolith) — One design language across every medium — web, applications, print, office, terminal. Ships as a Claude skill. (`joxinyks/swiss-neo-monolith`, ★0, NOASSERTION)
+- [synthkernel](https://github.com/hesprs/synthkernel) — 🧩 A type-safe and composable architecture for modular monolith development in TypeScript. (`hesprs/synthkernel`, ★6, CC-BY-4.0)

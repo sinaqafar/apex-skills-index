@@ -1,4 +1,17 @@
 # factories
 
-0 skill(s) in this category.
+13 skill(s) in this category.
 
+- [Agent-Skills](https://github.com/bijit-ghosh/Agent-Skills) — 20 portable skills for AI-powered software factories, by Bijit Ghosh. From specification and implementation to verification, evals, delivery, and outcome valida (`bijit-ghosh/Agent-Skills`, ★1, MIT)
+- [artificer](https://github.com/hackersandwizards/artificer) — An artificer's kit for building minimal dark-factories on Claude Code. Compose small, gated agent steps into deterministic builds you can read end to end. (`hackersandwizards/artificer`, ★17, MIT)
+- [china-sourcing-clusters](https://github.com/jackwangliang/china-sourcing-clusters) — Find the county where it is actually made. An offline Agent Skill that maps any product to China's county-level industrial clusters and routes B2B buyers to fac (`jackwangliang/china-sourcing-clusters`, ★0, NOASSERTION)
+- [code-red](https://github.com/bradheitmann/code-red) — A one-hour asymmetric playbook for coding factories stuck in their own process. Two agents, inversion experiments, and verifiable delivery. (`bradheitmann/code-red`, ★0, MIT)
+- [codebase-map](https://github.com/si1verwind17/codebase-map) — An agent skill that turns a repository into an interactive factory-floor map: services as factories, calls as belts, events as drones, etc. Every connection tra (`si1verwind17/codebase-map`, ★1, MIT)
+- [factory-b2b-prospect-list](https://github.com/Susanxu02/factory-b2b-prospect-list) — Agent skill: build evidence-backed overseas B2B prospect lists for Chinese factories (线材/充电配件/消费电子). 二维评价 + 12列主表 + 五项分析 + Excel 校验导出。 (`Susanxu02/factory-b2b-prospect-list`, ★0, MIT)
+- [factory-skills](https://github.com/dsatpm/factory-skills) — A specialized list of agentic skills that are designed to be mostly harness agnostic. Compatible with Claude Code, Codex, and Cursor. (`dsatpm/factory-skills`, ★0, UNKNOWN)
+- [manufacturing-ops-skills](https://github.com/manojsurapaneni/manufacturing-ops-skills) — AI tools that turn 2-hour Toyota A3 reports into 12-second drafts. Built by an ops director, for the people who actually run factories. Free and open-source. (`manojsurapaneni/manufacturing-ops-skills`, ★2, MIT)
+- [medha](https://github.com/BorjaIP/medha) — Medha keeps a task ledger as plain Markdown in your vault. A task cannot close without a run, a commit and a link to the evidence, so every agent that says it f (`BorjaIP/medha`, ★0, MIT)
+- [OPERA_docs](https://github.com/sancovp/OPERA_docs) — OPERA: The MetaFactory Orchestrator (An AI Agent That Runs A Factory Producing AI Agent Factories for AI Agent Factories for X. IE: OPERA makes a version of OPE (`sancovp/OPERA_docs`, ★0, UNKNOWN)
+- [qualitylayer](https://github.com/maxritter/qualitylayer) — Software factories as code for AI coding agents. Define the stages, checks and approvals in your repository. QualityLayer runs locally. Runs on top of your own  (`maxritter/qualitylayer`, ★2199, NOASSERTION)
+- [skills](https://github.com/assemblyline-sh/skills) — Skills for Claude Code that design, build, debug and migrate Assembly Line factories. (`assemblyline-sh/skills`, ★0, MIT)
+- [when-building-is-free](https://github.com/bgervin/when-building-is-free) — Product management tools for AI software factories, from the When Building Is Free newsletter. First: an agent skill that adds a result metric, guardrails and a (`bgervin/when-building-is-free`, ★1, MIT)

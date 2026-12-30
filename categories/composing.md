@@ -1,4 +1,24 @@
 # composing
 
-0 skill(s) in this category.
+20 skill(s) in this category.
 
+- [Agent-Lab](https://github.com/yewanyuan/Agent-Lab) — Agent Lab is a local-first Web workbench for composing, validating, running, and exporting Agent designs. It combines a typed node canvas with instance-level Py (`yewanyuan/Agent-Lab`, ★0, UNKNOWN)
+- [agent-pipe](https://github.com/j0yen/agent-pipe) — Streaming NDJSON record pipeline + shared schema for composing agent tools without flattening to bytes (`j0yen/agent-pipe`, ★0, Apache-2.0)
+- [angelic-concerto](https://github.com/loudest/angelic-concerto) — Autonomous AI Maestro agent for composing, rendering, and mastering realistic grand symphonies with real studio SFZ samples and sheet music. (`loudest/angelic-concerto`, ★4, Apache-2.0)
+- [code-contract](https://github.com/allninety/code-contract) — Three composing Claude Code skills (EN + 中文) on one atom-ID spine: freeze an owner↔code contract → audit parity → gate with independent verification. 让"完成"=独立验收 (`allninety/code-contract`, ★0, MIT)
+- [federal-capture-pipeline](https://github.com/ab75173/federal-capture-pipeline) — End-to-end federal capture pipeline composing three repos into a Capture & Authorization Brief (`ab75173/federal-capture-pipeline`, ★0, MIT)
+- [ghostreply](https://github.com/varmakarthik12/ghostreply) — GhostReply is an autonomous AI agent that monitors your messaging and conversation accounts and replies on your behalf — in your voice. You define a persona (yo (`varmakarthik12/ghostreply`, ★0, UNKNOWN)
+- [glyph](https://github.com/glyphs-ai/glyph) — Glyph is a workbench for composing the forms intelligence takes today — and discovering the language it will speak tomorrow. (`glyphs-ai/glyph`, ★0, MIT)
+- [governed-agent-runtime](https://github.com/skunkworks-powerweave/governed-agent-runtime) — A single dispatch chokepoint that makes every agent/tool call tenant-bound, sign-off-gated, source-secret, provenance-stamped, and append-only audited — by comp (`skunkworks-powerweave/governed-agent-runtime`, ★0, MIT)
+- [Gufeng-BGM-for-suno](https://github.com/Wolfeffen/Gufeng-BGM-for-suno) — Composing Traditional-Style Background Music for Tours of Ancient Chinese Architecture (`Wolfeffen/Gufeng-BGM-for-suno`, ★2, MIT)
+- [music-composition-skills](https://github.com/vsalesa/music-composition-skills) — 53 agent skills for composing and arranging popular music, with a Latin music expansion. (`vsalesa/music-composition-skills`, ★0, MIT)
+- [phronesis-framework](https://github.com/phronesis-framework/phronesis-framework) — Phronesis is a Python framework for designing, composing, and operating AI agent systems - typed, observable, and built for production. Agents have episteme (kn (`phronesis-framework/phronesis-framework`, ★3, Apache-2.0)
+- [product-prototype-pipeline](https://github.com/T1771T/product-prototype-pipeline) — A meta-skill composing 8 public Agent Skills into a gated product-prototype workflow. 将 8 个公开 Agent Skills 组合成带门禁的产品原型设计工作流。 (`T1771T/product-prototype-pipeline`, ★0, MIT)
+- [shot-dsl](https://github.com/AppShotEditor/shot-dsl) — Layout DSL + device-frame geometry for composing editable App Store / Google Play screenshot layouts (powers appshoteditor.com) (`AppShotEditor/shot-dsl`, ★0, MIT)
+- [skill-map](https://github.com/tdfydfy/skill-map) — A lightweight, interactive meta-skill for composing AI agent skills into task-specific workflows. (`tdfydfy/skill-map`, ★0, MIT)
+- [SkillWorkflowEngine](https://github.com/GodModeAI2025/SkillWorkflowEngine) — SkillShortCuts: native macOS app for composing and running reviewed AI skill workflows with personas, quality gates, approvals and audit trails. Private researc (`GodModeAI2025/SkillWorkflowEngine`, ★3, MIT)
+- [SPELL](https://github.com/emanzione/SPELL) — A framework for describing, composing and managing your game's spells and abilities. (`emanzione/SPELL`, ★43, MIT)
+- [strata-studio](https://github.com/evo-Vonish/strata-studio) — A human–AI collaborative visual web creation engine for extracting, editing, composing, and exporting real HTML/CSS/JS. (`evo-Vonish/strata-studio`, ★1, UNKNOWN)
+- [vibe-music](https://github.com/ipqnkhkssnh/vibe-music) — Agent skill + zero-dependency CLI for composing, arranging, and playing multi-instrument music from plain-text scores. 26 instruments, WAV output. (`ipqnkhkssnh/vibe-music`, ★0, MIT)
+- [write-audio-pro](https://github.com/haocker/write-audio-pro) — 🤖 AI Agent Skill — 用代码写乐谱、用真实采样音源渲染成品音乐（钢琴/弦乐/管弦/抒情）。Agent Skill for composing music in Python with real sampled instruments (FluidSynth + SoundFont). (`haocker/write-audio-pro`, ★0, MIT)
+- [x-article-composer](https://github.com/artseabra/x-article-composer) — Agent skill for reliably composing and verifying unpublished X Articles with native formatting and a never-publish boundary. (`artseabra/x-article-composer`, ★1, MIT)

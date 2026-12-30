@@ -1,4 +1,24 @@
 # faculty
 
-0 skill(s) in this category.
+20 skill(s) in this category.
 
+- [agoge-d2l-faculty-skill](https://github.com/Sand-Point-Studios-LLC/agoge-d2l-faculty-skill) — AI-agent skill and kit for rolling a Brightspace (D2L) course forward to a new term (`Sand-Point-Studios-LLC/agoge-d2l-faculty-skill`, ★0, Apache-2.0)
+- [arun_school_website](https://github.com/chandrikaamara/arun_school_website) — Arunodaya School Website is a Firebase-based role-driven school management system where the organizer adds faculty, faculty adds students, and each user logs in (`chandrikaamara/arun_school_website`, ★0, MIT)
+- [campus-commons](https://github.com/ai-campus-index/campus-commons) — Practical AI skills and agent workflows for higher education. Built by AI Campus Index for faculty, students, and campus teams. Try a skill, share what works, a (`ai-campus-index/campus-commons`, ★1, MIT)
+- [careerbridge-academic](https://github.com/fahim6285/careerbridge-academic) — Source-grounded AI agent for academic job hunting: verifies openings, checks eligibility, maps portal fields, drafts tailored applications and tracks follow-ups (`fahim6285/careerbridge-academic`, ★0, MIT)
+- [course-file-toolkit](https://github.com/MouDean/course-file-toolkit) — A reusable faculty workflow for course-file folders, Word checklists, verified student rosters, and template-preserving CRC updates. (`MouDean/course-file-toolkit`, ★0, MIT)
+- [diploma-os](https://github.com/alizss/diploma-os) — Stupid-simple A-to-Z operating system & Agent Skill for writing, revising, and defending a Bachelor's or Master's thesis (SLO + ENG). Persistent AI memory, dyna (`alizss/diploma-os`, ★0, MIT)
+- [faculty](https://github.com/lonlydwolf/faculty) — Skills I built because I wished they existed. (`lonlydwolf/faculty`, ★1, MIT)
+- [filkom-ai-agent-orchestrator](https://github.com/semmytaju/filkom-ai-agent-orchestrator) — AI-powered Multi-Agent Orchestration Platform for the faculty combining dynamic role-based AI agent orchestration. (`semmytaju/filkom-ai-agent-orchestrator`, ★0, UNKNOWN)
+- [grant-diagnosis](https://github.com/crce-ux/grant-diagnosis) — NSFC grant proposal diagnosis (not writing): ten-layer logic audit, architecture separation, medical-faculty layers, and de-AI rewriting with protected-token di (`crce-ux/grant-diagnosis`, ★0, MIT)
+- [junior-faculty-agent](https://github.com/242742532Celestia/junior-faculty-agent) — An open-source local agent for university teachers and researchers: lesson plans, exam papers, grant applications, journal submissions — every deliverable has m (`242742532Celestia/junior-faculty-agent`, ★0, NOASSERTION)
+- [law-faculty-skills](https://github.com/pennai-law/law-faculty-skills) — Skills for AI assistants that help law faculty write exams, build class problems, and prepare for class. Penn Carey Law AI Project. (`pennai-law/law-faculty-skills`, ★0, NOASSERTION)
+- [medical-exam-teacher-toolkit](https://github.com/abmarkguo/medical-exam-teacher-toolkit) — Medical Exam Teacher Toolkit - acquire, analyze, summarize & teach Chinese Clinical Physician Licensing Exam questions | 医考考题分析讲解工具箱 (`abmarkguo/medical-exam-teacher-toolkit`, ★1, MIT)
+- [OpenPersona](https://github.com/acnlabs/OpenPersona) — OpenPersona — Open four-layer AI persona framework. Create, compose, and orchestrate AI personas with Soul / Body / Faculty / Skill architecture. Compatible wit (`acnlabs/OpenPersona`, ★65, MIT)
+- [peer](https://github.com/KeWang0622/peer) — peer — a research agent that lives in your terminal. Not a coding agent. For PhD students, postdocs, faculty, industry researchers. Local-first. BYOK. Apache 2. (`KeWang0622/peer`, ★2, NOASSERTION)
+- [Resume](https://github.com/VanHakobyan/Resume) — ( Software Engineer, Back-End developer (.NET, .NET CORE)) (`VanHakobyan/Resume`, ★14, UNKNOWN)
+- [scele-cli](https://github.com/andrew4opensource/scele-cli) — A CLI tool for SCELE - Faculty of Computer Science, Universitas Indonesia (`andrew4opensource/scele-cli`, ★19, MIT)
+- [sisurat-cli](https://github.com/andrew4opensource/sisurat-cli) — A CLI tool for SISURAT, the letter request system of the Faculty of Computer Science, Universitas Indonesia (`andrew4opensource/sisurat-cli`, ★0, MIT)
+- [The_game_of_Nim_-_Multi_agent_implementation](https://github.com/ilijavuk/The_game_of_Nim_-_Multi_agent_implementation) — This is a project made for the Multiagent Systems course during my third semester of the Master's program at Faculty of Organization and Informatics. What's des (`ilijavuk/The_game_of_Nim_-_Multi_agent_implementation`, ★1, UNKNOWN)
+- [university-advisor-database](https://github.com/savannahyuan17-afk/university-advisor-database) — 带证据约束的海外高校教职人员采集管线 | Evidence-constrained faculty data pipeline (AI agent skill) (`savannahyuan17-afk/university-advisor-database`, ★0, MIT)
+- [write-column-faculty](https://github.com/methylo/write-column-faculty) — 학보·소식지·신문 칼럼을 초안부터 제출 전 점검까지 쓰는 교수용 Claude 스킬 (대학 칼럼 쓰기) (`methylo/write-column-faculty`, ★2, NOASSERTION)

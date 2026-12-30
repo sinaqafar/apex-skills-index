@@ -1,4 +1,19 @@
 # accountants
 
-0 skill(s) in this category.
+15 skill(s) in this category.
 
+- [abogado-resp-chile-skill](https://github.com/NyxAlongNymph49529/abogado-resp-chile-skill) — Skill de IA para Claude y Gemini que orienta sobre derecho chileno y redacta borradores de escritos, recursos, cartas y reclamos. No reemplaza a un abogado: con (`NyxAlongNymph49529/abogado-resp-chile-skill`, ★23, UNKNOWN)
+- [accountant-website-skill](https://github.com/handlagency/accountant-website-skill) — Free Claude skill from HandL Agency: build a cinematic homepage for a UK accountancy or bookkeeping firm that ranks for [service] in [town]. (`handlagency/accountant-website-skill`, ★0, MIT)
+- [ai-at-work](https://github.com/ewoibuilds/ai-at-work) — Free AI assistants (skills and prompts) for 13 jobs: teachers, accountants, lawyers, nurses, HR, SMEs and more. Free tools first, privacy first. (`ewoibuilds/ai-at-work`, ★0, MIT)
+- [australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) — 130 agent skills for Australian accountants. Prepare workpapers for BAS, month-end close, payroll, FBT, Division 7A and trusts with primary sources and reviewer (`ryanduguid/australian-accounting-skills`, ★30, Apache-2.0)
+- [awesome-ke-toan](https://github.com/hoanganh8389/awesome-ke-toan) — Awesome Kế Toán: open AI skills for Vietnamese accountants and retail business owners — e-invoice reading, bank reconciliation, Tết gift-box costing; tested, wi (`hoanganh8389/awesome-ke-toan`, ★1, MIT)
+- [claude-job-packs](https://github.com/operatorkitshq/claude-job-packs) — Ready-made Claude skill packs for accountants, lawyers, bankers, IT teams, engineers, real estate agents and online stores. Free sample skills (EN + FR). (`operatorkitshq/claude-job-packs`, ★0, NOASSERTION)
+- [claude-skills](https://github.com/StudiOnzz/claude-skills) — 474 free Claude skills for 464 jobs: accountants, lawyers, nurses, engineers, teachers, trades and more. From the StudiOnzz library of 2,300+ skills. (`StudiOnzz/claude-skills`, ★1, MIT)
+- [claude-skills](https://github.com/aiprofessions/claude-skills) — 10 tested Claude Skills for professionals (accountants, lawyers, healthcare…) in EN, ES, FR, PT. CC BY 4.0. (`aiprofessions/claude-skills`, ★1, CC-BY-4.0)
+- [Claudio-Assistant](https://github.com/JoeBosi/Claudio-Assistant) — Turn Claude Code into an autonomous office assistant for any profession (lawyers, accountants, architects, consultants…). Learns from your work, local memory, p (`JoeBosi/Claudio-Assistant`, ★0, MIT)
+- [finance-skill-library](https://github.com/cloudsquid/finance-skill-library) — Claude skills for controllers and accountants: close, AP, AR, audit, and manufacturing & CPG finance. (`cloudsquid/finance-skill-library`, ★4, MIT)
+- [fortax-skills](https://github.com/amit-voais/fortax-skills) — 49 skills for Indian chartered accountants (GST, ITR, TDS, MCA, payroll, audit) for Claude and Codex — by Fortax (`amit-voais/fortax-skills`, ★4, Apache-2.0)
+- [orla-finance-ai-recipes](https://github.com/cheetah-trade/orla-finance-ai-recipes) — AI recipes for people who run a company's finances: prompts and skills checked on sample files with answer keys (`cheetah-trade/orla-finance-ai-recipes`, ★0, NOASSERTION)
+- [plugins-completeaitraining.com](https://github.com/nexibeo/plugins-completeaitraining.com) — Free AI plugins for your job, for Claude and ChatGPT: skills, ready-made prompts and an app to build for accountants, lawyers, teachers and more. By Complete AI (`nexibeo/plugins-completeaitraining.com`, ★0, NOASSERTION)
+- [skills](https://github.com/hazlijohar95/skills) — Skills For Better Accountants: agent skills for closing real books, not vibe bookkeeping. (`hazlijohar95/skills`, ★1, MIT)
+- [structured-vibe-accounting](https://github.com/tmarsteller/structured-vibe-accounting) — A Claude skill that guides accountants through substantive work via a structured six-phase process with approval gates and workpaper artifacts as audit trail. (`tmarsteller/structured-vibe-accounting`, ★0, MIT)

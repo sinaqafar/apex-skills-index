@@ -1,4 +1,17 @@
 # directors
 
-0 skill(s) in this category.
+13 skill(s) in this category.
 
+- [ai-board-of-directors](https://github.com/arm-pz/ai-board-of-directors) — Agent skill for an AI Board of Directors: five simulated mental-model seats (Munger, Hormozi, MrBeast, Musk, Jobs) pressure-test product, content, growth, prici (`arm-pz/ai-board-of-directors`, ★0, MIT-0)
+- [ai-film-drama-creator-skill](https://github.com/chiquitalpmihor1196-blip/ai-film-drama-creator-skill) — AI Film / Short Drama / Comic Drama Virtual Film Crew Skill — 8 crew roles, 5-gate Proposal-First SOP, 14 iconic directors' color palettes, LibTV/Jimeng canvas  (`chiquitalpmihor1196-blip/ai-film-drama-creator-skill`, ★0, MIT)
+- [cmo-studio](https://github.com/MxrTerry/cmo-studio) — A skill for Claude that turns an idea, a link or your phone clips into a finished video: real footage, voice, music, colour, sound. With directors who can say n (`MxrTerry/cmo-studio`, ★0, NOASSERTION)
+- [daytrader-skill](https://github.com/Ultra-Smashed/daytrader-skill) — 11 Claude-Skills fürs Daytrading an XETRA (und US): Scanner, Ad-hoc-News, Directors' Dealings, Einstieg/Ausstieg, Zeitmaschine mit 10.000 Simulationen, Position (`Ultra-Smashed/daytrader-skill`, ★8, MIT)
+- [directorate](https://github.com/NapolianAdmin/directorate) — Multi-agent orchestration for coding agents: a boss/chief agent plans a mission, delegates to specialist directors, verifies every report against the actual dif (`NapolianAdmin/directorate`, ★0, MIT)
+- [enterprise-leadership-skills](https://github.com/pinguxx/enterprise-leadership-skills) — Portable, vendor-neutral Agent Skills and deterministic audit scripts for IT Directors, Delivery Managers, and Engineering Leaders scaling AI-assisted engineeri (`pinguxx/enterprise-leadership-skills`, ★0, NOASSERTION)
+- [folio-mcp](https://github.com/OrdalieTech/folio-mcp) — Company register lookup for AI agents over MCP: directors, filings, accounts, ownership, sanctions. SIREN, SIRET, Companies House, LEI. (`OrdalieTech/folio-mcp`, ★1, MIT)
+- [ICRA_PROJECT](https://github.com/phyulwin/ICRA_PROJECT) — Internet Culture Reference Agent (IRCA) that analyzes screenplay scenes and finds relevant real-world memes, viral moments, and cultural references to inspire d (`phyulwin/ICRA_PROJECT`, ★0, Apache-2.0)
+- [soya](https://github.com/soyoungzsy/soya) — 🐳 SOYA Personal Board — your private board of directors: 12 great minds from history for decisions, morning meetings & card vault. DeepSeek Harness preset + por (`soyoungzsy/soya`, ★5, MIT)
+- [theboardroom](https://github.com/kevinmhorvath/theboardroom) — An AI executive board of directors for Claude - five persona sub-agents (CEO, CFO, COO, CLO, CISO) vet business ideas and deliver a Go/No-Go board memo (`kevinmhorvath/theboardroom`, ★4, MIT)
+- [theme-factory-addon](https://github.com/patrickkrebs/theme-factory-addon) — Expansion pack of 100 curated color/font themes for Anthropic's theme-factory skill — 14 categories (aesthetic, brands, code-editor, painters, film directors).  (`patrickkrebs/theme-factory-addon`, ★25, Apache-2.0)
+- [tvr-skills-agent-advisory-council](https://github.com/nzanepro/tvr-skills-agent-advisory-council) — Claude Code plugin and Agent Skill that runs a simulated advisory council on a decision: board, C-suite, customer segments, competitors, critics and regulators  (`nzanepro/tvr-skills-agent-advisory-council`, ★1, MIT)
+- [uk-due-diligence-mcp](https://github.com/paulieb89/uk-due-diligence-mcp) — UK due diligence MCP server — Companies House, Charity Commission, The Gazette, HM Land Registry, disqualified directors and sanctions screening. (`paulieb89/uk-due-diligence-mcp`, ★4, MIT)

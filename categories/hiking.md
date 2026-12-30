@@ -1,4 +1,17 @@
 # hiking
 
-0 skill(s) in this category.
+13 skill(s) in this category.
 
+- [backcountry-trip-planner](https://github.com/LorchZachery/backcountry-trip-planner) — Hiking trip planner agent skill: hiking time calculator (Naismith, Tobler, Munter), turnaround time before sunset, NWS weather, avalanche forecast, gear list an (`LorchZachery/backcountry-trip-planner`, ★0, MIT)
+- [claude-mountaineering-skills](https://github.com/dreamiurg/claude-mountaineering-skills) — Automates mountain route research for North American peaks. Aggregates data from 10+ mountaineering sources to generate detailed route beta reports with weather (`dreamiurg/claude-mountaineering-skills`, ★36, MIT)
+- [glade-outdoors-mcp](https://github.com/GladeOutdoors/glade-outdoors-mcp) — MCP server, Claude Code plugin and agent skill for finding UK woodland, nature reserves, parks and trails — 443,000+ outdoor places across England, Scotland and (`GladeOutdoors/glade-outdoors-mcp`, ★0, MIT)
+- [gpx-file-fixer](https://github.com/LorchZachery/gpx-file-fixer) — GPX file fixer agent skill: merge GPX files, convert FIT, KML, KMZ, TCX and GeoJSON to GPX, reduce points, add elevation, trim, split, reverse, remove GPS spike (`LorchZachery/gpx-file-fixer`, ★0, MIT)
+- [guizang-sports-skill](https://github.com/op7418/guizang-sports-skill) — 🚴 Claude Code / Codex skill for FIT & KML sports analysis — cycling, running, hiking, sensor and grade insights, local 3D route reports, PNG & H.264 MP4 exports (`op7418/guizang-sports-skill`, ★160, AGPL-3.0)
+- [hiking-weather-check](https://github.com/shadowxx789/hiking-weather-check) — Agent Skill for hiking weather risk and gear checks: GPX + 4 Open-Meteo models → GO/CAUTION/NO-GO, hourly precipitation, turnaround time and a PDF brief. 徒步气象风控 (`shadowxx789/hiking-weather-check`, ★0, MIT)
+- [inglite-china-trekking](https://github.com/Vibetool/inglite-china-trekking) — Agent skill to plan & book real multi-day treks across China via Inglite — search routes, read deep guides, get China trekking intel, start a real trip. Works w (`Vibetool/inglite-china-trekking`, ★0, MIT)
+- [langchain-hiking-agent](https://github.com/Shahrukh19S/langchain-hiking-agent) — Local, zero-cost hiking day planner built with LangChain 1.x create_agent: web-grounded trail + weather search, short-term memory, typed JSON output, and multim (`Shahrukh19S/langchain-hiking-agent`, ★0, MIT)
+- [printable-topo-map](https://github.com/LorchZachery/printable-topo-map) — Printable topo map agent skill: turn a GPX, KML or GeoJSON route into a print-ready PDF with contours, shaded relief, your track, a UTM grid and scale bars on L (`LorchZachery/printable-topo-map`, ★0, MIT)
+- [skills](https://github.com/whtsky/skills) — A collection of agent skills. Mostly vibe coded. (`whtsky/skills`, ★1, UNKNOWN)
+- [trail-route-planner](https://github.com/sdanpo/trail-route-planner) — A Claude Code skill that turns 'find me runs near the hotel' into verified, navigable GPX plans — real OSM trail geometry, difficulty audited in metres of hard  (`sdanpo/trail-route-planner`, ★2, MIT)
+- [trailpack-finder-skill](https://github.com/unativ/trailpack-finder-skill) — Skill for AI agents: find and compare hiking backpacks with Trailpack Finder data (450 packs, maker specs, torso fit, dated prices). MCP server and HTTP API inc (`unativ/trailpack-finder-skill`, ★0, UNKNOWN)
+- [tripmap-garmin](https://github.com/zmacario/tripmap-garmin) — Claude Code plugin that makes Garmin maps for a hike or road trip from OpenStreetMap: contour lines, water and hospitals, GPX and an emergency sheet (PDF) (`zmacario/tripmap-garmin`, ★0, MIT)

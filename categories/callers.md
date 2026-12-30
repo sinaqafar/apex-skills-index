@@ -1,4 +1,20 @@
 # callers
 
-0 skill(s) in this category.
+16 skill(s) in this category.
 
+- [agent-enforcement-audit](https://github.com/DrJieTao/agent-enforcement-audit) — Which of your agent's checks can stop a run? A standard-library scanner that traces callers. The audited bundles and the failures ship with it. (`DrJieTao/agent-enforcement-audit`, ★0, Apache-2.0)
+- [agent-outbox](https://github.com/conn-castle/agent-outbox) — Agent Outbox is an asynchronous review queue for automated agents. Callers submit questions or approval requests, then retrieve your response when their workflo (`conn-castle/agent-outbox`, ★0, NOASSERTION)
+- [code-impact-radius](https://github.com/Faris-Alanazi/code-impact-radius) — Know what breaks before you rename it. A precise TypeScript symbol-reference tool — definition, calls, imports, re-exports, transitive callers — as text, JSON,  (`Faris-Alanazi/code-impact-radius`, ★2, MIT)
+- [code-search](https://github.com/wangfenghuan/code-search) — Code intelligence MCP server — let AI assistants explore your entire codebase, find callers, and trace impact in one query. (`wangfenghuan/code-search`, ★1, MIT)
+- [cross-check](https://github.com/jamieafk/cross-check) — Code review by the other vendor's model: Astra for Claude Code callers, Fable for Codex callers, or both with an arbiter. A skill for Claude Code and Codex. (`jamieafk/cross-check`, ★0, Apache-2.0)
+- [EverOS-Tools](https://github.com/EverMind-AI/EverOS-Tools) — Official EverOS developer tools for AI coding assistants: migrate EverOS Cloud callers from the v1 API to v2 (Python SDK and raw HTTP), with a scan-only impact  (`EverMind-AI/EverOS-Tools`, ★6, Apache-2.0)
+- [luaumap](https://github.com/zunxo7/luaumap) — Token-cheap code map of Roblox/Luau (Rojo) projects for AI coding agents (Claude Code, Codex, Cursor, Copilot, Gemini CLI and more): module summaries, callers,  (`zunxo7/luaumap`, ★1, MIT)
+- [mcp-gateway](https://github.com/mcp-gateways/mcp-gateway) — What an MCP gateway is: how it authenticates callers, applies access policy per tool, holds upstream credentials, and logs each call, with every claim linked to (`mcp-gateways/mcp-gateway`, ★0, CC-BY-4.0)
+- [moon-tool-recovery](https://github.com/biao994/moon-tool-recovery) — Agent tool calls can finish UNKNOWN. Probe the side-effect log and return Skip, Retry, or HumanQueue; callers carry out the decision. (`biao994/moon-tool-recovery`, ★0, MIT)
+- [opencode-forge-graph](https://github.com/ImbaNagibator/opencode-forge-graph) — Forge Graph for OpenCode: local TS/JS code graph with impact, callers, search and trace tools, wired into Forge Contract, Lessons and Pilot. (`ImbaNagibator/opencode-forge-graph`, ★0, MIT)
+- [QAMap](https://github.com/IvoryCanvas/QAMap) — Local pull-request review brief for coding agents: the diff, the tests and callers of changed code, and change signals in one report. No LLM call, no upload. Cl (`IvoryCanvas/QAMap`, ★23, MIT)
+- [Self-healing-LLM-gateway](https://github.com/HarshaVardhanRobba/Self-healing-LLM-gateway) — When a model provider goes down, callers keep getting answers: 100% availability instead of 0% during a outage latency. An OpenAI-compatible gateway that routes (`HarshaVardhanRobba/Self-healing-LLM-gateway`, ★1, MIT)
+- [skill-dedup](https://github.com/zky882/skill-dedup) — Fast, zero-dependency AI Skill (SKILL.md) deduplicator & auditor — cuts token bloat, redirects callers, and archives duplicates with one-click rollback. (`zky882/skill-dedup`, ★1, MIT)
+- [tapclause](https://github.com/brandon-wsc/tapclause) — Structured Hong Kong credit-card facts over MCP — callers rank, TapClause returns records (`brandon-wsc/tapclause`, ★0, MIT)
+- [vela-skill](https://github.com/dbhq-uk/vela-skill) — Compiler-exact code search for Claude Code and Codex, over a SCIP index - definitions, references, direct callers and implementations. .NET natively through Ros (`dbhq-uk/vela-skill`, ★5, MIT)
+- [voice-agent-evals](https://github.com/spiritcoder666/voice-agent-evals) — Evaluate phone & voice AI agents before real callers do: launch verdict, evidence for every finding, real-call replay, CI gate. Pipecat, LiveKit, Vapi, Retell.  (`spiritcoder666/voice-agent-evals`, ★4, MIT)

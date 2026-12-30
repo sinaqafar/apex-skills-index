@@ -1,4 +1,31 @@
 # tensorflow
 
-0 skill(s) in this category.
+27 skill(s) in this category.
 
+- [ai-chatbot-colab](https://github.com/Kacu1137/ai-chatbot-colab) — Build an intent-based chatbot in Google Colab with TensorFlow and a neon Matrix UI for clear NLP learning and rapid prototyping (`Kacu1137/ai-chatbot-colab`, ★0, UNKNOWN)
+- [Autonomous-Vehicles-Adaptive-Cruise-Control](https://github.com/kochlisGit/Autonomous-Vehicles-Adaptive-Cruise-Control) — An implementation of an Autonomous Vehicle Agent in CARLA simulator, using TF-Agents (`kochlisGit/Autonomous-Vehicles-Adaptive-Cruise-Control`, ★38, UNKNOWN)
+- [before-evening](https://github.com/omuryildirim/before-evening) — A simple Javascript car game combined with an autonomous driving agent powered by Tensorflow.js (`omuryildirim/before-evening`, ★5, MIT)
+- [CarlaSimulator-Playground](https://github.com/Matesxs/CarlaSimulator-Playground) — Carla simulator playground in python to train AI agents to not crash in carla environment using Q deep learning in keras (`Matesxs/CarlaSimulator-Playground`, ★2, MIT)
+- [CartPole-v0-Reinforcement-Learning](https://github.com/Palak-15/CartPole-v0-Reinforcement-Learning) — It is tensorflow implementation of Actor-Critic Method. (`Palak-15/CartPole-v0-Reinforcement-Learning`, ★4, UNKNOWN)
+- [Charles](https://github.com/naclcaleb/Charles) — The codebase for Charles - from frontend to backend (`naclcaleb/Charles`, ★1, UNKNOWN)
+- [chatbots](https://github.com/rrivera1849/chatbots) — Contains various chatbot implementations for both retrieval-based and generative agents. (`rrivera1849/chatbots`, ★0, MIT)
+- [Claude-OpenAI-Code](https://github.com/RKIX3/Claude-OpenAI-Code) — Đại lý (`RKIX3/Claude-OpenAI-Code`, ★0, BSL-1.0)
+- [DQN-Deep-Q-Network-Atari-Breakout-Tensorflow](https://github.com/andi611/DQN-Deep-Q-Network-Atari-Breakout-Tensorflow) — Training a vision-based agent with the Deep Q Learning Network (DQN) in Atari's Breakout environment, implementation in Tensorflow. (`andi611/DQN-Deep-Q-Network-Atari-Breakout-Tensorflow`, ★18, MIT)
+- [DRL](https://github.com/cgel/DRL) — A collection of Deep Reinforcement Learning algorithms implemented in tensorflow. Very extensible. High performing DQN implementation. (`cgel/DRL`, ★29, UNKNOWN)
+- [f1tenth-RL-BDI](https://github.com/MichaelBosello/f1tenth-RL-BDI) — Implementation of a BDI driver agent that uses BDI plans for high-level path planning and Reinforcement Learning for low-level control. Environment: f1tenth car (`MichaelBosello/f1tenth-RL-BDI`, ★8, LGPL-3.0)
+- [flock-alpr-toolkit](https://github.com/Xswexx/flock-alpr-toolkit) — Provide tools and redacted documents for community research and governance of automated license plate recognition systems with adaptable formats. (`Xswexx/flock-alpr-toolkit`, ★3, NOASSERTION)
+- [hbg-classical-poem-silk-video](https://github.com/Wildenbust542/hbg-classical-poem-silk-video) — Automatically generate cinematic 1080×1920 classical Chinese poem videos with AI-powered image generation, video synthesis, and ambient audio. (`Wildenbust542/hbg-classical-poem-silk-video`, ★0, MIT)
+- [human-distillation-skills](https://github.com/urbanlegendshoestringfungus3210/human-distillation-skills) — Extract personality traits, decision frameworks, and communication patterns from digital data to build human-like AI models. (`urbanlegendshoestringfungus3210/human-distillation-skills`, ★0, UNKNOWN)
+- [litert-skill](https://github.com/farmhutsoftwareteam/litert-skill) — Claude Code skill for Google LiteRT - on-device AI/ML deployment framework (`farmhutsoftwareteam/litert-skill`, ★1, MIT)
+- [llm-genai-agentic-ai-course](https://github.com/Yasir-Shabir/llm-genai-agentic-ai-course) — Beginner-to-advanced LLM, Generative AI & Agentic AI course in Python/TensorFlow — Transformers, RAG, fine-tuning, AI agents, MCP, LLMOps, with hands-on noteboo (`Yasir-Shabir/llm-genai-agentic-ai-course`, ★0, MIT)
+- [MachineLearning_and_DeepLearning](https://github.com/RohanNK86/MachineLearning_and_DeepLearning) —  (`RohanNK86/MachineLearning_and_DeepLearning`, ★1, UNKNOWN)
+- [metricrule-agent-go](https://github.com/MetricRule/metricrule-agent-go) — An agent that exports telemetry for served ML models in TFServing and KFServing. (`MetricRule/metricrule-agent-go`, ★10, Apache-2.0)
+- [ml-architecture-diagram-skill](https://github.com/Ztsdut/ml-architecture-diagram-skill) — Agent Skill and toolkit for generating publication-ready, editable ML architecture diagrams from model code. (`Ztsdut/ml-architecture-diagram-skill`, ★6, MIT)
+- [multimodal-agent](https://github.com/sakhileln/multimodal-agent) — A beginner-friendly project to build a simple multimodal AI agent. 🦾 (`sakhileln/multimodal-agent`, ★4, GPL-3.0)
+- [pi-psst](https://github.com/twylatrumpetlike730/pi-psst) — Inject vault secrets into bash commands and scrub sensitive data from AI agent outputs automatically. (`twylatrumpetlike730/pi-psst`, ★0, UNKNOWN)
+- [Q-Learning-NN-covid-simulator](https://github.com/AVrachimis/Q-Learning-NN-covid-simulator) — Double Q-Learning Agent with Function Approximation using Neural Networks (`AVrachimis/Q-Learning-NN-covid-simulator`, ★0, UNKNOWN)
+- [repro-lens](https://github.com/00200200/repro-lens) — Static reproducibility checks, experiment replay, and verification for ML pipelines. (`00200200/repro-lens`, ★45, MIT)
+- [sign-language-agent-skill](https://github.com/Bfarez21/sign-language-agent-skill) — Deletreo manual (Alfabeto / Dactilología): Señas estáticas que forman letras. (`Bfarez21/sign-language-agent-skill`, ★1, UNKNOWN)
+- [skillz](https://github.com/mugoherick12-boop/skillz) — 🛠️ Enable skills in any MCP client with Skillz, a server converting Claude-style skills into callable tools for seamless integration. (`mugoherick12-boop/skillz`, ★4, MIT)
+- [Swift-Concurrency-Agent-Skill](https://github.com/ghostineyt/Swift-Concurrency-Agent-Skill) — Improve AI coding assistants by providing accurate Swift concurrency guidance, covering async/await, actors, task groups, and common LLM errors. (`ghostineyt/Swift-Concurrency-Agent-Skill`, ★1, MIT)
+- [xlang](https://github.com/xlang-foundation/xlang) — A next-generation dynamic and high-performance language for AI and IOT with natural born distributed computing ability. (`xlang-foundation/xlang`, ★74, Apache-2.0)
