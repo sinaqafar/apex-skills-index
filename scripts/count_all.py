@@ -25,6 +25,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -51,9 +52,17 @@ def search(query: str, page: int = 1, per_page: int = 100) -> dict:
     if os.environ.get("GITHUB_TOKEN"):
         headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
     req = urllib.request.Request(url, headers=headers)
-    _last_search = time.time()
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    for attempt in range(8):
+        _last_search = time.time()
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (403, 429) or attempt == 7:
+                raise
+            wait = min(60 * (attempt + 1), 300)
+            print(f"search rate limited ({exc.code}), waiting {wait}s", flush=True)
+            time.sleep(wait)
 
 
 def load_state() -> dict:
