@@ -63,3 +63,20 @@ def test_collector_frontmatter_and_shard_math():
     records = list(range(588))
     shards = [[i for i in records if i % 32 == s] for s in range(32)]
     assert sorted(i for shard in shards for i in shard) == records
+
+
+def test_code_search_size_splitting_covers_range():
+    from code_discover import split_range
+    assert split_range(5, 5) is None
+    # recursive splitting partitions the range with no gaps or overlaps
+    leaves, stack = [], [(0, 100000)]
+    while stack:
+        lo, hi = stack.pop()
+        if hi - lo <= 10:
+            leaves.append((lo, hi))
+        else:
+            stack.extend(split_range(lo, hi))
+    leaves.sort()
+    assert leaves[0][0] == 0 and leaves[-1][1] == 100000
+    assert all(leaves[i][1] + 1 == leaves[i + 1][0]
+               for i in range(len(leaves) - 1))

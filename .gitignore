@@ -3,3 +3,5 @@ __pycache__/
 data/collect-*.json
 collect-shard-*.json
 data/count-all/
+data/code-discover/
+artifacts/

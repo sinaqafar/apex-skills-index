@@ -1,0 +1,109 @@
+name: Code search filename SKILL.md (all GitHub)
+
+# Discovers every SKILL.md on GitHub via code search, including
+# repositories with no skill topic. The size space is partitioned
+# geometrically across shards; each shard splits its range adaptively
+# until every slice fits under the 1,000-result code-search cap.
+# Each shard has its own GITHUB_TOKEN rate budget.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: probe (totals only) or enumerate (full listing)
+        default: "probe"
+      shards:
+        description: Number of shards (max 256)
+        default: "256"
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    if: inputs.mode == 'probe'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe code search totals
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/code_discover.py probe
+
+  prepare:
+    if: inputs.mode == 'enumerate'
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.slices.outputs.matrix }}
+    steps:
+      - id: slices
+        env:
+          SHARDS: ${{ inputs.shards }}
+        run: |
+          python3 - <<'PY'
+          import json, math, os
+          shards = min(int(os.environ["SHARDS"]), 256)
+          # Geometric partition of file sizes 0..100MB: dense small sizes
+          # get narrow ranges, the sparse tail gets wide ones.
+          lo_bound, hi_bound = 0, 100_000_000
+          edges = [lo_bound]
+          for i in range(1, shards):
+              edges.append(int(100 * (hi_bound / 100) ** (i / shards)))
+          edges.append(hi_bound + 1)
+          slices = []
+          for i in range(shards):
+              lo, hi = edges[i], edges[i + 1] - 1
+              if hi >= lo:
+                  slices.append({"lo": lo, "hi": hi})
+          print(f"{len(slices)} size slices")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+              fh.write("matrix=" + json.dumps({"include": slices}) + "\n")
+          PY
+
+  enumerate:
+    if: inputs.mode == 'enumerate'
+    needs: prepare
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 256
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Enumerate size ${{ matrix.lo }}..${{ matrix.hi }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: >
+          python scripts/code_discover.py enumerate
+          --size-min ${{ matrix.lo }} --size-max ${{ matrix.hi }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: code-${{ matrix.lo }}-${{ matrix.hi }}
+          path: data/code-discover/
+          if-no-files-found: ignore
+
+  merge:
+    if: inputs.mode == 'enumerate' && always()
+    needs: enumerate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Merge shard results
+        run: python scripts/merge_code_discover.py
+      - name: Commit summary
+        run: |
+          git config user.name "apex-skills-index[bot]"
+          git config user.email "actions@github.com"
+          git add data/code-search-summary.json data/code-search-repos.json.gz
+          git diff --cached --quiet || git commit -m "data: code-search SKILL.md universe summary"
+          git pull --rebase origin main || true
+          git push
