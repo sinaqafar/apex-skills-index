@@ -63,7 +63,10 @@ def build(skills: list[dict], out_dir: Path | None = None,
              "| Category | Skills |", "|---|---:|"]
     for category in sorted(by_category):
         index.append(f"| [{category}](categories/{category_filename(category)}) | {len(by_category[category])} |")
-    (ROOT / "INDEX.md").write_text("\n".join(index) + "\n", encoding="utf-8")
+    # Only the real build (default output dir) rewrites the repo INDEX.md;
+    # tests building into a temp dir must not clobber it.
+    if out_dir == ROOT / "categories":
+        (ROOT / "INDEX.md").write_text("\n".join(index) + "\n", encoding="utf-8")
     return {c: len(v) for c, v in by_category.items()}
 
 
