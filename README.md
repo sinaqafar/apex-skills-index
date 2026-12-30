@@ -4,18 +4,9 @@
 An auto-updating index of AI agent skills with **multi-label categories**.
 
 ## ایده اصلی / Core idea
-هر اسکیل فقط **یک رکورد** در `data/skills.json.gz` دارد، اما می‌تواند در چند دسته باشد.
-صفحه‌های `categories/` به‌صورت خودکار از همان یک رکورد ساخته می‌شوند؛
-پس اسکیلِ «game UI» هم در `categories/game.md` هست، هم در `categories/ui.md` —
-بدون کپی تکراری و بدون ناهماهنگی هنگام آپدیت.
+خب بجای اینکه هزارتا هزارتا اسکیل بریزیم رو ایجنتمون کتگوری مناسبو بهش میدیم و برا هر تسک از اسکیل کتگوری مخصوص استفاده بدون اینکه مستقیم اشغال کنه
 
-Each skill has **one canonical record** but many categories. Category pages are
-generated views, so a game-UI skill appears in both `game` and `ui`.
-
-## آپدیت خودکار / Auto-update
-GitHub Actions هر روز اسکیل‌های جدید را کشف، دسته‌بندی و ایندکس را بازسازی می‌کند
-و فقط در صورت تغییر واقعی کامیت می‌زند.
-
+## آپدیت خودکار / Auto-update با گیتهاب اکشن
 ## مجوز و ایمنی / License & safety
 این مخزن فقط **ایندکس و لینک** به منبع اصلی است؛ محتوای اسکیل‌ها کپی نمی‌شود
 مگر با مجوز صریح و ذکر منبع. درج در این فهرست گواهی ایمنی نیست —
