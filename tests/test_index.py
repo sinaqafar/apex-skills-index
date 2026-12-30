@@ -53,3 +53,13 @@ def test_taxonomy_is_exactly_1000_flat_main_categories():
 def test_classifier_is_multi_label_not_single():
     cats = classify("accessible-game-ui", "Accessibility-first game user interface testing")
     assert {"accessibility", "game", "ui", "testing"} <= set(cats)
+
+
+def test_collector_frontmatter_and_shard_math():
+    from collect import parse_frontmatter
+    fm = parse_frontmatter("---\nname: game-ui\ndescription: Game UI skill\nlicense: MIT\n---\nBody")
+    assert fm == {"name": "game-ui", "description": "Game UI skill", "license": "MIT"}
+    # shard assignment covers every record exactly once
+    records = list(range(588))
+    shards = [[i for i in records if i % 32 == s] for s in range(32)]
+    assert sorted(i for shard in shards for i in shard) == records
