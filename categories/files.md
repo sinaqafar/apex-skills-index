@@ -1,0 +1,44 @@
+# files
+
+20 skill(s) in this category.
+
+- [agent-skill-sync](https://github.com/kina-cmd/agent-skill-sync) — Scan, classify (A/B/C/D) and sync AI-agent SKILL.md files across toolchains (Codex, Claude Code, WorkBuddy). Zero-dependency Python CLI.
+  - Source: `kina-cmd/agent-skill-sync` · License: MIT · Categories: `ai`, `cli`, `code`, `files`, `python`, `skills`, `sync`
+- [agent-skills](https://github.com/uxuiprinciples/agent-skills) — Five SKILL.md files that give AI agents UX expertise: evaluate interfaces, detect UX smells, audit AI interfaces, check flows. For Cursor, Windsurf, Claude Code and kx
+  - Source: `uxuiprinciples/agent-skills` · License: UNKNOWN · Categories: `accessibility`, `agents`, `ai`, `audit`, `code`, `design`, `files`, `interfaces`, `security`, `skills`, `ui`, `ux`
+- [AI-Agent-Software-Engineer-Atlas](https://github.com/syahiidkamil/AI-Agent-Software-Engineer-Atlas) — SWE-ATLAS turns Claude Code into a senior AI software engineer agent, and runs from the same files in OpenAI Codex and Google Antigravity. Minimum lovable product by default, a fast loop with tests in the background, multi-project memory, prototype-first planning, secrets kept out of chat, CI/CD-aware deploys. One command: npx swe-atlas new-project
+  - Source: `syahiidkamil/AI-Agent-Software-Engineer-Atlas` · License: UNKNOWN · Categories: `ai`, `chat`, `code`, `devops`, `engineer`, `files`, `memory`, `planning`, `productivity`, `skills`, `software`, `ux`
+- [aiden](https://github.com/taracodlabs/aiden) — Aiden — an autonomous AI agent and work engine built solo. It can operate your browser, terminal, files, apps, APIs, skills and tools, remember context, recover from failures, automate workflows, and verify the result. Open source · AGPL-3.0.
+  - Source: `taracodlabs/aiden` · License: AGPL-3.0 · Categories: `ai`, `apis`, `browser`, `failures`, `files`, `skills`, `terminal`, `work`, `workflows`
+- [alpaca-skills](https://github.com/alpacahq/alpaca-skills) — Agent skills for Alpaca's Trading API and Broker API: drop-in SKILL.md files for AI coding assistants
+  - Source: `alpacahq/alpaca-skills` · License: Apache-2.0 · Categories: `ai`, `api`, `assistants`, `backend`, `files`, `skills`, `trading`
+- [awesome-agent-conventions](https://github.com/ItamarZand88/awesome-agent-conventions) — A curated guide to convention files AI agents read, write, and act on: AGENTS.md, CLAUDE.md, SKILL.md, llms.txt, MCP configs, rules, and examples.
+  - Source: `ItamarZand88/awesome-agent-conventions` · License: MIT · Categories: `agents`, `ai`, `configs`, `conventions`, `examples`, `files`, `research`, `skills`
+- [awesome-design-skills](https://github.com/bergside/awesome-design-skills) — List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other AI tools
+  - Source: `bergside/awesome-design-skills` · License: MIT · Categories: `ai`, `automation`, `design`, `files`, `research`, `skills`
+- [bdpan-storage](https://github.com/baidu-netdisk/bdpan-storage) — Agent Skill for Baidu Netdisk (百度网盘) — upload, download, transfer,    share, search files via natural language. Works with Claude Code,   Cursor, Codex, Gemini CLI, OpenClaw.
+  - Source: `baidu-netdisk/bdpan-storage` · License: Apache-2.0 · Categories: `ai`, `cli`, `code`, `devops`, `files`, `research`, `search`, `skills`, `storage`
+- [claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian) — Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.
+  - Source: `AgriciDaniel/claude-obsidian` · License: MIT · Categories: `ai`, `code`, `files`, `links`, `llm`, `management`, `markdown`, `notion`, `obsidian`, `skills`
+- [cre-agent-skills](https://github.com/ahacker-1/cre-agent-skills) — Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, leasing, brokerage, legal and closing workflows. Plain files for Claude Code, Codex, Grok, Gemini, ChatGPT and other AI tools.
+  - Source: `ahacker-1/cre-agent-skills` · License: Apache-2.0 · Categories: `ai`, `code`, `files`, `legal`, `skills`, `workflows`
+- [hermes-skill-deck](https://github.com/runninwithitmarketing/hermes-skill-deck) — Local macOS dashboard for your Hermes Agent skills — auto-syncs SKILL.md files from ~/.hermes, customizable top menu bar (pick your own on first launch), custom skill boxes, and a Terminal Mode AI agent. Tauri + FastAPI + React.
+  - Source: `runninwithitmarketing/hermes-skill-deck` · License: MIT · Categories: `ai`, `fastapi`, `files`, `macos`, `react`, `skills`, `tauri`, `terminal`, `web`
+- [hyperframes-motion-director](https://github.com/geekjourneyx/hyperframes-motion-director) — Agent Skill for Chinese-first HyperFrames motion-video production from articles, products, websites, and README files.
+  - Source: `geekjourneyx/hyperframes-motion-director` · License: AGPL-3.0 · Categories: `ai`, `articles`, `chinese`, `files`, `media`, `motion`, `production`, `products`, `skills`, `video`, `web`, `websites`
+- [i18next-cli](https://github.com/i18next/i18next-cli) — i18next-cli is what your agent calls and your CI checks: it finds the keys in your code, writes them into the translation files and reports what is missing.
+  - Source: `i18next/i18next-cli` · License: MIT · Categories: `ai`, `cli`, `code`, `files`, `reports`, `skills`, `translation`, `writing`
+- [LLMs-Universal-Life-Science-and-Clinical-Skills-](https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-) — We introduced first of a kind more than 2,000 SKILL.md files that give AI agents instructions for genomics, single-cell, drug discovery and clinical research tasks, with the universal BioKernel to do everything in biomedical research and discovery.
+  - Source: `mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-` · License: MIT · Categories: `agents`, `ai`, `biomedical`, `discovery`, `files`, `genomics`, `research`, `science`, `skills`, `tasks`
+- [planning-with-files](https://github.com/OthmanAdi/planning-with-files) — Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
+  - Source: `OthmanAdi/planning-with-files` · License: MIT · Categories: `agents`, `ai`, `code`, `files`, `github`, `markdown`, `planning`, `productivity`, `skills`, `tasks`, `work`
+- [SkillCorpus](https://github.com/EverMind-AI/SkillCorpus) — Open-source infrastructure that turns scattered SKILL.md files into curated, retrieval-ready agent-skill corpora—with retrieval and evaluation tooling included.
+  - Source: `EverMind-AI/SkillCorpus` · License: Apache-2.0 · Categories: `ai`, `data`, `files`, `infrastructure`, `research`, `skills`, `tooling`
+- [skillnote](https://github.com/luna-prompts/skillnote) — The open-source skill registry for AI coding agents. Create, manage, and distribute SKILL.md files across Openclaw, Claude Code, Cursor, Codex, OpenHands, Antigravity, and more.
+  - Source: `luna-prompts/skillnote` · License: MIT · Categories: `agents`, `ai`, `code`, `devops`, `files`, `skills`
+- [skills](https://github.com/skillland-io/skills) — Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.
+  - Source: `skillland-io/skills` · License: MIT · Categories: `ai`, `code`, `files`, `skills`
+- [skills](https://github.com/TerminalSkills/skills) — Open-source library of AI agent skills — SKILL.md files for Claude Code, Codex, Gemini CLI, Cursor
+  - Source: `TerminalSkills/skills` · License: Apache-2.0 · Categories: `ai`, `cli`, `code`, `files`, `skills`
+- [Unreal-Engine-5-C-Expert-Skills](https://github.com/mrSutivu/Unreal-Engine-5-C-Expert-Skills) — This repository contains nearly 100 hyper-specialized Markdown files (`SKILL.md`) designed to act as the ultimate architectural and technical brain for AI Agents (like Claude, Gemini, Antigravity) and human developers.
+  - Source: `mrSutivu/Unreal-Engine-5-C-Expert-Skills` · License: UNKNOWN · Categories: `agents`, `ai`, `files`, `game`, `markdown`, `skills`, `unreal`

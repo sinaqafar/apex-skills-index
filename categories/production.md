@@ -1,0 +1,44 @@
+# production
+
+20 skill(s) in this category.
+
+- [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+  - Source: `DeadInternetStudios/100x-engineer-skill` · License: MIT · Categories: `ai`, `code`, `engineer`, `production`, `prompts`, `skills`, `testing`
+- [agent-skills](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents.
+  - Source: `addyosmani/agent-skills` · License: MIT · Categories: `agents`, `ai`, `engineering`, `production`, `skills`
+- [AI-Skills](https://github.com/MarcoNasi/AI-Skills) — A curated collection of  150+ specialized AI Skills for software development, frontend, backend, automation, UI/UX, SEO, and DevOps. Each skill encapsulates a focused capability: generating code, templates, scripts, and production-ready workflows.
+  - Source: `MarcoNasi/AI-Skills` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `code`, `devops`, `frontend`, `marketing`, `production`, `seo`, `skills`, `software`, `templates`, `ui`, `ux`, `web`, `workflows`
+- [apexyard](https://github.com/me2resh/apexyard) — Your AI engineering org, governed. Ship agent-built code safely to production.
+  - Source: `me2resh/apexyard` · License: MIT · Categories: `ai`, `code`, `engineering`, `production`, `skills`
+- [avenoxskills](https://github.com/avenoxai/avenoxskills) — Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, monorepo review bundles, multi-chain explorer.
+  - Source: `avenoxai/avenoxskills` · License: MIT · Categories: `ai`, `bundles`, `code`, `fleets`, `media`, `production`, `skills`, `video`
+- [awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) — 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer success, procurement & document processing
+  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `corporate`, `data`, `documents`, `engineering`, `finance`, `leadership`, `legal`, `marketing`, `procurement`, `production`, `productivity`, `research`, `sales`, `skills`
+- [beyondwords](https://github.com/beyondtahir/beyondwords) — A goal-driven AI book production house for Amazon KDP: research niches, create books, publish, manage ads and deliver client services.
+  - Source: `beyondtahir/beyondwords` · License: MIT · Categories: `ai`, `books`, `marketing`, `production`, `research`, `skills`, `writing`
+- [blender-skills](https://github.com/arjun988/blender-skills) — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
+  - Source: `arjun988/blender-skills` · License: MIT · Categories: `ai`, `blender`, `code`, `game`, `media`, `production`, `skills`
+- [claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills) — Human + AI music production workflow for Suno - skills, templates, and tools
+  - Source: `bitwize-music-studio/claude-ai-music-skills` · License: CC0-1.0 · Categories: `ai`, `automation`, `media`, `music`, `production`, `skills`, `templates`
+- [claude-skills](https://github.com/jianshuo/claude-skills) — 13 Claude Code skills for video production (transcribe / translate / dub / multicam / subtitles / reframe) + WeChat publishing. Compatible with Claude Code, OpenAI Codex CLI, Cursor, Gemini.
+  - Source: `jianshuo/claude-skills` · License: MIT · Categories: `ai`, `cli`, `code`, `media`, `production`, `publishing`, `skills`, `subtitles`, `video`
+- [hive](https://github.com/aden-hive/hive) — Multi-Agent Harness for Production AI
+  - Source: `aden-hive/hive` · License: Apache-2.0 · Categories: `ai`, `automation`, `production`, `skills`
+- [hyperframes-motion-director](https://github.com/geekjourneyx/hyperframes-motion-director) — Agent Skill for Chinese-first HyperFrames motion-video production from articles, products, websites, and README files.
+  - Source: `geekjourneyx/hyperframes-motion-director` · License: AGPL-3.0 · Categories: `ai`, `articles`, `chinese`, `files`, `media`, `motion`, `production`, `products`, `skills`, `video`, `web`, `websites`
+- [OpenVideo](https://github.com/Bomx/OpenVideo) — AI video production skill for agents: HeyGen avatars, Seedance b-roll, OpenAI images, Remotion, HyperFrames, screen recording, FFmpeg captions and QC.
+  - Source: `Bomx/OpenVideo` · License: UNKNOWN · Categories: `agents`, `ai`, `avatars`, `captions`, `images`, `media`, `production`, `recording`, `skills`, `video`
+- [robotics-agent-skills](https://github.com/arpitg1304/robotics-agent-skills) — Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a harness that verifies robot code in simulation. For Claude Code, Cursor, Copilot and any SKILL.md agent.
+  - Source: `arpitg1304/robotics-agent-skills` · License: Apache-2.0 · Categories: `ai`, `assistants`, `code`, `education`, `learning`, `production`, `robotics`, `security`, `simulation`, `skills`, `software`, `testing`
+- [ros2-engineering-skills](https://github.com/dbwls99706/ros2-engineering-skills) — Agent skill for production-grade ROS 2 development. Progressive-disclosure SKILL.md covering workspace, nodes, executors, QoS, ros2_control, Nav2, MoveIt 2, real-time, and deployment. Works with Claude Code, Codex, Cursor, Gemini CLI.
+  - Source: `dbwls99706/ros2-engineering-skills` · License: Apache-2.0 · Categories: `ai`, `cli`, `code`, `deployment`, `devops`, `engineering`, `production`, `skills`
+- [sap-skills](https://github.com/secondsky/sap-skills) — Production-ready plugins for SAP development with AI coding assistants — BTP, CAP, Fiori, ABAP, HANA, Analytics Cloud, Datasphere, and more
+  - Source: `secondsky/sap-skills` · License: GPL-3.0 · Categories: `ai`, `analytics`, `assistants`, `cloud`, `data`, `devops`, `plugins`, `production`, `skills`
+- [SkillAnything](https://github.com/AgentSkillOS/SkillAnything) — Making ANY Software Skill-Native -- Auto-generate production-ready AI Agent Skills for Claude Code, OpenClaw, Codex, and more.
+  - Source: `AgentSkillOS/SkillAnything` · License: MIT · Categories: `ai`, `automation`, `code`, `production`, `skills`, `software`
+- [skills](https://github.com/scenario-labs/skills) — Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent. Plus expert tools that drive Blender, Maya, ZBrush, 3ds Max, Photoshop, After Effects, Unreal, Unity, Godot, and Roblox Studio.
+  - Source: `scenario-labs/skills` · License: MIT · Categories: `3d`, `agents`, `ai`, `audio`, `blender`, `brands`, `characters`, `game`, `godot`, `images`, `media`, `production`, `skills`, `unity`, `unreal`, `video`
+- [spring-boot-skills](https://github.com/rrezartprebreza/spring-boot-skills) — Production-grade Claude Code and Codex skills for Spring Boot developers
+  - Source: `rrezartprebreza/spring-boot-skills` · License: MIT · Categories: `ai`, `code`, `production`, `skills`, `spring`
+- [test-automation-skills-agents](https://github.com/fugazi/test-automation-skills-agents) — A practical library of agents, instructions, and skills designed specifically for QA Automation Engineers, focusing on production-oriented solutions.
+  - Source: `fugazi/test-automation-skills-agents` · License: MIT · Categories: `agents`, `ai`, `automation`, `engineers`, `production`, `qa`, `skills`, `testing`

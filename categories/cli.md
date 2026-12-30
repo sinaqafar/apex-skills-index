@@ -1,0 +1,154 @@
+# cli
+
+75 skill(s) in this category.
+
+- [agent](https://github.com/taisly/agent) — Taisly Agent Kit: MCP server, CLI, SDK, and agent docs for publishing videos to TikTok, Reels, Shorts, X, and Facebook.
+  - Source: `taisly/agent` · License: MIT · Categories: `ai`, `automation`, `backend`, `cli`, `marketing`, `media`, `publishing`, `sdk`, `server`, `skills`
+- [agent-skill-sync](https://github.com/kina-cmd/agent-skill-sync) — Scan, classify (A/B/C/D) and sync AI-agent SKILL.md files across toolchains (Codex, Claude Code, WorkBuddy). Zero-dependency Python CLI.
+  - Source: `kina-cmd/agent-skill-sync` · License: MIT · Categories: `ai`, `cli`, `code`, `files`, `python`, `skills`, `sync`
+- [Agent-Skills](https://github.com/TheGoat395/Agent-Skills) — 80 Agent Skills for frontend, accessibility, motion and QA work, with a public benchmark graded by hidden checks. Works in Codex, Claude Code, Grok Build, Gemini CLI and Cursor.
+  - Source: `TheGoat395/Agent-Skills` · License: MIT · Categories: `accessibility`, `ai`, `cli`, `code`, `design`, `frontend`, `motion`, `qa`, `skills`, `testing`, `web`, `work`
+- [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+  - Source: `sickn33/agentic-awesome-skills` · License: MIT · Categories: `ai`, `cli`, `code`, `discovery`, `plugins`, `research`, `skills`
+- [ai-skills](https://github.com/sanjay3290/ai-skills) — 24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI — databases, messaging, research, TTS, DevOps, and Google Workspace
+  - Source: `sanjay3290/ai-skills` · License: Apache-2.0 · Categories: `ai`, `cli`, `code`, `database`, `databases`, `devops`, `messaging`, `research`, `skills`
+- [ai-toolkit](https://github.com/softspark/ai-toolkit) — Professional-grade AI coding toolkit: 94 skills, 44 agents, multi-platform (Claude, Cursor, Windsurf, Copilot, Gemini, Cline, Roo Code, Aider, Augment, Antigravity, Codex CLI, opencode).
+  - Source: `softspark/ai-toolkit` · License: Apache-2.0 · Categories: `agents`, `ai`, `cli`, `code`, `skills`
+- [alyn](https://github.com/tammo1007/alyn) — The best AI skills for Claude Code, Cursor and Codex, ranked every week. CLI, Alyn MCP and skills.
+  - Source: `tammo1007/alyn` · License: MIT · Categories: `ai`, `cli`, `code`, `design`, `skills`
+- [app-store-connect-cli-skills](https://github.com/rorkai/app-store-connect-cli-skills) — Skills to automate app store deployed and everything related to it using the asc cli
+  - Source: `rorkai/app-store-connect-cli-skills` · License: MIT · Categories: `ai`, `automation`, `cli`, `devops`, `mobile`, `skills`
+- [ark-cli](https://github.com/volcengine/ark-cli) — The fastest way to put Volcengine Ark in your terminal and your AI agent — go from prompt to generated   media, multimodal answer, or deployed endpoint in a single command, no API glue code.
+  - Source: `volcengine/ark-cli` · License: Apache-2.0 · Categories: `ai`, `api`, `backend`, `cli`, `code`, `media`, `skills`, `terminal`
+- [awesome-ai-agent-skills](https://github.com/seb1n/awesome-ai-agent-skills) — 103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other Agent Skills-compatible tools. Complete SKILL.md workflows—not a link directory.
+  - Source: `seb1n/awesome-ai-agent-skills` · License: MIT · Categories: `ai`, `cli`, `code`, `github`, `research`, `skills`, `workflows`
+- [awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) — A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
+  - Source: `composio-community/awesome-codex-skills` · License: UNKNOWN · Categories: `ai`, `api`, `backend`, `cli`, `skills`, `workflows`
+- [awesome-skills](https://github.com/Sagargupta16/awesome-skills) — A curated, CI-checked list of Agent Skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI and Copilot
+  - Source: `Sagargupta16/awesome-skills` · License: CC0-1.0 · Categories: `ai`, `cli`, `code`, `research`, `skills`, `testing`
+- [bdpan-storage](https://github.com/baidu-netdisk/bdpan-storage) — Agent Skill for Baidu Netdisk (百度网盘) — upload, download, transfer,    share, search files via natural language. Works with Claude Code,   Cursor, Codex, Gemini CLI, OpenClaw.
+  - Source: `baidu-netdisk/bdpan-storage` · License: Apache-2.0 · Categories: `ai`, `cli`, `code`, `devops`, `files`, `research`, `search`, `skills`, `storage`
+- [blender-skills](https://github.com/EL4CTEO/blender-skills) — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+  - Source: `EL4CTEO/blender-skills` · License: MIT · Categories: `ai`, `animation`, `blender`, `cli`, `code`, `game`, `media`, `modeling`, `qa`, `skills`, `testing`, `workflows`
+- [build-your-harness](https://github.com/SpaceZephyr/build-your-harness) — 两个配套的 Agent Skill：一个搭 harness，一个给 harness 体检。标准 SKILL.md 格式，Claude Code / Codex / Cursor / OpenClaw 通用，脚本也能直接当 CLI 跑。五层框架 + 可视化报告，破坏性动作一律先出方案等你点头。零依赖。
+  - Source: `SpaceZephyr/build-your-harness` · License: MIT · Categories: `ai`, `cli`, `code`, `skills`
+- [claude-code-ios-dev-guide](https://github.com/keskinonur/claude-code-ios-dev-guide) — A comprehensive guide for setting up Claude Code CLI with PRD-driven workflows, extended thinking (ultrathink), and planning modes optimized for Swift/SwiftUI iOS development.
+  - Source: `keskinonur/claude-code-ios-dev-guide` · License: UNKNOWN · Categories: `ai`, `cli`, `code`, `ios`, `mobile`, `planning`, `productivity`, `skills`, `swift`, `workflows`
+- [claude-code-skills](https://github.com/VoltAgent/claude-code-skills) — Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
+  - Source: `VoltAgent/claude-code-skills` · License: MIT · Categories: `ai`, `cli`, `code`, `research`, `skills`, `teams`
+- [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) — 中文开发者首选 Claude Code / Codex / Cursor / Gemini CLI Skills 精选集：452+ 核验资源（含公众号/小红书/飞书/企微）+ 22 个一键安装原创中文技能
+  - Source: `laolaoshiren/claude-code-skills-zh` · License: MIT · Categories: `ai`, `cli`, `code`, `research`, `skills`
+- [claude-code-templates](https://github.com/davila7/claude-code-templates) — Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
+  - Source: `davila7/claude-code-templates` · License: MIT · Categories: `agents`, `ai`, `cli`, `code`, `commands`, `components`, `mods`, `settings`, `skills`, `templates`
+- [claude-skills](https://github.com/alirezarezvani/claude-skills) — 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
+  - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `agents`, `ai`, `business`, `cli`, `code`, `commands`, `compliance`, `engineering`, `finance`, `marketing`, `plugins`, `productivity`, `research`, `skills`
+- [claude-skills](https://github.com/jianshuo/claude-skills) — 13 Claude Code skills for video production (transcribe / translate / dub / multicam / subtitles / reframe) + WeChat publishing. Compatible with Claude Code, OpenAI Codex CLI, Cursor, Gemini.
+  - Source: `jianshuo/claude-skills` · License: MIT · Categories: `ai`, `cli`, `code`, `media`, `production`, `publishing`, `skills`, `subtitles`, `video`
+- [cli](https://github.com/Gitruck/cli) — 一条命令，把口播毛片变成可二次精修的剪辑工程。
+  - Source: `Gitruck/cli` · License: MIT · Categories: `ai`, `automation`, `cli`, `media`, `skills`
+- [cli](https://github.com/googleworkspace/cli) — Community CLI for Google Workspace APIs.
+  - Source: `googleworkspace/cli` · License: Apache-2.0 · Categories: `ai`, `apis`, `automation`, `backend`, `cli`, `productivity`, `research`, `skills`
+- [codeArbiter](https://github.com/arbiterForge/codeArbiter) — Open-source governance and hard gates for AI coding agents across Claude Code, Codex CLI, and Pi.
+  - Source: `arbiterForge/codeArbiter` · License: AGPL-3.0 · Categories: `agents`, `ai`, `cli`, `code`, `gates`, `governance`, `skills`
+- [codex-settings](https://github.com/feiskyer/codex-settings) — Curated skills, profiles, and config templates that supercharge Codex CLI — multi-model, deep research, image gen & browser automation.
+  - Source: `feiskyer/codex-settings` · License: MIT · Categories: `ai`, `automation`, `browser`, `cli`, `image`, `media`, `profiles`, `research`, `settings`, `skills`, `templates`
+- [compose-skill](https://github.com/aldefy/compose-skill) — Jetpack Compose Agent Skill — AI-powered coding guidance with actual androidx/androidx source code receipts. Works with Claude Code, Codex CLI, Gemini CLI, Cursor, Copilot, Windsurf, and more.
+  - Source: `aldefy/compose-skill` · License: NOASSERTION · Categories: `ai`, `cli`, `code`, `mobile`, `receipts`, `skills`
+- [connectonion](https://github.com/openonion/connectonion) — CLI is all you need. The agent CLI harness.
+  - Source: `openonion/connectonion` · License: Apache-2.0 · Categories: `ai`, `automation`, `cli`, `skills`
+- [copilot-mcp](https://github.com/VikashLoomba/copilot-mcp) — A VSCode extension that lets you find and install Agent Skills and MCP Apps to use with GitHub Copilot, Claude Code, and Codex CLI.
+  - Source: `VikashLoomba/copilot-mcp` · License: GPL-3.0 · Categories: `ai`, `backend`, `cli`, `code`, `github`, `skills`
+- [council-of-high-intelligence](https://github.com/0xNyk/council-of-high-intelligence) — Structured multi-perspective deliberation for hard decisions. Run full councils, focused triads, or duo debates across Claude Code, Codex, Gemini CLI, and OpenCode.
+  - Source: `0xNyk/council-of-high-intelligence` · License: MIT · Categories: `ai`, `cli`, `code`, `councils`, `debates`, `decisions`, `skills`
+- [css-pro-tips](https://github.com/PyModel/css-pro-tips) — Baseline-aware modern CSS Agent Skill: small SKILL.md router + on-demand references. Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode, Pi, Kiro, Pythinker Code, Aider + 70 more agents.
+  - Source: `PyModel/css-pro-tips` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `cli`, `code`, `css`, `demand`, `skills`, `web`
+- [delegate-skills](https://github.com/amElnagdy/delegate-skills) — Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.
+  - Source: `amElnagdy/delegate-skills` · License: MIT · Categories: `ai`, `cli`, `skills`
+- [easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) — 嘉立创 EDA 专业版（EasyEDA Pro）开源 AI 自动化：原理图、PCB 布局布线与工程检查，支持 CLI / Agent Skill / MCP。配套 EdaDesk Desktop 内测版可下载体验。Open-source AI schematic and PCB automation for EasyEDA Pro.
+  - Source: `zhoushoujianwork/easyeda-agent` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `cli`, `design`, `desktop`, `skills`
+- [editor](https://github.com/pascalorg/editor) — Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
+  - Source: `pascalorg/editor` · License: MIT · Categories: `3d`, `ai`, `architecture`, `backend`, `browser`, `cli`, `design`, `devops`, `editor`, `media`, `skills`, `software`
+- [extract-design-system](https://github.com/arvindrk/extract-design-system) — Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claude, Cursor, Codex) and standalone CLI.
+  - Source: `arvindrk/extract-design-system` · License: MIT · Categories: `ai`, `automation`, `cli`, `colors`, `css`, `design`, `json`, `security`, `skills`, `testing`, `tokens`, `typography`, `ui`, `web`
+- [fanqiecli](https://github.com/crispens/fanqiecli) — 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader
+  - Source: `crispens/fanqiecli` · License: NOASSERTION · Categories: `ai`, `cli`, `skills`, `web`
+- [fast-anything](https://github.com/EL4CTEO/fast-anything) — Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
+  - Source: `EL4CTEO/fast-anything` · License: Apache-2.0 · Categories: `agents`, `ai`, `backend`, `cli`, `memory`, `server`, `skills`, `testing`
+- [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.
+  - Source: `Oldcircle/geo-sleuth` · License: MIT · Categories: `ai`, `cli`, `code`, `geometry`, `github`, `media`, `research`, `skills`, `work`
+- [golive-skill](https://github.com/mikehasa/golive-skill) — Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.
+  - Source: `mikehasa/golive-skill` · License: MIT · Categories: `accounts`, `ai`, `backend`, `cli`, `database`, `devops`, `email`, `hosting`, `payments`, `productivity`, `skills`, `telemetry`
+- [google-maps-scraper](https://github.com/gosom/google-maps-scraper) — Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.
+  - Source: `gosom/google-maps-scraper` · License: MIT · Categories: `ai`, `api`, `backend`, `business`, `cli`, `csv`, `emails`, `maps`, `ratings`, `rest`, `reviews`, `server`, `skills`, `ui`, `web`, `websites`
+- [humanizer-ru](https://github.com/ilyautov/humanizer-ru) — Помогает очеловечить текст на русском после ChatGPT, Claude и других нейросетей. Убирает нейрослоп, сохраняя смысл и голос автора. Скилл для AI-агентов, редактор для Chrome, онлайн-проверка, CLI и MCP. | Humanize Russian text and remove AI slop.
+  - Source: `ilyautov/humanizer-ru` · License: MIT · Categories: `ai`, `chrome`, `cli`, `russian`, `skills`, `ux`, `writing`
+- [i18next-cli](https://github.com/i18next/i18next-cli) — i18next-cli is what your agent calls and your CI checks: it finds the keys in your code, writes them into the translation files and reports what is missing.
+  - Source: `i18next/i18next-cli` · License: MIT · Categories: `ai`, `cli`, `code`, `files`, `reports`, `skills`, `translation`, `writing`
+- [image-use](https://github.com/leeguooooo/image-use) — Use your ChatGPT subscription to generate images from the command line — no OPENAI_API_KEY, no gateway, no daemon. Zero-dep Python CLI + AI-agent skill.
+  - Source: `leeguooooo/image-use` · License: MIT · Categories: `ai`, `api`, `backend`, `cli`, `image`, `images`, `media`, `python`, `skills`
+- [latex-arxiv-SKILL](https://github.com/appautomaton/latex-arxiv-SKILL) — A highly customizable agentic harness for arXiv-ready ML/AI review papers (and beyond). It drives agentic AI like Codex CLI and Claude Code through a gated LaTeX workflow with verified BibTeX citations.
+  - Source: `appautomaton/latex-arxiv-SKILL` · License: MIT · Categories: `ai`, `automation`, `citations`, `cli`, `code`, `ml`, `research`, `skills`, `writing`
+- [lgpd-skills](https://github.com/goul4rt/lgpd-skills) — Agent Skills de conformidade LGPD (Lei 13.709/2018), resoluções ANPD e ECA Digital (Lei 15.211/2025) — instaláveis em Claude Code, Codex, Gemini CLI, Cursor e OpenCode. 1 maestro (lgpd-audit) + 18 sub-skills.
+  - Source: `goul4rt/lgpd-skills` · License: MIT · Categories: `ai`, `audit`, `cli`, `code`, `data`, `security`, `skills`
+- [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) — A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
+  - Source: `kaankiziltug/logo-design-skill` · License: MIT · Categories: `agents`, `ai`, `cli`, `design`, `skills`, `testing`
+- [mcp-dock](https://github.com/folay-git/mcp-dock) — MCP Server & Config Manager for 14 AI Clients — Cursor, VS Code, Claude Code, Gemini CLI, Codex CLI, Windsurf, Zed, TRAE, Kiro, JetBrains & more. Browse 50,000+ servers and 10,000+ skills.
+  - Source: `folay-git/mcp-dock` · License: MIT · Categories: `ai`, `backend`, `cli`, `clients`, `code`, `productivity`, `server`, `servers`, `skills`
+- [mcp-google-map](https://github.com/cablate/mcp-google-map) — 18 Google Maps tools and 3 Agent Skills for place search, routes, travel planning, and local SEO—via MCP or standalone CLI.
+  - Source: `cablate/mcp-google-map` · License: MIT · Categories: `ai`, `backend`, `cli`, `maps`, `marketing`, `planning`, `productivity`, `research`, `search`, `seo`, `skills`, `travel`
+- [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) — 面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。
+  - Source: `geekjourneyx/md2wechat-skill` · License: NOASSERTION · Categories: `ai`, `backend`, `cli`, `markdown`, `skills`, `web`, `writing`
+- [notebooklm-py](https://github.com/teng-lin/notebooklm-py) — Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.
+  - Source: `teng-lin/notebooklm-py` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `cli`, `code`, `features`, `python`, `skills`, `ui`, `web`
+- [ohmyrust](https://github.com/agnogad/ohmyrust) — AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
+  - Source: `agnogad/ohmyrust` · License: MIT · Categories: `ai`, `caching`, `cli`, `rust`, `skills`
+- [open-agent-hub](https://github.com/guanyang/open-agent-hub) — A lightweight, zero-dependency CLI tool to manage and activate capabilities for AI coding assistants (such as Claude Code, Cursor, Trae, etc.).
+  - Source: `guanyang/open-agent-hub` · License: MIT · Categories: `ai`, `assistants`, `cli`, `code`, `design`, `productivity`, `skills`, `ui`, `ux`
+- [open-steps](https://github.com/kharmanskyi/open-steps) — Plain-language agent skills for Claude Code, Codex, Cursor and Gemini CLI: honest session reports, straight verdicts, steps you can follow. MIT.
+  - Source: `kharmanskyi/open-steps` · License: MIT · Categories: `ai`, `cli`, `code`, `reports`, `skills`
+- [play-console-cli](https://github.com/tamtom/play-console-cli) — Fast CLI for Google Play Console, for developers optimized for your agentic development flows
+  - Source: `tamtom/play-console-cli` · License: MIT · Categories: `cli`, `skills`
+- [remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) — Remove visible and invisible AI watermarks from images and video, clean supported audio watermarks, and strip AI provenance metadata. Python library, CLI, and agent skill for SynthID, C2PA, and other AI marks. By Victor Kuznetsov.
+  - Source: `wiltodelta/remove-ai-watermarks` · License: Apache-2.0 · Categories: `ai`, `audio`, `cli`, `images`, `media`, `metadata`, `python`, `skills`, `video`
+- [RocketSimApp](https://github.com/AvdLee/RocketSimApp) — RocketSim — 30+ tools for Xcode's iOS Simulator. Testing, debugging, network monitoring, captures, accessibility, app actions, and AI agent automation via the RocketSim CLI. Used by 80k+ developers.
+  - Source: `AvdLee/RocketSimApp` · License: NOASSERTION · Categories: `accessibility`, `actions`, `ai`, `automation`, `cli`, `debugging`, `ios`, `mobile`, `monitoring`, `skills`, `testing`
+- [ros2-engineering-skills](https://github.com/dbwls99706/ros2-engineering-skills) — Agent skill for production-grade ROS 2 development. Progressive-disclosure SKILL.md covering workspace, nodes, executors, QoS, ros2_control, Nav2, MoveIt 2, real-time, and deployment. Works with Claude Code, Codex, Cursor, Gemini CLI.
+  - Source: `dbwls99706/ros2-engineering-skills` · License: Apache-2.0 · Categories: `ai`, `cli`, `code`, `deployment`, `devops`, `engineering`, `production`, `skills`
+- [sandbase-skills](https://github.com/sandbaseai/sandbase-skills) — 88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatible with Codex, Claude Code, Cursor, Gemini CLI, and DeepSeek Harness.
+  - Source: `sandbaseai/sandbase-skills` · License: Apache-2.0 · Categories: `ai`, `automation`, `business`, `cli`, `code`, `marketing`, `research`, `skills`, `social`, `workflows`
+- [scansci-pdf](https://github.com/Rimagination/scansci-pdf) — 用 DOI、arXiv 链接或文献清单批量下载可访问的论文 PDF，导出引用。Academic paper search, batch PDF download and citation export via MCP server, CLI or agent skill.
+  - Source: `Rimagination/scansci-pdf` · License: MIT · Categories: `ai`, `backend`, `cli`, `documents`, `pdf`, `research`, `search`, `server`, `skills`
+- [skillbridge](https://github.com/Leeli0324/skillbridge) — Write one skill. Ship it to every agent. Zero-dependency CLI that compiles one canonical SKILL.md into the native formats of 45+ AI coding agents — Claude Code, Cursor, Codex, Gemini, Copilot, Cline, Aider — with a loss-aware mapping report.
+  - Source: `Leeli0324/skillbridge` · License: MIT · Categories: `agents`, `ai`, `cli`, `code`, `formats`, `skills`
+- [SkillMD](https://github.com/skillmds/SkillMD) — Search, install and audit Agent Skills (SKILL.md) 📝 CLI + MCP server + Engine
+  - Source: `skillmds/SkillMD` · License: MIT · Categories: `ai`, `audit`, `backend`, `cli`, `research`, `search`, `security`, `server`, `skills`
+- [skills](https://github.com/browser-act/skills) — Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.
+  - Source: `browser-act/skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `backend`, `browser`, `cli`, `data`, `humans`, `platforms`, `skills`, `web`
+- [skills](https://github.com/TerminalSkills/skills) — Open-source library of AI agent skills — SKILL.md files for Claude Code, Codex, Gemini CLI, Cursor
+  - Source: `TerminalSkills/skills` · License: Apache-2.0 · Categories: `ai`, `cli`, `code`, `files`, `skills`
+- [skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects) — Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity.
+  - Source: `AlpacaLabsLLC/skills-for-architects` · License: MIT · Categories: `ai`, `architects`, `cli`, `code`, `design`, `designers`, `productivity`, `skills`
+- [Skills-Manager](https://github.com/jiweiyeah/Skills-Manager) — Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Claude Code, Codex, Cursor, Gemini CLI, and more) via symlinks. Local-first, MIT licensed. macOS, Windows, Linux.
+  - Source: `jiweiyeah/Skills-Manager` · License: MIT · Categories: `ai`, `cli`, `code`, `desktop`, `linux`, `macos`, `skills`, `sync`, `web`, `windows`
+- [skills-manager](https://github.com/xingkongliang/skills-manager) — A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
+  - Source: `xingkongliang/skills-manager` · License: MIT · Categories: `ai`, `cli`, `code`, `desktop`, `skills`, `sync`
+- [social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) — AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.
+  - Source: `ScrapeCreators/social-media-research-skills` · License: MIT · Categories: `ai`, `automation`, `cli`, `code`, `libraries`, `marketing`, `media`, `mining`, `research`, `skills`, `social`, `youtube`
+- [superpowers-zh](https://github.com/jnMetaCode/superpowers-zh) — 🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活
+  - Source: `jnMetaCode/superpowers-zh` · License: MIT · Categories: `ai`, `cli`, `code`, `skills`
+- [terravision](https://github.com/patrickchugh/terravision) — Cloud architecture diagrams in both directions: AI prompt or JSON to diagram, diagram to Terraform via MCP server, and Terraform to diagram via CLI or CI/CD. Using Official AWS, Azure and GCP icons.
+  - Source: `patrickchugh/terravision` · License: AGPL-3.0 · Categories: `ai`, `architecture`, `aws`, `azure`, `backend`, `cli`, `cloud`, `devops`, `diagrams`, `directions`, `gcp`, `icons`, `json`, `server`, `skills`
+- [trip-planner-skill](https://github.com/skywain/trip-planner-skill) — Agent skill for AI trip planning (Claude Code · Codex · Gemini CLI · Cursor · Copilot · any SKILL.md agent) — verified, bookable itineraries: hour-by-hour days, real flight prices, offline KML maps, eight themed page designs · 旅行规划 / 行程 / 机票比价
+  - Source: `skywain/trip-planner-skill` · License: MIT · Categories: `ai`, `cli`, `code`, `designs`, `itineraries`, `maps`, `planning`, `productivity`, `research`, `skills`
+- [ultimate-seo-geo](https://github.com/mykpono/ultimate-seo-geo) — SEO + GEO/AEO skill for AI coding agents: scored site audits, AI search visibility (AI Overviews, AI Mode, ChatGPT, Perplexity), Schema.org, E-E-A-T, 68 scripts, a GitHub Action. Works with Claude Code, Codex, Cursor, Gemini CLI and any AGENTS.md tool.
+  - Source: `mykpono/ultimate-seo-geo` · License: MIT · Categories: `action`, `agents`, `ai`, `audits`, `cli`, `code`, `github`, `marketing`, `research`, `search`, `security`, `seo`, `skills`, `visibility`, `web`
+- [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) — Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
+  - Source: `KnowifyLab/Understand-Anything` · License: MIT · Categories: `ai`, `business`, `cli`, `code`, `graphs`, `research`, `search`, `skills`
+- [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) — Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build instead of taking the agent's word for it.
+  - Source: `plugin87/ux-ui-agent-skills` · License: MIT · Categories: `accessibility`, `ai`, `cli`, `code`, `design`, `gates`, `skills`, `systems`, `tokens`, `ui`, `ux`, `web`
+- [vibe-engineering](https://github.com/ash1794/vibe-engineering) — 33 engineering discipline skills for Claude Code, OpenAI Codex & Gemini CLI + a CLI for CI/CD enforcement. Extracted from real-world multi-agent system development. Born from real pain, not theory.
+  - Source: `ash1794/vibe-engineering` · License: MIT · Categories: `ai`, `cli`, `code`, `devops`, `engineering`, `pain`, `skills`, `testing`
+- [x-post-reader](https://github.com/escape9th/x-post-reader) — Read and browse X/Twitter without login or an API key - tweets, replies, threads, timelines, trending, and search. Ships as an agent skill (Claude Code / Codex / dsh), an MCP server, and a Python CLI.
+  - Source: `escape9th/x-post-reader` · License: MIT · Categories: `ai`, `api`, `backend`, `cli`, `code`, `python`, `research`, `search`, `server`, `skills`, `timelines`, `trending`, `web`
+- [yahoo-finance2](https://github.com/gadicc/yahoo-finance2) — Unofficial API for Yahoo Finance with CLI, MCP and Agent Skill
+  - Source: `gadicc/yahoo-finance2` · License: MIT · Categories: `ai`, `api`, `backend`, `business`, `cli`, `finance`, `skills`

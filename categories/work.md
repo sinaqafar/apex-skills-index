@@ -1,0 +1,42 @@
+# work
+
+19 skill(s) in this category.
+
+- [agent-skills](https://github.com/sno-ai/agent-skills) — Agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes: review by another vendor's AI, a handover before a usage limit stops the work, less code, and "done" proven by a real run.
+  - Source: `sno-ai/agent-skills` · License: Apache-2.0 · Categories: `ai`, `code`, `education`, `less`, `skills`, `work`
+- [Agent-Skills](https://github.com/TheGoat395/Agent-Skills) — 80 Agent Skills for frontend, accessibility, motion and QA work, with a public benchmark graded by hidden checks. Works in Codex, Claude Code, Grok Build, Gemini CLI and Cursor.
+  - Source: `TheGoat395/Agent-Skills` · License: MIT · Categories: `accessibility`, `ai`, `cli`, `code`, `design`, `frontend`, `motion`, `qa`, `skills`, `testing`, `web`, `work`
+- [aiden](https://github.com/taracodlabs/aiden) — Aiden — an autonomous AI agent and work engine built solo. It can operate your browser, terminal, files, apps, APIs, skills and tools, remember context, recover from failures, automate workflows, and verify the result. Open source · AGPL-3.0.
+  - Source: `taracodlabs/aiden` · License: AGPL-3.0 · Categories: `ai`, `apis`, `browser`, `failures`, `files`, `skills`, `terminal`, `work`, `workflows`
+- [antialgorithm](https://github.com/mankidev/antialgorithm) — Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.
+  - Source: `mankidev/antialgorithm` · License: MIT · Categories: `ai`, `creative`, `design`, `posters`, `skills`, `ui`, `work`, `writing`
+- [autoharness](https://github.com/tigerless-labs/autoharness) — Building the self-learning layer next-gen agents will ship with, learning skills from real work.
+  - Source: `tigerless-labs/autoharness` · License: MIT · Categories: `agents`, `ai`, `education`, `learning`, `skills`, `work`
+- [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+  - Source: `elementalsouls/Claude-BugHunter` · License: MIT · Categories: `ai`, `classes`, `code`, `commands`, `hunting`, `identity`, `infrastructure`, `matrices`, `patterns`, `security`, `skills`, `web`, `work`
+- [codex-on-crack](https://github.com/ethanplusai/codex-on-crack) — Coordinate Codex and Claude Code sessions across projects from one Codex chat. Delegate work, track replies, review changes, and see subscription usage.
+  - Source: `ethanplusai/codex-on-crack` · License: MIT · Categories: `ai`, `chat`, `code`, `sessions`, `skills`, `work`
+- [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.
+  - Source: `Oldcircle/geo-sleuth` · License: MIT · Categories: `ai`, `cli`, `code`, `geometry`, `github`, `media`, `research`, `skills`, `work`
+- [open-design](https://github.com/nexu-io/open-design) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
+  - Source: `nexu-io/open-design` · License: Apache-2.0 · Categories: `agents`, `ai`, `dashboards`, `design`, `images`, `motion`, `prototypes`, `skills`, `ui`, `websites`, `work`
+- [openrig](https://github.com/mvschwarz/openrig) — Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
+  - Source: `mvschwarz/openrig` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `roles`, `skills`, `teams`, `work`
+- [paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work
+  - Source: `paperclipai/paperclip` · License: MIT · Categories: `agents`, `ai`, `automation`, `skills`, `work`
+- [planning-with-files](https://github.com/OthmanAdi/planning-with-files) — Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
+  - Source: `OthmanAdi/planning-with-files` · License: MIT · Categories: `agents`, `ai`, `code`, `files`, `github`, `markdown`, `planning`, `productivity`, `skills`, `tasks`, `work`
+- [plex-ai](https://github.com/pnetcloud/plex-ai) — Multi-agent orchestration for OpenAI Codex, Claude Code and Google Antigravity. Configure specialist roles, switch model profiles and verify work with PNet or BMad.
+  - Source: `pnetcloud/plex-ai` · License: MIT · Categories: `ai`, `code`, `orchestration`, `profiles`, `roles`, `skills`, `work`
+- [rederive](https://github.com/EricJujianZou/rederive) — Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.
+  - Source: `EricJujianZou/rederive` · License: MIT · Categories: `ai`, `code`, `decisions`, `design`, `education`, `skills`, `work`
+- [rosetta](https://github.com/griddynamics/rosetta) — Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.
+  - Source: `griddynamics/rosetta` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `engineering`, `github`, `governance`, `skills`, `work`, `workflows`
+- [skills](https://github.com/bradfrost/skills) — Brad Frost's agent skills to help with different dimensions of work and life
+  - Source: `bradfrost/skills` · License: MIT · Categories: `ai`, `design`, `dimensions`, `skills`, `work`
+- [sno-station](https://github.com/sno-ai/sno-station) — When Claude Code hits its usage limit, Codex picks the task up from the same memory. Sno Station puts Codex, Claude Code, Cursor, Hermes Agent and OpenClaw on one squad: they hand work to each other and review each other's code. Open source, runs on your computer.
+  - Source: `sno-ai/sno-station` · License: Apache-2.0 · Categories: `ai`, `code`, `education`, `memory`, `skills`, `work`
+- [teacher-to-skills](https://github.com/JuneYaooo/teacher-to-skills) — Distill your teacher into a source-backed Skill that teaches you until you can work on your own.
+  - Source: `JuneYaooo/teacher-to-skills` · License: Apache-2.0 · Categories: `ai`, `education`, `skills`, `teacher`, `work`
+- [vexjoy-agent](https://github.com/notque/vexjoy-agent) — VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to the right specialist agent and gates the work with reviews, tests, and a learning loop.
+  - Source: `notque/vexjoy-agent` · License: MIT · Categories: `ai`, `education`, `english`, `gates`, `learning`, `reviews`, `routing`, `skills`, `work`

@@ -1,0 +1,76 @@
+# workflows
+
+36 skill(s) in this category.
+
+- [.context](https://github.com/forefy/.context) — AI Agent Skills, Goals and Dynamic Workflows for Security Auditing, Pentesting and Research
+  - Source: `forefy/.context` · License: MIT · Categories: `ai`, `auditing`, `automation`, `goals`, `research`, `security`, `skills`, `workflows`
+- [ai-factory](https://github.com/lee-to/ai-factory) — You want to build with AI, but setting up the right context, prompts, and workflows takes time. AI Factory handles all of that so you can focus on what matters — shipping quality code.
+  - Source: `lee-to/ai-factory` · License: UNKNOWN · Categories: `ai`, `code`, `prompts`, `quality`, `shipping`, `skills`, `workflows`
+- [ai-research-skills](https://github.com/WenyuChiou/ai-research-skills) — Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.
+  - Source: `WenyuChiou/ai-research-skills` · License: MIT · Categories: `ai`, `automation`, `clients`, `code`, `design`, `memory`, `research`, `skills`, `workflows`, `writing`
+- [AI-Skills](https://github.com/MarcoNasi/AI-Skills) — A curated collection of  150+ specialized AI Skills for software development, frontend, backend, automation, UI/UX, SEO, and DevOps. Each skill encapsulates a focused capability: generating code, templates, scripts, and production-ready workflows.
+  - Source: `MarcoNasi/AI-Skills` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `code`, `devops`, `frontend`, `marketing`, `production`, `seo`, `skills`, `software`, `templates`, `ui`, `ux`, `web`, `workflows`
+- [aiden](https://github.com/taracodlabs/aiden) — Aiden — an autonomous AI agent and work engine built solo. It can operate your browser, terminal, files, apps, APIs, skills and tools, remember context, recover from failures, automate workflows, and verify the result. Open source · AGPL-3.0.
+  - Source: `taracodlabs/aiden` · License: AGPL-3.0 · Categories: `ai`, `apis`, `browser`, `failures`, `files`, `skills`, `terminal`, `work`, `workflows`
+- [awesome-ai-agent-skills](https://github.com/seb1n/awesome-ai-agent-skills) — 103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other Agent Skills-compatible tools. Complete SKILL.md workflows—not a link directory.
+  - Source: `seb1n/awesome-ai-agent-skills` · License: MIT · Categories: `ai`, `cli`, `code`, `github`, `research`, `skills`, `workflows`
+- [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) — A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows
+  - Source: `ComposioHQ/awesome-claude-skills` · License: UNKNOWN · Categories: `ai`, `automation`, `resources`, `skills`, `workflows`
+- [awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) — 🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.
+  - Source: `karanb192/awesome-claude-skills` · License: MIT · Categories: `ai`, `api`, `automation`, `backend`, `code`, `debugging`, `documents`, `git`, `productivity`, `research`, `skills`, `tdd`, `workflows`
+- [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) — A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code
+  - Source: `travisvn/awesome-claude-skills` · License: UNKNOWN · Categories: `ai`, `code`, `research`, `resources`, `skills`, `workflows`
+- [awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) — A curated list of practical Codex skills for automating workflows across the Codex CLI and API.
+  - Source: `composio-community/awesome-codex-skills` · License: UNKNOWN · Categories: `ai`, `api`, `backend`, `cli`, `skills`, `workflows`
+- [babysitter](https://github.com/a5c-ai/babysitter) — Babysitter enforces obedience on agentic workforces and enables them to manage extremely complex tasks and workflows through deterministic, hallucination-free self-orchestration
+  - Source: `a5c-ai/babysitter` · License: MIT · Categories: `ai`, `automation`, `orchestration`, `skills`, `tasks`, `workflows`
+- [blender-skills](https://github.com/EL4CTEO/blender-skills) — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+  - Source: `EL4CTEO/blender-skills` · License: MIT · Categories: `ai`, `animation`, `blender`, `cli`, `code`, `game`, `media`, `modeling`, `qa`, `skills`, `testing`, `workflows`
+- [claude-code](https://github.com/codeaashu/claude-code) — Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
+  - Source: `codeaashu/claude-code` · License: NOASSERTION · Categories: `ai`, `code`, `commands`, `git`, `skills`, `tasks`, `terminal`, `workflows`
+- [claude-code-guide](https://github.com/zebbern/claude-code-guide) — Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to power user!
+  - Source: `zebbern/claude-code-guide` · License: MIT · Categories: `agents`, `ai`, `backend`, `code`, `commands`, `skills`, `workflows`
+- [claude-code-ios-dev-guide](https://github.com/keskinonur/claude-code-ios-dev-guide) — A comprehensive guide for setting up Claude Code CLI with PRD-driven workflows, extended thinking (ultrathink), and planning modes optimized for Swift/SwiftUI iOS development.
+  - Source: `keskinonur/claude-code-ios-dev-guide` · License: UNKNOWN · Categories: `ai`, `cli`, `code`, `ios`, `mobile`, `planning`, `productivity`, `skills`, `swift`, `workflows`
+- [cre-agent-skills](https://github.com/ahacker-1/cre-agent-skills) — Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, leasing, brokerage, legal and closing workflows. Plain files for Claude Code, Codex, Grok, Gemini, ChatGPT and other AI tools.
+  - Source: `ahacker-1/cre-agent-skills` · License: Apache-2.0 · Categories: `ai`, `code`, `files`, `legal`, `skills`, `workflows`
+- [developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit) — Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI.
+  - Source: `giuseppe-trisciuoglio/developer-kit` · License: MIT · Categories: `agents`, `ai`, `aws`, `code`, `commands`, `developer`, `java`, `marketplace`, `php`, `python`, `skills`, `typescript`, `workflows`
+- [director](https://github.com/s1dashu/director) — Direct complete videos with multi-mode workflows for research, scripts, visual development, shot design, media generation, and delivery.
+  - Source: `s1dashu/director` · License: MIT · Categories: `ai`, `delivery`, `design`, `media`, `research`, `skills`, `workflows`
+- [Fusion-Setup-Configuration-Registry](https://github.com/oracle/Fusion-Setup-Configuration-Registry) — Sample skills, scripts, and reference workflows for AI-assisted planning, setup, and configuration of Oracle Fusion Cloud Applications.
+  - Source: `oracle/Fusion-Setup-Configuration-Registry` · License: UPL-1.0 · Categories: `ai`, `automation`, `cloud`, `devops`, `planning`, `productivity`, `skills`, `workflows`
+- [healthcare-agents](https://github.com/ajhcs/healthcare-agents) — Portable prompt and SKILL.md pack with 51 specialist AI agents for US healthcare administration workflows.
+  - Source: `ajhcs/healthcare-agents` · License: Apache-2.0 · Categories: `administration`, `agents`, `ai`, `healthcare`, `skills`, `workflows`
+- [matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) — The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready.
+  - Source: `matlab/matlab-agentic-toolkit` · License: NOASSERTION · Categories: `agents`, `ai`, `backend`, `engineering`, `matlab`, `skills`, `workflows`
+- [n8n-as-code](https://github.com/EtienneLescot/n8n-as-code) — Give your AI agent n8n superpowers. 537 nodes with full schemas, 7,700+ templates, Git-like sync, and TypeScript workflows.
+  - Source: `EtienneLescot/n8n-as-code` · License: MIT · Categories: `ai`, `automation`, `code`, `git`, `schemas`, `skills`, `sync`, `templates`, `typescript`, `workflows`
+- [nexscope-ecommerce-skills](https://github.com/nexscope-ai/nexscope-ecommerce-skills) — 141 portable ecommerce skills for marketplace research, product discovery, keyword analysis, trends, sourcing, patent screening, multimodal tasks, and GEO workflows.
+  - Source: `nexscope-ai/nexscope-ecommerce-skills` · License: UNKNOWN · Categories: `ai`, `discovery`, `ecommerce`, `marketplace`, `research`, `screening`, `skills`, `tasks`, `workflows`
+- [one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) — The meta-skill that improves your skills, including itself. Turns the corrections, judgement calls and repeated workflows of your sessions (autonomous or human-led) into small skill updates and new skill candidates, each with its evidence and reason. Nothing touches a skill until you approve it. Augmented Expertise in practice. CC BY 4.0.
+  - Source: `rebelytics/one-skill-to-rule-them-all` · License: CC-BY-4.0 · Categories: `ai`, `automation`, `candidates`, `evidence`, `sessions`, `skills`, `workflows`
+- [pm-skills](https://github.com/product-on-purpose/pm-skills) — 68 plug-and-play, best-practice product management skills for AI agents: 30 Triple Diamond phase + 11 foundation + 12 utility + 15 tool (Foundation Sprint + Design Sprint). Plus 6 sub-agents, workflows, 200+ output samples, guides, and CI-enforced contracts. Apache 2.0.
+  - Source: `product-on-purpose/pm-skills` · License: Apache-2.0 · Categories: `agents`, `ai`, `business`, `contracts`, `design`, `guides`, `management`, `samples`, `skills`, `workflows`
+- [pstack-claude](https://github.com/michael-denyer/pstack-claude) — Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.
+  - Source: `michael-denyer/pstack-claude` · License: MIT · Categories: `ai`, `code`, `skills`, `workflows`
+- [REA-Reconstruction-Companion](https://github.com/ShadowSwaps/REA-Reconstruction-Companion) — Open-source, model-independent Agent Skill for evidence-based software reconstruction with REA. Optional integration, portable installer, and validation workflows.
+  - Source: `ShadowSwaps/REA-Reconstruction-Companion` · License: MIT · Categories: `ai`, `evidence`, `skills`, `software`, `validation`, `workflows`
+- [rosetta](https://github.com/griddynamics/rosetta) — Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.
+  - Source: `griddynamics/rosetta` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `engineering`, `github`, `governance`, `skills`, `work`, `workflows`
+- [sandbase-skills](https://github.com/sandbaseai/sandbase-skills) — 88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatible with Codex, Claude Code, Cursor, Gemini CLI, and DeepSeek Harness.
+  - Source: `sandbaseai/sandbase-skills` · License: Apache-2.0 · Categories: `ai`, `automation`, `business`, `cli`, `code`, `marketing`, `research`, `skills`, `social`, `workflows`
+- [skill](https://github.com/anbeime/skill) — 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
+  - Source: `anbeime/skill` · License: NOASSERTION · Categories: `ai`, `business`, `content`, `documents`, `domains`, `education`, `github`, `learning`, `programming`, `skills`, `workflows`
+- [skill-optimizer](https://github.com/hqhq1025/skill-optimizer) — Agent Skills lifecycle toolkit: mine repeated coding-agent workflows, audit and personalize skills, and generalize personal skills for public release.
+  - Source: `hqhq1025/skill-optimizer` · License: MIT · Categories: `ai`, `audit`, `security`, `skills`, `workflows`
+- [skills](https://github.com/trailofbits/skills) — Trail of Bits skills for security research, vulnerability detection, and audit workflows
+  - Source: `trailofbits/skills` · License: CC-BY-SA-4.0 · Categories: `ai`, `audit`, `detection`, `research`, `security`, `skills`, `workflows`
+- [spellbook](https://github.com/majiayu000/spellbook) — Cross-runtime skills for Claude Code, Codex, and multi-agent workflows.
+  - Source: `majiayu000/spellbook` · License: MIT · Categories: `ai`, `automation`, `code`, `productivity`, `skills`, `workflows`
+- [ultracode-skill](https://github.com/PabloNAX/ultracode-skill) — Codex-first Ultracode skill for dynamic coding workflows
+  - Source: `PabloNAX/ultracode-skill` · License: MIT · Categories: `ai`, `automation`, `skills`, `workflows`
+- [verilog-generator](https://github.com/Eriemon/verilog-generator) — Agent skill for Verilog-2001 RTL generation and FPGA design workflows.
+  - Source: `Eriemon/verilog-generator` · License: Apache-2.0 · Categories: `ai`, `design`, `skills`, `workflows`
+- [video-skills-toolkit](https://github.com/bozhouDev/video-skills-toolkit) — Video skills toolkit for Remotion talking-head, sketch story, and audio-to-subtitles workflows.
+  - Source: `bozhouDev/video-skills-toolkit` · License: MIT · Categories: `ai`, `audio`, `media`, `skills`, `subtitles`, `video`, `workflows`

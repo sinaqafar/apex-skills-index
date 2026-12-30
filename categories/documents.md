@@ -3,58 +3,58 @@
 28 skill(s) in this category.
 
 - [ai-research-os-workshop](https://github.com/iusztinpaul/ai-research-os-workshop) — How to turn your Second Brain into a living research memory that your agents maintain. Workshop with slides, video and code.
-  - Source: `iusztinpaul/ai-research-os-workshop` · License: MIT · Categories: `agents`, `ai`, `automation`, `documents`, `media`, `research`, `skills`, `video`
+  - Source: `iusztinpaul/ai-research-os-workshop` · License: MIT · Categories: `agents`, `ai`, `automation`, `code`, `documents`, `media`, `memory`, `research`, `skills`, `slides`, `video`
 - [awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) — 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer success, procurement & document processing
-  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `data`, `documents`, `engineering`, `finance`, `leadership`, `legal`, `marketing`, `productivity`, `research`, `sales`, `skills`
+  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `corporate`, `data`, `documents`, `engineering`, `finance`, `leadership`, `legal`, `marketing`, `procurement`, `production`, `productivity`, `research`, `sales`, `skills`
 - [awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) — 🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.
-  - Source: `karanb192/awesome-claude-skills` · License: MIT · Categories: `ai`, `api`, `automation`, `backend`, `debugging`, `documents`, `productivity`, `research`, `skills`
+  - Source: `karanb192/awesome-claude-skills` · License: MIT · Categories: `ai`, `api`, `automation`, `backend`, `code`, `debugging`, `documents`, `git`, `productivity`, `research`, `skills`, `tdd`, `workflows`
 - [book-to-skill](https://github.com/virgiliojr94/book-to-skill) — Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
-  - Source: `virgiliojr94/book-to-skill` · License: MIT · Categories: `agents`, `ai`, `documents`, `skills`
+  - Source: `virgiliojr94/book-to-skill` · License: MIT · Categories: `agents`, `ai`, `books`, `demand`, `documents`, `skills`
 - [claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow) — A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Stata, Python), slides and teaching — with multi-agent review, enforced quality gates and replication protocols. Codex and Antigravity can use it too.
-  - Source: `pedrohcgs/claude-code-my-workflow` · License: MIT · Categories: `ai`, `automation`, `data`, `documents`, `education`, `python`, `research`, `skills`, `writing`
+  - Source: `pedrohcgs/claude-code-my-workflow` · License: MIT · Categories: `ai`, `automation`, `code`, `data`, `documents`, `education`, `gates`, `protocols`, `python`, `quality`, `replication`, `research`, `skills`, `slides`, `writing`
 - [codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) — GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents
-  - Source: `ningzimu/codex-ppt-skill` · License: MIT · Categories: `agents`, `ai`, `documents`, `image`, `media`, `skills`
+  - Source: `ningzimu/codex-ppt-skill` · License: MIT · Categories: `agents`, `ai`, `documents`, `gpt`, `image`, `media`, `skills`
 - [dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) — An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.
-  - Source: `chuspeeism/dashi-ppt-skill` · License: AGPL-3.0 · Categories: `ai`, `design`, `documents`, `html`, `skills`, `web`
+  - Source: `chuspeeism/dashi-ppt-skill` · License: AGPL-3.0 · Categories: `ai`, `browser`, `design`, `documents`, `html`, `pdf`, `skills`, `themes`, `web`
 - [designing-real-world-ai-agents-workshop](https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop) — Hands-on workshop: Build a multi-agent AI system from scratch — Deep Research Agent + Writing Workflow served as MCP servers. Includes code, slides, and video
-  - Source: `iusztinpaul/designing-real-world-ai-agents-workshop` · License: MIT · Categories: `agents`, `ai`, `automation`, `documents`, `media`, `research`, `skills`, `video`, `writing`
+  - Source: `iusztinpaul/designing-real-world-ai-agents-workshop` · License: MIT · Categories: `agents`, `ai`, `automation`, `code`, `documents`, `media`, `research`, `servers`, `skills`, `slides`, `video`, `writing`
 - [gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills) — Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, you supply the content. 10 bundled styles. | 把任何 .pptx 模板"抄"成你的 PPT：gpt-image-2 仿版式、你换内容，另含 10 套精选风格。Claude Code / OpenClaw skill.
-  - Source: `JuneYaooo/gpt-image2-ppt-skills` · License: Apache-2.0 · Categories: `ai`, `documents`, `image`, `media`, `skills`
+  - Source: `JuneYaooo/gpt-image2-ppt-skills` · License: Apache-2.0 · Categories: `ai`, `code`, `content`, `documents`, `gpt`, `image`, `media`, `skills`, `supply`
 - [huashu-design](https://github.com/alchaincyf/huashu-design) — Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
-  - Source: `alchaincyf/huashu-design` · License: MIT · Categories: `ai`, `design`, `documents`, `html`, `media`, `skills`, `ui`, `ux`, `web`
+  - Source: `alchaincyf/huashu-design` · License: MIT · Categories: `ai`, `code`, `design`, `documents`, `html`, `media`, `skills`, `ui`, `ux`, `web`
 - [huashu-excel](https://github.com/alchaincyf/huashu-excel) — 数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。
   - Source: `alchaincyf/huashu-excel` · License: MIT · Categories: `ai`, `data`, `documents`, `skills`
 - [huashu-md-html](https://github.com/alchaincyf/huashu-md-html) — md/html 双向流水线 · 三个能力一站式：万物→md / md→精美html / html→md。封装 markitdown + Pandoc + html-to-markdown + trafilatura。4 套反 AI slop 主题。Claude Code skill.
-  - Source: `alchaincyf/huashu-md-html` · License: MIT · Categories: `ai`, `documents`, `html`, `skills`, `web`
+  - Source: `alchaincyf/huashu-md-html` · License: MIT · Categories: `ai`, `code`, `documents`, `html`, `markdown`, `skills`, `web`
 - [jianing-skills](https://github.com/Jianing1117/jianing-skills) — Agent skills for Claude Code and Codex: self-reflection, content, slides, WeChat formatting. Copy a folder, done. 加宁的 Skill 合集，能读 SKILL.md 的 Agent 都能装。
-  - Source: `Jianing1117/jianing-skills` · License: UNKNOWN · Categories: `ai`, `documents`, `formatting`, `skills`
+  - Source: `Jianing1117/jianing-skills` · License: UNKNOWN · Categories: `ai`, `code`, `content`, `documents`, `formatting`, `skills`, `slides`
 - [Kami](https://github.com/tw93/Kami) — 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
-  - Source: `tw93/Kami` · License: MIT · Categories: `agents`, `ai`, `design`, `documents`, `skills`
+  - Source: `tw93/Kami` · License: MIT · Categories: `agents`, `ai`, `content`, `design`, `documents`, `pdf`, `skills`, `templates`
 - [Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill) — Consulting firm-style PowerPoint design system for AI agents. 70 layout patterns, flat design, python-pptx. 麦麸风格PPT设计系统。
-  - Source: `likaku/Mck-ppt-design-skill` · License: Apache-2.0 · Categories: `agents`, `ai`, `business`, `consulting`, `design`, `documents`, `python`, `skills`
+  - Source: `likaku/Mck-ppt-design-skill` · License: Apache-2.0 · Categories: `agents`, `ai`, `business`, `consulting`, `design`, `documents`, `patterns`, `python`, `skills`
 - [mda](https://github.com/sno-ai/mda) — MDA Open Spec — a Markdown superset for agent-facing documents. One .mda source compiles to drop-in SKILL.md, AGENTS.md, MCP-SERVER.md, and CLAUDE.md. JSON Schema validated, with typed dependency graph, footnote relationships, and Sigstore-anchored signatures. For agentskills.io and AAIF runtimes.
-  - Source: `sno-ai/mda` · License: Apache-2.0 · Categories: `agents`, `ai`, `backend`, `documents`, `skills`
+  - Source: `sno-ai/mda` · License: Apache-2.0 · Categories: `agents`, `ai`, `backend`, `documents`, `json`, `markdown`, `relationships`, `runtimes`, `server`, `signatures`, `skills`
 - [paper-figure-to-figma](https://github.com/sidiangongyuan/paper-figure-to-figma) — Agent skill that rebuilds research paper figures as editable Figma vectors — native text, curves and gradients, with SVG/PDF export.
-  - Source: `sidiangongyuan/paper-figure-to-figma` · License: MIT · Categories: `ai`, `data`, `design`, `documents`, `research`, `skills`
+  - Source: `sidiangongyuan/paper-figure-to-figma` · License: MIT · Categories: `ai`, `data`, `design`, `documents`, `figures`, `pdf`, `research`, `skills`, `vectors`
 - [PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) — Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pixel-perfect Build Mode control, AI image generation, and fully editable PPTX. 面向专业演示设计场景，帮助用户从需求分析、视觉方向选择到原生可编辑 PPTX 交付，打造高质量、可持续修改的演示文稿。
-  - Source: `sunchaokun/PPT-Design-Skill` · License: MIT · Categories: `ai`, `design`, `documents`, `image`, `media`, `skills`
+  - Source: `sunchaokun/PPT-Design-Skill` · License: MIT · Categories: `ai`, `code`, `design`, `documents`, `image`, `media`, `skills`
 - [RecSys-Industrial-Book](https://github.com/jhljx/RecSys-Industrial-Book) — 《推荐系统：工业架构与核心算法》AI Native 书稿｜章节 PDF、知识地图与本地学习 Agent，    网址：https://jhljx.github.io/RecSys-Industrial-Book/
-  - Source: `jhljx/RecSys-Industrial-Book` · License: NOASSERTION · Categories: `ai`, `documents`, `education`, `github`, `skills`
+  - Source: `jhljx/RecSys-Industrial-Book` · License: NOASSERTION · Categories: `ai`, `documents`, `education`, `github`, `https`, `pdf`, `skills`
 - [ref-downloader](https://github.com/ltczding-gif/ref-downloader) — Batch-download reference PDFs from a DOI or paper PDF using Crossref and your institutional Edge session.
-  - Source: `ltczding-gif/ref-downloader` · License: MIT · Categories: `ai`, `documents`, `edge`, `skills`, `testing`
+  - Source: `ltczding-gif/ref-downloader` · License: MIT · Categories: `ai`, `documents`, `edge`, `pdf`, `skills`, `testing`
 - [SaturnCAD-Skill](https://github.com/Haruhi764/SaturnCAD-Skill) — Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF
-  - Source: `Haruhi764/SaturnCAD-Skill` · License: MIT · Categories: `ai`, `automation`, `documents`, `skills`, `testing`
+  - Source: `Haruhi764/SaturnCAD-Skill` · License: MIT · Categories: `ai`, `automation`, `documents`, `evidence`, `pdf`, `qa`, `skills`, `testing`
 - [scansci-pdf](https://github.com/Rimagination/scansci-pdf) — 用 DOI、arXiv 链接或文献清单批量下载可访问的论文 PDF，导出引用。Academic paper search, batch PDF download and citation export via MCP server, CLI or agent skill.
-  - Source: `Rimagination/scansci-pdf` · License: MIT · Categories: `ai`, `backend`, `documents`, `research`, `skills`
+  - Source: `Rimagination/scansci-pdf` · License: MIT · Categories: `ai`, `backend`, `cli`, `documents`, `pdf`, `research`, `search`, `server`, `skills`
 - [skill](https://github.com/anbeime/skill) — 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
-  - Source: `anbeime/skill` · License: NOASSERTION · Categories: `ai`, `business`, `documents`, `education`, `github`, `skills`
+  - Source: `anbeime/skill` · License: NOASSERTION · Categories: `ai`, `business`, `content`, `documents`, `domains`, `education`, `github`, `learning`, `programming`, `skills`, `workflows`
 - [Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) — Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection
-  - Source: `yusufkaraaslan/Skill_Seekers` · License: MIT · Categories: `ai`, `automation`, `backend`, `documentation`, `documents`, `github`, `skills`, `web`, `writing`
+  - Source: `yusufkaraaslan/Skill_Seekers` · License: MIT · Categories: `ai`, `automation`, `backend`, `detection`, `documentation`, `documents`, `github`, `repositories`, `skills`, `web`, `websites`, `writing`
 - [slidemuse](https://github.com/helloo1568/slidemuse) — 将 PDF、论文、报告与笔记制作成风格统一的图片 PPT，按需还原为可编辑 PPTX。用于工作汇报、教学培训、学术分享、竞赛答辩、产品路演与创意展示。
-  - Source: `helloo1568/slidemuse` · License: MIT · Categories: `ai`, `documents`, `education`, `media`, `skills`
+  - Source: `helloo1568/slidemuse` · License: MIT · Categories: `ai`, `documents`, `education`, `media`, `pdf`, `skills`
 - [sloptrim](https://github.com/seyedehsanhadi/sloptrim) — A local detector for AI-writing patterns. Scores every prose file your agent saves. Python standard library only, no network, no model.
-  - Source: `seyedehsanhadi/sloptrim` · License: Apache-2.0 · Categories: `ai`, `documents`, `prose`, `python`, `skills`, `writing`
+  - Source: `seyedehsanhadi/sloptrim` · License: Apache-2.0 · Categories: `ai`, `documents`, `patterns`, `prose`, `python`, `skills`, `writing`
 - [universal-examprep-skill](https://github.com/ZeKaiNie/universal-examprep-skill) — Exam Cram Coach · 跨会话记忆与讲义溯源防幻觉的极速备考教练 | AI exam-prep tutor for Claude Code, Cursor, Codex, Antigravity: teaches from slides with page citations, crops figures, quizzes with real homework, runs smoothly on small cheap models. 期末复习·考前突击·刷题·错题本·小抄
-  - Source: `ZeKaiNie/universal-examprep-skill` · License: MIT · Categories: `ai`, `coach`, `documents`, `education`, `skills`, `tutor`
+  - Source: `ZeKaiNie/universal-examprep-skill` · License: MIT · Categories: `ai`, `citations`, `coach`, `code`, `crops`, `documents`, `education`, `figures`, `models`, `quizzes`, `skills`, `slides`, `tutor`
 - [vibe-resume-skill](https://github.com/KevinYoung-Kw/vibe-resume-skill) — AI 简历生成与排版 Skill｜12 套可投递 HTML/PDF 模板。AI resume builder for creating, updating and tailoring resumes to any JD via Codex, Claude Code, Cursor & Trae.
-  - Source: `KevinYoung-Kw/vibe-resume-skill` · License: NOASSERTION · Categories: `ai`, `documents`, `html`, `research`, `skills`, `web`
+  - Source: `KevinYoung-Kw/vibe-resume-skill` · License: NOASSERTION · Categories: `ai`, `code`, `documents`, `html`, `pdf`, `research`, `skills`, `web`

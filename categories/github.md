@@ -3,40 +3,40 @@
 19 skill(s) in this category.
 
 - [agentic-sdlc](https://github.com/ericgandrade/agentic-sdlc) — The Agentic SDLC Method: AI-native software delivery. Agent-driven, human-governed, evidence-verified. 13 agents, 23 skills, 7 stages, 4 human sign-offs. Vendor-agnostic: Claude Code, GitHub Copilot and 6 more tools.
-  - Source: `ericgandrade/agentic-sdlc` · License: MIT · Categories: `agents`, `ai`, `automation`, `github`, `skills`
+  - Source: `ericgandrade/agentic-sdlc` · License: MIT · Categories: `agents`, `ai`, `automation`, `code`, `delivery`, `evidence`, `github`, `skills`, `software`
 - [agents](https://github.com/wshobson/agents) — Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
-  - Source: `wshobson/agents` · License: MIT · Categories: `agents`, `ai`, `github`, `skills`
+  - Source: `wshobson/agents` · License: MIT · Categories: `agents`, `ai`, `code`, `commands`, `github`, `markdown`, `marketplace`, `plugins`, `skills`, `validation`
 - [awesome-ai-agent-skills](https://github.com/seb1n/awesome-ai-agent-skills) — 103 ready-to-use AI agent skills for Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, and other Agent Skills-compatible tools. Complete SKILL.md workflows—not a link directory.
-  - Source: `seb1n/awesome-ai-agent-skills` · License: MIT · Categories: `ai`, `github`, `research`, `skills`
+  - Source: `seb1n/awesome-ai-agent-skills` · License: MIT · Categories: `ai`, `cli`, `code`, `github`, `research`, `skills`, `workflows`
 - [awesome-copilot](https://github.com/github/awesome-copilot) — Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
-  - Source: `github/awesome-copilot` · License: MIT · Categories: `agents`, `ai`, `github`, `skills`
+  - Source: `github/awesome-copilot` · License: MIT · Categories: `agents`, `ai`, `configurations`, `github`, `skills`
 - [beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) — README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。
-  - Source: `oil-oil/beautify-github-readme` · License: MIT · Categories: `ai`, `design`, `github`, `skills`, `writing`
+  - Source: `oil-oil/beautify-github-readme` · License: MIT · Categories: `ai`, `code`, `design`, `github`, `skills`, `writing`
 - [best-skills](https://github.com/LinklyAI/best-skills) — Daily-updated Top 100 Agent Skills rankings — installs, growth, and social buzz   aggregated from skills.sh, ClawHub, Tencent SkillHub, GitHub, X and 10+ communities.   Open data (CSV).
-  - Source: `LinklyAI/best-skills` · License: NOASSERTION · Categories: `ai`, `data`, `github`, `marketing`, `skills`, `social`
+  - Source: `LinklyAI/best-skills` · License: NOASSERTION · Categories: `ai`, `communities`, `csv`, `data`, `github`, `growth`, `marketing`, `rankings`, `skills`, `social`
 - [copilot-mcp](https://github.com/VikashLoomba/copilot-mcp) — A VSCode extension that lets you find and install Agent Skills and MCP Apps to use with GitHub Copilot, Claude Code, and Codex CLI.
-  - Source: `VikashLoomba/copilot-mcp` · License: GPL-3.0 · Categories: `ai`, `backend`, `github`, `skills`
+  - Source: `VikashLoomba/copilot-mcp` · License: GPL-3.0 · Categories: `ai`, `backend`, `cli`, `code`, `github`, `skills`
 - [diagram-design](https://github.com/cathrynlavery/diagram-design) — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-  - Source: `cathrynlavery/diagram-design` · License: MIT · Categories: `ai`, `data`, `design`, `github`, `html`, `skills`, `web`
+  - Source: `cathrynlavery/diagram-design` · License: MIT · Categories: `ai`, `code`, `data`, `design`, `github`, `html`, `skills`, `web`
 - [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.
-  - Source: `Oldcircle/geo-sleuth` · License: MIT · Categories: `ai`, `geometry`, `github`, `media`, `research`, `skills`
+  - Source: `Oldcircle/geo-sleuth` · License: MIT · Categories: `ai`, `cli`, `code`, `geometry`, `github`, `media`, `research`, `skills`, `work`
 - [pavedpath-code](https://github.com/Jia-Ethan/pavedpath-code) — PavedPath Code: reusable Skill for finding proven implementation paths from GitHub and open-source evidence
-  - Source: `Jia-Ethan/pavedpath-code` · License: MIT · Categories: `ai`, `github`, `skills`
+  - Source: `Jia-Ethan/pavedpath-code` · License: MIT · Categories: `ai`, `code`, `evidence`, `github`, `skills`
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) — Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
-  - Source: `OthmanAdi/planning-with-files` · License: MIT · Categories: `agents`, `ai`, `github`, `planning`, `productivity`, `skills`
+  - Source: `OthmanAdi/planning-with-files` · License: MIT · Categories: `agents`, `ai`, `code`, `files`, `github`, `markdown`, `planning`, `productivity`, `skills`, `tasks`, `work`
 - [power-platform-skills](https://github.com/microsoft/power-platform-skills) — A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.
-  - Source: `microsoft/power-platform-skills` · License: MIT · Categories: `agents`, `ai`, `github`, `skills`
+  - Source: `microsoft/power-platform-skills` · License: MIT · Categories: `agents`, `ai`, `commands`, `github`, `marketplace`, `plugins`, `skills`
 - [RecSys-Industrial-Book](https://github.com/jhljx/RecSys-Industrial-Book) — 《推荐系统：工业架构与核心算法》AI Native 书稿｜章节 PDF、知识地图与本地学习 Agent，    网址：https://jhljx.github.io/RecSys-Industrial-Book/
-  - Source: `jhljx/RecSys-Industrial-Book` · License: NOASSERTION · Categories: `ai`, `documents`, `education`, `github`, `skills`
+  - Source: `jhljx/RecSys-Industrial-Book` · License: NOASSERTION · Categories: `ai`, `documents`, `education`, `github`, `https`, `pdf`, `skills`
 - [rosetta](https://github.com/griddynamics/rosetta) — Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.
-  - Source: `griddynamics/rosetta` · License: Apache-2.0 · Categories: `agents`, `ai`, `engineering`, `github`, `skills`
+  - Source: `griddynamics/rosetta` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `engineering`, `github`, `governance`, `skills`, `work`, `workflows`
 - [skill](https://github.com/anbeime/skill) — 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
-  - Source: `anbeime/skill` · License: NOASSERTION · Categories: `ai`, `business`, `documents`, `education`, `github`, `skills`
+  - Source: `anbeime/skill` · License: NOASSERTION · Categories: `ai`, `business`, `content`, `documents`, `domains`, `education`, `github`, `learning`, `programming`, `skills`, `workflows`
 - [Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) — Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection
-  - Source: `yusufkaraaslan/Skill_Seekers` · License: MIT · Categories: `ai`, `automation`, `backend`, `documentation`, `documents`, `github`, `skills`, `web`, `writing`
+  - Source: `yusufkaraaslan/Skill_Seekers` · License: MIT · Categories: `ai`, `automation`, `backend`, `detection`, `documentation`, `documents`, `github`, `repositories`, `skills`, `web`, `websites`, `writing`
 - [trustabl-forge-action](https://github.com/trustabl/trustabl-forge-action) — GitHub Action: generate a pre-coding SKILL.md from Trustabl's reliability rules for the agent SDKs your repo uses. No API key.
-  - Source: `trustabl/trustabl-forge-action` · License: Apache-2.0 · Categories: `ai`, `api`, `backend`, `github`, `skills`
+  - Source: `trustabl/trustabl-forge-action` · License: Apache-2.0 · Categories: `action`, `ai`, `api`, `backend`, `github`, `reliability`, `sdks`, `skills`
 - [ultimate-seo-geo](https://github.com/mykpono/ultimate-seo-geo) — SEO + GEO/AEO skill for AI coding agents: scored site audits, AI search visibility (AI Overviews, AI Mode, ChatGPT, Perplexity), Schema.org, E-E-A-T, 68 scripts, a GitHub Action. Works with Claude Code, Codex, Cursor, Gemini CLI and any AGENTS.md tool.
-  - Source: `mykpono/ultimate-seo-geo` · License: MIT · Categories: `agents`, `ai`, `github`, `marketing`, `research`, `security`, `seo`, `skills`, `web`
+  - Source: `mykpono/ultimate-seo-geo` · License: MIT · Categories: `action`, `agents`, `ai`, `audits`, `cli`, `code`, `github`, `marketing`, `research`, `search`, `security`, `seo`, `skills`, `visibility`, `web`
 - [WorkBuddy](https://github.com/adsorgcn/WorkBuddy) — iLang 专家与技能的 GitHub 安装源：iLang DSH 工具包（记忆体）、公众号爆文专家、X运营专家。装进 WorkBuddy 或任何能读 SKILL.md 的 Agent · iLang experts & skills for WorkBuddy
   - Source: `adsorgcn/WorkBuddy` · License: MIT · Categories: `ai`, `github`, `skills`, `writing`

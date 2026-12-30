@@ -11,7 +11,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "art",
+        "browser",
+        "characters",
         "game",
+        "games",
+        "maps",
         "skills"
       ],
       "skill_md_count": 5,
@@ -28,6 +33,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audit",
         "cryptography",
         "desktop",
         "mobile",
@@ -49,6 +55,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
+        "councils",
+        "debates",
+        "decisions",
         "skills"
       ],
       "skill_md_count": 2,
@@ -65,6 +76,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "clips",
         "media",
         "skills",
         "storyboard",
@@ -85,7 +97,12 @@
       "categories": [
         "agents",
         "ai",
-        "skills"
+        "code",
+        "computers",
+        "inbox",
+        "memory",
+        "skills",
+        "terminal"
       ],
       "skill_md_count": 1,
       "head_sha": "4f14dd3d7a62f51fe0b0b320750bf3295f471385"
@@ -102,7 +119,10 @@
       "categories": [
         "ai",
         "automation",
-        "skills"
+        "orchestration",
+        "skills",
+        "tasks",
+        "workflows"
       ],
       "skill_md_count": 2118,
       "head_sha": "feb68abe397acc14f32b34984975c48fedba2b33"
@@ -120,6 +140,8 @@
         "ai",
         "automation",
         "business",
+        "code",
+        "managers",
         "skills"
       ],
       "skill_md_count": 5,
@@ -141,7 +163,8 @@
         "education",
         "media",
         "running",
-        "skills"
+        "skills",
+        "voice"
       ],
       "skill_md_count": 1,
       "head_sha": "7acb74bc8aa800a1290f4f4fcf1f7b352c13e29b"
@@ -157,10 +180,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "design",
         "fps",
         "marketing",
         "media",
+        "motion",
         "skills",
         "testing",
         "ui",
@@ -180,6 +205,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "skills"
       ],
       "skill_md_count": 33,
@@ -198,6 +224,7 @@
         "agents",
         "ai",
         "engineering",
+        "production",
         "skills"
       ],
       "skill_md_count": 26,
@@ -215,6 +242,7 @@
       "categories": [
         "accessibility",
         "ai",
+        "quality",
         "skills",
         "testing",
         "web"
@@ -234,6 +262,7 @@
       "categories": [
         "ai",
         "automation",
+        "production",
         "skills"
       ],
       "skill_md_count": 23,
@@ -288,6 +317,7 @@
       "categories": [
         "agents",
         "ai",
+        "assistants",
         "skills"
       ],
       "skill_md_count": 91,
@@ -324,14 +354,22 @@
         "ai",
         "architecture",
         "backend",
+        "code",
         "database",
         "devops",
+        "diagrams",
+        "diffs",
         "docker",
+        "exports",
+        "git",
+        "graphql",
         "history",
         "html",
         "media",
+        "pipelines",
         "skills",
         "sql",
+        "sync",
         "web"
       ],
       "skill_md_count": 1,
@@ -349,7 +387,10 @@
       "categories": [
         "ai",
         "automation",
-        "skills"
+        "code",
+        "production",
+        "skills",
+        "software"
       ],
       "skill_md_count": 1,
       "head_sha": "0f7d527492ca84b28148600880a4854374df8c24"
@@ -383,6 +424,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "signal",
         "skills"
       ],
       "skill_md_count": 51,
@@ -399,8 +441,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "assets",
+        "code",
         "design",
         "film",
+        "gates",
         "skills",
         "web"
       ],
@@ -419,6 +464,7 @@
       "categories": [
         "ai",
         "caching",
+        "cli",
         "rust",
         "skills"
       ],
@@ -436,10 +482,18 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audits",
         "automation",
+        "code",
+        "coverage",
+        "evidence",
+        "json",
         "marketing",
         "media",
-        "skills"
+        "platforms",
+        "reports",
+        "skills",
+        "youtube"
       ],
       "skill_md_count": 34,
       "head_sha": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8"
@@ -455,7 +509,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "files",
+        "links",
         "llm",
+        "management",
+        "markdown",
+        "notion",
+        "obsidian",
         "skills"
       ],
       "skill_md_count": 16,
@@ -472,8 +533,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "files",
         "legal",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 19,
       "head_sha": "e0e5ab54f318a8c7088527327b17bc781998ff0a"
@@ -493,6 +557,7 @@
         "automation",
         "productivity",
         "research",
+        "safety",
         "skills",
         "ui"
       ],
@@ -527,6 +592,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "marketplace",
+        "quality",
         "security",
         "skills"
       ],
@@ -544,6 +612,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "builds",
+        "code",
+        "flights",
         "skills"
       ],
       "skill_md_count": 1,
@@ -562,6 +633,7 @@
         "ai",
         "automation",
         "backend",
+        "code",
         "marketing",
         "skills",
         "web",
@@ -580,10 +652,12 @@
       "updated_at": "2026-12-12T00:11:54Z",
       "kind": "repository",
       "categories": [
+        "administration",
         "agents",
         "ai",
         "healthcare",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 8,
       "head_sha": "9d9ab1db1a35e3acba4c044548a1c485ed5f7721"
@@ -601,6 +675,7 @@
         "agents",
         "ai",
         "design",
+        "layouts",
         "skills"
       ],
       "skill_md_count": 11,
@@ -617,10 +692,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "demos",
         "design",
+        "films",
         "skills",
         "ui",
-        "web"
+        "web",
+        "websites"
       ],
       "skill_md_count": 1,
       "head_sha": "2677f4ed16a10b1f278ba68a1eeacad74823bc4e"
@@ -636,6 +715,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "optimization",
         "skills",
         "testing"
@@ -670,7 +750,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "art",
         "media",
+        "motion",
         "skills"
       ],
       "skill_md_count": 1,
@@ -687,6 +769,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "design",
         "documents",
         "html",
@@ -728,8 +811,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "documents",
         "html",
+        "markdown",
         "skills",
         "web"
       ],
@@ -747,7 +832,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "films",
         "media",
+        "motion",
         "skills"
       ],
       "skill_md_count": 1,
@@ -782,6 +869,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "json",
         "skills"
       ],
       "skill_md_count": 22,
@@ -831,6 +919,7 @@
       "categories": [
         "ai",
         "design",
+        "jobs",
         "skills"
       ],
       "skill_md_count": 1,
@@ -881,7 +970,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "mobile",
+        "receipts",
         "skills"
       ],
       "skill_md_count": 1,
@@ -898,7 +990,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "esp32",
+        "firmware",
         "skills"
       ],
       "skill_md_count": 22,
@@ -916,8 +1010,13 @@
       "categories": [
         "ai",
         "architecture",
+        "battle",
+        "code",
+        "comments",
         "database",
         "llm",
+        "pipelines",
+        "safety",
         "skills",
         "sql"
       ],
@@ -955,9 +1054,14 @@
         "agents",
         "ai",
         "business",
+        "cli",
+        "code",
+        "commands",
+        "compliance",
         "engineering",
         "finance",
         "marketing",
+        "plugins",
         "productivity",
         "research",
         "skills"
@@ -978,6 +1082,7 @@
         "ai",
         "automation",
         "business",
+        "collaboration",
         "skills"
       ],
       "skill_md_count": 0,
@@ -995,7 +1100,9 @@
       "categories": [
         "ai",
         "api",
+        "assistants",
         "backend",
+        "files",
         "skills",
         "trading"
       ],
@@ -1013,7 +1120,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "architects",
+        "cli",
+        "code",
         "design",
+        "designers",
         "productivity",
         "skills"
       ],
@@ -1031,6 +1142,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
         "skills"
       ],
       "skill_md_count": 23,
@@ -1048,10 +1160,15 @@
       "categories": [
         "ai",
         "business",
+        "content",
         "documents",
+        "domains",
         "education",
         "github",
-        "skills"
+        "learning",
+        "programming",
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 504,
       "head_sha": "5627aaa0a421693cacf53515f644f1cee0518f7b"
@@ -1084,6 +1201,10 @@
       "categories": [
         "ai",
         "automation",
+        "citations",
+        "cli",
+        "code",
+        "ml",
         "research",
         "skills",
         "writing"
@@ -1104,6 +1225,8 @@
         "ai",
         "design",
         "mobile",
+        "patterns",
+        "quality",
         "researcher",
         "skills",
         "ui",
@@ -1124,6 +1247,8 @@
       "categories": [
         "agents",
         "ai",
+        "memory",
+        "obsidian",
         "skills"
       ],
       "skill_md_count": 42,
@@ -1141,6 +1266,10 @@
       "categories": [
         "agents",
         "ai",
+        "cli",
+        "code",
+        "gates",
+        "governance",
         "skills"
       ],
       "skill_md_count": 158,
@@ -1178,8 +1307,10 @@
       "categories": [
         "ai",
         "blender",
+        "code",
         "game",
         "media",
+        "production",
         "skills"
       ],
       "skill_md_count": 190,
@@ -1196,11 +1327,16 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "assistants",
+        "code",
         "education",
+        "learning",
+        "production",
         "robotics",
         "security",
         "simulation",
         "skills",
+        "software",
         "testing"
       ],
       "skill_md_count": 28,
@@ -1217,6 +1353,8 @@
       "kind": "repository",
       "categories": [
         "animation",
+        "animations",
+        "code",
         "media",
         "skills"
       ],
@@ -1235,11 +1373,15 @@
       "categories": [
         "ai",
         "automation",
+        "cli",
+        "colors",
         "css",
         "design",
+        "json",
         "security",
         "skills",
         "testing",
+        "tokens",
         "typography",
         "ui",
         "web"
@@ -1258,8 +1400,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "devops",
         "engineering",
+        "pain",
         "skills",
         "testing"
       ],
@@ -1277,6 +1422,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "citations",
+        "code",
+        "linting",
         "llm",
         "productivity",
         "skills"
@@ -1296,7 +1444,9 @@
       "categories": [
         "agents",
         "ai",
-        "skills"
+        "folders",
+        "skills",
+        "teams"
       ],
       "skill_md_count": 19,
       "head_sha": "a3a68369a05946fdfd0d594010d0f2cb36be29d0"
@@ -1312,8 +1462,10 @@
       "kind": "repository",
       "categories": [
         "accessibility",
+        "actions",
         "ai",
         "automation",
+        "cli",
         "debugging",
         "ios",
         "mobile",
@@ -1335,7 +1487,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "bundles",
+        "code",
+        "fleets",
         "media",
+        "production",
         "skills",
         "video"
       ],
@@ -1354,6 +1510,8 @@
       "categories": [
         "agents",
         "ai",
+        "answers",
+        "code",
         "research",
         "skills"
       ],
@@ -1405,8 +1563,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "devops",
+        "files",
         "research",
+        "search",
         "skills",
         "storage"
       ],
@@ -1426,6 +1588,7 @@
         "ai",
         "automation",
         "design",
+        "files",
         "research",
         "skills"
       ],
@@ -1443,6 +1606,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "configs",
         "security",
         "skills"
       ],
@@ -1460,7 +1624,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "books",
         "marketing",
+        "production",
         "research",
         "skills",
         "writing"
@@ -1480,6 +1646,7 @@
       "categories": [
         "agents",
         "ai",
+        "evidence",
         "llm",
         "marketing",
         "seo",
@@ -1501,6 +1668,8 @@
         "ai",
         "architecture",
         "automation",
+        "browser",
+        "code",
         "llm",
         "python",
         "skills",
@@ -1523,7 +1692,9 @@
         "automation",
         "media",
         "music",
-        "skills"
+        "production",
+        "skills",
+        "templates"
       ],
       "skill_md_count": 63,
       "head_sha": "f43666fb5885981e3a6bda3f40c59d3295124cea"
@@ -1557,7 +1728,12 @@
       "categories": [
         "agents",
         "ai",
+        "avatars",
+        "captions",
+        "images",
         "media",
+        "production",
+        "recording",
         "skills",
         "video"
       ],
@@ -1576,9 +1752,12 @@
       "categories": [
         "agents",
         "ai",
+        "assistants",
         "automation",
         "backend",
         "business",
+        "code",
+        "compliance",
         "design",
         "engineering",
         "marketing",
@@ -1606,7 +1785,9 @@
         "audio",
         "media",
         "skills",
-        "video"
+        "subtitles",
+        "video",
+        "workflows"
       ],
       "skill_md_count": 13,
       "head_sha": "4766a164ced10ace6e5ef60d42db5bbfa6ed6284"
@@ -1623,7 +1804,9 @@
       "categories": [
         "ai",
         "design",
-        "skills"
+        "dimensions",
+        "skills",
+        "work"
       ],
       "skill_md_count": 16,
       "head_sha": "1b757ff0ac1f5f34530702ddc73c059f7f329524"
@@ -1658,6 +1841,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "marketing",
         "skills"
       ],
@@ -1678,7 +1862,11 @@
         "ai",
         "automation",
         "backend",
+        "browser",
+        "cli",
         "data",
+        "humans",
+        "platforms",
         "skills",
         "web"
       ],
@@ -1698,6 +1886,7 @@
         "ai",
         "backend",
         "data",
+        "memory",
         "research",
         "skills"
       ],
@@ -1716,10 +1905,13 @@
       "categories": [
         "ai",
         "backend",
+        "cli",
+        "maps",
         "marketing",
         "planning",
         "productivity",
         "research",
+        "search",
         "seo",
         "skills",
         "travel"
@@ -1738,9 +1930,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "companies",
         "hiring",
         "research",
-        "skills"
+        "search",
+        "skills",
+        "tailors"
       ],
       "skill_md_count": 11,
       "head_sha": "26be8216044adc5374e1fae70dcabe3e11902ac9"
@@ -1757,6 +1953,7 @@
       "categories": [
         "ai",
         "architecture",
+        "logos",
         "skills"
       ],
       "skill_md_count": 1,
@@ -1773,6 +1970,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "data",
         "design",
         "github",
@@ -1794,6 +1992,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "art",
+        "characters",
         "game",
         "pets",
         "skills"
@@ -1812,6 +2012,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "departments",
+        "organization",
         "skills"
       ],
       "skill_md_count": 353,
@@ -1829,8 +2032,12 @@
       "categories": [
         "ai",
         "automation",
+        "dashboards",
+        "guides",
+        "hardware",
         "home",
-        "skills"
+        "skills",
+        "youtube"
       ],
       "skill_md_count": 0,
       "head_sha": "390916d18f8747ff30f60cdf0eeae03f1a8b52ff"
@@ -1864,6 +2071,8 @@
         "ai",
         "api",
         "backend",
+        "evidence",
+        "links",
         "marketing",
         "security",
         "skills"
@@ -1884,6 +2093,7 @@
         "agents",
         "ai",
         "automation",
+        "chat",
         "skills"
       ],
       "skill_md_count": 49,
@@ -1902,7 +2112,10 @@
         "ai",
         "coach",
         "debugging",
+        "dialogue",
         "education",
+        "evidence",
+        "learning",
         "skills"
       ],
       "skill_md_count": 2,
@@ -1919,10 +2132,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "browser",
         "design",
         "documents",
         "html",
+        "pdf",
         "skills",
+        "themes",
         "web"
       ],
       "skill_md_count": 1,
@@ -1941,7 +2157,11 @@
         "agents",
         "ai",
         "architecture",
+        "books",
+        "code",
+        "ddd",
         "design",
+        "programming",
         "refactoring",
         "skills"
       ],
@@ -1961,6 +2181,9 @@
         "agents",
         "ai",
         "automation",
+        "browser",
+        "code",
+        "sharing",
         "skills"
       ],
       "skill_md_count": 4,
@@ -1994,7 +2217,13 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "code",
+        "commands",
+        "git",
+        "skills",
+        "tasks",
+        "terminal",
+        "workflows"
       ],
       "skill_md_count": 0,
       "head_sha": "b983a3b8106bf77cbae6d439f700cc74d74ccd15"
@@ -2028,7 +2257,9 @@
         "ai",
         "api",
         "backend",
-        "skills"
+        "cli",
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 880,
       "head_sha": "0930e1373789d2eda449039f7ac154b33031de89"
@@ -2045,7 +2276,9 @@
       "categories": [
         "ai",
         "automation",
-        "skills"
+        "resources",
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 864,
       "head_sha": "be2a406907dbc61b73e6827ded415c96139d13a2"
@@ -2062,6 +2295,10 @@
       "categories": [
         "agents",
         "ai",
+        "audits",
+        "code",
+        "content",
+        "patterns",
         "skills",
         "writing"
       ],
@@ -2080,9 +2317,11 @@
       "categories": [
         "ai",
         "architecture",
+        "code",
         "construction",
         "engineering",
         "rendering",
+        "safety",
         "scheduling",
         "skills"
       ],
@@ -2100,6 +2339,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "fixtures",
+        "git",
+        "json",
         "skills"
       ],
       "skill_md_count": 1,
@@ -2117,9 +2359,12 @@
       "categories": [
         "agents",
         "ai",
+        "analytics",
         "automation",
+        "code",
         "data",
         "engineering",
+        "growth",
         "marketing",
         "productivity",
         "seo",
@@ -2141,8 +2386,11 @@
       "categories": [
         "ai",
         "automation",
+        "directions",
+        "evidence",
         "research",
-        "skills"
+        "skills",
+        "stage"
       ],
       "skill_md_count": 1,
       "head_sha": "1f8334d144b39f9fb029293d26e1dc16196212d2"
@@ -2176,6 +2424,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
         "skills",
         "web"
       ],
@@ -2193,6 +2442,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "currents",
         "skills",
         "testing"
       ],
@@ -2212,7 +2462,13 @@
         "agents",
         "ai",
         "backend",
+        "code",
+        "collections",
+        "commands",
         "desktop",
+        "marketplace",
+        "plugins",
+        "sdk",
         "skills"
       ],
       "skill_md_count": 521,
@@ -2229,6 +2485,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "growth",
         "marketing",
         "seo",
         "skills",
@@ -2249,7 +2506,14 @@
       "categories": [
         "agents",
         "ai",
-        "skills"
+        "cli",
+        "code",
+        "commands",
+        "components",
+        "mods",
+        "settings",
+        "skills",
+        "templates"
       ],
       "skill_md_count": 937,
       "head_sha": "eddb3e287e83e2bf26e9675e9cc7d918b1475003"
@@ -2265,9 +2529,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "deployment",
         "devops",
         "engineering",
+        "production",
         "skills"
       ],
       "skill_md_count": 1,
@@ -2284,7 +2551,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "engineer",
+        "production",
+        "prompts",
         "skills",
         "testing"
       ],
@@ -2320,7 +2590,10 @@
       "categories": [
         "agents",
         "ai",
+        "battle",
         "business",
+        "code",
+        "management",
         "skills"
       ],
       "skill_md_count": 235,
@@ -2337,6 +2610,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "infrastructure",
         "java",
         "skills"
       ],
@@ -2355,6 +2630,7 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "design",
         "skills"
       ],
@@ -2372,6 +2648,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "skills"
       ],
       "skill_md_count": 14,
@@ -2410,8 +2687,12 @@
         "backend",
         "devops",
         "documentation",
+        "formats",
+        "humans",
+        "markdown",
         "marketing",
         "research",
+        "search",
         "skills",
         "web",
         "writing"
@@ -2453,11 +2734,15 @@
         "animation",
         "automation",
         "backend",
+        "canvas",
+        "channels",
+        "code",
         "data",
         "design",
         "media",
         "skills",
-        "video"
+        "video",
+        "youtube"
       ],
       "skill_md_count": 1,
       "head_sha": "be559f988bb6f46134d199ba865d2df65f42a708"
@@ -2474,10 +2759,13 @@
       "categories": [
         "ai",
         "automation",
+        "captions",
+        "code",
         "media",
         "skills",
         "video",
-        "voiceover"
+        "voiceover",
+        "youtube"
       ],
       "skill_md_count": 1,
       "head_sha": "a51dfdf12ddbdf48eae3a9bed0aaaccbf0b2bb88"
@@ -2493,7 +2781,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "books",
         "education",
+        "experiences",
         "media",
         "skills",
         "web"
@@ -2513,6 +2803,7 @@
       "categories": [
         "accessibility",
         "ai",
+        "frameworks",
         "ios",
         "mobile",
         "skills",
@@ -2533,7 +2824,8 @@
       "categories": [
         "ai",
         "skills",
-        "social"
+        "social",
+        "youtube"
       ],
       "skill_md_count": 19,
       "head_sha": "ea113097bd14956975129f0008ecccd221d02218"
@@ -2567,8 +2859,11 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "data",
         "design",
+        "figures",
+        "memory",
         "skills"
       ],
       "skill_md_count": 1,
@@ -2585,6 +2880,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "skills"
       ],
       "skill_md_count": 7,
@@ -2621,6 +2917,7 @@
       "categories": [
         "ai",
         "backend",
+        "browser",
         "desktop",
         "devops",
         "skills"
@@ -2658,11 +2955,15 @@
         "ai",
         "animation",
         "blender",
+        "cli",
+        "code",
         "game",
         "media",
         "modeling",
+        "qa",
         "skills",
-        "testing"
+        "testing",
+        "workflows"
       ],
       "skill_md_count": 28,
       "head_sha": "d26a1324ab74b5e1b952b1f7d5e776231d3aae8e"
@@ -2680,6 +2981,9 @@
         "agents",
         "ai",
         "backend",
+        "cli",
+        "memory",
+        "server",
         "skills",
         "testing"
       ],
@@ -2697,10 +3001,18 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "classes",
+        "code",
+        "commands",
         "hunting",
+        "identity",
+        "infrastructure",
+        "matrices",
+        "patterns",
         "security",
         "skills",
-        "web"
+        "web",
+        "work"
       ],
       "skill_md_count": 88,
       "head_sha": "d0feb02cc4a06924a1a8ee0a5195c103eba58d64"
@@ -2717,8 +3029,10 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "productivity",
         "research",
+        "search",
         "skills"
       ],
       "skill_md_count": 0,
@@ -2737,8 +3051,11 @@
         "ai",
         "automation",
         "business",
+        "markets",
+        "money",
         "research",
         "skills",
+        "systems",
         "writing"
       ],
       "skill_md_count": 2,
@@ -2756,6 +3073,8 @@
       "categories": [
         "ai",
         "design",
+        "designers",
+        "engineers",
         "media",
         "skills"
       ],
@@ -2774,6 +3093,10 @@
       "categories": [
         "agents",
         "ai",
+        "apis",
+        "code",
+        "dns",
+        "driving",
         "edge",
         "marketing",
         "media",
@@ -2797,8 +3120,12 @@
         "agents",
         "ai",
         "automation",
+        "code",
+        "delivery",
+        "evidence",
         "github",
-        "skills"
+        "skills",
+        "software"
       ],
       "skill_md_count": 23,
       "head_sha": "b48825e86810fd64eebe100023fd35cc194e1468"
@@ -2814,9 +3141,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "decisions",
         "design",
         "education",
-        "skills"
+        "skills",
+        "work"
       ],
       "skill_md_count": 1,
       "head_sha": "f8f4629de73a04ba23f40fe4659b629364fa47e9"
@@ -2833,7 +3163,8 @@
       "categories": [
         "ai",
         "design",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 119,
       "head_sha": "74a7354103cfe5962b5f4e1916ba5c16690b4953"
@@ -2852,9 +3183,13 @@
         "api",
         "automation",
         "backend",
+        "comments",
+        "conventions",
         "design",
         "documentation",
+        "labels",
         "mobile",
+        "modules",
         "skills",
         "support",
         "swift",
@@ -2906,7 +3241,8 @@
         "skills",
         "ui",
         "ux",
-        "web"
+        "web",
+        "websites"
       ],
       "skill_md_count": 11,
       "head_sha": "58d60ebdf1282bbf28316b8f93280689b1c7b29a"
@@ -2924,9 +3260,15 @@
         "ai",
         "api",
         "backend",
+        "cli",
+        "code",
         "python",
         "research",
+        "search",
+        "server",
         "skills",
+        "timelines",
+        "trending",
         "web"
       ],
       "skill_md_count": 1,
@@ -2944,6 +3286,9 @@
       "categories": [
         "ai",
         "astro",
+        "code",
+        "content",
+        "conversion",
         "marketing",
         "seo",
         "skills",
@@ -2965,7 +3310,11 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "chat",
+        "code",
+        "sessions",
+        "skills",
+        "work"
       ],
       "skill_md_count": 5,
       "head_sha": "0fc54a9f9c6d1815230ea6bdf2f83dd40ce6c6c4"
@@ -2982,8 +3331,14 @@
       "categories": [
         "ai",
         "automation",
+        "code",
+        "git",
+        "schemas",
         "skills",
-        "typescript"
+        "sync",
+        "templates",
+        "typescript",
+        "workflows"
       ],
       "skill_md_count": 6,
       "head_sha": "1bf5880d8d70e40af5c8b743e2daabf608e0a276"
@@ -3018,8 +3373,11 @@
       "categories": [
         "ai",
         "data",
+        "files",
+        "infrastructure",
         "research",
-        "skills"
+        "skills",
+        "tooling"
       ],
       "skill_md_count": 0,
       "head_sha": "c26d24dc8dfcd2f188e52b63019d523dbd5386e2"
@@ -3036,7 +3394,9 @@
       "categories": [
         "agents",
         "ai",
-        "skills"
+        "code",
+        "skills",
+        "tasks"
       ],
       "skill_md_count": 51,
       "head_sha": "18e33f3448d3bf56332f5776b4fda3c0a515e00a"
@@ -3053,10 +3413,16 @@
       "categories": [
         "ai",
         "backend",
+        "commerce",
+        "compliance",
         "design",
         "ecommerce",
+        "evidence",
         "image",
+        "images",
+        "localization",
         "media",
+        "prompts",
         "skills",
         "strategy",
         "writing"
@@ -3076,10 +3442,15 @@
       "categories": [
         "ai",
         "automation",
+        "browser",
+        "cli",
         "image",
         "media",
+        "profiles",
         "research",
-        "skills"
+        "settings",
+        "skills",
+        "templates"
       ],
       "skill_md_count": 12,
       "head_sha": "4dda25cd9457b44496a38d9b9b3c981751bd3366"
@@ -3095,7 +3466,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "demos",
+        "films",
         "media",
+        "motion",
         "skills"
       ],
       "skill_md_count": 1,
@@ -3113,11 +3487,15 @@
       "categories": [
         "3d",
         "ai",
+        "credit",
+        "demos",
+        "games",
         "media",
         "research",
         "skills",
         "video",
-        "web"
+        "web",
+        "worlds"
       ],
       "skill_md_count": 0,
       "head_sha": "c2e9a245b002454aec45f6a9d781fc81af692f59"
@@ -3134,7 +3512,12 @@
       "categories": [
         "ai",
         "backend",
+        "cli",
+        "clients",
+        "code",
         "productivity",
+        "server",
+        "servers",
         "skills"
       ],
       "skill_md_count": 0,
@@ -3153,9 +3536,11 @@
         "ai",
         "auditing",
         "automation",
+        "goals",
         "research",
         "security",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 44,
       "head_sha": "b944d6d39654b0dd86e3c746e78de04a2c13400d"
@@ -3173,7 +3558,10 @@
         "agents",
         "ai",
         "automation",
-        "skills"
+        "orchestration",
+        "routing",
+        "skills",
+        "tokens"
       ],
       "skill_md_count": 258,
       "head_sha": "8a99c4e46026c9c61e408b866bf28fd8ba61f722"
@@ -3207,6 +3595,9 @@
         "agents",
         "ai",
         "automation",
+        "engineers",
+        "production",
+        "qa",
         "skills",
         "testing"
       ],
@@ -3243,6 +3634,7 @@
         "api",
         "backend",
         "business",
+        "cli",
         "finance",
         "skills"
       ],
@@ -3260,6 +3652,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "engines",
         "game",
         "godot",
         "phaser",
@@ -3282,6 +3676,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "obsidian",
         "skills"
       ],
       "skill_md_count": 1,
@@ -3299,6 +3694,9 @@
       "categories": [
         "agents",
         "ai",
+        "code",
+        "evidence",
+        "qa",
         "skills",
         "testing"
       ],
@@ -3334,6 +3732,7 @@
       "categories": [
         "ai",
         "brainstorming",
+        "code",
         "llm",
         "skills"
       ],
@@ -3351,11 +3750,17 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "articles",
         "chinese",
+        "files",
         "media",
+        "motion",
+        "production",
+        "products",
         "skills",
         "video",
-        "web"
+        "web",
+        "websites"
       ],
       "skill_md_count": 1,
       "head_sha": "0b66750322ccb50ae56ace5a8d361da2c1f65400"
@@ -3372,6 +3777,8 @@
       "categories": [
         "ai",
         "backend",
+        "cli",
+        "markdown",
         "skills",
         "web",
         "writing"
@@ -3391,6 +3798,9 @@
       "categories": [
         "agents",
         "ai",
+        "code",
+        "memory",
+        "servers",
         "skills"
       ],
       "skill_md_count": 26,
@@ -3407,7 +3817,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "optimization",
+        "prompts",
         "research",
         "skills"
       ],
@@ -3426,6 +3838,7 @@
       "categories": [
         "agents",
         "ai",
+        "configurations",
         "github",
         "skills"
       ],
@@ -3462,6 +3875,7 @@
       "categories": [
         "ai",
         "automation",
+        "cli",
         "media",
         "skills"
       ],
@@ -3481,12 +3895,16 @@
         "agents",
         "ai",
         "aws",
+        "code",
+        "commands",
         "developer",
         "java",
+        "marketplace",
         "php",
         "python",
         "skills",
-        "typescript"
+        "typescript",
+        "workflows"
       ],
       "skill_md_count": 119,
       "head_sha": "fe73fb33a09ee6562eeec7415a3f9a3bcf795177"
@@ -3502,6 +3920,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "devops",
         "frontend",
         "skills",
@@ -3522,7 +3941,8 @@
       "categories": [
         "agents",
         "ai",
-        "skills"
+        "skills",
+        "software"
       ],
       "skill_md_count": 10,
       "head_sha": "b3f67f34b64fa86fee6fb5998915a2f1fb5cb496"
@@ -3538,8 +3958,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "apis",
         "automation",
         "backend",
+        "cli",
         "productivity",
         "research",
         "skills"
@@ -3561,9 +3983,18 @@
         "api",
         "backend",
         "business",
+        "cli",
+        "csv",
+        "emails",
+        "maps",
+        "ratings",
+        "rest",
+        "reviews",
+        "server",
         "skills",
         "ui",
-        "web"
+        "web",
+        "websites"
       ],
       "skill_md_count": 1,
       "head_sha": "6432a0ebf65fbc2a8cd56fb952b68e0514a6c78b"
@@ -3579,7 +4010,9 @@
       "kind": "repository",
       "categories": [
         "agents",
-        "skills"
+        "evidence",
+        "skills",
+        "software"
       ],
       "skill_md_count": 325,
       "head_sha": "0977103a6e0394c1e6dddb1206b7ce0c70d36200"
@@ -3595,6 +4028,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audit",
+        "cli",
+        "code",
         "data",
         "security",
         "skills"
@@ -3614,9 +4050,13 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "engineering",
         "github",
-        "skills"
+        "governance",
+        "skills",
+        "work",
+        "workflows"
       ],
       "skill_md_count": 870,
       "head_sha": "726af3b0a95f35f99171d7ed0ee359970667d000"
@@ -3632,6 +4072,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "assistants",
+        "cli",
+        "code",
         "design",
         "productivity",
         "skills",
@@ -3652,6 +4095,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "skills"
       ],
       "skill_md_count": 7440,
@@ -3668,6 +4112,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "content",
+        "privacy",
         "skills"
       ],
       "skill_md_count": 2,
@@ -3684,7 +4130,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "education",
+        "learning",
         "skills"
       ],
       "skill_md_count": 2,
@@ -3701,6 +4149,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "decisions",
         "skills",
         "testing"
       ],
@@ -3720,6 +4169,9 @@
         "ai",
         "automation",
         "documents",
+        "evidence",
+        "pdf",
+        "qa",
         "skills",
         "testing"
       ],
@@ -3737,7 +4189,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "https",
+        "marketplace",
+        "plugins",
         "research",
+        "resources",
         "skills"
       ],
       "skill_md_count": 5119,
@@ -3794,6 +4250,7 @@
         "documents",
         "education",
         "media",
+        "pdf",
         "skills"
       ],
       "skill_md_count": 3,
@@ -3827,6 +4284,11 @@
       "categories": [
         "agents",
         "ai",
+        "definitions",
+        "descriptions",
+        "flags",
+        "prompts",
+        "retries",
         "skills"
       ],
       "skill_md_count": 21,
@@ -3845,9 +4307,13 @@
         "agents",
         "ai",
         "automation",
+        "code",
         "developer",
+        "plugins",
         "research",
-        "skills"
+        "resources",
+        "skills",
+        "tooling"
       ],
       "skill_md_count": 0,
       "head_sha": "1ad261a23dc12412e3265fc9a870d83522dd1e17"
@@ -3863,6 +4329,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "editor",
         "html",
         "media",
@@ -3885,7 +4352,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "designs",
         "media",
+        "models",
         "skills"
       ],
       "skill_md_count": 2,
@@ -3920,6 +4390,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "decisions",
+        "operating",
         "skills"
       ],
       "skill_md_count": 6,
@@ -3937,7 +4409,8 @@
       "categories": [
         "ai",
         "media",
-        "skills"
+        "skills",
+        "stage"
       ],
       "skill_md_count": 1,
       "head_sha": "de55c81d1aa3f2ada429a1c3d5eb920a74e4c36a"
@@ -3953,8 +4426,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audit",
         "security",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 3,
       "head_sha": "b9ffd1513e84136b72e2b6f041dc1ebfd9e23a84"
@@ -3989,7 +4464,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "assets",
         "backend",
+        "builds",
+        "code",
         "game",
         "godot",
         "security",
@@ -4028,7 +4506,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "game",
+        "quality",
         "skills",
         "web"
       ],
@@ -4048,6 +4528,7 @@
         "ai",
         "backend",
         "china",
+        "server",
         "skills"
       ],
       "skill_md_count": 1,
@@ -4081,6 +4562,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "models",
         "skills",
         "ui"
       ],
@@ -4097,6 +4580,7 @@
       "updated_at": "2026-10-22T07:04:42Z",
       "kind": "repository",
       "categories": [
+        "code",
         "mobile",
         "security",
         "skills"
@@ -4115,7 +4599,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
+        "files",
+        "reports",
         "skills",
+        "translation",
         "writing"
       ],
       "skill_md_count": 1,
@@ -4136,7 +4625,9 @@
         "backend",
         "data",
         "design",
+        "graphics",
         "media",
+        "motion",
         "skills",
         "typography",
         "video"
@@ -4174,8 +4665,10 @@
       "categories": [
         "ai",
         "automation",
+        "code",
         "marketing",
         "research",
+        "search",
         "security",
         "seo",
         "skills"
@@ -4195,6 +4688,7 @@
       "categories": [
         "ai",
         "chrome",
+        "cli",
         "russian",
         "skills",
         "ux",
@@ -4216,6 +4710,7 @@
         "agents",
         "ai",
         "game",
+        "https",
         "skills"
       ],
       "skill_md_count": 13,
@@ -4232,7 +4727,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "containers",
         "devops",
+        "environment",
+        "infrastructure",
         "kubernetes",
         "skills"
       ],
@@ -4252,6 +4750,7 @@
         "ai",
         "design",
         "html",
+        "markdown",
         "skills",
         "web"
       ],
@@ -4270,6 +4769,10 @@
       "categories": [
         "agents",
         "ai",
+        "configs",
+        "conventions",
+        "examples",
+        "files",
         "research",
         "skills"
       ],
@@ -4306,10 +4809,13 @@
         "agents",
         "ai",
         "automation",
+        "code",
         "documents",
         "media",
+        "memory",
         "research",
         "skills",
+        "slides",
         "video"
       ],
       "skill_md_count": 7,
@@ -4328,10 +4834,13 @@
         "agents",
         "ai",
         "automation",
+        "code",
         "documents",
         "media",
         "research",
+        "servers",
         "skills",
+        "slides",
         "video",
         "writing"
       ],
@@ -4350,7 +4859,9 @@
       "categories": [
         "ai",
         "automation",
-        "skills"
+        "skills",
+        "software",
+        "squid"
       ],
       "skill_md_count": 16,
       "head_sha": "fbca711f706159072aa287866b02773fa4ffb886"
@@ -4366,7 +4877,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "bundles",
+        "code",
         "devops",
+        "routing",
         "skills"
       ],
       "skill_md_count": 591,
@@ -4384,8 +4898,10 @@
       "categories": [
         "agents",
         "ai",
+        "commands",
         "engineering",
         "java",
+        "servers",
         "skills"
       ],
       "skill_md_count": 126,
@@ -4407,6 +4923,7 @@
         "devops",
         "media",
         "research",
+        "server",
         "skills"
       ],
       "skill_md_count": 21,
@@ -4422,6 +4939,7 @@
       "updated_at": "2026-10-20T14:18:00Z",
       "kind": "repository",
       "categories": [
+        "charts",
         "skills",
         "trader",
         "trading"
@@ -4442,6 +4960,7 @@
         "agents",
         "business",
         "founder",
+        "jobs",
         "marketing",
         "skills",
         "testing"
@@ -4460,6 +4979,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "comments",
+        "formulas",
         "marketing",
         "skills"
       ],
@@ -4477,9 +4998,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "bugs",
         "engineer",
         "skills",
-        "testing"
+        "testing",
+        "users"
       ],
       "skill_md_count": 11,
       "head_sha": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51"
@@ -4514,7 +5037,9 @@
         "laravel",
         "move",
         "php",
+        "queues",
         "rust",
+        "sessions",
         "skills"
       ],
       "skill_md_count": 51,
@@ -4532,6 +5057,7 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "game",
         "godot",
         "skills"
@@ -4566,6 +5092,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "decisions",
+        "markdown",
+        "sessions",
         "skills",
         "writing"
       ],
@@ -4584,9 +5114,14 @@
       "categories": [
         "ai",
         "backend",
+        "code",
+        "contracts",
+        "delivery",
         "marketing",
         "research",
+        "search",
         "seo",
+        "server",
         "skills"
       ],
       "skill_md_count": 89,
@@ -4603,6 +5138,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "benchmarks",
+        "code",
+        "compression",
         "prose",
         "skills"
       ],
@@ -4620,6 +5158,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "skills"
       ],
       "skill_md_count": 71,
@@ -4639,6 +5178,8 @@
         "documents",
         "education",
         "github",
+        "https",
+        "pdf",
         "skills"
       ],
       "skill_md_count": 9,
@@ -4655,6 +5196,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "evidence",
         "github",
         "skills"
       ],
@@ -4672,9 +5215,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "content",
         "documents",
         "formatting",
-        "skills"
+        "skills",
+        "slides"
       ],
       "skill_md_count": 7,
       "head_sha": "fc9bb033c6e2d64a1e8618cb42b28c311f5c651c"
@@ -4690,9 +5236,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "media",
+        "production",
         "publishing",
         "skills",
+        "subtitles",
         "video"
       ],
       "skill_md_count": 47,
@@ -4743,10 +5293,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "desktop",
         "linux",
         "macos",
         "skills",
+        "sync",
         "web",
         "windows"
       ],
@@ -4764,6 +5317,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "skills"
       ],
       "skill_md_count": 21,
@@ -4799,8 +5354,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "design",
         "skills",
+        "systems",
         "ui",
         "web"
       ],
@@ -4818,6 +5375,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "exits",
         "home",
         "skills"
       ],
@@ -4851,10 +5409,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "content",
         "documents",
+        "gpt",
         "image",
         "media",
-        "skills"
+        "skills",
+        "supply"
       ],
       "skill_md_count": 1,
       "head_sha": "7a33dc1506e7c2f133225b8941ab2ab6c49f515a"
@@ -4871,6 +5433,7 @@
       "categories": [
         "ai",
         "education",
+        "evidence",
         "formula",
         "indexing",
         "skills"
@@ -4908,6 +5471,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "data",
         "doctor",
         "marketing",
@@ -4931,7 +5495,8 @@
         "ai",
         "education",
         "skills",
-        "teacher"
+        "teacher",
+        "work"
       ],
       "skill_md_count": 1,
       "head_sha": "0ca966c83044d36eee1103861b7e7e64dd5787bf"
@@ -4947,7 +5512,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "education",
+        "settings",
         "skills"
       ],
       "skill_md_count": 9,
@@ -4983,10 +5550,14 @@
         "ai",
         "biology",
         "chemistry",
+        "code",
         "data",
+        "databases",
+        "discovery",
         "research",
         "science",
         "scientist",
+        "scientists",
         "skills"
       ],
       "skill_md_count": 177,
@@ -5003,6 +5574,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "brokers",
         "data",
         "research",
         "skills"
@@ -5022,6 +5594,7 @@
       "categories": [
         "agents",
         "ai",
+        "cli",
         "design",
         "skills",
         "testing"
@@ -5043,8 +5616,11 @@
         "ai",
         "api",
         "backend",
+        "captions",
         "cloud",
+        "code",
         "devops",
+        "editing",
         "media",
         "skills",
         "video"
@@ -5063,6 +5639,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "capital",
         "skills"
       ],
       "skill_md_count": 20,
@@ -5080,6 +5657,9 @@
       "categories": [
         "ai",
         "automation",
+        "books",
+        "content",
+        "podcasts",
         "skills"
       ],
       "skill_md_count": 36,
@@ -5096,6 +5676,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cognition",
+        "modules",
+        "organization",
         "skills",
         "strategy"
       ],
@@ -5116,11 +5699,15 @@
         "api",
         "automation",
         "backend",
+        "code",
         "debugging",
         "documents",
+        "git",
         "productivity",
         "research",
-        "skills"
+        "skills",
+        "tdd",
+        "workflows"
       ],
       "skill_md_count": 0,
       "head_sha": "62c8f2bba2821e0ca8fdf48235bcbeaf29d8a55e"
@@ -5152,12 +5739,15 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "ios",
         "mobile",
         "planning",
         "productivity",
         "skills",
-        "swift"
+        "swift",
+        "workflows"
       ],
       "skill_md_count": 0,
       "head_sha": "189b05b506074d1228099a0b32a7e4a6a71f120e"
@@ -5174,6 +5764,7 @@
       "categories": [
         "agents",
         "ai",
+        "limits",
         "skills"
       ],
       "skill_md_count": 137,
@@ -5190,8 +5781,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "documents",
         "html",
+        "pdf",
         "research",
         "skills",
         "web"
@@ -5210,6 +5803,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
+        "reports",
         "skills"
       ],
       "skill_md_count": 8,
@@ -5226,8 +5822,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
+        "files",
         "python",
-        "skills"
+        "skills",
+        "sync"
       ],
       "skill_md_count": 0,
       "head_sha": "975b219eb387298d83ef1b94c8be687658b6b8d9"
@@ -5262,6 +5862,7 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "skills",
         "storage"
       ],
@@ -5280,7 +5881,11 @@
       "categories": [
         "ai",
         "business",
+        "cli",
+        "code",
+        "graphs",
         "research",
+        "search",
         "skills"
       ],
       "skill_md_count": 10,
@@ -5298,6 +5903,7 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "research",
         "skills"
       ],
@@ -5315,6 +5921,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "creative",
         "skills"
       ],
       "skill_md_count": 1,
@@ -5333,6 +5941,8 @@
         "accessibility",
         "agents",
         "ai",
+        "code",
+        "quality",
         "skills",
         "web",
         "writing"
@@ -5353,12 +5963,16 @@
         "agents",
         "ai",
         "dubbing",
+        "images",
+        "languages",
         "marketing",
         "media",
         "skills",
         "social",
+        "translation",
         "video",
-        "writing"
+        "writing",
+        "youtube"
       ],
       "skill_md_count": 19,
       "head_sha": "cb48db42eb7b24a5d2fffc5d6bbf9ab3ea5b91d7"
@@ -5374,7 +5988,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "conflicts",
         "design",
+        "reports",
         "security",
         "skills"
       ],
@@ -5396,6 +6013,7 @@
         "devops",
         "edge",
         "kubernetes",
+        "management",
         "skills"
       ],
       "skill_md_count": 32,
@@ -5412,6 +6030,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "research",
         "skills"
       ],
@@ -5447,9 +6067,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "evidence",
         "media",
         "research",
         "skills",
+        "templates",
         "video"
       ],
       "skill_md_count": 15,
@@ -5484,8 +6106,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "prompts",
+        "quality",
         "shipping",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 40,
       "head_sha": "47e8724c9d737b30dae361b7c6869e795f67caf4"
@@ -5503,7 +6129,9 @@
         "ai",
         "api",
         "backend",
+        "cli",
         "image",
+        "images",
         "media",
         "python",
         "skills"
@@ -5523,6 +6151,9 @@
       "categories": [
         "agents",
         "ai",
+        "cli",
+        "code",
+        "formats",
         "skills"
       ],
       "skill_md_count": 3,
@@ -5539,8 +6170,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "image",
         "media",
+        "motion",
+        "puppets",
         "skills"
       ],
       "skill_md_count": 1,
@@ -5557,6 +6191,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "film",
         "media",
         "skills",
@@ -5576,8 +6211,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "design",
+        "films",
         "media",
+        "motion",
         "skills"
       ],
       "skill_md_count": 2,
@@ -5595,7 +6233,10 @@
       "categories": [
         "agents",
         "ai",
+        "art",
+        "browser",
         "design",
+        "images",
         "skills",
         "ui",
         "web"
@@ -5614,6 +6255,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audit",
+        "code",
+        "models",
         "security",
         "skills",
         "testing"
@@ -5632,7 +6276,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "devops",
+        "features",
+        "incidents",
         "productivity",
         "research",
         "security",
@@ -5655,6 +6302,7 @@
         "ai",
         "api",
         "backend",
+        "gpt",
         "image",
         "marketing",
         "media",
@@ -5675,6 +6323,9 @@
       "categories": [
         "ai",
         "automation",
+        "experiments",
+        "figures",
+        "memory",
         "research",
         "science",
         "skills",
@@ -5699,6 +6350,7 @@
         "consulting",
         "design",
         "documents",
+        "patterns",
         "python",
         "skills"
       ],
@@ -5716,9 +6368,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "communities",
+        "csv",
         "data",
         "github",
+        "growth",
         "marketing",
+        "rankings",
         "skills",
         "social"
       ],
@@ -5754,9 +6410,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "evidence",
         "image",
+        "json",
         "media",
         "ocr",
+        "semantics",
         "skills",
         "vision"
       ],
@@ -5774,6 +6433,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "binary",
+        "challenges",
         "crypto",
         "engineering",
         "forensics",
@@ -5797,6 +6458,7 @@
         "ai",
         "api",
         "backend",
+        "code",
         "skills"
       ],
       "skill_md_count": 20,
@@ -5815,6 +6477,7 @@
         "ai",
         "documents",
         "edge",
+        "pdf",
         "skills",
         "testing"
       ],
@@ -5831,6 +6494,7 @@
       "updated_at": "2026-12-16T23:06:02Z",
       "kind": "repository",
       "categories": [
+        "code",
         "devops",
         "skills"
       ],
@@ -5865,7 +6529,9 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "devops",
+        "files",
         "skills"
       ],
       "skill_md_count": 10,
@@ -5883,6 +6549,7 @@
       "categories": [
         "ai",
         "skills",
+        "views",
         "web"
       ],
       "skill_md_count": 1,
@@ -5903,6 +6570,7 @@
         "backend",
         "data",
         "football",
+        "markets",
         "skills",
         "sports"
       ],
@@ -5921,7 +6589,10 @@
       "categories": [
         "agents",
         "ai",
-        "skills"
+        "infrastructure",
+        "recommendations",
+        "skills",
+        "transcripts"
       ],
       "skill_md_count": 0,
       "head_sha": "e360453b2326225fffad289bda9b438aca5df995"
@@ -5940,12 +6611,21 @@
         "api",
         "backend",
         "business",
+        "csv",
+        "emails",
+        "flags",
         "home",
+        "leads",
+        "links",
+        "maps",
         "marketing",
         "productivity",
+        "ratings",
         "skills",
         "social",
-        "web"
+        "web",
+        "websites",
+        "youtube"
       ],
       "skill_md_count": 1,
       "head_sha": "6e2b7cd6ef8d1500a4ff451a520e8767ee0aee04"
@@ -5961,6 +6641,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "artifacts",
+        "code",
+        "guides",
         "research",
         "skills"
       ],
@@ -5979,8 +6662,10 @@
       "categories": [
         "ai",
         "automation",
+        "code",
         "productivity",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 131,
       "head_sha": "98e9035cf9f04cb8656b6bcc68977a3be0816691"
@@ -5998,8 +6683,10 @@
         "accessibility",
         "ai",
         "android",
+        "audit",
         "backend",
         "chrome",
+        "code",
         "css",
         "design",
         "flutter",
@@ -6007,10 +6694,12 @@
         "ios",
         "mobile",
         "security",
+        "server",
         "shadcn",
         "skills",
         "tailwind",
         "testing",
+        "tokens",
         "ui",
         "web",
         "wordpress"
@@ -6029,9 +6718,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "creative",
         "design",
+        "posters",
         "skills",
         "ui",
+        "work",
         "writing"
       ],
       "skill_md_count": 1,
@@ -6066,6 +6758,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "assistants",
         "documentation",
         "skills",
         "writing"
@@ -6086,14 +6779,19 @@
         "ai",
         "automation",
         "backend",
+        "code",
         "devops",
         "frontend",
         "marketing",
+        "production",
         "seo",
         "skills",
+        "software",
+        "templates",
         "ui",
         "ux",
-        "web"
+        "web",
+        "workflows"
       ],
       "skill_md_count": 0,
       "head_sha": "6b48f1990ab81923f9263cd3b10c9a55081b1953"
@@ -6110,6 +6808,7 @@
       "categories": [
         "ai",
         "automation",
+        "code",
         "skills"
       ],
       "skill_md_count": 1,
@@ -6130,7 +6829,8 @@
         "backend",
         "engineering",
         "matlab",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 162,
       "head_sha": "691c1d0ef1e775c114896b70669569426c241bef"
@@ -6150,8 +6850,11 @@
         "automation",
         "brainstorming",
         "business",
+        "code",
         "skills",
-        "strategy"
+        "strategy",
+        "validation",
+        "venture"
       ],
       "skill_md_count": 45,
       "head_sha": "3a4c800a3022e73e9997533b603c79b60ee7597a"
@@ -6167,7 +6870,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "articles",
         "automation",
+        "code",
         "data",
         "publishing",
         "skills"
@@ -6187,10 +6892,14 @@
       "categories": [
         "agents",
         "ai",
+        "biomedical",
+        "discovery",
+        "files",
         "genomics",
         "research",
         "science",
-        "skills"
+        "skills",
+        "tasks"
       ],
       "skill_md_count": 1327,
       "head_sha": "f44553af1c1817634a3f7982405a8f0f6f38f525"
@@ -6206,7 +6915,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "engineering",
+        "production",
         "skills"
       ],
       "skill_md_count": 86,
@@ -6215,7 +6926,12 @@
     {
       "categories": [
         "ai",
+        "categories",
+        "discovery",
         "game",
+        "links",
+        "publishers",
+        "repositories",
         "research",
         "skills",
         "ui"
@@ -6242,6 +6958,9 @@
         "agents",
         "ai",
         "backend",
+        "engineers",
+        "git",
+        "memory",
         "skills",
         "writing"
       ],
@@ -6259,7 +6978,9 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "code",
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 70,
       "head_sha": "7a08148e166b5a0f1596f831bfb7aa66234489c5"
@@ -6276,7 +6997,9 @@
       "categories": [
         "ai",
         "api",
+        "assistants",
         "backend",
+        "code",
         "skills"
       ],
       "skill_md_count": 56,
@@ -6294,6 +7017,7 @@
       "categories": [
         "agents",
         "ai",
+        "plugins",
         "skills"
       ],
       "skill_md_count": 25,
@@ -6311,7 +7035,10 @@
       "categories": [
         "agents",
         "ai",
+        "commands",
         "github",
+        "marketplace",
+        "plugins",
         "skills"
       ],
       "skill_md_count": 139,
@@ -6329,10 +7056,12 @@
       "categories": [
         "agents",
         "ai",
+        "artifacts",
         "education",
         "llm",
         "skills",
-        "space"
+        "space",
+        "validation"
       ],
       "skill_md_count": 5,
       "head_sha": "602f485026d66bef63bd39f1b4c0c8815775678f"
@@ -6347,13 +7076,18 @@
       "updated_at": "2026-10-11T21:04:01Z",
       "kind": "repository",
       "categories": [
+        "accounts",
         "ai",
         "backend",
+        "cli",
         "database",
         "devops",
+        "email",
+        "hosting",
         "payments",
         "productivity",
-        "skills"
+        "skills",
+        "telemetry"
       ],
       "skill_md_count": 1,
       "head_sha": "8fd3d8e96844c79c500aabaf215d1267fcde08c5"
@@ -6371,6 +7105,7 @@
         "accessibility",
         "ai",
         "architecture",
+        "conferences",
         "probability",
         "ranking",
         "research",
@@ -6413,8 +7148,14 @@
         "3d",
         "ai",
         "backend",
+        "code",
+        "credits",
         "game",
+        "games",
         "media",
+        "mint",
+        "models",
+        "server",
         "skills",
         "threejs"
       ],
@@ -6433,7 +7174,9 @@
       "categories": [
         "accessibility",
         "ai",
+        "code",
         "design",
+        "designs",
         "skills",
         "ui",
         "writing"
@@ -6453,9 +7196,11 @@
       "categories": [
         "agents",
         "ai",
+        "artifacts",
         "llm",
         "skills",
-        "space"
+        "space",
+        "validation"
       ],
       "skill_md_count": 1,
       "head_sha": "7227af4965e9ed8e2a97cd84f2375d82a6a8bbcf"
@@ -6490,12 +7235,17 @@
         "accessibility",
         "agents",
         "ai",
+        "art",
+        "code",
         "design",
         "frontend",
         "game",
+        "motion",
         "skills",
+        "tokens",
         "ui",
         "ux",
+        "validation",
         "web"
       ],
       "skill_md_count": 1,
@@ -6530,9 +7280,13 @@
       "categories": [
         "ai",
         "automation",
+        "binary",
+        "code",
+        "git",
         "linux",
         "macos",
         "rust",
+        "safety",
         "skills",
         "windows"
       ],
@@ -6551,6 +7305,7 @@
       "categories": [
         "ai",
         "engineer",
+        "https",
         "mobile",
         "skills",
         "web"
@@ -6569,7 +7324,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "commerce",
         "design",
+        "images",
         "media",
         "shopify",
         "skills",
@@ -6589,9 +7347,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "designs",
         "media",
+        "prompts",
         "skills",
-        "web"
+        "web",
+        "websites"
       ],
       "skill_md_count": 1,
       "head_sha": "31a0f83770e50f689eb3f6c6cd28430b2f31a47f"
@@ -6608,9 +7370,12 @@
       "categories": [
         "ai",
         "design",
+        "designs",
         "media",
+        "prompts",
         "skills",
-        "web"
+        "web",
+        "websites"
       ],
       "skill_md_count": 4,
       "head_sha": "325d8ba22464cd21de405968d17f7bf1e4ab22ac"
@@ -6626,9 +7391,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "media",
+        "prompts",
         "skills",
-        "web"
+        "web",
+        "websites"
       ],
       "skill_md_count": 1,
       "head_sha": "3c0a01d89f0ec4271a84c0161820b5b84316f33b"
@@ -6644,11 +7412,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "art",
         "calligraphy",
+        "captions",
         "chinese",
         "devops",
         "docker",
         "media",
+        "qa",
         "skills",
         "testing",
         "video"
@@ -6687,7 +7458,9 @@
       "categories": [
         "agents",
         "ai",
+        "files",
         "game",
+        "markdown",
         "skills",
         "unreal"
       ],
@@ -6708,8 +7481,12 @@
         "ai",
         "api",
         "backend",
+        "code",
+        "comparisons",
         "game",
-        "skills"
+        "server",
+        "skills",
+        "validation"
       ],
       "skill_md_count": 1,
       "head_sha": "46cc55d07eacb6e665b8d290f4fec8e2ca7ddcfb"
@@ -6729,11 +7506,15 @@
         "api",
         "backend",
         "cloud",
+        "detection",
         "devops",
         "docker",
         "dubbing",
         "media",
-        "skills"
+        "server",
+        "skills",
+        "subtitles",
+        "tracking"
       ],
       "skill_md_count": 2,
       "head_sha": "781fcb03fa85dbf924b8efd539c620c9974987a1"
@@ -6752,8 +7533,10 @@
         "automation",
         "backend",
         "research",
+        "search",
         "skills",
-        "social"
+        "social",
+        "youtube"
       ],
       "skill_md_count": 1,
       "head_sha": "9e8da8e096b8c15d1e93406d649b7ca80a78f94c"
@@ -6770,7 +7553,11 @@
       "categories": [
         "agents",
         "ai",
-        "skills"
+        "code",
+        "roles",
+        "skills",
+        "teams",
+        "work"
       ],
       "skill_md_count": 103,
       "head_sha": "a18aea843244249ed7fa3d86c956dda3a5f55c8e"
@@ -6787,6 +7574,7 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "skills"
       ],
       "skill_md_count": 17,
@@ -6802,14 +7590,20 @@
       "updated_at": "2026-12-23T18:24:56Z",
       "kind": "repository",
       "categories": [
+        "action",
         "agents",
         "ai",
+        "audits",
+        "cli",
+        "code",
         "github",
         "marketing",
         "research",
+        "search",
         "security",
         "seo",
         "skills",
+        "visibility",
         "web"
       ],
       "skill_md_count": 2,
@@ -6827,6 +7621,7 @@
       "categories": [
         "ai",
         "design",
+        "editing",
         "russian",
         "skills",
         "ux",
@@ -6846,8 +7641,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "devops",
-        "skills"
+        "skills",
+        "slack"
       ],
       "skill_md_count": 64,
       "head_sha": "9346ff88ec7d4f8ba5b386daf49cc9c842bcb3a0"
@@ -6863,7 +7660,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "clients",
+        "code",
         "data",
+        "diagrams",
         "media",
         "skills"
       ],
@@ -6882,6 +7682,7 @@
       "categories": [
         "agents",
         "ai",
+        "folders",
         "skills"
       ],
       "skill_md_count": 1,
@@ -6900,6 +7701,7 @@
         "ai",
         "api",
         "backend",
+        "models",
         "skills",
         "windows"
       ],
@@ -6918,6 +7720,7 @@
       "categories": [
         "agents",
         "ai",
+        "memory",
         "skills"
       ],
       "skill_md_count": 1,
@@ -6936,6 +7739,8 @@
         "ai",
         "design",
         "english",
+        "experiments",
+        "figures",
         "research",
         "skills",
         "statistics",
@@ -6956,15 +7761,19 @@
       "categories": [
         "agents",
         "ai",
+        "analytics",
         "automation",
         "business",
+        "commerce",
         "data",
         "ecommerce",
         "marketing",
         "optimization",
+        "platforms",
         "research",
         "shopify",
-        "skills"
+        "skills",
+        "supply"
       ],
       "skill_md_count": 162,
       "head_sha": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a"
@@ -6980,9 +7789,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "discovery",
         "ecommerce",
+        "marketplace",
         "research",
-        "skills"
+        "screening",
+        "skills",
+        "tasks",
+        "workflows"
       ],
       "skill_md_count": 157,
       "head_sha": "ee0e7d8e0ba42d387fb99eaf8393ef0ddfa9eb16"
@@ -7000,6 +7814,7 @@
         "ai",
         "design",
         "mobile",
+        "platforms",
         "skills",
         "ui",
         "ux",
@@ -7020,9 +7835,15 @@
       "categories": [
         "agents",
         "ai",
+        "dashboards",
         "design",
+        "images",
+        "motion",
+        "prototypes",
         "skills",
-        "ui"
+        "ui",
+        "websites",
+        "work"
       ],
       "skill_md_count": 562,
       "head_sha": "aab2390249f4ec90277dee0da01fb5d39ab9d695"
@@ -7040,7 +7861,9 @@
         "3d",
         "agents",
         "ai",
+        "code",
         "game",
+        "games",
         "marketing",
         "media",
         "remix",
@@ -7063,11 +7886,16 @@
       "categories": [
         "agents",
         "ai",
+        "code",
+        "graphics",
+        "guides",
         "media",
+        "motion",
         "skills",
         "support",
         "video",
-        "web"
+        "web",
+        "youtube"
       ],
       "skill_md_count": 432,
       "head_sha": "7390abc9237e80bf1846d5975f00a532c5c5466c"
@@ -7084,6 +7912,8 @@
       "categories": [
         "ai",
         "animation",
+        "code",
+        "engineers",
         "media",
         "skills",
         "testing",
@@ -7103,7 +7933,11 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "credits",
+        "memory",
+        "prompts",
+        "skills",
+        "tokens"
       ],
       "skill_md_count": 1,
       "head_sha": "b9f82f6173b93bc6a2663c131262aa49150ca045"
@@ -7121,6 +7955,7 @@
         "agents",
         "ai",
         "documents",
+        "gpt",
         "image",
         "media",
         "skills"
@@ -7140,6 +7975,7 @@
       "categories": [
         "ai",
         "backend",
+        "rest",
         "skills",
         "ui"
       ],
@@ -7159,7 +7995,12 @@
         "ai",
         "education",
         "english",
-        "skills"
+        "gates",
+        "learning",
+        "reviews",
+        "routing",
+        "skills",
+        "work"
       ],
       "skill_md_count": 37,
       "head_sha": "e8e7f6ed0a27fa708d4c5b8e28fc2e2da31f757f"
@@ -7176,6 +8017,7 @@
       "categories": [
         "agents",
         "ai",
+        "analytics",
         "data",
         "marketing",
         "seo",
@@ -7196,6 +8038,8 @@
       "categories": [
         "ai",
         "automation",
+        "chains",
+        "code",
         "research",
         "security",
         "skills"
@@ -7214,6 +8058,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "frameworks",
         "research",
         "skills"
       ],
@@ -7232,9 +8077,13 @@
       "categories": [
         "ai",
         "automation",
+        "code",
         "data",
+        "patterns",
+        "risks",
         "security",
-        "skills"
+        "skills",
+        "supply"
       ],
       "skill_md_count": 34,
       "head_sha": "ce87116417b034365eca9e9b06a1ba6d185d35b0"
@@ -7252,6 +8101,7 @@
         "agents",
         "ai",
         "automation",
+        "code",
         "devops",
         "skills",
         "ux"
@@ -7270,6 +8120,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "gates",
         "prisma",
         "skills"
       ],
@@ -7287,7 +8139,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "discovery",
         "research",
+        "search",
         "shadcn",
         "skills",
         "ui"
@@ -7306,6 +8161,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "canvas",
+        "formats",
+        "json",
+        "markdown",
+        "obsidian",
         "skills"
       ],
       "skill_md_count": 7,
@@ -7322,6 +8182,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "design",
         "github",
         "skills",
@@ -7341,6 +8202,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "design",
         "media",
         "skills",
@@ -7360,6 +8222,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "design",
         "media",
         "skills",
@@ -7379,6 +8242,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "media",
         "skills"
       ],
@@ -7397,8 +8261,10 @@
       "categories": [
         "ai",
         "animation",
+        "code",
         "design",
         "media",
+        "motion",
         "skills",
         "web"
       ],
@@ -7417,7 +8283,10 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "design",
+        "directions",
+        "screenshots",
         "skills",
         "ui",
         "ux",
@@ -7437,11 +8306,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "geometry",
         "github",
         "media",
         "research",
-        "skills"
+        "skills",
+        "work"
       ],
       "skill_md_count": 1,
       "head_sha": "4f62919e0df45241148ccdd681bf51521a644534"
@@ -7458,10 +8330,14 @@
       "categories": [
         "agents",
         "ai",
+        "audits",
         "automation",
+        "code",
         "elixir",
+        "features",
         "research",
-        "skills"
+        "skills",
+        "verification"
       ],
       "skill_md_count": 329,
       "head_sha": "5f8e9cf1eb3a51bd7d4728b27a1ea09a6016d99f"
@@ -7476,6 +8352,7 @@
       "updated_at": "2026-12-09T23:03:06Z",
       "kind": "repository",
       "categories": [
+        "code",
         "rails",
         "skills"
       ],
@@ -7530,12 +8407,17 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "carousels",
+        "code",
         "design",
         "html",
+        "layouts",
         "media",
         "skills",
         "social",
+        "systems",
         "testing",
+        "themes",
         "web"
       ],
       "skill_md_count": 1,
@@ -7553,10 +8435,15 @@
       "categories": [
         "ai",
         "architecture",
+        "art",
         "chinese",
+        "code",
         "design",
+        "gpt",
         "image",
         "media",
+        "photos",
+        "posters",
         "skills",
         "travel"
       ],
@@ -7574,6 +8461,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "engineering",
         "skills"
       ],
@@ -7592,6 +8480,7 @@
       "categories": [
         "ai",
         "automation",
+        "cli",
         "skills"
       ],
       "skill_md_count": 70,
@@ -7613,7 +8502,8 @@
         "devops",
         "planning",
         "productivity",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 1557,
       "head_sha": "c2a9694d8906528d7ab627451efc2ef9be167e5c"
@@ -7629,6 +8519,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "engineering",
         "research",
         "skills"
@@ -7648,10 +8539,15 @@
       "categories": [
         "agents",
         "ai",
+        "code",
+        "files",
         "github",
+        "markdown",
         "planning",
         "productivity",
-        "skills"
+        "skills",
+        "tasks",
+        "work"
       ],
       "skill_md_count": 19,
       "head_sha": "04f1cc362ef46a5d59fa32bb2177af4ebb7daf0a"
@@ -7669,6 +8565,7 @@
         "ai",
         "data",
         "media",
+        "products",
         "skills",
         "web"
       ],
@@ -7687,7 +8584,8 @@
       "categories": [
         "ai",
         "automation",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 1,
       "head_sha": "bfa2d92488171651c6c9379a8b98f8a07d996d3c"
@@ -7705,6 +8603,7 @@
         "ai",
         "design",
         "game",
+        "platforms",
         "skills"
       ],
       "skill_md_count": 1,
@@ -7723,7 +8622,8 @@
         "agents",
         "ai",
         "automation",
-        "skills"
+        "skills",
+        "work"
       ],
       "skill_md_count": 89,
       "head_sha": "403a67fd67574045420928032d8d5b74e8f70e89"
@@ -7742,11 +8642,14 @@
         "ai",
         "architecture",
         "backend",
+        "browser",
+        "cli",
         "design",
         "devops",
         "editor",
         "media",
-        "skills"
+        "skills",
+        "software"
       ],
       "skill_md_count": 4,
       "head_sha": "db211a2a7d4bb5740cbec634e70ff523ad3922c8"
@@ -7762,6 +8665,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "art",
+        "code",
         "media",
         "skills"
       ],
@@ -7783,9 +8688,15 @@
         "aws",
         "azure",
         "backend",
+        "cli",
         "cloud",
         "devops",
+        "diagrams",
+        "directions",
         "gcp",
+        "icons",
+        "json",
+        "server",
         "skills"
       ],
       "skill_md_count": 1,
@@ -7819,6 +8730,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audit",
         "design",
         "polish",
         "security",
@@ -7839,6 +8751,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "marketplace",
         "skills",
         "web"
       ],
@@ -7857,12 +8770,18 @@
       "categories": [
         "ai",
         "automation",
+        "code",
         "data",
         "documents",
         "education",
+        "gates",
+        "protocols",
         "python",
+        "quality",
+        "replication",
         "research",
         "skills",
+        "slides",
         "writing"
       ],
       "skill_md_count": 105,
@@ -7883,7 +8802,9 @@
         "animation",
         "blender",
         "game",
+        "images",
         "media",
+        "models",
         "skills"
       ],
       "skill_md_count": 1,
@@ -7901,7 +8822,12 @@
       "categories": [
         "ai",
         "business",
+        "commands",
+        "discovery",
+        "growth",
         "marketing",
+        "marketplace",
+        "plugins",
         "research",
         "skills",
         "strategy"
@@ -7920,6 +8846,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "assessments",
+        "checklists",
+        "code",
+        "compliance",
         "research",
         "security",
         "skills"
@@ -7939,8 +8869,13 @@
       "categories": [
         "accessibility",
         "ai",
+        "cli",
+        "code",
         "design",
+        "gates",
         "skills",
+        "systems",
+        "tokens",
         "ui",
         "ux",
         "web"
@@ -7960,6 +8895,10 @@
       "categories": [
         "agents",
         "ai",
+        "code",
+        "comments",
+        "discovery",
+        "growth",
         "marketing",
         "research",
         "skills",
@@ -7979,7 +8918,12 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "code",
+        "orchestration",
+        "profiles",
+        "roles",
+        "skills",
+        "work"
       ],
       "skill_md_count": 2,
       "head_sha": "d22d30cc4ab1ae97b565913a7ae74bdb3d0625d5"
@@ -7997,11 +8941,16 @@
         "agents",
         "ai",
         "automation",
+        "code",
         "image",
+        "links",
         "marketing",
         "media",
+        "platforms",
         "skills",
-        "support"
+        "support",
+        "templates",
+        "youtube"
       ],
       "skill_md_count": 1,
       "head_sha": "bc72d2a579e2e2ca436210b9b468f92e12d8a1bf"
@@ -8019,8 +8968,13 @@
         "agents",
         "ai",
         "business",
+        "contracts",
         "design",
-        "skills"
+        "guides",
+        "management",
+        "samples",
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 78,
       "head_sha": "aef06920755264927775ebe3524e5d40d3454223"
@@ -8035,7 +8989,8 @@
       "updated_at": "2026-07-29T14:32:49Z",
       "kind": "repository",
       "categories": [
-        "skills"
+        "skills",
+        "teams"
       ],
       "skill_md_count": 63,
       "head_sha": "a05260c8832b11054b0cc311b51e0fd1afb1a62a"
@@ -8054,8 +9009,11 @@
         "ai",
         "automation",
         "backend",
+        "code",
         "marketing",
-        "skills"
+        "server",
+        "skills",
+        "youtube"
       ],
       "skill_md_count": 27,
       "head_sha": "3c9a565cc675a767b4b681e228e42a2962b5f74a"
@@ -8091,7 +9049,10 @@
         "accessibility",
         "agents",
         "ai",
+        "cli",
+        "code",
         "css",
+        "demand",
         "skills",
         "web"
       ],
@@ -8109,6 +9070,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "answers",
         "html",
         "skills",
         "web"
@@ -8127,6 +9089,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "bots",
         "business",
         "research",
         "skills"
@@ -8147,7 +9110,9 @@
         "ai",
         "css",
         "design",
+        "identity",
         "skills",
+        "tokens",
         "ui",
         "web"
       ],
@@ -8166,8 +9131,10 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "frontend",
         "skills",
+        "teams",
         "web"
       ],
       "skill_md_count": 0,
@@ -8185,6 +9152,7 @@
       "categories": [
         "ai",
         "backend",
+        "privacy",
         "skills",
         "web"
       ],
@@ -8203,7 +9171,11 @@
       "categories": [
         "ai",
         "automation",
-        "skills"
+        "candidates",
+        "evidence",
+        "sessions",
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 1,
       "head_sha": "dc737c8bc563b3752044f3192075a2a4a0c58457"
@@ -8221,7 +9193,9 @@
         "ai",
         "automation",
         "backend",
+        "browser",
         "desktop",
+        "evidence",
         "skills",
         "testing"
       ],
@@ -8239,6 +9213,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "evidence",
+        "figures",
         "research",
         "skills",
         "writing"
@@ -8258,8 +9234,12 @@
       "categories": [
         "ai",
         "backend",
+        "cli",
         "documents",
+        "pdf",
         "research",
+        "search",
+        "server",
         "skills"
       ],
       "skill_md_count": 10,
@@ -8277,8 +9257,13 @@
       "categories": [
         "agents",
         "ai",
+        "code",
+        "commands",
+        "configs",
+        "plugins",
         "research",
-        "skills"
+        "skills",
+        "templates"
       ],
       "skill_md_count": 53,
       "head_sha": "882469754efcb148c12b128dac7115d094d8e57b"
@@ -8295,9 +9280,15 @@
       "categories": [
         "ai",
         "automation",
+        "battle",
+        "code",
+        "compounds",
         "engineering",
+        "memory",
         "productivity",
-        "skills"
+        "sessions",
+        "skills",
+        "teams"
       ],
       "skill_md_count": 43,
       "head_sha": "09a28990c5e69033517d83b969afe63086b60448"
@@ -8332,6 +9323,7 @@
       "categories": [
         "ai",
         "automation",
+        "cli",
         "devops",
         "mobile",
         "skills"
@@ -8350,6 +9342,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "production",
         "skills",
         "spring"
       ],
@@ -8368,10 +9362,12 @@
       "categories": [
         "ai",
         "fastapi",
+        "files",
         "macos",
         "react",
         "skills",
         "tauri",
+        "terminal",
         "web"
       ],
       "skill_md_count": 0,
@@ -8389,10 +9385,14 @@
       "categories": [
         "ai",
         "backend",
+        "code",
         "engineering",
+        "http",
+        "https",
         "marketing",
         "seo",
-        "skills"
+        "skills",
+        "visibility"
       ],
       "skill_md_count": 54,
       "head_sha": "401a57013da497525d83d044824510c62a2d079e"
@@ -8408,12 +9408,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audits",
         "backend",
         "marketing",
         "research",
         "security",
         "seo",
-        "skills"
+        "skills",
+        "tracking"
       ],
       "skill_md_count": 8,
       "head_sha": "8a417253da24e8378b609f71fd68411e42d7da7f"
@@ -8429,10 +9431,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "delivery",
         "design",
         "media",
         "research",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 1,
       "head_sha": "0972f5489740949e0927dc492e3593f385a4f37c"
@@ -8441,8 +9445,11 @@
       "categories": [
         "ai",
         "automation",
+        "discovery",
+        "ratings",
         "research",
         "security",
+        "servers",
         "skills"
       ],
       "description": "AI-readable directory of open-source AI agent skills, MCP servers and tools with daily auto-discovery and security ratings.",
@@ -8465,6 +9472,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "research",
         "skills",
         "testing"
@@ -8485,10 +9494,13 @@
         "ai",
         "automation",
         "business",
+        "cli",
+        "code",
         "marketing",
         "research",
         "skills",
-        "social"
+        "social",
+        "workflows"
       ],
       "skill_md_count": 247,
       "head_sha": "13c75611335bf7ceddd1b1f9349dcaaa277ff1da"
@@ -8504,8 +9516,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "database",
+        "databases",
         "devops",
+        "messaging",
         "research",
         "skills"
       ],
@@ -8526,7 +9542,8 @@
         "media",
         "render",
         "skills",
-        "video"
+        "video",
+        "voiceovers"
       ],
       "skill_md_count": 1,
       "head_sha": "3a5b0106a3088ec84f95ff09fa11a9b104c8120a"
@@ -8546,9 +9563,13 @@
         "ai",
         "audio",
         "blender",
+        "brands",
+        "characters",
         "game",
         "godot",
+        "images",
         "media",
+        "production",
         "skills",
         "unity",
         "unreal",
@@ -8569,12 +9590,16 @@
       "categories": [
         "ai",
         "automation",
+        "cli",
+        "code",
+        "libraries",
         "marketing",
         "media",
         "mining",
         "research",
         "skills",
-        "social"
+        "social",
+        "youtube"
       ],
       "skill_md_count": 13,
       "head_sha": "20905eda7cf7f77c806479e74f0cc7f98be41258"
@@ -8590,9 +9615,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "github",
         "research",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 103,
       "head_sha": "75865a5d037a4cdaa7f409a4ec14ab9b0292920b"
@@ -8608,9 +9636,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "analytics",
+        "assistants",
         "cloud",
         "data",
         "devops",
+        "plugins",
+        "production",
         "skills"
       ],
       "skill_md_count": 45,
@@ -8628,7 +9660,11 @@
       "categories": [
         "ai",
         "backend",
+        "demand",
+        "guides",
+        "http",
         "research",
+        "server",
         "skills"
       ],
       "skill_md_count": 70,
@@ -8646,6 +9682,12 @@
       "categories": [
         "ai",
         "automation",
+        "captions",
+        "carousels",
+        "code",
+        "content",
+        "crafts",
+        "creative",
         "engineering",
         "marketing",
         "skills",
@@ -8666,10 +9708,16 @@
       "categories": [
         "ai",
         "automation",
+        "code",
+        "comments",
+        "content",
+        "crafts",
+        "creative",
         "engineering",
         "marketing",
         "publishing",
-        "skills"
+        "skills",
+        "terminal"
       ],
       "skill_md_count": 26,
       "head_sha": "690673a8f3a35af334ce5b816dce40d533bad9fe"
@@ -8686,6 +9734,7 @@
       "categories": [
         "ai",
         "documents",
+        "patterns",
         "prose",
         "python",
         "skills",
@@ -8705,7 +9754,11 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "evidence",
+        "skills",
+        "software",
+        "validation",
+        "workflows"
       ],
       "skill_md_count": 1,
       "head_sha": "9822c4fe5d2c9bd1b9483134378f91caa7ab521e"
@@ -8722,6 +9775,7 @@
       "categories": [
         "ai",
         "automation",
+        "code",
         "engineering",
         "skills"
       ],
@@ -8740,7 +9794,9 @@
       "categories": [
         "ai",
         "automation",
-        "skills"
+        "code",
+        "skills",
+        "voice"
       ],
       "skill_md_count": 0,
       "head_sha": "8beecc514a1cd4775ec2aff34b86488141a1c9dd"
@@ -8756,6 +9812,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
+        "discovery",
+        "plugins",
         "research",
         "skills"
       ],
@@ -8776,8 +9836,11 @@
         "data",
         "design",
         "documents",
+        "figures",
+        "pdf",
         "research",
-        "skills"
+        "skills",
+        "vectors"
       ],
       "skill_md_count": 1,
       "head_sha": "c3aa15e300ce714dac5a44b4923a02bb325a56c7"
@@ -8793,7 +9856,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "assistants",
+        "genres",
+        "harmony",
         "media",
+        "melody",
         "music",
         "skills"
       ],
@@ -8811,6 +9878,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "skills"
       ],
       "skill_md_count": 0,
@@ -8827,6 +9895,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "files",
         "skills"
       ],
       "skill_md_count": 3,
@@ -8843,9 +9913,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audit",
         "backend",
+        "cli",
         "research",
+        "search",
         "security",
+        "server",
         "skills"
       ],
       "skill_md_count": 465,
@@ -8862,6 +9936,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
+        "designs",
+        "itineraries",
+        "maps",
         "planning",
         "productivity",
         "research",
@@ -8881,7 +9960,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "criteria",
         "design",
+        "errors",
+        "gpt",
+        "models",
+        "quality",
         "research",
         "skills",
         "testing"
@@ -8900,8 +9984,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "art",
+        "code",
         "game",
+        "gates",
+        "qa",
         "skills",
+        "stroke",
         "testing"
       ],
       "skill_md_count": 1,
@@ -8918,6 +10007,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "creative",
         "lions",
         "marketing",
         "skills"
@@ -8936,6 +10026,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "interfaces",
         "skills",
         "symfony",
         "ux",
@@ -8972,9 +10063,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "education",
         "less",
-        "skills"
+        "skills",
+        "work"
       ],
       "skill_md_count": 54,
       "head_sha": "5a0f3331ed79857f6cd07206a879c78081ba93ac"
@@ -8993,6 +10086,12 @@
         "ai",
         "backend",
         "documents",
+        "json",
+        "markdown",
+        "relationships",
+        "runtimes",
+        "server",
+        "signatures",
         "skills"
       ],
       "skill_md_count": 8,
@@ -9009,8 +10108,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "education",
-        "skills"
+        "memory",
+        "skills",
+        "work"
       ],
       "skill_md_count": 11,
       "head_sha": "5731757a96f02fd9027d5bc4706829eaf6fb684f"
@@ -9027,6 +10129,8 @@
       "categories": [
         "agents",
         "ai",
+        "cli",
+        "code",
         "skills"
       ],
       "skill_md_count": 121,
@@ -9043,6 +10147,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "skills"
       ],
       "skill_md_count": 6,
@@ -9060,8 +10166,14 @@
       "categories": [
         "ai",
         "cloud",
+        "conversations",
         "devops",
-        "skills"
+        "extensions",
+        "histories",
+        "issues",
+        "skills",
+        "sync",
+        "terminal"
       ],
       "skill_md_count": 2,
       "head_sha": "3bc5fd88f0e6ee6bdbcfef6ef38e54589c47f828"
@@ -9078,10 +10190,14 @@
       "categories": [
         "3d",
         "ai",
+        "art",
+        "browser",
+        "builds",
         "game",
         "media",
         "skills",
-        "web"
+        "web",
+        "worlds"
       ],
       "skill_md_count": 1,
       "head_sha": "d135c01a4473f4c97d7e41be03204b9cba41eed0"
@@ -9096,6 +10212,7 @@
       "updated_at": "2026-03-31T13:51:40Z",
       "kind": "repository",
       "categories": [
+        "commands",
         "skills"
       ],
       "skill_md_count": 11,
@@ -9112,6 +10229,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "design",
         "documents",
         "image",
@@ -9151,11 +10269,16 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "chat",
+        "code",
         "devops",
         "engineer",
+        "files",
+        "memory",
         "planning",
         "productivity",
         "skills",
+        "software",
         "ux"
       ],
       "skill_md_count": 16,
@@ -9174,6 +10297,7 @@
         "ai",
         "business",
         "climbing",
+        "hardware",
         "llm",
         "quantization",
         "skills"
@@ -9208,6 +10332,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "creative",
         "electron",
         "media",
         "skills",
@@ -9246,9 +10371,12 @@
         "ai",
         "automation",
         "backend",
+        "cli",
         "marketing",
         "media",
         "publishing",
+        "sdk",
+        "server",
         "skills"
       ],
       "skill_md_count": 7,
@@ -9265,6 +10393,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "design",
         "skills"
       ],
@@ -9281,6 +10411,7 @@
       "updated_at": "2026-12-21T09:13:09Z",
       "kind": "repository",
       "categories": [
+        "cli",
         "skills"
       ],
       "skill_md_count": 0,
@@ -9297,7 +10428,14 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "apis",
+        "browser",
+        "failures",
+        "files",
+        "skills",
+        "terminal",
+        "work",
+        "workflows"
       ],
       "skill_md_count": 110,
       "head_sha": "bfb5c6a205acfb84180975d89e9cb4405e39046e"
@@ -9316,6 +10454,7 @@
         "automation",
         "design",
         "engineering",
+        "prompts",
         "skills"
       ],
       "skill_md_count": 60,
@@ -9332,7 +10471,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "evolution",
+        "git",
         "history",
         "skills"
       ],
@@ -9353,6 +10494,9 @@
         "ai",
         "api",
         "backend",
+        "cli",
+        "code",
+        "features",
         "python",
         "skills",
         "ui",
@@ -9372,6 +10516,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
+        "files",
         "skills"
       ],
       "skill_md_count": 1159,
@@ -9388,6 +10535,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "guides",
         "skills",
         "testing"
       ],
@@ -9406,8 +10554,13 @@
       "categories": [
         "agents",
         "ai",
+        "assistants",
+        "behaviors",
+        "engineers",
         "formatting",
         "llm",
+        "patterns",
+        "prompts",
         "skills"
       ],
       "skill_md_count": 18,
@@ -9424,7 +10577,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "database",
+        "sessions",
         "skills"
       ],
       "skill_md_count": 61,
@@ -9442,11 +10597,16 @@
       "categories": [
         "accessibility",
         "ai",
+        "cli",
+        "code",
         "design",
         "frontend",
+        "motion",
+        "qa",
         "skills",
         "testing",
-        "web"
+        "web",
+        "work"
       ],
       "skill_md_count": 80,
       "head_sha": "4fb22bbba58fb640add7a7f8f11c3b9e60e71219"
@@ -9478,6 +10638,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "engineering",
         "skills"
       ],
@@ -9516,6 +10677,7 @@
         "automation",
         "backend",
         "legal",
+        "plugins",
         "research",
         "skills"
       ],
@@ -9535,7 +10697,9 @@
         "agents",
         "ai",
         "education",
-        "skills"
+        "learning",
+        "skills",
+        "work"
       ],
       "skill_md_count": 1,
       "head_sha": "8165c7b02d42073972e5ccb8c11a20ca69bcb802"
@@ -9551,7 +10715,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "canvas",
+        "code",
         "design",
+        "links",
+        "markdown",
         "research",
         "skills"
       ],
@@ -9569,6 +10737,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "companies",
+        "ml",
         "skills"
       ],
       "skill_md_count": 1,
@@ -9601,11 +10771,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "art",
         "history",
         "linguistics",
         "philosophy",
         "research",
         "skills",
+        "voice",
         "writing"
       ],
       "skill_md_count": 1,
@@ -9638,7 +10810,9 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "code",
+        "skills",
+        "software"
       ],
       "skill_md_count": 149,
       "head_sha": "77a1c855bf8f335d9823e8c8f16408777c38cf6c"
@@ -9656,6 +10830,7 @@
         "agents",
         "ai",
         "database",
+        "memory",
         "skills"
       ],
       "skill_md_count": 27,
@@ -9674,8 +10849,11 @@
         "ai",
         "api",
         "backend",
+        "flights",
         "payments",
         "research",
+        "reservations",
+        "search",
         "skills"
       ],
       "skill_md_count": 2,
@@ -9692,8 +10870,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "calendars",
+        "code",
         "skills",
         "strategy",
+        "traders",
         "trading"
       ],
       "skill_md_count": 214,
@@ -9710,9 +10891,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audit",
+        "detection",
         "research",
         "security",
-        "skills"
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 100,
       "head_sha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
@@ -9728,8 +10912,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "research",
-        "skills"
+        "resources",
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 0,
       "head_sha": "1da55aa810f206d3fe2005e7e3989b15a275d942"
@@ -9744,10 +10931,13 @@
       "updated_at": "2026-12-12T08:01:59Z",
       "kind": "repository",
       "categories": [
+        "action",
         "ai",
         "api",
         "backend",
         "github",
+        "reliability",
+        "sdks",
         "skills"
       ],
       "skill_md_count": 0,
@@ -9764,9 +10954,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "analytics",
+        "code",
         "data",
         "design",
         "engineer",
+        "engineers",
         "skills",
         "testing",
         "ux"
@@ -9786,8 +10979,10 @@
       "categories": [
         "ai",
         "architecture",
+        "code",
         "data",
         "design",
+        "diagnosis",
         "media",
         "skills",
         "video"
@@ -9807,9 +11002,12 @@
       "categories": [
         "agents",
         "ai",
+        "content",
         "design",
         "documents",
-        "skills"
+        "pdf",
+        "skills",
+        "templates"
       ],
       "skill_md_count": 2,
       "head_sha": "6cafcbccc200dc0bed295219915a3c8034150501"
@@ -9826,6 +11024,7 @@
       "categories": [
         "ai",
         "automation",
+        "code",
         "productivity",
         "skills"
       ],
@@ -9843,10 +11042,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "drama",
         "media",
+        "prompts",
         "research",
         "skills",
+        "storyboards",
         "video"
       ],
       "skill_md_count": 1,
@@ -9865,7 +11067,11 @@
         "accessibility",
         "agents",
         "ai",
+        "audit",
+        "code",
         "design",
+        "files",
+        "interfaces",
         "security",
         "skills",
         "ui",
@@ -9887,6 +11093,7 @@
         "ai",
         "api",
         "backend",
+        "runtimes",
         "skills"
       ],
       "skill_md_count": 29,
@@ -9903,6 +11110,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "evidence",
+        "organization",
+        "plugins",
         "skills"
       ],
       "skill_md_count": 0,
@@ -9921,6 +11131,8 @@
         "3d",
         "ai",
         "blender",
+        "code",
+        "creative",
         "data",
         "media",
         "recipes",
@@ -9941,6 +11153,8 @@
       "categories": [
         "ai",
         "backend",
+        "cli",
+        "code",
         "github",
         "skills"
       ],
@@ -9975,9 +11189,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cards",
+        "code",
         "design",
         "media",
+        "motion",
         "skills",
+        "sound",
+        "sync",
         "video"
       ],
       "skill_md_count": 1,
@@ -9995,6 +11214,8 @@
       "categories": [
         "agents",
         "ai",
+        "books",
+        "demand",
         "documents",
         "skills"
       ],
@@ -10014,8 +11235,11 @@
         "ai",
         "api",
         "backend",
+        "cli",
+        "code",
         "media",
-        "skills"
+        "skills",
+        "terminal"
       ],
       "skill_md_count": 31,
       "head_sha": "e095f22286e25051d5a9b7ad34122181f8ca9095"
@@ -10065,8 +11289,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "research",
-        "skills"
+        "skills",
+        "teams"
       ],
       "skill_md_count": 0,
       "head_sha": "0a51e4a4160c27ff40a5d9c499de9d421cfe01f9"
@@ -10083,7 +11310,8 @@
       "categories": [
         "ai",
         "backend",
-        "skills"
+        "skills",
+        "voice"
       ],
       "skill_md_count": 6,
       "head_sha": "a6dc615d64ec32f6def65e30d8560b8518b49e05"
@@ -10100,6 +11328,7 @@
       "categories": [
         "ai",
         "business",
+        "corporate",
         "data",
         "documents",
         "engineering",
@@ -10107,6 +11336,8 @@
         "leadership",
         "legal",
         "marketing",
+        "procurement",
+        "production",
         "productivity",
         "research",
         "sales",
@@ -10128,10 +11359,15 @@
         "ai",
         "automation",
         "backend",
+        "code",
+        "discovery",
         "education",
         "llm",
+        "markdown",
+        "ml",
         "research",
         "skills",
+        "sleep",
         "writing"
       ],
       "skill_md_count": 193,
@@ -10148,6 +11384,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "research",
         "skills"
       ],
@@ -10166,9 +11403,13 @@
       "categories": [
         "ai",
         "automation",
+        "clients",
+        "code",
         "design",
+        "memory",
         "research",
         "skills",
+        "workflows",
         "writing"
       ],
       "skill_md_count": 0,
@@ -10187,9 +11428,13 @@
         "ai",
         "education",
         "english",
+        "examples",
+        "learning",
         "llm",
         "research",
-        "skills"
+        "resources",
+        "skills",
+        "systems"
       ],
       "skill_md_count": 2,
       "head_sha": "edca20929ac61b3ef2306014c20ca66562808d40"
@@ -10222,7 +11467,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "education",
+        "exercises",
+        "levels",
         "skills"
       ],
       "skill_md_count": 39,
@@ -10241,8 +11489,10 @@
         "3d",
         "ai",
         "anatomy",
+        "illustrations",
         "media",
-        "skills"
+        "skills",
+        "systems"
       ],
       "skill_md_count": 1,
       "head_sha": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80"
@@ -10259,7 +11509,9 @@
       "categories": [
         "agents",
         "ai",
-        "skills"
+        "skills",
+        "sync",
+        "synchronization"
       ],
       "skill_md_count": 0,
       "head_sha": "ca6a2be8e7fc0b53080eebb68e6085d411d94f73"
@@ -10276,7 +11528,10 @@
       "categories": [
         "ai",
         "audio",
+        "cli",
+        "images",
         "media",
+        "metadata",
         "python",
         "skills",
         "video"
@@ -10296,7 +11551,9 @@
       "categories": [
         "agents",
         "ai",
+        "books",
         "business",
+        "code",
         "design",
         "marketing",
         "skills",
@@ -10319,7 +11576,10 @@
         "chinese",
         "image",
         "media",
-        "skills"
+        "moss",
+        "prompts",
+        "skills",
+        "templates"
       ],
       "skill_md_count": 1,
       "head_sha": "1cb160bc1efef4e99f0687dd8e5037b8745a20e9"
@@ -10335,6 +11595,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "canvas",
+        "code",
         "css",
         "design",
         "media",
@@ -10357,7 +11619,11 @@
       "categories": [
         "ai",
         "automation",
+        "code",
+        "json",
+        "layouts",
         "skills",
+        "templates",
         "web"
       ],
       "skill_md_count": 1,
@@ -10375,6 +11641,9 @@
       "categories": [
         "ai",
         "automation",
+        "code",
+        "conversions",
+        "layouts",
         "publishing",
         "skills"
       ],
@@ -10393,8 +11662,14 @@
       "categories": [
         "agents",
         "ai",
+        "code",
+        "commands",
         "github",
-        "skills"
+        "markdown",
+        "marketplace",
+        "plugins",
+        "skills",
+        "validation"
       ],
       "skill_md_count": 186,
       "head_sha": "6bd882757248cbe78282d8625b61fec169bf3045"
@@ -10410,6 +11685,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "bugs",
+        "failures",
         "skills"
       ],
       "skill_md_count": 6,
@@ -10426,6 +11703,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "ecommerce",
         "edge",
         "media",
@@ -10446,8 +11724,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cli",
+        "code",
         "desktop",
-        "skills"
+        "skills",
+        "sync"
       ],
       "skill_md_count": 1,
       "head_sha": "28c9f62effb865aeb22849f6d199db50769eb0c8"
@@ -10464,6 +11745,8 @@
       "categories": [
         "ai",
         "developer",
+        "performance",
+        "resources",
         "skills"
       ],
       "skill_md_count": 0,
@@ -10519,7 +11802,8 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "skills",
+        "templates"
       ],
       "skill_md_count": 8,
       "head_sha": "3b85d2e1b8363bbd6dab06866641bdc6e61071df"
@@ -10538,10 +11822,13 @@
         "ai",
         "api",
         "backend",
+        "browser",
         "data",
         "desktop",
         "mobile",
-        "skills"
+        "skills",
+        "tasks",
+        "workspaces"
       ],
       "skill_md_count": 0,
       "head_sha": "1a2fe31195bf7a302bc4ff799e6b1117bdaa4ac6"
@@ -10636,8 +11923,10 @@
         "architecture",
         "data",
         "infographic",
+        "json",
         "media",
         "skills",
+        "terminal",
         "web"
       ],
       "skill_md_count": 1,
@@ -10689,11 +11978,14 @@
         "ai",
         "automation",
         "backend",
+        "detection",
         "documentation",
         "documents",
         "github",
+        "repositories",
         "skills",
         "web",
+        "websites",
         "writing"
       ],
       "skill_md_count": 26,
@@ -10710,6 +12002,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "animations",
         "automation",
         "skills"
       ],
@@ -10727,8 +12020,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "content",
         "design",
+        "images",
+        "json",
+        "screenshots",
         "skills",
+        "tokens",
         "ui"
       ],
       "skill_md_count": 1,
@@ -10747,7 +12045,10 @@
         "agents",
         "ai",
         "backend",
-        "skills"
+        "code",
+        "commands",
+        "skills",
+        "workflows"
       ],
       "skill_md_count": 78,
       "head_sha": "5b2b2b1678f5d2e8640fedda84224b1f9d4c21af"
@@ -10764,7 +12065,9 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "devops",
+        "gates",
         "security",
         "skills",
         "writing"
@@ -10783,10 +12086,17 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "citations",
         "coach",
+        "code",
+        "crops",
         "documents",
         "education",
+        "figures",
+        "models",
+        "quizzes",
         "skills",
+        "slides",
         "tutor"
       ],
       "skill_md_count": 14,
@@ -10802,7 +12112,9 @@
       "updated_at": "2026-12-29T20:56:36Z",
       "kind": "repository",
       "categories": [
+        "browser",
         "skills",
+        "terminal",
         "web"
       ],
       "skill_md_count": 0,
@@ -10819,8 +12131,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "comics",
         "drama",
+        "dramas",
         "media",
+        "motion",
         "skills"
       ],
       "skill_md_count": 12,
@@ -10839,6 +12155,8 @@
         "ai",
         "design",
         "game",
+        "games",
+        "novels",
         "skills"
       ],
       "skill_md_count": 5,
@@ -10855,6 +12173,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
+        "novels",
         "skills",
         "web",
         "writing"
@@ -10873,6 +12193,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "html",
         "mobile",
         "skills",
@@ -10893,6 +12214,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code",
         "media",
         "skills"
       ],
@@ -10912,6 +12234,7 @@
         "ai",
         "automation",
         "backend",
+        "cli",
         "design",
         "desktop",
         "skills"
@@ -10932,7 +12255,9 @@
         "ai",
         "backend",
         "business",
-        "skills"
+        "markets",
+        "skills",
+        "yaml"
       ],
       "skill_md_count": 2,
       "head_sha": "7bab387e35f86202d94f37a679d97997202a98d4"
@@ -10949,6 +12274,7 @@
       "categories": [
         "agents",
         "ai",
+        "code",
         "english",
         "media",
         "research",
@@ -10971,6 +12297,7 @@
       "categories": [
         "ai",
         "automation",
+        "content",
         "marketing",
         "media",
         "skills",

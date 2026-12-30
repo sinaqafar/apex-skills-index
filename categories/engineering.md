@@ -3,50 +3,50 @@
 24 skill(s) in this category.
 
 - [agent-skills](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents.
-  - Source: `addyosmani/agent-skills` · License: MIT · Categories: `agents`, `ai`, `engineering`, `skills`
+  - Source: `addyosmani/agent-skills` · License: MIT · Categories: `agents`, `ai`, `engineering`, `production`, `skills`
 - [agent-skills](https://github.com/TheQtCompanyRnD/agent-skills) — Official Qt AI engineering skills for Claude Code, Codex, Copilot, Gemini,and other AI coding tools
-  - Source: `TheQtCompanyRnD/agent-skills` · License: NOASSERTION · Categories: `ai`, `engineering`, `skills`
+  - Source: `TheQtCompanyRnD/agent-skills` · License: NOASSERTION · Categories: `ai`, `code`, `engineering`, `skills`
 - [AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) — Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.
-  - Source: `Orchestra-Research/AI-Research-SKILLs` · License: MIT · Categories: `ai`, `engineering`, `research`, `skills`
+  - Source: `Orchestra-Research/AI-Research-SKILLs` · License: MIT · Categories: `ai`, `code`, `engineering`, `research`, `skills`
 - [apexyard](https://github.com/me2resh/apexyard) — Your AI engineering org, governed. Ship agent-built code safely to production.
-  - Source: `me2resh/apexyard` · License: MIT · Categories: `ai`, `engineering`, `skills`
+  - Source: `me2resh/apexyard` · License: MIT · Categories: `ai`, `code`, `engineering`, `production`, `skills`
 - [awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) — 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer success, procurement & document processing
-  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `data`, `documents`, `engineering`, `finance`, `leadership`, `legal`, `marketing`, `productivity`, `research`, `sales`, `skills`
+  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `corporate`, `data`, `documents`, `engineering`, `finance`, `leadership`, `legal`, `marketing`, `procurement`, `production`, `productivity`, `research`, `sales`, `skills`
 - [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) — from vibe coding to agentic engineering - practice makes claude perfect
-  - Source: `shanraisshan/claude-code-best-practice` · License: MIT · Categories: `ai`, `automation`, `engineering`, `skills`
+  - Source: `shanraisshan/claude-code-best-practice` · License: MIT · Categories: `ai`, `automation`, `code`, `engineering`, `skills`
 - [claude-skills](https://github.com/alirezarezvani/claude-skills) — 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
-  - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `agents`, `ai`, `business`, `engineering`, `finance`, `marketing`, `productivity`, `research`, `skills`
+  - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `agents`, `ai`, `business`, `cli`, `code`, `commands`, `compliance`, `engineering`, `finance`, `marketing`, `plugins`, `productivity`, `research`, `skills`
 - [Claude-Skills](https://github.com/borghei/Claude-Skills) — 411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.
-  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `agents`, `ai`, `automation`, `backend`, `business`, `design`, `engineering`, `marketing`, `python`, `research`, `skills`, `ui`, `ux`, `writing`
+  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `agents`, `ai`, `assistants`, `automation`, `backend`, `business`, `code`, `compliance`, `design`, `engineering`, `marketing`, `python`, `research`, `skills`, `ui`, `ux`, `writing`
 - [construction-agent-skills](https://github.com/constructelligence-lab/construction-agent-skills) — 46 installable agent skills for construction: estimating, architecture, rendering, engineering, scheduling, site, safety, commercial and BD. Claude Code plugin, plain SKILL.md, CC BY 4.0.
-  - Source: `constructelligence-lab/construction-agent-skills` · License: CC-BY-4.0 · Categories: `ai`, `architecture`, `construction`, `engineering`, `rendering`, `scheduling`, `skills`
+  - Source: `constructelligence-lab/construction-agent-skills` · License: CC-BY-4.0 · Categories: `ai`, `architecture`, `code`, `construction`, `engineering`, `rendering`, `safety`, `scheduling`, `skills`
 - [ctf-skills](https://github.com/ljagiello/ctf-skills) — Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more
-  - Source: `ljagiello/ctf-skills` · License: MIT · Categories: `ai`, `crypto`, `engineering`, `forensics`, `security`, `skills`, `web`
+  - Source: `ljagiello/ctf-skills` · License: MIT · Categories: `ai`, `binary`, `challenges`, `crypto`, `engineering`, `forensics`, `security`, `skills`, `web`
 - [instagram-skills](https://github.com/sergebulaev/instagram-skills) — Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.
-  - Source: `sergebulaev/instagram-skills` · License: MIT · Categories: `ai`, `automation`, `engineering`, `marketing`, `skills`, `strategy`
+  - Source: `sergebulaev/instagram-skills` · License: MIT · Categories: `ai`, `automation`, `captions`, `carousels`, `code`, `content`, `crafts`, `creative`, `engineering`, `marketing`, `skills`, `strategy`
 - [lattice](https://github.com/techygarg/lattice) — Install engineering discipline into any AI coding assistant. Composable skills for design, implementation, review, and team standards. Better process, not just better prompts.
-  - Source: `techygarg/lattice` · License: MIT · Categories: `ai`, `automation`, `design`, `engineering`, `skills`
+  - Source: `techygarg/lattice` · License: MIT · Categories: `ai`, `automation`, `design`, `engineering`, `prompts`, `skills`
 - [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
-  - Source: `sergebulaev/linkedin-skills` · License: MIT · Categories: `ai`, `automation`, `engineering`, `marketing`, `publishing`, `skills`
+  - Source: `sergebulaev/linkedin-skills` · License: MIT · Categories: `ai`, `automation`, `code`, `comments`, `content`, `crafts`, `creative`, `engineering`, `marketing`, `publishing`, `skills`, `terminal`
 - [marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) — Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp
-  - Source: `Ryze-AI-Adgent/marketing-engineering-skills` · License: UNKNOWN · Categories: `ai`, `backend`, `engineering`, `marketing`, `seo`, `skills`
+  - Source: `Ryze-AI-Adgent/marketing-engineering-skills` · License: UNKNOWN · Categories: `ai`, `backend`, `code`, `engineering`, `http`, `https`, `marketing`, `seo`, `skills`, `visibility`
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `agents`, `ai`, `automation`, `data`, `engineering`, `marketing`, `productivity`, `seo`, `skills`, `writing`
+  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `agents`, `ai`, `analytics`, `automation`, `code`, `data`, `engineering`, `growth`, `marketing`, `productivity`, `seo`, `skills`, `writing`
 - [matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) — The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready.
-  - Source: `matlab/matlab-agentic-toolkit` · License: NOASSERTION · Categories: `agents`, `ai`, `backend`, `engineering`, `matlab`, `skills`
+  - Source: `matlab/matlab-agentic-toolkit` · License: NOASSERTION · Categories: `agents`, `ai`, `backend`, `engineering`, `matlab`, `skills`, `workflows`
 - [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) — OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
   - Source: `code-yeongyu/oh-my-openagent` · License: NOASSERTION · Categories: `ai`, `engineering`, `skills`
 - [plinth](https://github.com/jabrena/plinth) — Plinth is an AI-native engineering toolkit for modern Java enterprise SDLC, built around reusable Commands, Agents, Skills, and MCP Servers.
-  - Source: `jabrena/plinth` · License: Apache-2.0 · Categories: `agents`, `ai`, `engineering`, `java`, `skills`
+  - Source: `jabrena/plinth` · License: Apache-2.0 · Categories: `agents`, `ai`, `commands`, `engineering`, `java`, `servers`, `skills`
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) — Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.
-  - Source: `rohitg00/pro-workflow` · License: UNKNOWN · Categories: `ai`, `automation`, `engineering`, `productivity`, `skills`
+  - Source: `rohitg00/pro-workflow` · License: UNKNOWN · Categories: `ai`, `automation`, `battle`, `code`, `compounds`, `engineering`, `memory`, `productivity`, `sessions`, `skills`, `teams`
 - [pstack](https://github.com/backnotprop/pstack) — Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering
   - Source: `backnotprop/pstack` · License: MIT · Categories: `ai`, `engineering`, `skills`
 - [ros2-engineering-skills](https://github.com/dbwls99706/ros2-engineering-skills) — Agent skill for production-grade ROS 2 development. Progressive-disclosure SKILL.md covering workspace, nodes, executors, QoS, ros2_control, Nav2, MoveIt 2, real-time, and deployment. Works with Claude Code, Codex, Cursor, Gemini CLI.
-  - Source: `dbwls99706/ros2-engineering-skills` · License: Apache-2.0 · Categories: `ai`, `deployment`, `devops`, `engineering`, `skills`
+  - Source: `dbwls99706/ros2-engineering-skills` · License: Apache-2.0 · Categories: `ai`, `cli`, `code`, `deployment`, `devops`, `engineering`, `production`, `skills`
 - [rosetta](https://github.com/griddynamics/rosetta) — Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.
-  - Source: `griddynamics/rosetta` · License: Apache-2.0 · Categories: `agents`, `ai`, `engineering`, `github`, `skills`
+  - Source: `griddynamics/rosetta` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `engineering`, `github`, `governance`, `skills`, `work`, `workflows`
 - [skills](https://github.com/open-mercato/skills) — Enterprise AI Engineering skills we coined at Open Mercato (1.2M+ lines of code ERP built with AI)
-  - Source: `open-mercato/skills` · License: MIT · Categories: `ai`, `engineering`, `skills`
+  - Source: `open-mercato/skills` · License: MIT · Categories: `ai`, `code`, `engineering`, `skills`
 - [vibe-engineering](https://github.com/ash1794/vibe-engineering) — 33 engineering discipline skills for Claude Code, OpenAI Codex & Gemini CLI + a CLI for CI/CD enforcement. Extracted from real-world multi-agent system development. Born from real pain, not theory.
-  - Source: `ash1794/vibe-engineering` · License: MIT · Categories: `ai`, `devops`, `engineering`, `skills`, `testing`
+  - Source: `ash1794/vibe-engineering` · License: MIT · Categories: `ai`, `cli`, `code`, `devops`, `engineering`, `pain`, `skills`, `testing`

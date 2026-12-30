@@ -3,70 +3,70 @@
 34 skill(s) in this category.
 
 - [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
-  - Source: `DeadInternetStudios/100x-engineer-skill` · License: MIT · Categories: `ai`, `engineer`, `skills`, `testing`
+  - Source: `DeadInternetStudios/100x-engineer-skill` · License: MIT · Categories: `ai`, `code`, `engineer`, `production`, `prompts`, `skills`, `testing`
 - [5-persona-advisory-board](https://github.com/harryvondiesel-web/5-persona-advisory-board) — A reusable AI skill for stress-testing high-leverage decisions through five strategic lenses.
-  - Source: `harryvondiesel-web/5-persona-advisory-board` · License: MIT · Categories: `ai`, `skills`, `testing`
+  - Source: `harryvondiesel-web/5-persona-advisory-board` · License: MIT · Categories: `ai`, `decisions`, `skills`, `testing`
 - [Agent-Skills](https://github.com/TheGoat395/Agent-Skills) — 80 Agent Skills for frontend, accessibility, motion and QA work, with a public benchmark graded by hidden checks. Works in Codex, Claude Code, Grok Build, Gemini CLI and Cursor.
-  - Source: `TheGoat395/Agent-Skills` · License: MIT · Categories: `accessibility`, `ai`, `design`, `frontend`, `skills`, `testing`, `web`
+  - Source: `TheGoat395/Agent-Skills` · License: MIT · Categories: `accessibility`, `ai`, `cli`, `code`, `design`, `frontend`, `motion`, `qa`, `skills`, `testing`, `web`, `work`
 - [agentskill-kit](https://github.com/Lethe044/agentskill-kit) — Lint, security scan, audit, test, forge and export agent skills (SKILL.md) for Claude Code, Cursor, Codex, Hermes and more. 27 starter skills. Free models supported.
-  - Source: `Lethe044/agentskill-kit` · License: MIT · Categories: `ai`, `security`, `skills`, `testing`
+  - Source: `Lethe044/agentskill-kit` · License: MIT · Categories: `ai`, `audit`, `code`, `models`, `security`, `skills`, `testing`
 - [astro-conversion-kit](https://github.com/ethanplusai/astro-conversion-kit) — Agent Skills that convert a WordPress site (or any live site) into a static Astro site with URL, SEO, content and pixel parity, then take it through launch. Works in Claude Code, Codex and any agent that reads SKILL.md.
-  - Source: `ethanplusai/astro-conversion-kit` · License: MIT · Categories: `ai`, `astro`, `marketing`, `seo`, `skills`, `testing`, `web`, `wordpress`
+  - Source: `ethanplusai/astro-conversion-kit` · License: MIT · Categories: `ai`, `astro`, `code`, `content`, `conversion`, `marketing`, `seo`, `skills`, `testing`, `web`, `wordpress`
 - [awesome-skills](https://github.com/Sagargupta16/awesome-skills) — A curated, CI-checked list of Agent Skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI and Copilot
-  - Source: `Sagargupta16/awesome-skills` · License: CC0-1.0 · Categories: `ai`, `research`, `skills`, `testing`
+  - Source: `Sagargupta16/awesome-skills` · License: CC0-1.0 · Categories: `ai`, `cli`, `code`, `research`, `skills`, `testing`
 - [blender-skills](https://github.com/EL4CTEO/blender-skills) — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
-  - Source: `EL4CTEO/blender-skills` · License: MIT · Categories: `ai`, `animation`, `blender`, `game`, `media`, `modeling`, `skills`, `testing`
+  - Source: `EL4CTEO/blender-skills` · License: MIT · Categories: `ai`, `animation`, `blender`, `cli`, `code`, `game`, `media`, `modeling`, `qa`, `skills`, `testing`, `workflows`
 - [claude-code-skills](https://github.com/levnikolaevich/claude-code-skills) — Standalone skills for Claude Code and Codex to plan features, implement fixes, review code, verify deployments and investigate incidents.
-  - Source: `levnikolaevich/claude-code-skills` · License: MIT · Categories: `ai`, `devops`, `productivity`, `research`, `security`, `skills`, `testing`
+  - Source: `levnikolaevich/claude-code-skills` · License: MIT · Categories: `ai`, `code`, `devops`, `features`, `incidents`, `productivity`, `research`, `security`, `skills`, `testing`
 - [darwin-skill](https://github.com/alchaincyf/darwin-skill) — 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimization for Claude Code. Evaluate, improve, test, keep or revert.
-  - Source: `alchaincyf/darwin-skill` · License: MIT · Categories: `ai`, `optimization`, `skills`, `testing`
+  - Source: `alchaincyf/darwin-skill` · License: MIT · Categories: `ai`, `code`, `optimization`, `skills`, `testing`
 - [design-extract](https://github.com/Manavarya09/design-extract) — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.
-  - Source: `Manavarya09/design-extract` · License: MIT · Categories: `accessibility`, `ai`, `android`, `backend`, `chrome`, `css`, `design`, `flutter`, `health`, `ios`, `mobile`, `security`, `shadcn`, `skills`, `tailwind`, `testing`, `ui`, `web`, `wordpress`
+  - Source: `Manavarya09/design-extract` · License: MIT · Categories: `accessibility`, `ai`, `android`, `audit`, `backend`, `chrome`, `code`, `css`, `design`, `flutter`, `health`, `ios`, `mobile`, `security`, `server`, `shadcn`, `skills`, `tailwind`, `testing`, `tokens`, `ui`, `web`, `wordpress`
 - [diorama](https://github.com/sloemo01/diorama) — Playbook and Three.js code kit for detailed dioramas: classic pixel art, stroked toon or pixel + stroke; two intake gates for look and model sourcing; free orbit, palette snap and ink; animated toy-scale cast; per-entity frame QA.
-  - Source: `sloemo01/diorama` · License: MIT · Categories: `ai`, `game`, `skills`, `testing`
+  - Source: `sloemo01/diorama` · License: MIT · Categories: `ai`, `art`, `code`, `game`, `gates`, `qa`, `skills`, `stroke`, `testing`
 - [dual-brain](https://github.com/sleeplesshan/dual-brain) — A portable AI skill for design review, implementation checks and autonomous research. Give it a goal and evaluation criteria to test ideas, measure speed, errors or output quality, and keep the best verified result. Supports GPT-6.3 Astra with Persistent and other models.
-  - Source: `sleeplesshan/dual-brain` · License: MIT · Categories: `ai`, `design`, `research`, `skills`, `testing`
+  - Source: `sleeplesshan/dual-brain` · License: MIT · Categories: `ai`, `criteria`, `design`, `errors`, `gpt`, `models`, `quality`, `research`, `skills`, `testing`
 - [extract-design-system](https://github.com/arvindrk/extract-design-system) — Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claude, Cursor, Codex) and standalone CLI.
-  - Source: `arvindrk/extract-design-system` · License: MIT · Categories: `ai`, `automation`, `css`, `design`, `security`, `skills`, `testing`, `typography`, `ui`, `web`
+  - Source: `arvindrk/extract-design-system` · License: MIT · Categories: `ai`, `automation`, `cli`, `colors`, `css`, `design`, `json`, `security`, `skills`, `testing`, `tokens`, `typography`, `ui`, `web`
 - [fast-anything](https://github.com/EL4CTEO/fast-anything) — Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
-  - Source: `EL4CTEO/fast-anything` · License: Apache-2.0 · Categories: `agents`, `ai`, `backend`, `skills`, `testing`
+  - Source: `EL4CTEO/fast-anything` · License: Apache-2.0 · Categories: `agents`, `ai`, `backend`, `cli`, `memory`, `server`, `skills`, `testing`
 - [founder-skill](https://github.com/Jakeschincariol/founder-skill) — Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.
-  - Source: `Jakeschincariol/founder-skill` · License: MIT · Categories: `agents`, `business`, `founder`, `marketing`, `skills`, `testing`
+  - Source: `Jakeschincariol/founder-skill` · License: MIT · Categories: `agents`, `business`, `founder`, `jobs`, `marketing`, `skills`, `testing`
 - [gstack](https://github.com/garrytan/gstack) — Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
-  - Source: `garrytan/gstack` · License: MIT · Categories: `agents`, `ai`, `skills`, `testing`
+  - Source: `garrytan/gstack` · License: MIT · Categories: `agents`, `ai`, `code`, `evidence`, `qa`, `skills`, `testing`
 - [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) — 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对
-  - Source: `op7418/guizang-social-card-skill` · License: AGPL-3.0 · Categories: `ai`, `design`, `html`, `media`, `skills`, `social`, `testing`, `web`
+  - Source: `op7418/guizang-social-card-skill` · License: AGPL-3.0 · Categories: `ai`, `carousels`, `code`, `design`, `html`, `layouts`, `media`, `skills`, `social`, `systems`, `testing`, `themes`, `web`
 - [hbg-classical-poem-silk-video](https://github.com/Mr-funny/hbg-classical-poem-silk-video) — Agent Skill for turning Chinese classical poems into vertical Chinese-art videos with ImageGen stills, Docker I2V, calligraphy captions, retained ambience, BGM and final MP4 QA.
-  - Source: `Mr-funny/hbg-classical-poem-silk-video` · License: MIT · Categories: `ai`, `calligraphy`, `chinese`, `devops`, `docker`, `media`, `skills`, `testing`, `video`
+  - Source: `Mr-funny/hbg-classical-poem-silk-video` · License: MIT · Categories: `ai`, `art`, `calligraphy`, `captions`, `chinese`, `devops`, `docker`, `media`, `qa`, `skills`, `testing`, `video`
 - [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) — A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
-  - Source: `kaankiziltug/logo-design-skill` · License: MIT · Categories: `agents`, `ai`, `design`, `skills`, `testing`
+  - Source: `kaankiziltug/logo-design-skill` · License: MIT · Categories: `agents`, `ai`, `cli`, `design`, `skills`, `testing`
 - [playwright-best-practices-skill](https://github.com/currents-dev/playwright-best-practices-skill) — AI Skill for Playwright Best Practices—made by Currents.dev
-  - Source: `currents-dev/playwright-best-practices-skill` · License: MIT · Categories: `ai`, `skills`, `testing`
+  - Source: `currents-dev/playwright-best-practices-skill` · License: MIT · Categories: `ai`, `currents`, `skills`, `testing`
 - [playwright-skill](https://github.com/testdino-hq/playwright-skill) — TestDino Playwright Skill: AI-powered guides for Playwright best practices, made by testdino.com.
-  - Source: `testdino-hq/playwright-skill` · License: MIT · Categories: `ai`, `skills`, `testing`
+  - Source: `testdino-hq/playwright-skill` · License: MIT · Categories: `ai`, `guides`, `skills`, `testing`
 - [product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills) — Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and any SKILL.md agent.
-  - Source: `Trystan-SA/product-engineer-skills` · License: MIT · Categories: `ai`, `data`, `design`, `engineer`, `skills`, `testing`, `ux`
+  - Source: `Trystan-SA/product-engineer-skills` · License: MIT · Categories: `ai`, `analytics`, `code`, `data`, `design`, `engineer`, `engineers`, `skills`, `testing`, `ux`
 - [product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) — Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2: use with Claude Opus 5.5.
-  - Source: `AbubakrChan/product-launch-motion` · License: MIT · Categories: `ai`, `design`, `fps`, `marketing`, `media`, `skills`, `testing`, `ui`, `web`
+  - Source: `AbubakrChan/product-launch-motion` · License: MIT · Categories: `ai`, `code`, `design`, `fps`, `marketing`, `media`, `motion`, `skills`, `testing`, `ui`, `web`
 - [reanimate](https://github.com/NiazMorshed2007/reanimate) — A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.
-  - Source: `NiazMorshed2007/reanimate` · License: MIT · Categories: `ai`, `animation`, `media`, `skills`, `testing`, `web`
+  - Source: `NiazMorshed2007/reanimate` · License: MIT · Categories: `ai`, `animation`, `code`, `engineers`, `media`, `skills`, `testing`, `web`
 - [ref-downloader](https://github.com/ltczding-gif/ref-downloader) — Batch-download reference PDFs from a DOI or paper PDF using Crossref and your institutional Edge session.
-  - Source: `ltczding-gif/ref-downloader` · License: MIT · Categories: `ai`, `documents`, `edge`, `skills`, `testing`
+  - Source: `ltczding-gif/ref-downloader` · License: MIT · Categories: `ai`, `documents`, `edge`, `pdf`, `skills`, `testing`
 - [replica-skill](https://github.com/Jakeschincariol/replica-skill) — Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.
-  - Source: `Jakeschincariol/replica-skill` · License: MIT · Categories: `ai`, `engineer`, `skills`, `testing`
+  - Source: `Jakeschincariol/replica-skill` · License: MIT · Categories: `ai`, `bugs`, `engineer`, `skills`, `testing`, `users`
 - [reticle](https://github.com/reticlehq/reticle) — Proof for what your AI agent does. Reticle drives the real app, in the browser or on the desktop, and returns pass, fail or cannot tell, with the evidence.
-  - Source: `reticlehq/reticle` · License: Apache-2.0 · Categories: `ai`, `automation`, `backend`, `desktop`, `skills`, `testing`
+  - Source: `reticlehq/reticle` · License: Apache-2.0 · Categories: `ai`, `automation`, `backend`, `browser`, `desktop`, `evidence`, `skills`, `testing`
 - [robotics-agent-skills](https://github.com/arpitg1304/robotics-agent-skills) — Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a harness that verifies robot code in simulation. For Claude Code, Cursor, Copilot and any SKILL.md agent.
-  - Source: `arpitg1304/robotics-agent-skills` · License: Apache-2.0 · Categories: `ai`, `education`, `robotics`, `security`, `simulation`, `skills`, `testing`
+  - Source: `arpitg1304/robotics-agent-skills` · License: Apache-2.0 · Categories: `ai`, `assistants`, `code`, `education`, `learning`, `production`, `robotics`, `security`, `simulation`, `skills`, `software`, `testing`
 - [RocketSimApp](https://github.com/AvdLee/RocketSimApp) — RocketSim — 30+ tools for Xcode's iOS Simulator. Testing, debugging, network monitoring, captures, accessibility, app actions, and AI agent automation via the RocketSim CLI. Used by 80k+ developers.
-  - Source: `AvdLee/RocketSimApp` · License: NOASSERTION · Categories: `accessibility`, `ai`, `automation`, `debugging`, `ios`, `mobile`, `monitoring`, `skills`, `testing`
+  - Source: `AvdLee/RocketSimApp` · License: NOASSERTION · Categories: `accessibility`, `actions`, `ai`, `automation`, `cli`, `debugging`, `ios`, `mobile`, `monitoring`, `skills`, `testing`
 - [SaturnCAD-Skill](https://github.com/Haruhi764/SaturnCAD-Skill) — Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF
-  - Source: `Haruhi764/SaturnCAD-Skill` · License: MIT · Categories: `ai`, `automation`, `documents`, `skills`, `testing`
+  - Source: `Haruhi764/SaturnCAD-Skill` · License: MIT · Categories: `ai`, `automation`, `documents`, `evidence`, `pdf`, `qa`, `skills`, `testing`
 - [skillcheck](https://github.com/sx4im/skillcheck) — Blind A/B testing for AI agent skills. Benchmark SKILL.md, AGENTS.md, CLAUDE.md and Cursor rules. Compare pass rates with 95% confidence intervals and rerun the eval in CI.
   - Source: `sx4im/skillcheck` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `skills`, `testing`
 - [test-automation-skills-agents](https://github.com/fugazi/test-automation-skills-agents) — A practical library of agents, instructions, and skills designed specifically for QA Automation Engineers, focusing on production-oriented solutions.
-  - Source: `fugazi/test-automation-skills-agents` · License: MIT · Categories: `agents`, `ai`, `automation`, `skills`, `testing`
+  - Source: `fugazi/test-automation-skills-agents` · License: MIT · Categories: `agents`, `ai`, `automation`, `engineers`, `production`, `qa`, `skills`, `testing`
 - [vibe-engineering](https://github.com/ash1794/vibe-engineering) — 33 engineering discipline skills for Claude Code, OpenAI Codex & Gemini CLI + a CLI for CI/CD enforcement. Extracted from real-world multi-agent system development. Born from real pain, not theory.
-  - Source: `ash1794/vibe-engineering` · License: MIT · Categories: `ai`, `devops`, `engineering`, `skills`, `testing`
+  - Source: `ash1794/vibe-engineering` · License: MIT · Categories: `ai`, `cli`, `code`, `devops`, `engineering`, `pain`, `skills`, `testing`
 - [web-quality-skills](https://github.com/addyosmani/web-quality-skills) — Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
-  - Source: `addyosmani/web-quality-skills` · License: MIT · Categories: `accessibility`, `ai`, `skills`, `testing`, `web`
+  - Source: `addyosmani/web-quality-skills` · License: MIT · Categories: `accessibility`, `ai`, `quality`, `skills`, `testing`, `web`

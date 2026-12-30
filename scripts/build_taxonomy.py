@@ -1,7 +1,7 @@
-"""Build the flat taxonomy: exactly 1,000 main categories, NO subcategories,
+"""Build the flat taxonomy: exactly 3,000 main categories, NO subcategories,
 and NO compound topics.
 
-Owner requirements (2026-12-29): 1,000 main categories, flat, and no compound
+Owner requirements (2026-12-29, expanded 2026-12-30): 3,000 main categories, flat, and no compound
 category such as "game-testing". If a skill's topic is compound, it is placed
 in BOTH single categories (game AND testing) via multi-label classification.
 Every category here is therefore a single word with no hyphen.
@@ -228,9 +228,10 @@ portability interoperability extensibility modularity reusability testability de
 """.split()
 
 
-def build_categories(target: int = 1000) -> list[str]:
+def build_categories(target: int = 3000) -> list[str]:
     seen: list[str] = []
-    for facet in FACETS + [EXTRA_SINGLE]:
+    from taxonomy_expansion import EXPANSION
+    for facet in FACETS + [EXTRA_SINGLE, EXPANSION]:
         for cat in facet:
             # No compound topics: skip anything hyphenated. A compound skill
             # topic is classified into BOTH single categories instead.
@@ -244,14 +245,14 @@ def build_categories(target: int = 1000) -> list[str]:
 
 
 def main() -> None:
-    categories = build_categories(1000)
-    assert len(categories) == 1000, len(categories)
-    assert len(set(categories)) == 1000
+    categories = build_categories(3000)
+    assert len(categories) == 3000, len(categories)
+    assert len(set(categories)) == 3000
     assert all("/" not in c for c in categories), "flat only: no subcategories"
     out = {
-        "version": 2,
+        "version": 3,
         "structure": "flat",
-        "note": "Exactly 1,000 main categories, no subcategories. A skill may belong "
+        "note": "Exactly 3,000 main categories, no subcategories. A skill may belong "
                 "to many categories at once (multi-label): a game-UI skill is in "
                 "both 'game' and 'ui'.",
         "count": len(categories),

@@ -1,0 +1,42 @@
+# evidence
+
+19 skill(s) in this category.
+
+- [agentic-sdlc](https://github.com/ericgandrade/agentic-sdlc) — The Agentic SDLC Method: AI-native software delivery. Agent-driven, human-governed, evidence-verified. 13 agents, 23 skills, 7 stages, 4 human sign-offs. Vendor-agnostic: Claude Code, GitHub Copilot and 6 more tools.
+  - Source: `ericgandrade/agentic-sdlc` · License: MIT · Categories: `agents`, `ai`, `automation`, `code`, `delivery`, `evidence`, `github`, `skills`, `software`
+- [Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) — An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-skills, 10 specialist agents, and 88 optional utility scripts used as evidence collectors.
+  - Source: `Bhanunamikaze/Agentic-SEO-Skill` · License: MIT · Categories: `agents`, `ai`, `evidence`, `llm`, `marketing`, `seo`, `skills`
+- [ai-learning-coach](https://github.com/chrichuang218/ai-learning-coach) — AI private learning coach for Codex: learn through real projects, adaptive dialogue, debugging, evidence-based mastery, and visible progress.
+  - Source: `chrichuang218/ai-learning-coach` · License: MIT · Categories: `ai`, `coach`, `debugging`, `dialogue`, `education`, `evidence`, `learning`, `skills`
+- [awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) — 🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語.
+  - Source: `LearnPrompt/awesome-seedance` · License: MIT · Categories: `ai`, `evidence`, `media`, `research`, `skills`, `templates`, `video`
+- [clarify-research-idea](https://github.com/cpt13-g/clarify-research-idea) — Turn vague research directions into falsifiable, evidence-grounded Research Idea Briefs with a six-stage Codex workflow.
+  - Source: `cpt13-g/clarify-research-idea` · License: UNKNOWN · Categories: `ai`, `automation`, `directions`, `evidence`, `research`, `skills`, `stage`
+- [claude-ads](https://github.com/AgriciDaniel/claude-ads) — Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.
+  - Source: `AgriciDaniel/claude-ads` · License: MIT · Categories: `ai`, `audits`, `automation`, `code`, `coverage`, `evidence`, `json`, `marketing`, `media`, `platforms`, `reports`, `skills`, `youtube`
+- [ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) — 电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts.
+  - Source: `feichanggege/ecommerce-visual-copywriting-skill` · License: MIT · Categories: `ai`, `backend`, `commerce`, `compliance`, `design`, `ecommerce`, `evidence`, `image`, `images`, `localization`, `media`, `prompts`, `skills`, `strategy`, `writing`
+- [good-story](https://github.com/Rimagination/good-story) — 科研论文写作 Skill，梳理论文主线和图表顺序，核对结论与证据。Scientific writing agent skill for structuring a paper, ordering figures and checking claims against evidence.
+  - Source: `Rimagination/good-story` · License: MIT · Categories: `ai`, `evidence`, `figures`, `research`, `skills`, `writing`
+- [gstack](https://github.com/garrytan/gstack) — Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
+  - Source: `garrytan/gstack` · License: MIT · Categories: `agents`, `ai`, `code`, `evidence`, `qa`, `skills`, `testing`
+- [modlens](https://github.com/liustack/modlens) — The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。
+  - Source: `liustack/modlens` · License: MIT · Categories: `ai`, `evidence`, `image`, `json`, `media`, `ocr`, `semantics`, `skills`, `vision`
+- [nihaisha-nishi-tcm](https://github.com/JuneYaooo/nihaisha-nishi-tcm) — 倪海厦中医课程资料的 Agent Skill：支持课程检索、方证穴位辨析、学习笔记整理与板书截图证据索引。 |  An Agent Skill for Ni Haisha TCM course study, formula-pattern lookup, acupoint reference, and screenshot evidence indexing.
+  - Source: `JuneYaooo/nihaisha-nishi-tcm` · License: UNKNOWN · Categories: `ai`, `education`, `evidence`, `formula`, `indexing`, `skills`
+- [one-skill-to-rule-them-all](https://github.com/rebelytics/one-skill-to-rule-them-all) — The meta-skill that improves your skills, including itself. Turns the corrections, judgement calls and repeated workflows of your sessions (autonomous or human-led) into small skill updates and new skill candidates, each with its evidence and reason. Nothing touches a skill until you approve it. Augmented Expertise in practice. CC BY 4.0.
+  - Source: `rebelytics/one-skill-to-rule-them-all` · License: CC-BY-4.0 · Categories: `ai`, `automation`, `candidates`, `evidence`, `sessions`, `skills`, `workflows`
+- [pavedpath-code](https://github.com/Jia-Ethan/pavedpath-code) — PavedPath Code: reusable Skill for finding proven implementation paths from GitHub and open-source evidence
+  - Source: `Jia-Ethan/pavedpath-code` · License: MIT · Categories: `ai`, `code`, `evidence`, `github`, `skills`
+- [REA-Reconstruction-Companion](https://github.com/ShadowSwaps/REA-Reconstruction-Companion) — Open-source, model-independent Agent Skill for evidence-based software reconstruction with REA. Optional integration, portable installer, and validation workflows.
+  - Source: `ShadowSwaps/REA-Reconstruction-Companion` · License: MIT · Categories: `ai`, `evidence`, `skills`, `software`, `validation`, `workflows`
+- [reticle](https://github.com/reticlehq/reticle) — Proof for what your AI agent does. Reticle drives the real app, in the browser or on the desktop, and returns pass, fail or cannot tell, with the evidence.
+  - Source: `reticlehq/reticle` · License: Apache-2.0 · Categories: `ai`, `automation`, `backend`, `browser`, `desktop`, `evidence`, `skills`, `testing`
+- [SaturnCAD-Skill](https://github.com/Haruhi764/SaturnCAD-Skill) — Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF
+  - Source: `Haruhi764/SaturnCAD-Skill` · License: MIT · Categories: `ai`, `automation`, `documents`, `evidence`, `pdf`, `qa`, `skills`, `testing`
+- [skillblock](https://github.com/chen9965/skillblock) — Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。
+  - Source: `chen9965/skillblock` · License: MIT · Categories: `ai`, `api`, `backend`, `evidence`, `links`, `marketing`, `security`, `skills`
+- [The-Dalcom-Skills](https://github.com/gosuda/The-Dalcom-Skills) — An opinionated software factory for coding agents. Fix the invariants, set the constraints, ask for one change and inspect the evidence before you publish.
+  - Source: `gosuda/The-Dalcom-Skills` · License: Apache-2.0 · Categories: `agents`, `evidence`, `skills`, `software`
+- [vera-eb-suite](https://github.com/VeraSuperHub/vera-eb-suite) — Open-source AI skills and plugins for EB-1 and EB-2 NIW immigration petitions — from evidence organization to RFE response.
+  - Source: `VeraSuperHub/vera-eb-suite` · License: GPL-3.0 · Categories: `ai`, `evidence`, `organization`, `plugins`, `skills`

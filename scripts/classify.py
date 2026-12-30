@@ -40,7 +40,7 @@ _TAXONOMY_CACHE: list[str] | None = None
 
 
 def _taxonomy_categories() -> list[str]:
-    """Flat 1,000 main categories from data/taxonomy.json (no subcategories)."""
+    """Flat 3,000 main categories from data/taxonomy.json (no subcategories)."""
     global _TAXONOMY_CACHE
     if _TAXONOMY_CACHE is None:
         try:
@@ -57,7 +57,7 @@ def _taxonomy_categories() -> list[str]:
 def classify(name: str, description: str = "", topics: list[str] | None = None) -> list[str]:
     """Return sorted list of ALL matching categories (multi-label).
 
-    Matches curated keyword rules plus any of the flat 1,000 main categories
+    Matches curated keyword rules plus any of the flat 3,000 main categories
     whose name appears in the skill text. Compound categories (game-testing)
     match when all their words appear.
     """

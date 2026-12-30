@@ -15,7 +15,7 @@ that drift out of sync when the upstream skill updates.
 ## Architecture
 - `data/skills.json` — canonical registry: one record per skill
   (name, description, source repo, path, URL, license, stars, updated_at, categories[]).
-- `data/taxonomy.json` — **exactly 1,000 main categories, flat, no subcategories,
+- `data/taxonomy.json` — **exactly 3,000 main categories, flat, no subcategories,
   and no compound topics** (Owner requirements, 2026-12-29). There is no
   `game-testing` category: a compound-topic skill is placed in **both** `game`
   and `testing`. Built by `scripts/build_taxonomy.py` from curated single-word
@@ -42,7 +42,7 @@ that drift out of sync when the upstream skill updates.
    `categories/ui.md`, generated from one canonical record. (tested)
 2. Re-running discovery + build is idempotent: no diff when nothing changed.
 3. The scheduled workflow updates the registry and category pages automatically.
-4. Taxonomy is exactly 1,000 flat main categories with no subcategories,
+4. Taxonomy is exactly 3,000 flat main categories with no subcategories,
    each with a generated page. (tested)
 5. No skill content is copied without a permissive license; attribution preserved.
 

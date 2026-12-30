@@ -3,252 +3,252 @@
 125 skill(s) in this category.
 
 - [ACCESSIBILITY.md](https://github.com/KreerC/ACCESSIBILITY.md) — SKILL.md for web accessibility by real accessibility experts. Make sure your AI agents develop web stuff accessibly. Will also give massive code and development quality boost.
-  - Source: `KreerC/ACCESSIBILITY.md` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `skills`, `web`, `writing`
+  - Source: `KreerC/ACCESSIBILITY.md` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `code`, `quality`, `skills`, `web`, `writing`
 - [agent-rules-books](https://github.com/ciembor/agent-rules-books) — AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.
-  - Source: `ciembor/agent-rules-books` · License: MIT · Categories: `agents`, `ai`, `architecture`, `design`, `refactoring`, `skills`
+  - Source: `ciembor/agent-rules-books` · License: MIT · Categories: `agents`, `ai`, `architecture`, `books`, `code`, `ddd`, `design`, `programming`, `refactoring`, `skills`
 - [agent-skills](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents.
-  - Source: `addyosmani/agent-skills` · License: MIT · Categories: `agents`, `ai`, `engineering`, `skills`
+  - Source: `addyosmani/agent-skills` · License: MIT · Categories: `agents`, `ai`, `engineering`, `production`, `skills`
 - [agent-skills](https://github.com/uxuiprinciples/agent-skills) — Five SKILL.md files that give AI agents UX expertise: evaluate interfaces, detect UX smells, audit AI interfaces, check flows. For Cursor, Windsurf, Claude Code and kx
-  - Source: `uxuiprinciples/agent-skills` · License: UNKNOWN · Categories: `accessibility`, `agents`, `ai`, `design`, `security`, `skills`, `ui`, `ux`
+  - Source: `uxuiprinciples/agent-skills` · License: UNKNOWN · Categories: `accessibility`, `agents`, `ai`, `audit`, `code`, `design`, `files`, `interfaces`, `security`, `skills`, `ui`, `ux`
 - [AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery) — Self-evolving visual taste memory and scientific plotting reference gallery (16k+ Nature-style figures) for Claude Code, Codex, Cursor, Antigravity, and other coding agents.
-  - Source: `Dsadd4/AgentFigureGallery` · License: MIT · Categories: `agents`, `ai`, `data`, `design`, `skills`
+  - Source: `Dsadd4/AgentFigureGallery` · License: MIT · Categories: `agents`, `ai`, `code`, `data`, `design`, `figures`, `memory`, `skills`
 - [agentic-sdlc](https://github.com/ericgandrade/agentic-sdlc) — The Agentic SDLC Method: AI-native software delivery. Agent-driven, human-governed, evidence-verified. 13 agents, 23 skills, 7 stages, 4 human sign-offs. Vendor-agnostic: Claude Code, GitHub Copilot and 6 more tools.
-  - Source: `ericgandrade/agentic-sdlc` · License: MIT · Categories: `agents`, `ai`, `automation`, `github`, `skills`
+  - Source: `ericgandrade/agentic-sdlc` · License: MIT · Categories: `agents`, `ai`, `automation`, `code`, `delivery`, `evidence`, `github`, `skills`, `software`
 - [Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) — An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-skills, 10 specialist agents, and 88 optional utility scripts used as evidence collectors.
-  - Source: `Bhanunamikaze/Agentic-SEO-Skill` · License: MIT · Categories: `agents`, `ai`, `llm`, `marketing`, `seo`, `skills`
+  - Source: `Bhanunamikaze/Agentic-SEO-Skill` · License: MIT · Categories: `agents`, `ai`, `evidence`, `llm`, `marketing`, `seo`, `skills`
 - [agents](https://github.com/wshobson/agents) — Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
-  - Source: `wshobson/agents` · License: MIT · Categories: `agents`, `ai`, `github`, `skills`
+  - Source: `wshobson/agents` · License: MIT · Categories: `agents`, `ai`, `code`, `commands`, `github`, `markdown`, `marketplace`, `plugins`, `skills`, `validation`
 - [agents-best-practices](https://github.com/DenisSergeevitch/agents-best-practices) — Provider-neutral Agent Skill for Codex, Claude Code, and agentic harness design.
-  - Source: `DenisSergeevitch/agents-best-practices` · License: MIT · Categories: `agents`, `ai`, `design`, `skills`
+  - Source: `DenisSergeevitch/agents-best-practices` · License: MIT · Categories: `agents`, `ai`, `code`, `design`, `skills`
 - [agents-universe](https://github.com/agents-universe/agents-universe) — 不是问答机器人，而是能真正干活的数字分身。共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象和总结经验到项目上下文中
   - Source: `agents-universe/agents-universe` · License: Apache-2.0 · Categories: `agents`, `ai`, `skills`, `web`
 - [agnix](https://github.com/agent-sh/agnix) — The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for all major IDEs included, with autofixes.
-  - Source: `agent-sh/agnix` · License: Apache-2.0 · Categories: `agents`, `ai`, `skills`
+  - Source: `agent-sh/agnix` · License: Apache-2.0 · Categories: `agents`, `ai`, `assistants`, `skills`
 - [ai-maestro](https://github.com/23blocks-OS/ai-maestro) — Run a company of AI agents and people, from anywhere. Agents with memory, an inbox and a schedule, across your computers and your phone. Claude Code, Codex, Grok Build or any terminal agent.
-  - Source: `23blocks-OS/ai-maestro` · License: MIT · Categories: `agents`, `ai`, `skills`
+  - Source: `23blocks-OS/ai-maestro` · License: MIT · Categories: `agents`, `ai`, `code`, `computers`, `inbox`, `memory`, `skills`, `terminal`
 - [ai-research-os-workshop](https://github.com/iusztinpaul/ai-research-os-workshop) — How to turn your Second Brain into a living research memory that your agents maintain. Workshop with slides, video and code.
-  - Source: `iusztinpaul/ai-research-os-workshop` · License: MIT · Categories: `agents`, `ai`, `automation`, `documents`, `media`, `research`, `skills`, `video`
+  - Source: `iusztinpaul/ai-research-os-workshop` · License: MIT · Categories: `agents`, `ai`, `automation`, `code`, `documents`, `media`, `memory`, `research`, `skills`, `slides`, `video`
 - [AI-Skills-Not-Awesome](https://github.com/The-Omid/AI-Skills-Not-Awesome) — A curated collection of operational system prompts and behavioral patterns for AI assistants, LLM agents, and prompt engineers. Each `.skill.md` file can be injected as a primary system instruction to enforce specific reasoning, execution, or formatting behaviors.
-  - Source: `The-Omid/AI-Skills-Not-Awesome` · License: UNKNOWN · Categories: `agents`, `ai`, `formatting`, `llm`, `skills`
+  - Source: `The-Omid/AI-Skills-Not-Awesome` · License: UNKNOWN · Categories: `agents`, `ai`, `assistants`, `behaviors`, `engineers`, `formatting`, `llm`, `patterns`, `prompts`, `skills`
 - [ai-toolkit](https://github.com/softspark/ai-toolkit) — Professional-grade AI coding toolkit: 94 skills, 44 agents, multi-platform (Claude, Cursor, Windsurf, Copilot, Gemini, Cline, Roo Code, Aider, Augment, Antigravity, Codex CLI, opencode).
-  - Source: `softspark/ai-toolkit` · License: Apache-2.0 · Categories: `agents`, `ai`, `skills`
+  - Source: `softspark/ai-toolkit` · License: Apache-2.0 · Categories: `agents`, `ai`, `cli`, `code`, `skills`
 - [aligndev](https://github.com/razr001/aligndev) — AlignDev helps AI-assisted frontend teams generate shared coding standards and SKILL.md so Claude Code, Codex, Cursor, Copilot, and other agents write consistently.
-  - Source: `razr001/aligndev` · License: UNKNOWN · Categories: `agents`, `ai`, `frontend`, `skills`, `web`
+  - Source: `razr001/aligndev` · License: UNKNOWN · Categories: `agents`, `ai`, `code`, `frontend`, `skills`, `teams`, `web`
 - [arvancloud-agent-skill](https://github.com/erfnzdeh/arvancloud-agent-skill) — Unofficial Agent Skill for Claude Code and other SKILL.md-compatible agents, driving ArvanCloud's APIs (CDN, DNS, IaaS, Object Storage, Edge, CaaS, VOD/Live/Video Ads) and Let's Encrypt DNS-01 certs via acme.sh.
-  - Source: `erfnzdeh/arvancloud-agent-skill` · License: MIT · Categories: `agents`, `ai`, `edge`, `marketing`, `media`, `skills`, `storage`, `video`
+  - Source: `erfnzdeh/arvancloud-agent-skill` · License: MIT · Categories: `agents`, `ai`, `apis`, `code`, `dns`, `driving`, `edge`, `marketing`, `media`, `skills`, `storage`, `video`
 - [aspire-skills](https://github.com/microsoft/aspire-skills) — Official Aspire skills and plugins for AI coding agents to initialize, wire, orchestrate, monitor, and deploy distributed apps.
-  - Source: `microsoft/aspire-skills` · License: MIT · Categories: `agents`, `ai`, `skills`
+  - Source: `microsoft/aspire-skills` · License: MIT · Categories: `agents`, `ai`, `plugins`, `skills`
 - [autobyteus-skills](https://github.com/AutoByteus/autobyteus-skills) — Reusable skills for AutoByteus agents and agent teams (SKILL.md folders).
-  - Source: `AutoByteus/autobyteus-skills` · License: UNKNOWN · Categories: `agents`, `ai`, `skills`
+  - Source: `AutoByteus/autobyteus-skills` · License: UNKNOWN · Categories: `agents`, `ai`, `folders`, `skills`, `teams`
 - [autoharness](https://github.com/tigerless-labs/autoharness) — Building the self-learning layer next-gen agents will ship with, learning skills from real work.
-  - Source: `tigerless-labs/autoharness` · License: MIT · Categories: `agents`, `ai`, `education`, `skills`
+  - Source: `tigerless-labs/autoharness` · License: MIT · Categories: `agents`, `ai`, `education`, `learning`, `skills`, `work`
 - [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) — Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.
-  - Source: `conorbronsdon/avoid-ai-writing` · License: MIT · Categories: `agents`, `ai`, `skills`, `writing`
+  - Source: `conorbronsdon/avoid-ai-writing` · License: MIT · Categories: `agents`, `ai`, `audits`, `code`, `content`, `patterns`, `skills`, `writing`
 - [awesome-agent-conventions](https://github.com/ItamarZand88/awesome-agent-conventions) — A curated guide to convention files AI agents read, write, and act on: AGENTS.md, CLAUDE.md, SKILL.md, llms.txt, MCP configs, rules, and examples.
-  - Source: `ItamarZand88/awesome-agent-conventions` · License: MIT · Categories: `agents`, `ai`, `research`, `skills`
+  - Source: `ItamarZand88/awesome-agent-conventions` · License: MIT · Categories: `agents`, `ai`, `configs`, `conventions`, `examples`, `files`, `research`, `skills`
 - [awesome-agent-skills](https://github.com/kodustech/awesome-agent-skills) — Curated list of Agent Skills for AI coding agents like Claude Code, Codex and Cursor.
-  - Source: `kodustech/awesome-agent-skills` · License: UNKNOWN · Categories: `agents`, `ai`, `research`, `skills`
+  - Source: `kodustech/awesome-agent-skills` · License: UNKNOWN · Categories: `agents`, `ai`, `code`, `research`, `skills`
 - [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
-  - Source: `hesreallyhim/awesome-claude-code` · License: NOASSERTION · Categories: `agents`, `ai`, `automation`, `developer`, `research`, `skills`
+  - Source: `hesreallyhim/awesome-claude-code` · License: NOASSERTION · Categories: `agents`, `ai`, `automation`, `code`, `developer`, `plugins`, `research`, `resources`, `skills`, `tooling`
 - [awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit) — A toolkit and curated directory for Claude Code: 317 plugins, 136 agents, 42 curated + 156 community skills, 42 commands, 20 hooks, 15 rules, 7 templates, 17 MCP configs, 122 companion apps, and 166 ecosystem tools.
-  - Source: `rohitg00/awesome-claude-code-toolkit` · License: Apache-2.0 · Categories: `agents`, `ai`, `research`, `skills`
+  - Source: `rohitg00/awesome-claude-code-toolkit` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `commands`, `configs`, `plugins`, `research`, `skills`, `templates`
 - [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) — Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.
-  - Source: `zhuyansen/awesome-claude-video-skills` · License: NOASSERTION · Categories: `agents`, `ai`, `english`, `media`, `research`, `security`, `skills`, `video`
+  - Source: `zhuyansen/awesome-claude-video-skills` · License: NOASSERTION · Categories: `agents`, `ai`, `code`, `english`, `media`, `research`, `security`, `skills`, `video`
 - [awesome-copilot](https://github.com/github/awesome-copilot) — Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
-  - Source: `github/awesome-copilot` · License: MIT · Categories: `agents`, `ai`, `github`, `skills`
+  - Source: `github/awesome-copilot` · License: MIT · Categories: `agents`, `ai`, `configurations`, `github`, `skills`
 - [awesome-copilot-agent-skills](https://github.com/kesslernity/awesome-copilot-agent-skills) — 137 custom skills for Microsoft 365 Copilot declarative agents (preview): one SKILL.md folder per skill, upload zips, 25 packs of eight with agent instructions, a limits checker. CC BY-SA 4.0.
-  - Source: `kesslernity/awesome-copilot-agent-skills` · License: CC-BY-SA-4.0 · Categories: `agents`, `ai`, `skills`
+  - Source: `kesslernity/awesome-copilot-agent-skills` · License: CC-BY-SA-4.0 · Categories: `agents`, `ai`, `limits`, `skills`
 - [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) — 3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com
-  - Source: `aicodedecode/awesome-muse-skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `productivity`, `research`, `skills`, `ui`
+  - Source: `aicodedecode/awesome-muse-skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `productivity`, `research`, `safety`, `skills`, `ui`
 - [axiomcodegraph](https://github.com/AxiomCodeAI/axiomcodegraph) — Turn any codebase into a knowledge graph grounded in formal methods. Your AI agents get exact answers for any code-related task, ensure correctness, and optimize time and token usage.
-  - Source: `AxiomCodeAI/axiomcodegraph` · License: NOASSERTION · Categories: `agents`, `ai`, `research`, `skills`
+  - Source: `AxiomCodeAI/axiomcodegraph` · License: NOASSERTION · Categories: `agents`, `ai`, `answers`, `code`, `research`, `skills`
 - [better-design](https://github.com/Moddingflow/better-design) — UI/UX and frontend design skill for AI coding agents: Codex, Claude Code, Cursor. Art direction, DESIGN.md, design tokens, motion, accessibility, and real interface validation.
-  - Source: `Moddingflow/better-design` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `design`, `frontend`, `game`, `skills`, `ui`, `ux`, `web`
+  - Source: `Moddingflow/better-design` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `art`, `code`, `design`, `frontend`, `game`, `motion`, `skills`, `tokens`, `ui`, `ux`, `validation`, `web`
 - [book-to-skill](https://github.com/virgiliojr94/book-to-skill) — Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
-  - Source: `virgiliojr94/book-to-skill` · License: MIT · Categories: `agents`, `ai`, `documents`, `skills`
+  - Source: `virgiliojr94/book-to-skill` · License: MIT · Categories: `agents`, `ai`, `books`, `demand`, `documents`, `skills`
 - [buildwithclaude](https://github.com/davepoon/buildwithclaude) — A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw
-  - Source: `davepoon/buildwithclaude` · License: MIT · Categories: `agents`, `ai`, `backend`, `desktop`, `skills`
+  - Source: `davepoon/buildwithclaude` · License: MIT · Categories: `agents`, `ai`, `backend`, `code`, `collections`, `commands`, `desktop`, `marketplace`, `plugins`, `sdk`, `skills`
 - [cherry-studio](https://github.com/CherryHQ/cherry-studio) — Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
-  - Source: `CherryHQ/cherry-studio` · License: AGPL-3.0 · Categories: `agents`, `ai`, `automation`, `skills`
+  - Source: `CherryHQ/cherry-studio` · License: AGPL-3.0 · Categories: `agents`, `ai`, `automation`, `chat`, `skills`
 - [claude-code-guide](https://github.com/zebbern/claude-code-guide) — Claude Code Guide - Setup, Commands, workflows, agents, skills & tips-n-tricks from beginner to power user!
-  - Source: `zebbern/claude-code-guide` · License: MIT · Categories: `agents`, `ai`, `backend`, `skills`
+  - Source: `zebbern/claude-code-guide` · License: MIT · Categories: `agents`, `ai`, `backend`, `code`, `commands`, `skills`, `workflows`
 - [claude-code-templates](https://github.com/davila7/claude-code-templates) — Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
-  - Source: `davila7/claude-code-templates` · License: MIT · Categories: `agents`, `ai`, `skills`
+  - Source: `davila7/claude-code-templates` · License: MIT · Categories: `agents`, `ai`, `cli`, `code`, `commands`, `components`, `mods`, `settings`, `skills`, `templates`
 - [claude-elixir-phoenix](https://github.com/oliver-kriska/claude-elixir-phoenix) — Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integration. Plan features with parallel research agents, execute with automatic verification, review with 4-agent parallel audits, and capture learnings as reusable knowledge.
-  - Source: `oliver-kriska/claude-elixir-phoenix` · License: MIT · Categories: `agents`, `ai`, `automation`, `elixir`, `research`, `skills`
+  - Source: `oliver-kriska/claude-elixir-phoenix` · License: MIT · Categories: `agents`, `ai`, `audits`, `automation`, `code`, `elixir`, `features`, `research`, `skills`, `verification`
 - [claude-skills](https://github.com/alirezarezvani/claude-skills) — 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
-  - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `agents`, `ai`, `business`, `engineering`, `finance`, `marketing`, `productivity`, `research`, `skills`
+  - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `agents`, `ai`, `business`, `cli`, `code`, `commands`, `compliance`, `engineering`, `finance`, `marketing`, `plugins`, `productivity`, `research`, `skills`
 - [Claude-Skills](https://github.com/borghei/Claude-Skills) — 411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.
-  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `agents`, `ai`, `automation`, `backend`, `business`, `design`, `engineering`, `marketing`, `python`, `research`, `skills`, `ui`, `ux`, `writing`
+  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `agents`, `ai`, `assistants`, `automation`, `backend`, `business`, `code`, `compliance`, `design`, `engineering`, `marketing`, `python`, `research`, `skills`, `ui`, `ux`, `writing`
 - [codeArbiter](https://github.com/arbiterForge/codeArbiter) — Open-source governance and hard gates for AI coding agents across Claude Code, Codex CLI, and Pi.
-  - Source: `arbiterForge/codeArbiter` · License: AGPL-3.0 · Categories: `agents`, `ai`, `skills`
+  - Source: `arbiterForge/codeArbiter` · License: AGPL-3.0 · Categories: `agents`, `ai`, `cli`, `code`, `gates`, `governance`, `skills`
 - [codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) — GPT-Image-2 PPT Generator Skill for Creating Image-Based PowerPoint Presentations in Codex and Other Skill-Compatible Agents
-  - Source: `ningzimu/codex-ppt-skill` · License: MIT · Categories: `agents`, `ai`, `documents`, `image`, `media`, `skills`
+  - Source: `ningzimu/codex-ppt-skill` · License: MIT · Categories: `agents`, `ai`, `documents`, `gpt`, `image`, `media`, `skills`
 - [cognee](https://github.com/topoteretes/cognee) — Cognee: AI Memory for Agents
-  - Source: `topoteretes/cognee` · License: Apache-2.0 · Categories: `agents`, `ai`, `database`, `skills`
+  - Source: `topoteretes/cognee` · License: Apache-2.0 · Categories: `agents`, `ai`, `database`, `memory`, `skills`
 - [compass-skills](https://github.com/dongshuyan/compass-skills) — 司南：个性化 AI 任务总控 Skills 系统 /COMPASS: Personal Alignment Skills OS for AI Agents
   - Source: `dongshuyan/compass-skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `productivity`, `skills`
 - [css-pro-tips](https://github.com/PyModel/css-pro-tips) — Baseline-aware modern CSS Agent Skill: small SKILL.md router + on-demand references. Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode, Pi, Kiro, Pythinker Code, Aider + 70 more agents.
-  - Source: `PyModel/css-pro-tips` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `css`, `skills`, `web`
+  - Source: `PyModel/css-pro-tips` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `cli`, `code`, `css`, `demand`, `skills`, `web`
 - [defold-agent-config](https://github.com/indiesoftby/defold-agent-config) — An example configuration of AGENTS.md and a set of skills for AI-assisted game development with the https://defold.com engine.
-  - Source: `indiesoftby/defold-agent-config` · License: NOASSERTION · Categories: `agents`, `ai`, `game`, `skills`
+  - Source: `indiesoftby/defold-agent-config` · License: NOASSERTION · Categories: `agents`, `ai`, `game`, `https`, `skills`
 - [designing-real-world-ai-agents-workshop](https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop) — Hands-on workshop: Build a multi-agent AI system from scratch — Deep Research Agent + Writing Workflow served as MCP servers. Includes code, slides, and video
-  - Source: `iusztinpaul/designing-real-world-ai-agents-workshop` · License: MIT · Categories: `agents`, `ai`, `automation`, `documents`, `media`, `research`, `skills`, `video`, `writing`
+  - Source: `iusztinpaul/designing-real-world-ai-agents-workshop` · License: MIT · Categories: `agents`, `ai`, `automation`, `code`, `documents`, `media`, `research`, `servers`, `skills`, `slides`, `video`, `writing`
 - [developer-kit](https://github.com/giuseppe-trisciuoglio/developer-kit) — Modular plugin marketplace for Claude Code and agentic CLIs, with validated, spec-driven skills, agents, commands, and workflows for Java, TypeScript, Python, PHP, AWS, and AI.
-  - Source: `giuseppe-trisciuoglio/developer-kit` · License: MIT · Categories: `agents`, `ai`, `aws`, `developer`, `java`, `php`, `python`, `skills`, `typescript`
+  - Source: `giuseppe-trisciuoglio/developer-kit` · License: MIT · Categories: `agents`, `ai`, `aws`, `code`, `commands`, `developer`, `java`, `marketplace`, `php`, `python`, `skills`, `typescript`, `workflows`
 - [docmd](https://github.com/docmd-io/docmd) — Documentation compiler for humans and AI agents. One Markdown source to website, search, AI context, and knowledge formats together.
-  - Source: `docmd-io/docmd` · License: MIT · Categories: `agents`, `ai`, `backend`, `devops`, `documentation`, `marketing`, `research`, `skills`, `web`, `writing`
+  - Source: `docmd-io/docmd` · License: MIT · Categories: `agents`, `ai`, `backend`, `devops`, `documentation`, `formats`, `humans`, `markdown`, `marketing`, `research`, `search`, `skills`, `web`, `writing`
 - [dryforge-plugin](https://github.com/dryforge-ai/dryforge-plugin) — Bounded-autonomy plugin harness for agents. Intent to implementation: ready, then go.
   - Source: `dryforge-ai/dryforge-plugin` · License: Apache-2.0 · Categories: `agents`, `ai`, `skills`
 - [eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) — E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.
-  - Source: `nexscope-ai/eCommerce-Skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `business`, `data`, `ecommerce`, `marketing`, `optimization`, `research`, `shopify`, `skills`
+  - Source: `nexscope-ai/eCommerce-Skills` · License: MIT · Categories: `agents`, `ai`, `analytics`, `automation`, `business`, `commerce`, `data`, `ecommerce`, `marketing`, `optimization`, `platforms`, `research`, `shopify`, `skills`, `supply`
 - [ego-lite](https://github.com/citrolabs/ego-lite) — The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
-  - Source: `citrolabs/ego-lite` · License: MIT · Categories: `agents`, `ai`, `automation`, `skills`
+  - Source: `citrolabs/ego-lite` · License: MIT · Categories: `agents`, `ai`, `automation`, `browser`, `code`, `sharing`, `skills`
 - [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) — Open-source plugin for designing and reviewing software with agents
-  - Source: `google/elephant-goldfish-model` · License: Apache-2.0 · Categories: `agents`, `ai`, `skills`
+  - Source: `google/elephant-goldfish-model` · License: Apache-2.0 · Categories: `agents`, `ai`, `skills`, `software`
 - [fast-anything](https://github.com/EL4CTEO/fast-anything) — Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
-  - Source: `EL4CTEO/fast-anything` · License: Apache-2.0 · Categories: `agents`, `ai`, `backend`, `skills`, `testing`
+  - Source: `EL4CTEO/fast-anything` · License: Apache-2.0 · Categories: `agents`, `ai`, `backend`, `cli`, `memory`, `server`, `skills`, `testing`
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.
-  - Source: `kajisho5/ffmpeg-skill` · License: NOASSERTION · Categories: `agents`, `ai`, `api`, `backend`, `cloud`, `devops`, `media`, `skills`, `video`
+  - Source: `kajisho5/ffmpeg-skill` · License: NOASSERTION · Categories: `agents`, `ai`, `api`, `backend`, `captions`, `cloud`, `code`, `devops`, `editing`, `media`, `skills`, `video`
 - [founder-skill](https://github.com/Jakeschincariol/founder-skill) — Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.
-  - Source: `Jakeschincariol/founder-skill` · License: MIT · Categories: `agents`, `business`, `founder`, `marketing`, `skills`, `testing`
+  - Source: `Jakeschincariol/founder-skill` · License: MIT · Categories: `agents`, `business`, `founder`, `jobs`, `marketing`, `skills`, `testing`
 - [gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) — Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.
-  - Source: `Gentleman-Programming/gentle-ai` · License: MIT · Categories: `agents`, `ai`, `skills`
+  - Source: `Gentleman-Programming/gentle-ai` · License: MIT · Categories: `agents`, `ai`, `code`, `memory`, `servers`, `skills`
 - [GodotPrompter](https://github.com/jame581/GodotPrompter) — Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding agents (Claude Code, Copilot, Antigravity, Cursor)
-  - Source: `jame581/GodotPrompter` · License: MIT · Categories: `agents`, `ai`, `game`, `godot`, `skills`
+  - Source: `jame581/GodotPrompter` · License: MIT · Categories: `agents`, `ai`, `code`, `game`, `godot`, `skills`
 - [gstack](https://github.com/garrytan/gstack) — Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
-  - Source: `garrytan/gstack` · License: MIT · Categories: `agents`, `ai`, `skills`, `testing`
+  - Source: `garrytan/gstack` · License: MIT · Categories: `agents`, `ai`, `code`, `evidence`, `qa`, `skills`, `testing`
 - [healthcare-agents](https://github.com/ajhcs/healthcare-agents) — Portable prompt and SKILL.md pack with 51 specialist AI agents for US healthcare administration workflows.
-  - Source: `ajhcs/healthcare-agents` · License: Apache-2.0 · Categories: `agents`, `ai`, `healthcare`, `skills`
+  - Source: `ajhcs/healthcare-agents` · License: Apache-2.0 · Categories: `administration`, `agents`, `ai`, `healthcare`, `skills`, `workflows`
 - [hermes-council](https://github.com/magnus919/hermes-council) — Multi-agent debate system for Hermes Agent — spawn custom-composed expert agents to debate any question in structured rounds, producing visible transcripts and synthesized recommendations. Pure SKILL.md, zero new infrastructure.
-  - Source: `magnus919/hermes-council` · License: MIT · Categories: `agents`, `ai`, `skills`
+  - Source: `magnus919/hermes-council` · License: MIT · Categories: `agents`, `ai`, `infrastructure`, `recommendations`, `skills`, `transcripts`
 - [idea-validation-agents](https://github.com/MaxKmet/idea-validation-agents) — AI agents that act as your personal venture analyst - from startup idea brainstorming to full validation and go-to-market strategy. Built for developers who'd rather validate in 10 minutes than regret in six months. Powered by Claude Code, OpenAI Codex, and Cursor.
-  - Source: `MaxKmet/idea-validation-agents` · License: MIT · Categories: `agents`, `ai`, `automation`, `brainstorming`, `business`, `skills`, `strategy`
+  - Source: `MaxKmet/idea-validation-agents` · License: MIT · Categories: `agents`, `ai`, `automation`, `brainstorming`, `business`, `code`, `skills`, `strategy`, `validation`, `venture`
 - [jmcomic-ai](https://github.com/hect0x7/jmcomic-ai) — 禁漫天堂 Agent Skills MCP | JMComic integration via Skills and MCP for AI Agents.
   - Source: `hect0x7/jmcomic-ai` · License: MIT · Categories: `agents`, `ai`, `backend`, `skills`
 - [Kami](https://github.com/tw93/Kami) — 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
-  - Source: `tw93/Kami` · License: MIT · Categories: `agents`, `ai`, `design`, `documents`, `skills`
+  - Source: `tw93/Kami` · License: MIT · Categories: `agents`, `ai`, `content`, `design`, `documents`, `pdf`, `skills`, `templates`
 - [khazix-skills](https://github.com/KKKKhazix/khazix-skills) — 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
-  - Source: `KKKKhazix/khazix-skills` · License: MIT · Categories: `agents`, `ai`, `skills`, `storage`
+  - Source: `KKKKhazix/khazix-skills` · License: MIT · Categories: `agents`, `ai`, `code`, `skills`, `storage`
 - [kicad-happy](https://github.com/aklofas/kicad-happy) — KiCad design review for AI agents: schematics, PCB layouts, Gerbers, EMC, SPICE, parts sourcing and fab prep.
-  - Source: `aklofas/kicad-happy` · License: MIT · Categories: `agents`, `ai`, `design`, `skills`
+  - Source: `aklofas/kicad-happy` · License: MIT · Categories: `agents`, `ai`, `design`, `layouts`, `skills`
 - [legal-skills-open](https://github.com/ThomasMoreAI/legal-skills-open) — Open library of legal AI skills (SKILL.md) for MCP-compatible agents — 18,000+ skills, 54 jurisdictions, 410+ plugins, Apache-2.0.
-  - Source: `ThomasMoreAI/legal-skills-open` · License: Apache-2.0 · Categories: `agents`, `ai`, `automation`, `backend`, `legal`, `research`, `skills`
+  - Source: `ThomasMoreAI/legal-skills-open` · License: Apache-2.0 · Categories: `agents`, `ai`, `automation`, `backend`, `legal`, `plugins`, `research`, `skills`
 - [lintlang](https://github.com/hermes-labs-ai/lintlang) — Linter for AI agent instructions, system prompts and MCP tool definitions. Scans AGENTS.md, CLAUDE.md and SKILL.md. Flags unbounded retries, vague tool descriptions and schema gaps. Deterministic static analysis runs locally or in CI without a model.
-  - Source: `hermes-labs-ai/lintlang` · License: Apache-2.0 · Categories: `agents`, `ai`, `skills`
+  - Source: `hermes-labs-ai/lintlang` · License: Apache-2.0 · Categories: `agents`, `ai`, `definitions`, `descriptions`, `flags`, `prompts`, `retries`, `skills`
 - [LLMs-Universal-Life-Science-and-Clinical-Skills-](https://github.com/mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-) — We introduced first of a kind more than 2,000 SKILL.md files that give AI agents instructions for genomics, single-cell, drug discovery and clinical research tasks, with the universal BioKernel to do everything in biomedical research and discovery.
-  - Source: `mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-` · License: MIT · Categories: `agents`, `ai`, `genomics`, `research`, `science`, `skills`
+  - Source: `mdbabumiamssm/LLMs-Universal-Life-Science-and-Clinical-Skills-` · License: MIT · Categories: `agents`, `ai`, `biomedical`, `discovery`, `files`, `genomics`, `research`, `science`, `skills`, `tasks`
 - [logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) — A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
-  - Source: `kaankiziltug/logo-design-skill` · License: MIT · Categories: `agents`, `ai`, `design`, `skills`, `testing`
+  - Source: `kaankiziltug/logo-design-skill` · License: MIT · Categories: `agents`, `ai`, `cli`, `design`, `skills`, `testing`
 - [MagicSkills](https://github.com/Narwhal-Lab/MagicSkills) — MagicSkills：Stop copying skills between agents. MagicSkills turns scattered SKILL.md folders into reusable, composable, tool-ready capabilities.
-  - Source: `Narwhal-Lab/MagicSkills` · License: MIT · Categories: `agents`, `ai`, `skills`
+  - Source: `Narwhal-Lab/MagicSkills` · License: MIT · Categories: `agents`, `ai`, `folders`, `skills`
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `agents`, `ai`, `automation`, `data`, `engineering`, `marketing`, `productivity`, `seo`, `skills`, `writing`
+  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `agents`, `ai`, `analytics`, `automation`, `code`, `data`, `engineering`, `growth`, `marketing`, `productivity`, `seo`, `skills`, `writing`
 - [matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) — The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready.
-  - Source: `matlab/matlab-agentic-toolkit` · License: NOASSERTION · Categories: `agents`, `ai`, `backend`, `engineering`, `matlab`, `skills`
+  - Source: `matlab/matlab-agentic-toolkit` · License: NOASSERTION · Categories: `agents`, `ai`, `backend`, `engineering`, `matlab`, `skills`, `workflows`
 - [Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill) — Consulting firm-style PowerPoint design system for AI agents. 70 layout patterns, flat design, python-pptx. 麦麸风格PPT设计系统。
-  - Source: `likaku/Mck-ppt-design-skill` · License: Apache-2.0 · Categories: `agents`, `ai`, `business`, `consulting`, `design`, `documents`, `python`, `skills`
+  - Source: `likaku/Mck-ppt-design-skill` · License: Apache-2.0 · Categories: `agents`, `ai`, `business`, `consulting`, `design`, `documents`, `patterns`, `python`, `skills`
 - [mda](https://github.com/sno-ai/mda) — MDA Open Spec — a Markdown superset for agent-facing documents. One .mda source compiles to drop-in SKILL.md, AGENTS.md, MCP-SERVER.md, and CLAUDE.md. JSON Schema validated, with typed dependency graph, footnote relationships, and Sigstore-anchored signatures. For agentskills.io and AAIF runtimes.
-  - Source: `sno-ai/mda` · License: Apache-2.0 · Categories: `agents`, `ai`, `backend`, `documents`, `skills`
+  - Source: `sno-ai/mda` · License: Apache-2.0 · Categories: `agents`, `ai`, `backend`, `documents`, `json`, `markdown`, `relationships`, `runtimes`, `server`, `signatures`, `skills`
 - [memU](https://github.com/NevaMind-AI/memU) — Personal memory across agents
-  - Source: `NevaMind-AI/memU` · License: NOASSERTION · Categories: `agents`, `ai`, `skills`
+  - Source: `NevaMind-AI/memU` · License: NOASSERTION · Categories: `agents`, `ai`, `memory`, `skills`
 - [mex](https://github.com/mex-memory/mex) — Team memory for engineers and their AI agents. Lives in your repo. Shared through Git.
-  - Source: `mex-memory/mex` · License: MIT · Categories: `agents`, `ai`, `backend`, `skills`, `writing`
+  - Source: `mex-memory/mex` · License: MIT · Categories: `agents`, `ai`, `backend`, `engineers`, `git`, `memory`, `skills`, `writing`
 - [mimeo](https://github.com/K-Dense-AI/mimeo) — Mimeograph an expert into a SKILL.md or AGENTS.md for your agent.
   - Source: `K-Dense-AI/mimeo` · License: MIT · Categories: `agents`, `ai`, `skills`
 - [notebooklm-py](https://github.com/teng-lin/notebooklm-py) — Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.
-  - Source: `teng-lin/notebooklm-py` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `python`, `skills`, `ui`, `web`
+  - Source: `teng-lin/notebooklm-py` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `cli`, `code`, `features`, `python`, `skills`, `ui`, `web`
 - [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) — Open-source marketing skills for Claude, Codex and other AI agents. Manage Google Ads, Microsoft Ads, Meta Ads and more with NotFair MCP. Includes SEO, GEO and analytics.
-  - Source: `nowork-studio/notfair-plugin` · License: MIT · Categories: `agents`, `ai`, `data`, `marketing`, `seo`, `skills`
+  - Source: `nowork-studio/notfair-plugin` · License: MIT · Categories: `agents`, `ai`, `analytics`, `data`, `marketing`, `seo`, `skills`
 - [nWave](https://github.com/nWave-ai/nWave) — AI agents that guide you from idea to working code, with you in control at every step.
-  - Source: `nWave-ai/nWave` · License: MIT · Categories: `agents`, `ai`, `automation`, `devops`, `skills`, `ux`
+  - Source: `nWave-ai/nWave` · License: MIT · Categories: `agents`, `ai`, `automation`, `code`, `devops`, `skills`, `ux`
 - [obsidian-wiki](https://github.com/Ar9av/obsidian-wiki) — Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents
-  - Source: `Ar9av/obsidian-wiki` · License: MIT · Categories: `agents`, `ai`, `skills`
+  - Source: `Ar9av/obsidian-wiki` · License: MIT · Categories: `agents`, `ai`, `memory`, `obsidian`, `skills`
 - [oil-ui](https://github.com/oil-oil/oil-ui) — UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。
-  - Source: `oil-oil/oil-ui` · License: MIT · Categories: `agents`, `ai`, `design`, `skills`, `ui`, `ux`, `web`
+  - Source: `oil-oil/oil-ui` · License: MIT · Categories: `agents`, `ai`, `code`, `design`, `directions`, `screenshots`, `skills`, `ui`, `ux`, `web`
 - [ok-skills](https://github.com/mxyhi/ok-skills) — Curated AI coding agent skills and AGENTS.md playbooks for Codex, Claude Code, Cursor, OpenClaw, and other SKILL.md-compatible tools.
-  - Source: `mxyhi/ok-skills` · License: Apache-2.0 · Categories: `agents`, `ai`, `skills`
+  - Source: `mxyhi/ok-skills` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `skills`
 - [open-design](https://github.com/nexu-io/open-design) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
-  - Source: `nexu-io/open-design` · License: Apache-2.0 · Categories: `agents`, `ai`, `design`, `skills`, `ui`
+  - Source: `nexu-io/open-design` · License: Apache-2.0 · Categories: `agents`, `ai`, `dashboards`, `design`, `images`, `motion`, `prototypes`, `skills`, `ui`, `websites`, `work`
 - [OpenCreator](https://github.com/krillinai/OpenCreator) — Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
-  - Source: `krillinai/OpenCreator` · License: Apache-2.0 · Categories: `agents`, `ai`, `dubbing`, `marketing`, `media`, `skills`, `social`, `video`, `writing`
+  - Source: `krillinai/OpenCreator` · License: Apache-2.0 · Categories: `agents`, `ai`, `dubbing`, `images`, `languages`, `marketing`, `media`, `skills`, `social`, `translation`, `video`, `writing`, `youtube`
 - [opengame](https://github.com/nexu-io/opengame) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
-  - Source: `nexu-io/opengame` · License: Apache-2.0 · Categories: `3d`, `agents`, `ai`, `game`, `marketing`, `media`, `remix`, `skills`, `unity`, `unreal`
+  - Source: `nexu-io/opengame` · License: Apache-2.0 · Categories: `3d`, `agents`, `ai`, `code`, `game`, `games`, `marketing`, `media`, `remix`, `skills`, `unity`, `unreal`
 - [openmotion](https://github.com/nexu-io/openmotion) — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
-  - Source: `nexu-io/openmotion` · License: Apache-2.0 · Categories: `agents`, `ai`, `media`, `skills`, `support`, `video`, `web`
+  - Source: `nexu-io/openmotion` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `graphics`, `guides`, `media`, `motion`, `skills`, `support`, `video`, `web`, `youtube`
 - [openrig](https://github.com/mvschwarz/openrig) — Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
-  - Source: `mvschwarz/openrig` · License: Apache-2.0 · Categories: `agents`, `ai`, `skills`
+  - Source: `mvschwarz/openrig` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `roles`, `skills`, `teams`, `work`
 - [openshorts](https://github.com/mutonby/openshorts) — Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.
-  - Source: `mutonby/openshorts` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `cloud`, `devops`, `docker`, `dubbing`, `media`, `skills`
+  - Source: `mutonby/openshorts` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `cloud`, `detection`, `devops`, `docker`, `dubbing`, `media`, `server`, `skills`, `subtitles`, `tracking`
 - [OpenVideo](https://github.com/Bomx/OpenVideo) — AI video production skill for agents: HeyGen avatars, Seedance b-roll, OpenAI images, Remotion, HyperFrames, screen recording, FFmpeg captions and QC.
-  - Source: `Bomx/OpenVideo` · License: UNKNOWN · Categories: `agents`, `ai`, `media`, `skills`, `video`
+  - Source: `Bomx/OpenVideo` · License: UNKNOWN · Categories: `agents`, `ai`, `avatars`, `captions`, `images`, `media`, `production`, `recording`, `skills`, `video`
 - [paperasse](https://github.com/romainsimon/paperasse) — 🇫🇷  Skills pour agents IA spécialisés dans la bureaucratie française : Comptable, Notaire, ...
   - Source: `romainsimon/paperasse` · License: MIT · Categories: `agents`, `ai`, `automation`, `skills`
 - [paperclip](https://github.com/paperclipai/paperclip) — The open-source app everyone uses to manage agents at work
-  - Source: `paperclipai/paperclip` · License: MIT · Categories: `agents`, `ai`, `automation`, `skills`
+  - Source: `paperclipai/paperclip` · License: MIT · Categories: `agents`, `ai`, `automation`, `skills`, `work`
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) — Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
-  - Source: `OthmanAdi/planning-with-files` · License: MIT · Categories: `agents`, `ai`, `github`, `planning`, `productivity`, `skills`
+  - Source: `OthmanAdi/planning-with-files` · License: MIT · Categories: `agents`, `ai`, `code`, `files`, `github`, `markdown`, `planning`, `productivity`, `skills`, `tasks`, `work`
 - [plinth](https://github.com/jabrena/plinth) — Plinth is an AI-native engineering toolkit for modern Java enterprise SDLC, built around reusable Commands, Agents, Skills, and MCP Servers.
-  - Source: `jabrena/plinth` · License: Apache-2.0 · Categories: `agents`, `ai`, `engineering`, `java`, `skills`
+  - Source: `jabrena/plinth` · License: Apache-2.0 · Categories: `agents`, `ai`, `commands`, `engineering`, `java`, `servers`, `skills`
 - [pm-skills](https://github.com/product-on-purpose/pm-skills) — 68 plug-and-play, best-practice product management skills for AI agents: 30 Triple Diamond phase + 11 foundation + 12 utility + 15 tool (Foundation Sprint + Design Sprint). Plus 6 sub-agents, workflows, 200+ output samples, guides, and CI-enforced contracts. Apache 2.0.
-  - Source: `product-on-purpose/pm-skills` · License: Apache-2.0 · Categories: `agents`, `ai`, `business`, `design`, `skills`
+  - Source: `product-on-purpose/pm-skills` · License: Apache-2.0 · Categories: `agents`, `ai`, `business`, `contracts`, `design`, `guides`, `management`, `samples`, `skills`, `workflows`
 - [popost](https://github.com/PopostAI/popost) — Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.
-  - Source: `PopostAI/popost` · License: NOASSERTION · Categories: `agents`, `ai`, `automation`, `image`, `marketing`, `media`, `skills`, `support`
+  - Source: `PopostAI/popost` · License: NOASSERTION · Categories: `agents`, `ai`, `automation`, `code`, `image`, `links`, `marketing`, `media`, `platforms`, `skills`, `support`, `templates`, `youtube`
 - [power-platform-skills](https://github.com/microsoft/power-platform-skills) — A plugin marketplace for GitHub Copilot and other AI agents that provides Power Platform development plugins, including reusable skills, agents, and commands for building and deploying solutions.
-  - Source: `microsoft/power-platform-skills` · License: MIT · Categories: `agents`, `ai`, `github`, `skills`
+  - Source: `microsoft/power-platform-skills` · License: MIT · Categories: `agents`, `ai`, `commands`, `github`, `marketplace`, `plugins`, `skills`
 - [Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) — Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
-  - Source: `deanpeters/Product-Manager-Skills` · License: NOASSERTION · Categories: `agents`, `ai`, `business`, `skills`
+  - Source: `deanpeters/Product-Manager-Skills` · License: NOASSERTION · Categories: `agents`, `ai`, `battle`, `business`, `code`, `management`, `skills`
 - [project-blueprint](https://github.com/ZeeMaicee/project-blueprint) — Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.
-  - Source: `ZeeMaicee/project-blueprint` · License: MIT · Categories: `agents`, `ai`, `devops`, `security`, `skills`, `writing`
+  - Source: `ZeeMaicee/project-blueprint` · License: MIT · Categories: `agents`, `ai`, `code`, `devops`, `gates`, `security`, `skills`, `writing`
 - [ratchet](https://github.com/itsthecsguy/ratchet) — Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
   - Source: `itsthecsguy/ratchet` · License: MIT · Categories: `agents`, `ai`, `skills`
 - [roblox-dev-skill](https://github.com/MSayib/roblox-dev-skill) — Roblox development skill for OpenAI Codex, ChatGPT Skills, Claude Code and other coding agents. Covers strict Luau, server validation and Studio MCP playtests, with API dump comparisons and a playable Rojo sample.
-  - Source: `MSayib/roblox-dev-skill` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `game`, `skills`
+  - Source: `MSayib/roblox-dev-skill` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `code`, `comparisons`, `game`, `server`, `skills`, `validation`
 - [rosetta](https://github.com/griddynamics/rosetta) — Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.
-  - Source: `griddynamics/rosetta` · License: Apache-2.0 · Categories: `agents`, `ai`, `engineering`, `github`, `skills`
+  - Source: `griddynamics/rosetta` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `engineering`, `github`, `governance`, `skills`, `work`, `workflows`
 - [saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents) — Hand your SaaS growth chores to an agent: new-term radar, keyword-to-site discovery, competitor backlinks, directory submissions, plus a social analysis pack with a Douyin comments skill. Works with Grok Bot, Muse, Dot, Hermes, OpenClaw, Claude Code and Codex.
-  - Source: `Pluviobyte/saas-growth-agents` · License: MIT · Categories: `agents`, `ai`, `marketing`, `research`, `skills`, `social`
+  - Source: `Pluviobyte/saas-growth-agents` · License: MIT · Categories: `agents`, `ai`, `code`, `comments`, `discovery`, `growth`, `marketing`, `research`, `skills`, `social`
 - [skillbridge](https://github.com/Leeli0324/skillbridge) — Write one skill. Ship it to every agent. Zero-dependency CLI that compiles one canonical SKILL.md into the native formats of 45+ AI coding agents — Claude Code, Cursor, Codex, Gemini, Copilot, Cline, Aider — with a loss-aware mapping report.
-  - Source: `Leeli0324/skillbridge` · License: MIT · Categories: `agents`, `ai`, `skills`
+  - Source: `Leeli0324/skillbridge` · License: MIT · Categories: `agents`, `ai`, `cli`, `code`, `formats`, `skills`
 - [skillcheck](https://github.com/sx4im/skillcheck) — Blind A/B testing for AI agent skills. Benchmark SKILL.md, AGENTS.md, CLAUDE.md and Cursor rules. Compare pass rates with 95% confidence intervals and rerun the eval in CI.
   - Source: `sx4im/skillcheck` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `skills`, `testing`
 - [skillfile](https://github.com/eljulians/skillfile) — Manage AI skills and agents like dependencies, with built-in search across 100K+ community skills. Lock versions, keep your edits on update, install to Claude Code, Codex, Cursor and more.
-  - Source: `eljulians/skillfile` · License: Apache-2.0 · Categories: `agents`, `ai`, `productivity`, `research`, `skills`
+  - Source: `eljulians/skillfile` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `productivity`, `research`, `search`, `skills`
 - [skillnote](https://github.com/luna-prompts/skillnote) — The open-source skill registry for AI coding agents. Create, manage, and distribute SKILL.md files across Openclaw, Claude Code, Cursor, Codex, OpenHands, Antigravity, and more.
-  - Source: `luna-prompts/skillnote` · License: MIT · Categories: `agents`, `ai`, `devops`, `skills`
+  - Source: `luna-prompts/skillnote` · License: MIT · Categories: `agents`, `ai`, `code`, `devops`, `files`, `skills`
 - [SkillOpt](https://github.com/microsoft/SkillOpt) — SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
-  - Source: `microsoft/SkillOpt` · License: MIT · Categories: `agents`, `ai`, `education`, `llm`, `skills`, `space`
+  - Source: `microsoft/SkillOpt` · License: MIT · Categories: `agents`, `ai`, `artifacts`, `education`, `llm`, `skills`, `space`, `validation`
 - [SkillOpt](https://github.com/mitkox/SkillOpt) — SkillOpt with local AI is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
-  - Source: `mitkox/SkillOpt` · License: MIT · Categories: `agents`, `ai`, `llm`, `skills`, `space`
+  - Source: `mitkox/SkillOpt` · License: MIT · Categories: `agents`, `ai`, `artifacts`, `llm`, `skills`, `space`, `validation`
 - [skillpack](https://github.com/CreminiAI/skillpack) — Pack and deploy local AI agents for your team in minutes
   - Source: `CreminiAI/skillpack` · License: MIT · Categories: `agents`, `ai`, `automation`, `skills`
 - [skills](https://github.com/browser-act/skills) — Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.
-  - Source: `browser-act/skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `backend`, `data`, `skills`, `web`
+  - Source: `browser-act/skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `backend`, `browser`, `cli`, `data`, `humans`, `platforms`, `skills`, `web`
 - [skills](https://github.com/fabricioctelles/skills) — A collection of skills for AI agents (Kiro, Cursor, Windsurf, Claude Code, and others). Each skill is a reusable module that teaches the agent to perform complex tasks with context, structure, and best practices.
-  - Source: `fabricioctelles/skills` · License: Apache-2.0 · Categories: `agents`, `ai`, `skills`
+  - Source: `fabricioctelles/skills` · License: Apache-2.0 · Categories: `agents`, `ai`, `code`, `skills`, `tasks`
 - [skills](https://github.com/payloadcms/skills) — Payload Skills to assist AI agents
   - Source: `payloadcms/skills` · License: UNKNOWN · Categories: `agents`, `ai`, `skills`
 - [skills](https://github.com/publora/skills) — Official Publora skills for AI agents: post and schedule to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram from Claude Code, Codex, Cursor or OpenClaw through the Publora MCP server. 9 SKILL.md, MIT. Install: npx skills add publora/skills
-  - Source: `publora/skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `backend`, `marketing`, `skills`
+  - Source: `publora/skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `backend`, `code`, `marketing`, `server`, `skills`, `youtube`
 - [skills](https://github.com/scenario-labs/skills) — Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent. Plus expert tools that drive Blender, Maya, ZBrush, 3ds Max, Photoshop, After Effects, Unreal, Unity, Godot, and Roblox Studio.
-  - Source: `scenario-labs/skills` · License: MIT · Categories: `3d`, `agents`, `ai`, `audio`, `blender`, `game`, `godot`, `media`, `skills`, `unity`, `unreal`, `video`
+  - Source: `scenario-labs/skills` · License: MIT · Categories: `3d`, `agents`, `ai`, `audio`, `blender`, `brands`, `characters`, `game`, `godot`, `images`, `media`, `production`, `skills`, `unity`, `unreal`, `video`
 - [skills](https://github.com/wondelai/skills) — Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.
-  - Source: `wondelai/skills` · License: MIT · Categories: `agents`, `ai`, `business`, `design`, `marketing`, `skills`, `ux`
+  - Source: `wondelai/skills` · License: MIT · Categories: `agents`, `ai`, `books`, `business`, `code`, `design`, `marketing`, `skills`, `ux`
 - [sync-skill](https://github.com/william-garden/sync-skill) — One-click synchronization tool for **AI Agent Skills** (`SKILL.md`) across coding agents and IDEs.
-  - Source: `william-garden/sync-skill` · License: MIT · Categories: `agents`, `ai`, `skills`
+  - Source: `william-garden/sync-skill` · License: MIT · Categories: `agents`, `ai`, `skills`, `sync`, `synchronization`
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-  - Source: `Leonxlnx/taste-skill` · License: MIT · Categories: `agents`, `ai`, `design`, `skills`, `ui`, `web`
+  - Source: `Leonxlnx/taste-skill` · License: MIT · Categories: `agents`, `ai`, `art`, `browser`, `design`, `images`, `skills`, `ui`, `web`
 - [test-automation-skills-agents](https://github.com/fugazi/test-automation-skills-agents) — A practical library of agents, instructions, and skills designed specifically for QA Automation Engineers, focusing on production-oriented solutions.
-  - Source: `fugazi/test-automation-skills-agents` · License: MIT · Categories: `agents`, `ai`, `automation`, `skills`, `testing`
+  - Source: `fugazi/test-automation-skills-agents` · License: MIT · Categories: `agents`, `ai`, `automation`, `engineers`, `production`, `qa`, `skills`, `testing`
 - [The-Dalcom-Skills](https://github.com/gosuda/The-Dalcom-Skills) — An opinionated software factory for coding agents. Fix the invariants, set the constraints, ask for one change and inspect the evidence before you publish.
-  - Source: `gosuda/The-Dalcom-Skills` · License: Apache-2.0 · Categories: `agents`, `skills`
+  - Source: `gosuda/The-Dalcom-Skills` · License: Apache-2.0 · Categories: `agents`, `evidence`, `skills`, `software`
 - [uipath-ai-skills](https://github.com/marcelocruzrpa/uipath-ai-skills) — AI skills that turns coding agents into UiPath experts.
   - Source: `marcelocruzrpa/uipath-ai-skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `skills`
 - [ultimate-seo-geo](https://github.com/mykpono/ultimate-seo-geo) — SEO + GEO/AEO skill for AI coding agents: scored site audits, AI search visibility (AI Overviews, AI Mode, ChatGPT, Perplexity), Schema.org, E-E-A-T, 68 scripts, a GitHub Action. Works with Claude Code, Codex, Cursor, Gemini CLI and any AGENTS.md tool.
-  - Source: `mykpono/ultimate-seo-geo` · License: MIT · Categories: `agents`, `ai`, `github`, `marketing`, `research`, `security`, `seo`, `skills`, `web`
+  - Source: `mykpono/ultimate-seo-geo` · License: MIT · Categories: `action`, `agents`, `ai`, `audits`, `cli`, `code`, `github`, `marketing`, `research`, `search`, `security`, `seo`, `skills`, `visibility`, `web`
 - [Unreal-Engine-5-C-Expert-Skills](https://github.com/mrSutivu/Unreal-Engine-5-C-Expert-Skills) — This repository contains nearly 100 hyper-specialized Markdown files (`SKILL.md`) designed to act as the ultimate architectural and technical brain for AI Agents (like Claude, Gemini, Antigravity) and human developers.
-  - Source: `mrSutivu/Unreal-Engine-5-C-Expert-Skills` · License: UNKNOWN · Categories: `agents`, `ai`, `game`, `skills`, `unreal`
+  - Source: `mrSutivu/Unreal-Engine-5-C-Expert-Skills` · License: UNKNOWN · Categories: `agents`, `ai`, `files`, `game`, `markdown`, `skills`, `unreal`
 - [Vibe-Skills](https://github.com/foryourhealth111-pixel/Vibe-Skills) — Intelligent Skill routing and workflow orchestration for AI agents — +21.12 pp reward, −29.6% tokens on SkillsBench with DeepSeekV4Flash-VE.
-  - Source: `foryourhealth111-pixel/Vibe-Skills` · License: Apache-2.0 · Categories: `agents`, `ai`, `automation`, `skills`
+  - Source: `foryourhealth111-pixel/Vibe-Skills` · License: Apache-2.0 · Categories: `agents`, `ai`, `automation`, `orchestration`, `routing`, `skills`, `tokens`
 - [yao](https://github.com/YaoApp/yao) — ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.
-  - Source: `YaoApp/yao` · License: NOASSERTION · Categories: `agents`, `ai`, `api`, `backend`, `data`, `desktop`, `mobile`, `skills`
+  - Source: `YaoApp/yao` · License: NOASSERTION · Categories: `agents`, `ai`, `api`, `backend`, `browser`, `data`, `desktop`, `mobile`, `skills`, `tasks`, `workspaces`

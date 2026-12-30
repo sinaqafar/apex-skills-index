@@ -3,46 +3,46 @@
 22 skill(s) in this category.
 
 - [3d-inflate](https://github.com/PHUMWIWAT/3d-inflate) — AI agent skill (SKILL.md) that turns PNG images and procedural or AI-generated models into low-poly, game-ready FiveM / GTA V props: Blender + Sollumz export, animation, PBR materials and particle effects.
-  - Source: `PHUMWIWAT/3d-inflate` · License: MIT · Categories: `3d`, `ai`, `animation`, `blender`, `game`, `media`, `skills`
+  - Source: `PHUMWIWAT/3d-inflate` · License: MIT · Categories: `3d`, `ai`, `animation`, `blender`, `game`, `images`, `media`, `models`, `skills`
 - [agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-  - Source: `0x0funky/agent-sprite-forge` · License: MIT · Categories: `ai`, `game`, `skills`
+  - Source: `0x0funky/agent-sprite-forge` · License: MIT · Categories: `ai`, `art`, `browser`, `characters`, `game`, `games`, `maps`, `skills`
 - [app-quality](https://github.com/hudagraph/app-quality) — Standar & SOP kualitas Web/App & Game dalam format Agent Skill (SKILL.md) untuk Antigravity, Claude Code, Gemini Web, ChatGPT & Claude Web.
-  - Source: `hudagraph/app-quality` · License: MIT · Categories: `ai`, `game`, `skills`, `web`
+  - Source: `hudagraph/app-quality` · License: MIT · Categories: `ai`, `code`, `game`, `quality`, `skills`, `web`
 - [awesome-agent-skills](https://github.com/MertGedik35/awesome-agent-skills) — Open discovery index for Agent Skills: individual skills across upstream repositories and categories, index-only with links to original publishers.
-  - Source: `MertGedik35/awesome-agent-skills` · License: UNKNOWN · Categories: `ai`, `game`, `research`, `skills`, `ui`
+  - Source: `MertGedik35/awesome-agent-skills` · License: UNKNOWN · Categories: `ai`, `categories`, `discovery`, `game`, `links`, `publishers`, `repositories`, `research`, `skills`, `ui`
 - [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) — Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.
-  - Source: `gamedev-skills/awesome-gamedev-agent-skills` · License: Apache-2.0 · Categories: `ai`, `game`, `godot`, `phaser`, `research`, `skills`, `unity`, `unreal`
+  - Source: `gamedev-skills/awesome-gamedev-agent-skills` · License: Apache-2.0 · Categories: `ai`, `code`, `engines`, `game`, `godot`, `phaser`, `research`, `skills`, `unity`, `unreal`
 - [better-design](https://github.com/Moddingflow/better-design) — UI/UX and frontend design skill for AI coding agents: Codex, Claude Code, Cursor. Art direction, DESIGN.md, design tokens, motion, accessibility, and real interface validation.
-  - Source: `Moddingflow/better-design` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `design`, `frontend`, `game`, `skills`, `ui`, `ux`, `web`
+  - Source: `Moddingflow/better-design` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `art`, `code`, `design`, `frontend`, `game`, `motion`, `skills`, `tokens`, `ui`, `ux`, `validation`, `web`
 - [blender-skills](https://github.com/arjun988/blender-skills) — 94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
-  - Source: `arjun988/blender-skills` · License: MIT · Categories: `ai`, `blender`, `game`, `media`, `skills`
+  - Source: `arjun988/blender-skills` · License: MIT · Categories: `ai`, `blender`, `code`, `game`, `media`, `production`, `skills`
 - [blender-skills](https://github.com/EL4CTEO/blender-skills) — Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
-  - Source: `EL4CTEO/blender-skills` · License: MIT · Categories: `ai`, `animation`, `blender`, `game`, `media`, `modeling`, `skills`, `testing`
+  - Source: `EL4CTEO/blender-skills` · License: MIT · Categories: `ai`, `animation`, `blender`, `cli`, `code`, `game`, `media`, `modeling`, `qa`, `skills`, `testing`, `workflows`
 - [defold-agent-config](https://github.com/indiesoftby/defold-agent-config) — An example configuration of AGENTS.md and a set of skills for AI-assisted game development with the https://defold.com engine.
-  - Source: `indiesoftby/defold-agent-config` · License: NOASSERTION · Categories: `agents`, `ai`, `game`, `skills`
+  - Source: `indiesoftby/defold-agent-config` · License: NOASSERTION · Categories: `agents`, `ai`, `game`, `https`, `skills`
 - [diorama](https://github.com/sloemo01/diorama) — Playbook and Three.js code kit for detailed dioramas: classic pixel art, stroked toon or pixel + stroke; two intake gates for look and model sourcing; free orbit, palette snap and ink; animated toy-scale cast; per-entity frame QA.
-  - Source: `sloemo01/diorama` · License: MIT · Categories: `ai`, `game`, `skills`, `testing`
+  - Source: `sloemo01/diorama` · License: MIT · Categories: `ai`, `art`, `code`, `game`, `gates`, `qa`, `skills`, `stroke`, `testing`
 - [easygame](https://github.com/paipiange2/easygame) — 拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms
-  - Source: `paipiange2/easygame` · License: MIT · Categories: `ai`, `design`, `game`, `skills`
+  - Source: `paipiange2/easygame` · License: MIT · Categories: `ai`, `design`, `game`, `platforms`, `skills`
 - [game-release-guard](https://github.com/huangzhuzhu75-bit/game-release-guard) — Release hardening for Unity, Godot, Unreal, Cocos & GameMaker. Strip symbols, obfuscate builds, and protect game code & assets from unpacking.
-  - Source: `huangzhuzhu75-bit/game-release-guard` · License: NOASSERTION · Categories: `ai`, `backend`, `game`, `godot`, `security`, `skills`, `unity`, `unreal`
+  - Source: `huangzhuzhu75-bit/game-release-guard` · License: NOASSERTION · Categories: `ai`, `assets`, `backend`, `builds`, `code`, `game`, `godot`, `security`, `skills`, `unity`, `unreal`
 - [GodotPrompter](https://github.com/jame581/GodotPrompter) — Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding agents (Claude Code, Copilot, Antigravity, Cursor)
-  - Source: `jame581/GodotPrompter` · License: MIT · Categories: `agents`, `ai`, `game`, `godot`, `skills`
+  - Source: `jame581/GodotPrompter` · License: MIT · Categories: `agents`, `ai`, `code`, `game`, `godot`, `skills`
 - [mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) — Agent skills for Claude Code, Codex, and Cursor to build Three.js apps and games with GLB 3D models from Mint's hosted 3D MCP server (paid Credits for AI generation; 9,251 free CC0 models).
-  - Source: `mintdotgg/mint-threejs-skills` · License: MIT · Categories: `3d`, `ai`, `backend`, `game`, `media`, `skills`, `threejs`
+  - Source: `mintdotgg/mint-threejs-skills` · License: MIT · Categories: `3d`, `ai`, `backend`, `code`, `credits`, `game`, `games`, `media`, `mint`, `models`, `server`, `skills`, `threejs`
 - [nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) — Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.
-  - Source: `cayden970207/nb3-pixel-craft` · License: NOASSERTION · Categories: `ai`, `game`, `pets`, `skills`
+  - Source: `cayden970207/nb3-pixel-craft` · License: NOASSERTION · Categories: `ai`, `art`, `characters`, `game`, `pets`, `skills`
 - [novel-to-game](https://github.com/zenstory-ai/novel-to-game) — 小说改游戏 Agent 技能包：通读拆书、玩法与美术策划、代码构建与盲玩验收，支持网页、互动影游与微信/抖音/TapTap 小游戏 ｜ Agent skills for adapting novels into playable games
-  - Source: `zenstory-ai/novel-to-game` · License: MIT · Categories: `ai`, `design`, `game`, `skills`
+  - Source: `zenstory-ai/novel-to-game` · License: MIT · Categories: `ai`, `design`, `game`, `games`, `novels`, `skills`
 - [opengame](https://github.com/nexu-io/opengame) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
-  - Source: `nexu-io/opengame` · License: Apache-2.0 · Categories: `3d`, `agents`, `ai`, `game`, `marketing`, `media`, `remix`, `skills`, `unity`, `unreal`
+  - Source: `nexu-io/opengame` · License: Apache-2.0 · Categories: `3d`, `agents`, `ai`, `code`, `game`, `games`, `marketing`, `media`, `remix`, `skills`, `unity`, `unreal`
 - [roblox-brain](https://github.com/TabooHarmony/roblox-brain) — The Roblox Studio knowledge your coding agent is missing. Skill library for Roblox Studio game development.
   - Source: `TabooHarmony/roblox-brain` · License: MIT · Categories: `ai`, `game`, `skills`
 - [roblox-dev-skill](https://github.com/MSayib/roblox-dev-skill) — Roblox development skill for OpenAI Codex, ChatGPT Skills, Claude Code and other coding agents. Covers strict Luau, server validation and Studio MCP playtests, with API dump comparisons and a playable Rojo sample.
-  - Source: `MSayib/roblox-dev-skill` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `game`, `skills`
+  - Source: `MSayib/roblox-dev-skill` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `code`, `comparisons`, `game`, `server`, `skills`, `validation`
 - [skills](https://github.com/scenario-labs/skills) — Skills that teach AI agents to make production-ready images, video, audio, and 3D through the Scenario MCP: pick the right model, price before spending, keep characters and brands consistent. Plus expert tools that drive Blender, Maya, ZBrush, 3ds Max, Photoshop, After Effects, Unreal, Unity, Godot, and Roblox Studio.
-  - Source: `scenario-labs/skills` · License: MIT · Categories: `3d`, `agents`, `ai`, `audio`, `blender`, `game`, `godot`, `media`, `skills`, `unity`, `unreal`, `video`
+  - Source: `scenario-labs/skills` · License: MIT · Categories: `3d`, `agents`, `ai`, `audio`, `blender`, `brands`, `characters`, `game`, `godot`, `images`, `media`, `production`, `skills`, `unity`, `unreal`, `video`
 - [Unreal-Engine-5-C-Expert-Skills](https://github.com/mrSutivu/Unreal-Engine-5-C-Expert-Skills) — This repository contains nearly 100 hyper-specialized Markdown files (`SKILL.md`) designed to act as the ultimate architectural and technical brain for AI Agents (like Claude, Gemini, Antigravity) and human developers.
-  - Source: `mrSutivu/Unreal-Engine-5-C-Expert-Skills` · License: UNKNOWN · Categories: `agents`, `ai`, `game`, `skills`, `unreal`
+  - Source: `mrSutivu/Unreal-Engine-5-C-Expert-Skills` · License: UNKNOWN · Categories: `agents`, `ai`, `files`, `game`, `markdown`, `skills`, `unreal`
 - [world-taste](https://github.com/StarKnightt/world-taste) — Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for Three.js builds.
-  - Source: `StarKnightt/world-taste` · License: MIT · Categories: `3d`, `ai`, `game`, `media`, `skills`, `web`
+  - Source: `StarKnightt/world-taste` · License: MIT · Categories: `3d`, `ai`, `art`, `browser`, `builds`, `game`, `media`, `skills`, `web`, `worlds`

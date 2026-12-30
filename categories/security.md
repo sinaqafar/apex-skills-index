@@ -3,66 +3,66 @@
 32 skill(s) in this category.
 
 - [.context](https://github.com/forefy/.context) — AI Agent Skills, Goals and Dynamic Workflows for Security Auditing, Pentesting and Research
-  - Source: `forefy/.context` · License: MIT · Categories: `ai`, `auditing`, `automation`, `research`, `security`, `skills`
+  - Source: `forefy/.context` · License: MIT · Categories: `ai`, `auditing`, `automation`, `goals`, `research`, `security`, `skills`, `workflows`
 - [agent-skills](https://github.com/uxuiprinciples/agent-skills) — Five SKILL.md files that give AI agents UX expertise: evaluate interfaces, detect UX smells, audit AI interfaces, check flows. For Cursor, Windsurf, Claude Code and kx
-  - Source: `uxuiprinciples/agent-skills` · License: UNKNOWN · Categories: `accessibility`, `agents`, `ai`, `design`, `security`, `skills`, `ui`, `ux`
+  - Source: `uxuiprinciples/agent-skills` · License: UNKNOWN · Categories: `accessibility`, `agents`, `ai`, `audit`, `code`, `design`, `files`, `interfaces`, `security`, `skills`, `ui`, `ux`
 - [agentskill-kit](https://github.com/Lethe044/agentskill-kit) — Lint, security scan, audit, test, forge and export agent skills (SKILL.md) for Claude Code, Cursor, Codex, Hermes and more. 27 starter skills. Free models supported.
-  - Source: `Lethe044/agentskill-kit` · License: MIT · Categories: `ai`, `security`, `skills`, `testing`
+  - Source: `Lethe044/agentskill-kit` · License: MIT · Categories: `ai`, `audit`, `code`, `models`, `security`, `skills`, `testing`
 - [awesome-agent-tools](https://github.com/sagara-ds/awesome-agent-tools) — AI-readable directory of open-source AI agent skills, MCP servers and tools with daily auto-discovery and security ratings.
-  - Source: `sagara-ds/awesome-agent-tools` · License: UNKNOWN · Categories: `ai`, `automation`, `research`, `security`, `skills`
+  - Source: `sagara-ds/awesome-agent-tools` · License: UNKNOWN · Categories: `ai`, `automation`, `discovery`, `ratings`, `research`, `security`, `servers`, `skills`
 - [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) — Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.
-  - Source: `zhuyansen/awesome-claude-video-skills` · License: NOASSERTION · Categories: `agents`, `ai`, `english`, `media`, `research`, `security`, `skills`, `video`
+  - Source: `zhuyansen/awesome-claude-video-skills` · License: NOASSERTION · Categories: `agents`, `ai`, `code`, `english`, `media`, `research`, `security`, `skills`, `video`
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-  - Source: `elementalsouls/Claude-BugHunter` · License: MIT · Categories: `ai`, `hunting`, `security`, `skills`, `web`
+  - Source: `elementalsouls/Claude-BugHunter` · License: MIT · Categories: `ai`, `classes`, `code`, `commands`, `hunting`, `identity`, `infrastructure`, `matrices`, `patterns`, `security`, `skills`, `web`, `work`
 - [claude-code-skills](https://github.com/levnikolaevich/claude-code-skills) — Standalone skills for Claude Code and Codex to plan features, implement fixes, review code, verify deployments and investigate incidents.
-  - Source: `levnikolaevich/claude-code-skills` · License: MIT · Categories: `ai`, `devops`, `productivity`, `research`, `security`, `skills`, `testing`
+  - Source: `levnikolaevich/claude-code-skills` · License: MIT · Categories: `ai`, `code`, `devops`, `features`, `incidents`, `productivity`, `research`, `security`, `skills`, `testing`
 - [Claude-Red](https://github.com/SnailSploit/Claude-Red) — claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
   - Source: `SnailSploit/Claude-Red` · License: MIT · Categories: `ai`, `security`, `skills`
 - [ctf-skills](https://github.com/ljagiello/ctf-skills) — Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more
-  - Source: `ljagiello/ctf-skills` · License: MIT · Categories: `ai`, `crypto`, `engineering`, `forensics`, `security`, `skills`, `web`
+  - Source: `ljagiello/ctf-skills` · License: MIT · Categories: `ai`, `binary`, `challenges`, `crypto`, `engineering`, `forensics`, `security`, `skills`, `web`
 - [design-extract](https://github.com/Manavarya09/design-extract) — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.
-  - Source: `Manavarya09/design-extract` · License: MIT · Categories: `accessibility`, `ai`, `android`, `backend`, `chrome`, `css`, `design`, `flutter`, `health`, `ios`, `mobile`, `security`, `shadcn`, `skills`, `tailwind`, `testing`, `ui`, `web`, `wordpress`
+  - Source: `Manavarya09/design-extract` · License: MIT · Categories: `accessibility`, `ai`, `android`, `audit`, `backend`, `chrome`, `code`, `css`, `design`, `flutter`, `health`, `ios`, `mobile`, `security`, `server`, `shadcn`, `skills`, `tailwind`, `testing`, `tokens`, `ui`, `web`, `wordpress`
 - [Dojo-101](https://github.com/Aif4thah/Dojo-101) — Base de connaissances Cybersécurité & DevSecOps (Offline-First) : +250 fiches pratiques, Cheat-Sheets & ressources IA
   - Source: `Aif4thah/Dojo-101` · License: GPL-3.0 · Categories: `ai`, `security`, `skills`
 - [extract-design-system](https://github.com/arvindrk/extract-design-system) — Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claude, Cursor, Codex) and standalone CLI.
-  - Source: `arvindrk/extract-design-system` · License: MIT · Categories: `ai`, `automation`, `css`, `design`, `security`, `skills`, `testing`, `typography`, `ui`, `web`
+  - Source: `arvindrk/extract-design-system` · License: MIT · Categories: `ai`, `automation`, `cli`, `colors`, `css`, `design`, `json`, `security`, `skills`, `testing`, `tokens`, `typography`, `ui`, `web`
 - [game-release-guard](https://github.com/huangzhuzhu75-bit/game-release-guard) — Release hardening for Unity, Godot, Unreal, Cocos & GameMaker. Strip symbols, obfuscate builds, and protect game code & assets from unpacking.
-  - Source: `huangzhuzhu75-bit/game-release-guard` · License: NOASSERTION · Categories: `ai`, `backend`, `game`, `godot`, `security`, `skills`, `unity`, `unreal`
+  - Source: `huangzhuzhu75-bit/game-release-guard` · License: NOASSERTION · Categories: `ai`, `assets`, `backend`, `builds`, `code`, `game`, `godot`, `security`, `skills`, `unity`, `unreal`
 - [impeccable](https://github.com/pbakaus/impeccable) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-  - Source: `pbakaus/impeccable` · License: Apache-2.0 · Categories: `ai`, `design`, `polish`, `security`, `skills`, `vocabulary`
+  - Source: `pbakaus/impeccable` · License: Apache-2.0 · Categories: `ai`, `audit`, `design`, `polish`, `security`, `skills`, `vocabulary`
 - [lgpd-skills](https://github.com/goul4rt/lgpd-skills) — Agent Skills de conformidade LGPD (Lei 13.709/2018), resoluções ANPD e ECA Digital (Lei 15.211/2025) — instaláveis em Claude Code, Codex, Gemini CLI, Cursor e OpenCode. 1 maestro (lgpd-audit) + 18 sub-skills.
-  - Source: `goul4rt/lgpd-skills` · License: MIT · Categories: `ai`, `data`, `security`, `skills`
+  - Source: `goul4rt/lgpd-skills` · License: MIT · Categories: `ai`, `audit`, `cli`, `code`, `data`, `security`, `skills`
 - [marketplace](https://github.com/aiskillstore/marketplace) — Security-audited skills for Claude, Codex & Claude Code. One-click install, quality verified.
-  - Source: `aiskillstore/marketplace` · License: UNKNOWN · Categories: `ai`, `security`, `skills`
+  - Source: `aiskillstore/marketplace` · License: UNKNOWN · Categories: `ai`, `code`, `marketplace`, `quality`, `security`, `skills`
 - [null200ok-bug-bounty-skill](https://github.com/NULL200OK/null200ok-bug-bounty-skill) — One word — NULL200OK — turns any AI agent (Claude Code, Cursor, Codex) into a disciplined bug-bounty hunter. A single SKILL.md condensing 6 offensive-security repos: recon, 12+ vuln playbooks, exploit chains, Web3/Immunefi, WAF bypass, triage & HackerOne/Bugcrowd reporting.
-  - Source: `NULL200OK/null200ok-bug-bounty-skill` · License: MIT · Categories: `ai`, `automation`, `research`, `security`, `skills`
+  - Source: `NULL200OK/null200ok-bug-bounty-skill` · License: MIT · Categories: `ai`, `automation`, `chains`, `code`, `research`, `security`, `skills`
 - [offensive-claude](https://github.com/hypnguyen1209/offensive-claude) — Offensive security toolkit for Claude Code covering red team, exploit dev, AD attacks, EDR bypass, mobile pentest
-  - Source: `hypnguyen1209/offensive-claude` · License: MIT · Categories: `mobile`, `security`, `skills`
+  - Source: `hypnguyen1209/offensive-claude` · License: MIT · Categories: `code`, `mobile`, `security`, `skills`
 - [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) — Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.
-  - Source: `Ryze-AI-Adgent/open-seo-mcp-claude-skills` · License: MIT · Categories: `ai`, `backend`, `marketing`, `research`, `security`, `seo`, `skills`
+  - Source: `Ryze-AI-Adgent/open-seo-mcp-claude-skills` · License: MIT · Categories: `ai`, `audits`, `backend`, `marketing`, `research`, `security`, `seo`, `skills`, `tracking`
 - [post-quantum-pqc-audit-skill](https://github.com/0xburn/post-quantum-pqc-audit-skill) — Agent skill (SKILL.md) and read-only OpenSSL 3.5+/4.x prober to audit any web, DB, worker, desktop, or mobile stack for Post-Quantum Cryptography (PQC / X25519MLKEM768) readiness.
-  - Source: `0xburn/post-quantum-pqc-audit-skill` · License: MIT · Categories: `ai`, `cryptography`, `desktop`, `mobile`, `security`, `skills`, `web`
+  - Source: `0xburn/post-quantum-pqc-audit-skill` · License: MIT · Categories: `ai`, `audit`, `cryptography`, `desktop`, `mobile`, `security`, `skills`, `web`
 - [project-blueprint](https://github.com/ZeeMaicee/project-blueprint) — Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.
-  - Source: `ZeeMaicee/project-blueprint` · License: MIT · Categories: `agents`, `ai`, `devops`, `security`, `skills`, `writing`
+  - Source: `ZeeMaicee/project-blueprint` · License: MIT · Categories: `agents`, `ai`, `code`, `devops`, `gates`, `security`, `skills`, `writing`
 - [robotics-agent-skills](https://github.com/arpitg1304/robotics-agent-skills) — Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a harness that verifies robot code in simulation. For Claude Code, Cursor, Copilot and any SKILL.md agent.
-  - Source: `arpitg1304/robotics-agent-skills` · License: Apache-2.0 · Categories: `ai`, `education`, `robotics`, `security`, `simulation`, `skills`, `testing`
+  - Source: `arpitg1304/robotics-agent-skills` · License: Apache-2.0 · Categories: `ai`, `assistants`, `code`, `education`, `learning`, `production`, `robotics`, `security`, `simulation`, `skills`, `software`, `testing`
 - [sail-skill](https://github.com/pillar-labs/sail-skill) — SAIL V2 (Secure AI Lifecycle) as an agent skill — the full 91-risk catalog for AI/agent gap assessments, security roadmaps, and compliance checklists. Installs on Claude Code, Codex, ChatGPT, Antigravity, and any SKILL.md-compatible agent.
-  - Source: `pillar-labs/sail-skill` · License: NOASSERTION · Categories: `ai`, `research`, `security`, `skills`
+  - Source: `pillar-labs/sail-skill` · License: NOASSERTION · Categories: `ai`, `assessments`, `checklists`, `code`, `compliance`, `research`, `security`, `skills`
 - [seo-skills](https://github.com/Illyism/seo-skills) — 32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks.
-  - Source: `Illyism/seo-skills` · License: MIT · Categories: `ai`, `automation`, `marketing`, `research`, `security`, `seo`, `skills`
+  - Source: `Illyism/seo-skills` · License: MIT · Categories: `ai`, `automation`, `code`, `marketing`, `research`, `search`, `security`, `seo`, `skills`
 - [skill-optimizer](https://github.com/hqhq1025/skill-optimizer) — Agent Skills lifecycle toolkit: mine repeated coding-agent workflows, audit and personalize skills, and generalize personal skills for public release.
-  - Source: `hqhq1025/skill-optimizer` · License: MIT · Categories: `ai`, `security`, `skills`
+  - Source: `hqhq1025/skill-optimizer` · License: MIT · Categories: `ai`, `audit`, `security`, `skills`, `workflows`
 - [SKILL.md-Inspector](https://github.com/Krusty84/SKILL.md-Inspector) — Write, validate, and review Agent SKILL.md's directly in Visual Studio Code.  SKILL.md Inspector provides live diagnostics for every file named exactly SKILL.md, guided quick fixes, detailed reports, and workspace-wide checks for naming and scope conflicts.
-  - Source: `Krusty84/SKILL.md-Inspector` · License: MIT · Categories: `ai`, `design`, `security`, `skills`
+  - Source: `Krusty84/SKILL.md-Inspector` · License: MIT · Categories: `ai`, `code`, `conflicts`, `design`, `reports`, `security`, `skills`
 - [skillblock](https://github.com/chen9965/skillblock) — Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。
-  - Source: `chen9965/skillblock` · License: MIT · Categories: `ai`, `api`, `backend`, `marketing`, `security`, `skills`
+  - Source: `chen9965/skillblock` · License: MIT · Categories: `ai`, `api`, `backend`, `evidence`, `links`, `marketing`, `security`, `skills`
 - [skillhawk](https://github.com/Berserk-hub150/skillhawk) — Catch dangerous AI agent skills before they catch you. Zero-dependency security scanner for Agent Skills, SKILL.md and MCP configs.
-  - Source: `Berserk-hub150/skillhawk` · License: MIT · Categories: `ai`, `security`, `skills`
+  - Source: `Berserk-hub150/skillhawk` · License: MIT · Categories: `ai`, `configs`, `security`, `skills`
 - [SkillMD](https://github.com/skillmds/SkillMD) — Search, install and audit Agent Skills (SKILL.md) 📝 CLI + MCP server + Engine
-  - Source: `skillmds/SkillMD` · License: MIT · Categories: `ai`, `backend`, `research`, `security`, `skills`
+  - Source: `skillmds/SkillMD` · License: MIT · Categories: `ai`, `audit`, `backend`, `cli`, `research`, `search`, `security`, `server`, `skills`
 - [skills](https://github.com/trailofbits/skills) — Trail of Bits skills for security research, vulnerability detection, and audit workflows
-  - Source: `trailofbits/skills` · License: CC-BY-SA-4.0 · Categories: `ai`, `research`, `security`, `skills`
+  - Source: `trailofbits/skills` · License: CC-BY-SA-4.0 · Categories: `ai`, `audit`, `detection`, `research`, `security`, `skills`, `workflows`
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.
-  - Source: `NVIDIA/SkillSpector` · License: Apache-2.0 · Categories: `ai`, `automation`, `data`, `security`, `skills`
+  - Source: `NVIDIA/SkillSpector` · License: Apache-2.0 · Categories: `ai`, `automation`, `code`, `data`, `patterns`, `risks`, `security`, `skills`, `supply`
 - [ultimate-seo-geo](https://github.com/mykpono/ultimate-seo-geo) — SEO + GEO/AEO skill for AI coding agents: scored site audits, AI search visibility (AI Overviews, AI Mode, ChatGPT, Perplexity), Schema.org, E-E-A-T, 68 scripts, a GitHub Action. Works with Claude Code, Codex, Cursor, Gemini CLI and any AGENTS.md tool.
-  - Source: `mykpono/ultimate-seo-geo` · License: MIT · Categories: `agents`, `ai`, `github`, `marketing`, `research`, `security`, `seo`, `skills`, `web`
+  - Source: `mykpono/ultimate-seo-geo` · License: MIT · Categories: `action`, `agents`, `ai`, `audits`, `cli`, `code`, `github`, `marketing`, `research`, `search`, `security`, `seo`, `skills`, `visibility`, `web`
