@@ -101,7 +101,7 @@ def main() -> None:
     existing = json.loads(path.read_text(encoding="utf-8"))["skills"] if path.exists() else []
     discovered = discover_repositories()
     merged = merge(existing, discovered)
-    path.write_text(json.dumps({"skills": merged}, ensure_ascii=False, indent=2) + "\n",
+    path.write_text(json.dumps({"skills": merged}, ensure_ascii=False, separators=(",", ":")) + "\n",
                     encoding="utf-8")
     print(f"Discovered {len(discovered)} repositories; registry now holds {len(merged)} records.")
 

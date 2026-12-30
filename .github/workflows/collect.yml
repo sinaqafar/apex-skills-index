@@ -7,8 +7,8 @@ name: Collect SKILL.md (sharded collectors)
 # Matrix cap is 256 jobs per run; max-parallel respects plan concurrency.
 
 on:
-  schedule:
-    - cron: "47 4 * * *"
+  # Manual only: with a ~150k-record registry the daily full collect is
+  # superseded by the count-all workflow; daily discovery stays in update.yml.
   workflow_dispatch:
     inputs:
       shards:
