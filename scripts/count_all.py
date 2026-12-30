@@ -35,7 +35,13 @@ from collect import collect_one  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 WORK = Path(os.environ.get("COUNT_ALL_WORK", ROOT / "data" / "count-all"))
-BASE_QUERY = "topic:skill,skills,agent,agent-skills"
+BASE_QUERY = (
+    "topic:skill,skills,agent,agent-skills,claude-skills,codex-skills,"
+    "ai-skills,agent-skill,claude-code-skills,cursor-skills,gemini-skills,"
+    "openai-skills,copilot-skills,windsurf-skills,kiro-skills,"
+    "ai-agent-skills,skill-md,skills-md,claude-skill,codex-skill,"
+    "mcp-skills,llm-skills,chatgpt-skills"
+)
 SEARCH_INTERVAL = 60 / (29 if os.environ.get("GITHUB_TOKEN") else 9)
 _last_search = 0.0
 
