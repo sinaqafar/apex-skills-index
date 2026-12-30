@@ -36,8 +36,31 @@ RULES: dict[str, list[str]] = {
 }
 
 
+_TAXONOMY_CACHE: list[str] | None = None
+
+
+def _taxonomy_categories() -> list[str]:
+    """Flat 1,000 main categories from data/taxonomy.json (no subcategories)."""
+    global _TAXONOMY_CACHE
+    if _TAXONOMY_CACHE is None:
+        try:
+            import json
+            from pathlib import Path
+            path = Path(__file__).resolve().parent.parent / "data" / "taxonomy.json"
+            data = json.loads(path.read_text(encoding="utf-8"))
+            _TAXONOMY_CACHE = [c["id"] for c in data.get("categories", [])]
+        except Exception:
+            _TAXONOMY_CACHE = []
+    return _TAXONOMY_CACHE
+
+
 def classify(name: str, description: str = "", topics: list[str] | None = None) -> list[str]:
-    """Return sorted list of ALL matching categories (multi-label)."""
+    """Return sorted list of ALL matching categories (multi-label).
+
+    Matches curated keyword rules plus any of the flat 1,000 main categories
+    whose name appears in the skill text. Compound categories (game-testing)
+    match when all their words appear.
+    """
     text = " ".join([name or "", description or "", " ".join(topics or [])]).lower()
     text = text.replace("-", " ").replace("_", " ")
     matched: set[str] = set()
@@ -47,4 +70,11 @@ def classify(name: str, description: str = "", topics: list[str] | None = None) 
             if re.search(pattern, text):
                 matched.add(category)
                 break
+    words = set(re.findall(r"[a-z0-9]+", text))
+    for category in _taxonomy_categories():
+        parts = category.split("-")
+        if len(category) < 3 and category not in {"ui", "ux", "ai", "qa", "ml", "vr", "ar", "3d"}:
+            continue
+        if all(part in words for part in parts):
+            matched.add(category)
     return sorted(matched)

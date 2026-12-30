@@ -3,49 +3,49 @@
 27 skill(s) in this category.
 
 - [AI-Agent-Software-Engineer-Atlas](https://github.com/syahiidkamil/AI-Agent-Software-Engineer-Atlas) — SWE-ATLAS turns Claude Code into a senior AI software engineer agent, and runs from the same files in OpenAI Codex and Google Antigravity. Minimum lovable product by default, a fast loop with tests in the background, multi-project memory, prototype-first planning, secrets kept out of chat, CI/CD-aware deploys. One command: npx swe-atlas new-project
-  - Source: `syahiidkamil/AI-Agent-Software-Engineer-Atlas` · License: UNKNOWN · Categories: `ai`, `devops`, `productivity`, `skills`, `ux`
+  - Source: `syahiidkamil/AI-Agent-Software-Engineer-Atlas` · License: UNKNOWN · Categories: `ai`, `ai-planning`, `devops`, `engineer`, `planning`, `productivity`, `skills`, `ux`
 - [awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) — 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer success, procurement & document processing
-  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `data`, `documents`, `marketing`, `productivity`, `research`, `skills`
+  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `data`, `documents`, `engineering`, `finance`, `leadership`, `legal`, `marketing`, `productivity`, `research`, `sales`, `skills`
 - [awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) — 🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.
-  - Source: `karanb192/awesome-claude-skills` · License: MIT · Categories: `ai`, `automation`, `backend`, `documents`, `productivity`, `research`, `skills`
+  - Source: `karanb192/awesome-claude-skills` · License: MIT · Categories: `ai`, `api`, `automation`, `backend`, `debugging`, `documents`, `productivity`, `research`, `skills`
 - [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) — 3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com
-  - Source: `aicodedecode/awesome-muse-skills` · License: MIT · Categories: `ai`, `automation`, `productivity`, `research`, `skills`, `ui`
+  - Source: `aicodedecode/awesome-muse-skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `productivity`, `research`, `skills`, `ui`
 - [claude-code-ios-dev-guide](https://github.com/keskinonur/claude-code-ios-dev-guide) — A comprehensive guide for setting up Claude Code CLI with PRD-driven workflows, extended thinking (ultrathink), and planning modes optimized for Swift/SwiftUI iOS development.
-  - Source: `keskinonur/claude-code-ios-dev-guide` · License: UNKNOWN · Categories: `ai`, `mobile`, `productivity`, `skills`
+  - Source: `keskinonur/claude-code-ios-dev-guide` · License: UNKNOWN · Categories: `ai`, `ios`, `mobile`, `planning`, `productivity`, `skills`, `swift`
 - [claude-code-skills](https://github.com/levnikolaevich/claude-code-skills) — Standalone skills for Claude Code and Codex to plan features, implement fixes, review code, verify deployments and investigate incidents.
-  - Source: `levnikolaevich/claude-code-skills` · License: MIT · Categories: `ai`, `devops`, `productivity`, `research`, `security`, `skills`, `testing`
+  - Source: `levnikolaevich/claude-code-skills` · License: MIT · Categories: `ai`, `code-review`, `devops`, `productivity`, `research`, `security`, `skills`, `testing`
 - [claude-skills](https://github.com/alirezarezvani/claude-skills) — 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
-  - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `ai`, `business`, `marketing`, `productivity`, `research`, `skills`
+  - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `agents`, `ai`, `business`, `engineering`, `finance`, `marketing`, `productivity`, `research`, `skills`
 - [cli](https://github.com/googleworkspace/cli) — Community CLI for Google Workspace APIs.
   - Source: `googleworkspace/cli` · License: Apache-2.0 · Categories: `ai`, `automation`, `backend`, `productivity`, `research`, `skills`
 - [compass-skills](https://github.com/dongshuyan/compass-skills) — 司南：个性化 AI 任务总控 Skills 系统 /COMPASS: Personal Alignment Skills OS for AI Agents
-  - Source: `dongshuyan/compass-skills` · License: MIT · Categories: `ai`, `automation`, `productivity`, `skills`
+  - Source: `dongshuyan/compass-skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `productivity`, `skills`
 - [Fusion-Setup-Configuration-Registry](https://github.com/oracle/Fusion-Setup-Configuration-Registry) — Sample skills, scripts, and reference workflows for AI-assisted planning, setup, and configuration of Oracle Fusion Cloud Applications.
-  - Source: `oracle/Fusion-Setup-Configuration-Registry` · License: UPL-1.0 · Categories: `ai`, `automation`, `devops`, `productivity`, `skills`
+  - Source: `oracle/Fusion-Setup-Configuration-Registry` · License: UPL-1.0 · Categories: `ai`, `ai-planning`, `automation`, `cloud`, `devops`, `oracle-cloud`, `planning`, `productivity`, `skills`
 - [golive-skill](https://github.com/mikehasa/golive-skill) — Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.
-  - Source: `mikehasa/golive-skill` · License: MIT · Categories: `ai`, `backend`, `database`, `devops`, `productivity`, `skills`
+  - Source: `mikehasa/golive-skill` · License: MIT · Categories: `ai`, `backend`, `database`, `devops`, `payments`, `productivity`, `skills`
 - [google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) — Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTube, X) to CSV. No API key, runs locally. 2,068 leads in 19 min from one home IP. Flags who already pays for Meta or Google ads.
-  - Source: `Mahanaicoach/google-maps-scraper-kit` · License: AGPL-3.0 · Categories: `ai`, `backend`, `business`, `marketing`, `productivity`, `skills`, `web`
+  - Source: `Mahanaicoach/google-maps-scraper-kit` · License: AGPL-3.0 · Categories: `ai`, `api`, `backend`, `business`, `home`, `lead-generation`, `marketing`, `productivity`, `skills`, `social`, `web`
 - [i-have-adhd](https://github.com/ayghri/i-have-adhd) — A skill to stop your coding agent from burying the answer. ADHD-friendly output.
   - Source: `ayghri/i-have-adhd` · License: MIT · Categories: `ai`, `productivity`, `skills`
 - [karpathy-llm-wiki](https://github.com/Astro-Han/karpathy-llm-wiki) — Agent Skills-compatible LLM wiki for Claude Code, Cursor, and Codex. Build a Karpathy-style knowledge base from raw sources, citations, and linting.
-  - Source: `Astro-Han/karpathy-llm-wiki` · License: MIT · Categories: `ai`, `productivity`, `skills`
+  - Source: `Astro-Han/karpathy-llm-wiki` · License: MIT · Categories: `ai`, `llm`, `productivity`, `skills`
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `ai`, `automation`, `data`, `marketing`, `productivity`, `skills`, `writing`
+  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `agents`, `ai`, `ai-analytics`, `automation`, `data`, `engineering`, `marketing`, `marketing-analytics`, `productivity`, `seo`, `skills`, `writing`
 - [mcp-dock](https://github.com/folay-git/mcp-dock) — MCP Server & Config Manager for 14 AI Clients — Cursor, VS Code, Claude Code, Gemini CLI, Codex CLI, Windsurf, Zed, TRAE, Kiro, JetBrains & more. Browse 50,000+ servers and 10,000+ skills.
-  - Source: `folay-git/mcp-dock` · License: MIT · Categories: `ai`, `backend`, `productivity`, `skills`
+  - Source: `folay-git/mcp-dock` · License: MIT · Categories: `ai`, `backend`, `mcp-servers`, `productivity`, `skills`
 - [mcp-google-map](https://github.com/cablate/mcp-google-map) — 18 Google Maps tools and 3 Agent Skills for place search, routes, travel planning, and local SEO—via MCP or standalone CLI.
-  - Source: `cablate/mcp-google-map` · License: MIT · Categories: `ai`, `backend`, `marketing`, `productivity`, `research`, `skills`
+  - Source: `cablate/mcp-google-map` · License: MIT · Categories: `ai`, `backend`, `marketing`, `planning`, `productivity`, `research`, `seo`, `skills`, `travel`, `travel-agent`, `travel-planning`
 - [meta](https://github.com/gitkb/meta) — Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.
   - Source: `gitkb/meta` · License: MIT · Categories: `ai`, `automation`, `productivity`, `skills`
 - [open-agent-hub](https://github.com/guanyang/open-agent-hub) — A lightweight, zero-dependency CLI tool to manage and activate capabilities for AI coding assistants (such as Claude Code, Cursor, Trae, etc.).
   - Source: `guanyang/open-agent-hub` · License: MIT · Categories: `ai`, `design`, `productivity`, `skills`, `ui`, `ux`
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) — Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.
-  - Source: `OthmanAdi/planning-with-files` · License: MIT · Categories: `ai`, `productivity`, `skills`
+  - Source: `OthmanAdi/planning-with-files` · License: MIT · Categories: `agents`, `ai`, `ai-planning`, `github`, `planning`, `productivity`, `skills`
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) — Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.
-  - Source: `rohitg00/pro-workflow` · License: UNKNOWN · Categories: `ai`, `automation`, `productivity`, `skills`
+  - Source: `rohitg00/pro-workflow` · License: UNKNOWN · Categories: `ai`, `automation`, `engineering`, `productivity`, `skills`
 - [skillfile](https://github.com/eljulians/skillfile) — Manage AI skills and agents like dependencies, with built-in search across 100K+ community skills. Lock versions, keep your edits on update, install to Claude Code, Codex, Cursor and more.
-  - Source: `eljulians/skillfile` · License: Apache-2.0 · Categories: `ai`, `productivity`, `research`, `skills`
+  - Source: `eljulians/skillfile` · License: Apache-2.0 · Categories: `agents`, `ai`, `productivity`, `research`, `skills`
 - [skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects) — Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity.
   - Source: `AlpacaLabsLLC/skills-for-architects` · License: MIT · Categories: `ai`, `design`, `productivity`, `skills`
 - [smart-ralph](https://github.com/tzachbon/smart-ralph) — Spec-driven development with smart compaction. Claude Code plugin combining Ralph Wiggum loop with structured specification workflow.
@@ -53,6 +53,6 @@
 - [spellbook](https://github.com/majiayu000/spellbook) — Cross-runtime skills for Claude Code, Codex, and multi-agent workflows.
   - Source: `majiayu000/spellbook` · License: MIT · Categories: `ai`, `automation`, `productivity`, `skills`
 - [trip-planner-skill](https://github.com/skywain/trip-planner-skill) — Agent skill for AI trip planning (Claude Code · Codex · Gemini CLI · Cursor · Copilot · any SKILL.md agent) — verified, bookable itineraries: hour-by-hour days, real flight prices, offline KML maps, eight themed page designs · 旅行规划 / 行程 / 机票比价
-  - Source: `skywain/trip-planner-skill` · License: MIT · Categories: `ai`, `productivity`, `research`, `skills`
+  - Source: `skywain/trip-planner-skill` · License: MIT · Categories: `ai`, `ai-planning`, `planning`, `productivity`, `research`, `skills`
 - [zhangxuefeng-skill](https://github.com/alchaincyf/zhangxuefeng-skill) — 张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。
   - Source: `alchaincyf/zhangxuefeng-skill` · License: MIT · Categories: `ai`, `education`, `productivity`, `skills`

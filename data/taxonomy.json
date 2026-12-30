@@ -1,855 +1,3008 @@
 {
-  "version": 1,
-  "note": "Hierarchical multi-label taxonomy. A skill may belong to many categories at once (e.g. game + ui, or game/ui + ui/hud). Category pages are generated only for populated categories, so the taxonomy can grow past 1,000 leaves without empty folders.",
-  "capacity_note": "Leaf capacity grows combinatorially: domains x subcategories x cross-cutting facets (platform, language, framework, industry).",
+  "version": 2,
+  "structure": "flat",
+  "note": "Exactly 1,000 main categories, no subcategories. A skill may belong to many categories at once (multi-label): a game-UI skill is in both 'game' and 'ui'.",
+  "count": 1000,
   "categories": [
     {
-      "id": "ui",
-      "parent": null
+      "id": "ui"
     },
     {
-      "id": "ui/design",
-      "parent": "ui"
+      "id": "ux"
     },
     {
-      "id": "ui/components",
-      "parent": "ui"
+      "id": "design"
     },
     {
-      "id": "ui/layout",
-      "parent": "ui"
+      "id": "game"
     },
     {
-      "id": "ui/forms",
-      "parent": "ui"
+      "id": "web"
     },
     {
-      "id": "ui/navigation",
-      "parent": "ui"
+      "id": "mobile"
     },
     {
-      "id": "ui/hud",
-      "parent": "ui"
+      "id": "backend"
     },
     {
-      "id": "ui/menus",
-      "parent": "ui"
+      "id": "frontend"
     },
     {
-      "id": "ui/icons",
-      "parent": "ui"
+      "id": "fullstack"
     },
     {
-      "id": "ui/themes",
-      "parent": "ui"
+      "id": "database"
     },
     {
-      "id": "ui/responsive",
-      "parent": "ui"
+      "id": "ai"
     },
     {
-      "id": "ux",
-      "parent": null
+      "id": "data"
     },
     {
-      "id": "ux/research",
-      "parent": "ux"
+      "id": "devops"
     },
     {
-      "id": "ux/wireframes",
-      "parent": "ux"
+      "id": "security"
     },
     {
-      "id": "ux/prototyping",
-      "parent": "ux"
+      "id": "testing"
     },
     {
-      "id": "ux/usability",
-      "parent": "ux"
+      "id": "automation"
     },
     {
-      "id": "ux/onboarding",
-      "parent": "ux"
+      "id": "documents"
     },
     {
-      "id": "ux/accessibility",
-      "parent": "ux"
+      "id": "writing"
     },
     {
-      "id": "game",
-      "parent": null
+      "id": "marketing"
     },
     {
-      "id": "game/ui",
-      "parent": "game"
+      "id": "business"
     },
     {
-      "id": "game/gameplay",
-      "parent": "game"
+      "id": "media"
     },
     {
-      "id": "game/level-design",
-      "parent": "game"
+      "id": "accessibility"
     },
     {
-      "id": "game/npc-ai",
-      "parent": "game"
+      "id": "education"
     },
     {
-      "id": "game/physics",
-      "parent": "game"
+      "id": "productivity"
     },
     {
-      "id": "game/audio",
-      "parent": "game"
+      "id": "research"
     },
     {
-      "id": "game/multiplayer",
-      "parent": "game"
+      "id": "skills"
     },
     {
-      "id": "game/procedural",
-      "parent": "game"
+      "id": "health"
     },
     {
-      "id": "game/testing",
-      "parent": "game"
+      "id": "travel"
     },
     {
-      "id": "game/publishing",
-      "parent": "game"
+      "id": "home"
     },
     {
-      "id": "web",
-      "parent": null
+      "id": "finance"
     },
     {
-      "id": "web/frontend",
-      "parent": "web"
+      "id": "legal"
     },
     {
-      "id": "web/backend",
-      "parent": "web"
+      "id": "science"
     },
     {
-      "id": "web/fullstack",
-      "parent": "web"
+      "id": "engineering"
     },
     {
-      "id": "web/seo",
-      "parent": "web"
+      "id": "cloud"
     },
     {
-      "id": "web/performance",
-      "parent": "web"
+      "id": "api"
     },
     {
-      "id": "web/pwa",
-      "parent": "web"
+      "id": "agents"
     },
     {
-      "id": "web/ecommerce",
-      "parent": "web"
+      "id": "llm"
     },
     {
-      "id": "mobile",
-      "parent": null
+      "id": "rag"
     },
     {
-      "id": "mobile/ios",
-      "parent": "mobile"
+      "id": "prompting"
     },
     {
-      "id": "mobile/android",
-      "parent": "mobile"
+      "id": "vision"
     },
     {
-      "id": "mobile/flutter",
-      "parent": "mobile"
+      "id": "speech"
     },
     {
-      "id": "mobile/react-native",
-      "parent": "mobile"
+      "id": "audio"
     },
     {
-      "id": "mobile/publishing",
-      "parent": "mobile"
+      "id": "video"
     },
     {
-      "id": "mobile/offline",
-      "parent": "mobile"
+      "id": "image"
     },
     {
-      "id": "backend",
-      "parent": null
+      "id": "music"
     },
     {
-      "id": "backend/api",
-      "parent": "backend"
+      "id": "animation"
     },
     {
-      "id": "backend/auth",
-      "parent": "backend"
+      "id": "3d"
     },
     {
-      "id": "backend/microservices",
-      "parent": "backend"
+      "id": "robotics"
     },
     {
-      "id": "backend/queues",
-      "parent": "backend"
+      "id": "iot"
     },
     {
-      "id": "backend/caching",
-      "parent": "backend"
+      "id": "blockchain"
     },
     {
-      "id": "backend/realtime",
-      "parent": "backend"
+      "id": "crypto"
     },
     {
-      "id": "database",
-      "parent": null
+      "id": "ecommerce"
     },
     {
-      "id": "database/sql",
-      "parent": "database"
+      "id": "social"
     },
     {
-      "id": "database/nosql",
-      "parent": "database"
+      "id": "gaming"
     },
     {
-      "id": "database/migrations",
-      "parent": "database"
+      "id": "streaming"
     },
     {
-      "id": "database/optimization",
-      "parent": "database"
+      "id": "podcast"
     },
     {
-      "id": "database/backup",
-      "parent": "database"
+      "id": "newsletter"
     },
     {
-      "id": "database/vector",
-      "parent": "database"
+      "id": "blogging"
     },
     {
-      "id": "ai",
-      "parent": null
+      "id": "seo"
     },
     {
-      "id": "ai/agents",
-      "parent": "ai"
+      "id": "advertising"
     },
     {
-      "id": "ai/llm",
-      "parent": "ai"
+      "id": "branding"
     },
     {
-      "id": "ai/rag",
-      "parent": "ai"
+      "id": "sales"
     },
     {
-      "id": "ai/prompting",
-      "parent": "ai"
+      "id": "crm"
     },
     {
-      "id": "ai/vision",
-      "parent": "ai"
+      "id": "support"
     },
     {
-      "id": "ai/speech",
-      "parent": "ai"
+      "id": "hr"
     },
     {
-      "id": "ai/mlops",
-      "parent": "ai"
+      "id": "recruiting"
     },
     {
-      "id": "ai/evaluation",
-      "parent": "ai"
+      "id": "legaltech"
     },
     {
-      "id": "ai/edge",
-      "parent": "ai"
+      "id": "fintech"
     },
     {
-      "id": "data",
-      "parent": null
+      "id": "edtech"
     },
     {
-      "id": "data/analytics",
-      "parent": "data"
+      "id": "healthtech"
     },
     {
-      "id": "data/etl",
-      "parent": "data"
+      "id": "agritech"
     },
     {
-      "id": "data/visualization",
-      "parent": "data"
+      "id": "foodtech"
     },
     {
-      "id": "data/scraping",
-      "parent": "data"
+      "id": "realestate"
     },
     {
-      "id": "data/pipelines",
-      "parent": "data"
+      "id": "logistics"
     },
     {
-      "id": "data/quality",
-      "parent": "data"
+      "id": "manufacturing"
     },
     {
-      "id": "devops",
-      "parent": null
+      "id": "energy"
     },
     {
-      "id": "devops/docker",
-      "parent": "devops"
+      "id": "climate"
     },
     {
-      "id": "devops/kubernetes",
-      "parent": "devops"
+      "id": "space"
     },
     {
-      "id": "devops/ci-cd",
-      "parent": "devops"
+      "id": "aviation"
     },
     {
-      "id": "devops/cloud",
-      "parent": "devops"
+      "id": "automotive"
     },
     {
-      "id": "devops/monitoring",
-      "parent": "devops"
+      "id": "marine"
     },
     {
-      "id": "devops/terraform",
-      "parent": "devops"
+      "id": "sports"
     },
     {
-      "id": "security",
-      "parent": null
+      "id": "fitness"
     },
     {
-      "id": "security/audit",
-      "parent": "security"
+      "id": "nutrition"
     },
     {
-      "id": "security/pentest",
-      "parent": "security"
+      "id": "mental-health"
     },
     {
-      "id": "security/encryption",
-      "parent": "security"
+      "id": "parenting"
     },
     {
-      "id": "security/auth",
-      "parent": "security"
+      "id": "pets"
     },
     {
-      "id": "security/compliance",
-      "parent": "security"
+      "id": "fashion"
     },
     {
-      "id": "security/supply-chain",
-      "parent": "security"
+      "id": "beauty"
     },
     {
-      "id": "testing",
-      "parent": null
+      "id": "music-production"
     },
     {
-      "id": "testing/unit",
-      "parent": "testing"
+      "id": "film"
     },
     {
-      "id": "testing/e2e",
-      "parent": "testing"
+      "id": "photography"
     },
     {
-      "id": "testing/qa",
-      "parent": "testing"
+      "id": "illustration"
     },
     {
-      "id": "testing/performance",
-      "parent": "testing"
+      "id": "typography"
     },
     {
-      "id": "testing/accessibility",
-      "parent": "testing"
+      "id": "branding-design"
     },
     {
-      "id": "testing/visual-regression",
-      "parent": "testing"
+      "id": "python"
     },
     {
-      "id": "automation",
-      "parent": null
+      "id": "javascript"
     },
     {
-      "id": "automation/browser",
-      "parent": "automation"
+      "id": "typescript"
     },
     {
-      "id": "automation/workflow",
-      "parent": "automation"
+      "id": "java"
     },
     {
-      "id": "automation/rpa",
-      "parent": "automation"
+      "id": "csharp"
     },
     {
-      "id": "automation/scheduling",
-      "parent": "automation"
+      "id": "cpp"
     },
     {
-      "id": "automation/integrations",
-      "parent": "automation"
+      "id": "c"
     },
     {
-      "id": "documents",
-      "parent": null
+      "id": "rust"
     },
     {
-      "id": "documents/pdf",
-      "parent": "documents"
+      "id": "go"
     },
     {
-      "id": "documents/office",
-      "parent": "documents"
+      "id": "ruby"
     },
     {
-      "id": "documents/slides",
-      "parent": "documents"
+      "id": "php"
     },
     {
-      "id": "documents/spreadsheets",
-      "parent": "documents"
+      "id": "swift"
     },
     {
-      "id": "documents/ocr",
-      "parent": "documents"
+      "id": "kotlin"
     },
     {
-      "id": "documents/conversion",
-      "parent": "documents"
+      "id": "scala"
     },
     {
-      "id": "writing",
-      "parent": null
+      "id": "haskell"
     },
     {
-      "id": "writing/copywriting",
-      "parent": "writing"
+      "id": "elixir"
     },
     {
-      "id": "writing/blog",
-      "parent": "writing"
+      "id": "erlang"
     },
     {
-      "id": "writing/docs",
-      "parent": "writing"
+      "id": "clojure"
     },
     {
-      "id": "writing/translation",
-      "parent": "writing"
+      "id": "lua"
     },
     {
-      "id": "writing/editing",
-      "parent": "writing"
+      "id": "perl"
     },
     {
-      "id": "writing/summarization",
-      "parent": "writing"
+      "id": "r"
     },
     {
-      "id": "marketing",
-      "parent": null
+      "id": "matlab"
     },
     {
-      "id": "marketing/seo",
-      "parent": "marketing"
+      "id": "julia"
     },
     {
-      "id": "marketing/social",
-      "parent": "marketing"
+      "id": "dart"
     },
     {
-      "id": "marketing/ads",
-      "parent": "marketing"
+      "id": "groovy"
     },
     {
-      "id": "marketing/email",
-      "parent": "marketing"
+      "id": "powershell"
     },
     {
-      "id": "marketing/analytics",
-      "parent": "marketing"
+      "id": "bash"
     },
     {
-      "id": "marketing/growth",
-      "parent": "marketing"
+      "id": "sql"
     },
     {
-      "id": "business",
-      "parent": null
+      "id": "html"
     },
     {
-      "id": "business/finance",
-      "parent": "business"
+      "id": "css"
     },
     {
-      "id": "business/sales",
-      "parent": "business"
+      "id": "sass"
     },
     {
-      "id": "business/crm",
-      "parent": "business"
+      "id": "less"
     },
     {
-      "id": "business/product",
-      "parent": "business"
+      "id": "vue-js"
     },
     {
-      "id": "business/legal",
-      "parent": "business"
+      "id": "react-js"
     },
     {
-      "id": "business/hr",
-      "parent": "business"
+      "id": "angular"
     },
     {
-      "id": "media",
-      "parent": null
+      "id": "svelte"
     },
     {
-      "id": "media/image",
-      "parent": "media"
+      "id": "node-js"
     },
     {
-      "id": "media/video",
-      "parent": "media"
+      "id": "deno"
     },
     {
-      "id": "media/audio",
-      "parent": "media"
+      "id": "bun"
     },
     {
-      "id": "media/music",
-      "parent": "media"
+      "id": "wasm"
     },
     {
-      "id": "media/3d",
-      "parent": "media"
+      "id": "solidity"
     },
     {
-      "id": "media/animation",
-      "parent": "media"
+      "id": "move"
     },
     {
-      "id": "media/streaming",
-      "parent": "media"
+      "id": "cairo"
     },
     {
-      "id": "accessibility",
-      "parent": null
+      "id": "zig"
     },
     {
-      "id": "accessibility/screen-reader",
-      "parent": "accessibility"
+      "id": "nim"
     },
     {
-      "id": "accessibility/wcag",
-      "parent": "accessibility"
+      "id": "crystal"
     },
     {
-      "id": "accessibility/blind",
-      "parent": "accessibility"
+      "id": "ocaml"
     },
     {
-      "id": "accessibility/low-vision",
-      "parent": "accessibility"
+      "id": "fsharp"
     },
     {
-      "id": "accessibility/keyboard",
-      "parent": "accessibility"
+      "id": "vbnet"
     },
     {
-      "id": "accessibility/captions",
-      "parent": "accessibility"
+      "id": "objective-c"
     },
     {
-      "id": "education",
-      "parent": null
+      "id": "assembly"
     },
     {
-      "id": "education/tutoring",
-      "parent": "education"
+      "id": "fortran"
     },
     {
-      "id": "education/courses",
-      "parent": "education"
+      "id": "cobol"
     },
     {
-      "id": "education/quizzes",
-      "parent": "education"
+      "id": "lisp"
     },
     {
-      "id": "education/languages",
-      "parent": "education"
+      "id": "scheme"
     },
     {
-      "id": "education/math",
-      "parent": "education"
+      "id": "racket"
     },
     {
-      "id": "education/science",
-      "parent": "education"
+      "id": "prolog"
     },
     {
-      "id": "productivity",
-      "parent": null
+      "id": "react"
     },
     {
-      "id": "productivity/tasks",
-      "parent": "productivity"
+      "id": "vue"
     },
     {
-      "id": "productivity/calendar",
-      "parent": "productivity"
+      "id": "nextjs"
     },
     {
-      "id": "productivity/email",
-      "parent": "productivity"
+      "id": "nuxt"
     },
     {
-      "id": "productivity/notes",
-      "parent": "productivity"
+      "id": "remix"
     },
     {
-      "id": "productivity/meetings",
-      "parent": "productivity"
+      "id": "astro"
     },
     {
-      "id": "productivity/planning",
-      "parent": "productivity"
+      "id": "gatsby"
     },
     {
-      "id": "research",
-      "parent": null
+      "id": "hugo"
     },
     {
-      "id": "research/search",
-      "parent": "research"
+      "id": "jekyll"
     },
     {
-      "id": "research/discovery",
-      "parent": "research"
+      "id": "wordpress"
     },
     {
-      "id": "research/catalogs",
-      "parent": "research"
+      "id": "shopify"
     },
     {
-      "id": "research/papers",
-      "parent": "research"
+      "id": "django"
     },
     {
-      "id": "research/fact-checking",
-      "parent": "research"
+      "id": "flask"
     },
     {
-      "id": "skills",
-      "parent": null
+      "id": "fastapi"
     },
     {
-      "id": "skills/authoring",
-      "parent": "skills"
+      "id": "rails"
     },
     {
-      "id": "skills/discovery",
-      "parent": "skills"
+      "id": "laravel"
     },
     {
-      "id": "skills/validation",
-      "parent": "skills"
+      "id": "symfony"
     },
     {
-      "id": "skills/security-review",
-      "parent": "skills"
+      "id": "spring"
     },
     {
-      "id": "skills/publishing",
-      "parent": "skills"
+      "id": "express"
     },
     {
-      "id": "health",
-      "parent": null
+      "id": "nestjs"
     },
     {
-      "id": "health/fitness",
-      "parent": "health"
+      "id": "fastify"
     },
     {
-      "id": "health/nutrition",
-      "parent": "health"
+      "id": "hono"
     },
     {
-      "id": "health/sleep",
-      "parent": "health"
+      "id": "trpc"
     },
     {
-      "id": "health/medical-records",
-      "parent": "health"
+      "id": "graphql-rest"
     },
     {
-      "id": "health/mental-health",
-      "parent": "health"
+      "id": "prisma"
     },
     {
-      "id": "travel",
-      "parent": null
+      "id": "drizzle"
     },
     {
-      "id": "travel/flights",
-      "parent": "travel"
+      "id": "supabase"
     },
     {
-      "id": "travel/hotels",
-      "parent": "travel"
+      "id": "firebase"
     },
     {
-      "id": "travel/itineraries",
-      "parent": "travel"
+      "id": "appwrite"
     },
     {
-      "id": "travel/transport",
-      "parent": "travel"
+      "id": "pocketbase"
     },
     {
-      "id": "travel/local-guide",
-      "parent": "travel"
+      "id": "strapi"
     },
     {
-      "id": "home",
-      "parent": null
+      "id": "sanity"
     },
     {
-      "id": "home/smart-home",
-      "parent": "home"
+      "id": "contentful"
     },
     {
-      "id": "home/iot",
-      "parent": "home"
+      "id": "tailwind"
     },
     {
-      "id": "home/energy",
-      "parent": "home"
+      "id": "bootstrap"
     },
     {
-      "id": "home/security-cameras",
-      "parent": "home"
+      "id": "material-ui"
     },
     {
-      "id": "home/routines",
-      "parent": "home"
+      "id": "chakra"
     },
     {
-      "id": "finance",
-      "parent": null
+      "id": "shadcn"
     },
     {
-      "id": "finance/budgeting",
-      "parent": "finance"
+      "id": "threejs"
     },
     {
-      "id": "finance/investing",
-      "parent": "finance"
+      "id": "babylonjs"
     },
     {
-      "id": "finance/tax",
-      "parent": "finance"
+      "id": "phaser"
     },
     {
-      "id": "finance/invoicing",
-      "parent": "finance"
+      "id": "pixijs"
     },
     {
-      "id": "finance/crypto",
-      "parent": "finance"
+      "id": "unity"
     },
     {
-      "id": "legal",
-      "parent": null
+      "id": "unreal"
     },
     {
-      "id": "legal/contracts",
-      "parent": "legal"
+      "id": "godot"
     },
     {
-      "id": "legal/compliance",
-      "parent": "legal"
+      "id": "blender"
     },
     {
-      "id": "legal/privacy",
-      "parent": "legal"
+      "id": "figma-plugin"
     },
     {
-      "id": "legal/ip",
-      "parent": "legal"
+      "id": "vscode-extension"
     },
     {
-      "id": "science",
-      "parent": null
+      "id": "chrome-extension"
     },
     {
-      "id": "science/biology",
-      "parent": "science"
+      "id": "slack-app"
     },
     {
-      "id": "science/chemistry",
-      "parent": "science"
+      "id": "discord-bot"
     },
     {
-      "id": "science/physics",
-      "parent": "science"
+      "id": "telegram-bot"
     },
     {
-      "id": "science/astronomy",
-      "parent": "science"
+      "id": "whatsapp-bot"
     },
     {
-      "id": "science/climate",
-      "parent": "science"
+      "id": "electron"
     },
     {
-      "id": "engineering",
-      "parent": null
+      "id": "tauri"
     },
     {
-      "id": "engineering/cad",
-      "parent": "engineering"
+      "id": "flutter"
     },
     {
-      "id": "engineering/electronics",
-      "parent": "engineering"
+      "id": "react-native"
     },
     {
-      "id": "engineering/robotics",
-      "parent": "engineering"
+      "id": "ionic"
     },
     {
-      "id": "engineering/embedded",
-      "parent": "engineering"
+      "id": "capacitor"
     },
     {
-      "id": "engineering/civil",
-      "parent": "engineering"
+      "id": "cordova"
+    },
+    {
+      "id": "xamarin"
+    },
+    {
+      "id": "maui"
+    },
+    {
+      "id": "qt"
+    },
+    {
+      "id": "gtk"
+    },
+    {
+      "id": "electron-app"
+    },
+    {
+      "id": "pwa"
+    },
+    {
+      "id": "webassembly"
+    },
+    {
+      "id": "tensorflow"
+    },
+    {
+      "id": "pytorch"
+    },
+    {
+      "id": "keras"
+    },
+    {
+      "id": "scikit-learn"
+    },
+    {
+      "id": "huggingface"
+    },
+    {
+      "id": "langchain"
+    },
+    {
+      "id": "llamaindex"
+    },
+    {
+      "id": "openai-api"
+    },
+    {
+      "id": "anthropic-api"
+    },
+    {
+      "id": "gemini-api"
+    },
+    {
+      "id": "ollama"
+    },
+    {
+      "id": "vllm"
+    },
+    {
+      "id": "whisper"
+    },
+    {
+      "id": "stable-diffusion"
+    },
+    {
+      "id": "midjourney-comfyui"
+    },
+    {
+      "id": "ios"
+    },
+    {
+      "id": "android"
+    },
+    {
+      "id": "windows"
+    },
+    {
+      "id": "macos"
+    },
+    {
+      "id": "linux"
+    },
+    {
+      "id": "ubuntu"
+    },
+    {
+      "id": "debian"
+    },
+    {
+      "id": "fedora"
+    },
+    {
+      "id": "arch"
+    },
+    {
+      "id": "chrome"
+    },
+    {
+      "id": "firefox"
+    },
+    {
+      "id": "safari"
+    },
+    {
+      "id": "edge"
+    },
+    {
+      "id": "github"
+    },
+    {
+      "id": "gitlab"
+    },
+    {
+      "id": "bitbucket"
+    },
+    {
+      "id": "docker"
+    },
+    {
+      "id": "kubernetes"
+    },
+    {
+      "id": "aws"
+    },
+    {
+      "id": "azure"
+    },
+    {
+      "id": "gcp"
+    },
+    {
+      "id": "vercel"
+    },
+    {
+      "id": "netlify"
+    },
+    {
+      "id": "cloudflare"
+    },
+    {
+      "id": "heroku"
+    },
+    {
+      "id": "railway"
+    },
+    {
+      "id": "render"
+    },
+    {
+      "id": "fly-io"
+    },
+    {
+      "id": "digitalocean"
+    },
+    {
+      "id": "linode"
+    },
+    {
+      "id": "vultr"
+    },
+    {
+      "id": "oracle-cloud"
+    },
+    {
+      "id": "alibaba-cloud"
+    },
+    {
+      "id": "raspberry-pi"
+    },
+    {
+      "id": "arduino"
+    },
+    {
+      "id": "esp32"
+    },
+    {
+      "id": "nvidia-jetson"
+    },
+    {
+      "id": "apple-silicon"
+    },
+    {
+      "id": "arm"
+    },
+    {
+      "id": "x86"
+    },
+    {
+      "id": "web-browser"
+    },
+    {
+      "id": "desktop"
+    },
+    {
+      "id": "mobile-web"
+    },
+    {
+      "id": "smart-tv"
+    },
+    {
+      "id": "wearables"
+    },
+    {
+      "id": "vr-headset"
+    },
+    {
+      "id": "ar-glasses"
+    },
+    {
+      "id": "smartwatch"
+    },
+    {
+      "id": "iot-device"
+    },
+    {
+      "id": "embedded-system"
+    },
+    {
+      "id": "serverless"
+    },
+    {
+      "id": "edge-computing"
+    },
+    {
+      "id": "healthcare"
+    },
+    {
+      "id": "pharmaceuticals"
+    },
+    {
+      "id": "biotechnology"
+    },
+    {
+      "id": "insurance"
+    },
+    {
+      "id": "banking"
+    },
+    {
+      "id": "payments"
+    },
+    {
+      "id": "trading"
+    },
+    {
+      "id": "accounting"
+    },
+    {
+      "id": "auditing"
+    },
+    {
+      "id": "consulting"
+    },
+    {
+      "id": "law-enforcement"
+    },
+    {
+      "id": "military"
+    },
+    {
+      "id": "government"
+    },
+    {
+      "id": "nonprofit"
+    },
+    {
+      "id": "charity"
+    },
+    {
+      "id": "retail"
+    },
+    {
+      "id": "wholesale"
+    },
+    {
+      "id": "hospitality"
+    },
+    {
+      "id": "restaurants"
+    },
+    {
+      "id": "tourism"
+    },
+    {
+      "id": "airlines"
+    },
+    {
+      "id": "shipping"
+    },
+    {
+      "id": "warehousing"
+    },
+    {
+      "id": "construction"
+    },
+    {
+      "id": "architecture"
+    },
+    {
+      "id": "interior-design"
+    },
+    {
+      "id": "civil-engineering"
+    },
+    {
+      "id": "electrical-engineering"
+    },
+    {
+      "id": "mechanical-engineering"
+    },
+    {
+      "id": "chemical-engineering"
+    },
+    {
+      "id": "mining"
+    },
+    {
+      "id": "oil-gas"
+    },
+    {
+      "id": "renewable-energy"
+    },
+    {
+      "id": "water-management"
+    },
+    {
+      "id": "waste-management"
+    },
+    {
+      "id": "agriculture"
+    },
+    {
+      "id": "forestry"
+    },
+    {
+      "id": "fishing"
+    },
+    {
+      "id": "veterinary"
+    },
+    {
+      "id": "dentistry"
+    },
+    {
+      "id": "optometry"
+    },
+    {
+      "id": "physiotherapy"
+    },
+    {
+      "id": "psychology"
+    },
+    {
+      "id": "psychiatry"
+    },
+    {
+      "id": "childcare"
+    },
+    {
+      "id": "eldercare"
+    },
+    {
+      "id": "funeral-services"
+    },
+    {
+      "id": "cleaning-services"
+    },
+    {
+      "id": "security-services"
+    },
+    {
+      "id": "transportation"
+    },
+    {
+      "id": "public-transit"
+    },
+    {
+      "id": "cycling"
+    },
+    {
+      "id": "automotive-repair"
+    },
+    {
+      "id": "home-renovation"
+    },
+    {
+      "id": "plumbing"
+    },
+    {
+      "id": "electrician-services"
+    },
+    {
+      "id": "landscaping"
+    },
+    {
+      "id": "moving-services"
+    },
+    {
+      "id": "storage"
+    },
+    {
+      "id": "printing"
+    },
+    {
+      "id": "publishing"
+    },
+    {
+      "id": "broadcasting"
+    },
+    {
+      "id": "journalism"
+    },
+    {
+      "id": "advertising-agency"
+    },
+    {
+      "id": "public-relations"
+    },
+    {
+      "id": "event-management"
+    },
+    {
+      "id": "wedding-planning"
+    },
+    {
+      "id": "developer"
+    },
+    {
+      "id": "designer"
+    },
+    {
+      "id": "product-manager"
+    },
+    {
+      "id": "project-manager"
+    },
+    {
+      "id": "data-scientist"
+    },
+    {
+      "id": "data-analyst"
+    },
+    {
+      "id": "ml-engineer"
+    },
+    {
+      "id": "devops-engineer"
+    },
+    {
+      "id": "qa-engineer"
+    },
+    {
+      "id": "security-analyst"
+    },
+    {
+      "id": "ux-researcher"
+    },
+    {
+      "id": "copywriter"
+    },
+    {
+      "id": "editor"
+    },
+    {
+      "id": "translator"
+    },
+    {
+      "id": "teacher"
+    },
+    {
+      "id": "tutor"
+    },
+    {
+      "id": "student"
+    },
+    {
+      "id": "researcher"
+    },
+    {
+      "id": "scientist"
+    },
+    {
+      "id": "doctor"
+    },
+    {
+      "id": "nurse"
+    },
+    {
+      "id": "lawyer"
+    },
+    {
+      "id": "accountant"
+    },
+    {
+      "id": "marketer"
+    },
+    {
+      "id": "salesperson"
+    },
+    {
+      "id": "support-agent"
+    },
+    {
+      "id": "recruiter"
+    },
+    {
+      "id": "hr-manager"
+    },
+    {
+      "id": "operations-manager"
+    },
+    {
+      "id": "founder"
+    },
+    {
+      "id": "investor"
+    },
+    {
+      "id": "trader"
+    },
+    {
+      "id": "journalist"
+    },
+    {
+      "id": "photographer"
+    },
+    {
+      "id": "videographer"
+    },
+    {
+      "id": "musician"
+    },
+    {
+      "id": "artist"
+    },
+    {
+      "id": "architect"
+    },
+    {
+      "id": "engineer"
+    },
+    {
+      "id": "mechanic"
+    },
+    {
+      "id": "electrician"
+    },
+    {
+      "id": "plumber"
+    },
+    {
+      "id": "chef"
+    },
+    {
+      "id": "baker"
+    },
+    {
+      "id": "farmer"
+    },
+    {
+      "id": "real-estate-agent"
+    },
+    {
+      "id": "insurance-agent"
+    },
+    {
+      "id": "travel-agent"
+    },
+    {
+      "id": "event-planner"
+    },
+    {
+      "id": "fitness-trainer"
+    },
+    {
+      "id": "nutritionist"
+    },
+    {
+      "id": "therapist"
+    },
+    {
+      "id": "coach"
+    },
+    {
+      "id": "consultant"
+    },
+    {
+      "id": "freelancer"
+    },
+    {
+      "id": "agency-owner"
+    },
+    {
+      "id": "streamer"
+    },
+    {
+      "id": "gamer"
+    },
+    {
+      "id": "content-creator"
+    },
+    {
+      "id": "influencer"
+    },
+    {
+      "id": "podcaster"
+    },
+    {
+      "id": "author"
+    },
+    {
+      "id": "illustrator"
+    },
+    {
+      "id": "animator"
+    },
+    {
+      "id": "game-developer"
+    },
+    {
+      "id": "level-designer"
+    },
+    {
+      "id": "sound-designer"
+    },
+    {
+      "id": "planning"
+    },
+    {
+      "id": "brainstorming"
+    },
+    {
+      "id": "prototyping"
+    },
+    {
+      "id": "debugging"
+    },
+    {
+      "id": "refactoring"
+    },
+    {
+      "id": "code-review"
+    },
+    {
+      "id": "documentation"
+    },
+    {
+      "id": "testing-unit"
+    },
+    {
+      "id": "testing-e2e"
+    },
+    {
+      "id": "benchmarking"
+    },
+    {
+      "id": "profiling"
+    },
+    {
+      "id": "optimization"
+    },
+    {
+      "id": "migration"
+    },
+    {
+      "id": "deployment"
+    },
+    {
+      "id": "monitoring"
+    },
+    {
+      "id": "logging"
+    },
+    {
+      "id": "alerting"
+    },
+    {
+      "id": "backup"
+    },
+    {
+      "id": "recovery"
+    },
+    {
+      "id": "scaling"
+    },
+    {
+      "id": "caching"
+    },
+    {
+      "id": "queueing"
+    },
+    {
+      "id": "scheduling"
+    },
+    {
+      "id": "scraping"
+    },
+    {
+      "id": "crawling"
+    },
+    {
+      "id": "parsing"
+    },
+    {
+      "id": "converting"
+    },
+    {
+      "id": "formatting"
+    },
+    {
+      "id": "validating"
+    },
+    {
+      "id": "sanitizing"
+    },
+    {
+      "id": "encrypting"
+    },
+    {
+      "id": "hashing"
+    },
+    {
+      "id": "signing"
+    },
+    {
+      "id": "compressing"
+    },
+    {
+      "id": "transcoding"
+    },
+    {
+      "id": "rendering"
+    },
+    {
+      "id": "animating"
+    },
+    {
+      "id": "simulating"
+    },
+    {
+      "id": "modeling"
+    },
+    {
+      "id": "forecasting"
+    },
+    {
+      "id": "predicting"
+    },
+    {
+      "id": "classifying"
+    },
+    {
+      "id": "clustering"
+    },
+    {
+      "id": "recommending"
+    },
+    {
+      "id": "searching"
+    },
+    {
+      "id": "indexing"
+    },
+    {
+      "id": "ranking"
+    },
+    {
+      "id": "summarizing"
+    },
+    {
+      "id": "translating"
+    },
+    {
+      "id": "transcribing"
+    },
+    {
+      "id": "captioning"
+    },
+    {
+      "id": "dubbing"
+    },
+    {
+      "id": "voiceover"
+    },
+    {
+      "id": "image-generation"
+    },
+    {
+      "id": "image-editing"
+    },
+    {
+      "id": "video-editing"
+    },
+    {
+      "id": "audio-editing"
+    },
+    {
+      "id": "photo-editing"
+    },
+    {
+      "id": "logo-design"
+    },
+    {
+      "id": "icon-design"
+    },
+    {
+      "id": "web-design"
+    },
+    {
+      "id": "app-design"
+    },
+    {
+      "id": "game-design"
+    },
+    {
+      "id": "level-design"
+    },
+    {
+      "id": "character-design"
+    },
+    {
+      "id": "world-building"
+    },
+    {
+      "id": "storytelling"
+    },
+    {
+      "id": "scriptwriting"
+    },
+    {
+      "id": "copy-editing"
+    },
+    {
+      "id": "proofreading"
+    },
+    {
+      "id": "fact-checking"
+    },
+    {
+      "id": "citation-management"
+    },
+    {
+      "id": "note-taking"
+    },
+    {
+      "id": "journaling"
+    },
+    {
+      "id": "task-management"
+    },
+    {
+      "id": "time-tracking"
+    },
+    {
+      "id": "invoicing"
+    },
+    {
+      "id": "budgeting"
+    },
+    {
+      "id": "expense-tracking"
+    },
+    {
+      "id": "payroll"
+    },
+    {
+      "id": "hiring"
+    },
+    {
+      "id": "onboarding"
+    },
+    {
+      "id": "training"
+    },
+    {
+      "id": "performance-review"
+    },
+    {
+      "id": "customer-support"
+    },
+    {
+      "id": "ticket-triage"
+    },
+    {
+      "id": "lead-generation"
+    },
+    {
+      "id": "email-marketing"
+    },
+    {
+      "id": "social-posting"
+    },
+    {
+      "id": "ad-management"
+    },
+    {
+      "id": "analytics-reporting"
+    },
+    {
+      "id": "ab-testing"
+    },
+    {
+      "id": "user-research"
+    },
+    {
+      "id": "usability-testing"
+    },
+    {
+      "id": "accessibility-audit"
+    },
+    {
+      "id": "security-audit"
+    },
+    {
+      "id": "penetration-testing"
+    },
+    {
+      "id": "vulnerability-scanning"
+    },
+    {
+      "id": "compliance-checking"
+    },
+    {
+      "id": "contract-review"
+    },
+    {
+      "id": "legal-research"
+    },
+    {
+      "id": "market-research"
+    },
+    {
+      "id": "competitor-analysis"
+    },
+    {
+      "id": "pricing-strategy"
+    },
+    {
+      "id": "product-roadmap"
+    },
+    {
+      "id": "sprint-planning"
+    },
+    {
+      "id": "retrospective"
+    },
+    {
+      "id": "standup-reporting"
+    },
+    {
+      "id": "meeting-notes"
+    },
+    {
+      "id": "presentation-design"
+    },
+    {
+      "id": "pitch-deck"
+    },
+    {
+      "id": "spreadsheet-modeling"
+    },
+    {
+      "id": "data-cleaning"
+    },
+    {
+      "id": "data-visualization"
+    },
+    {
+      "id": "dashboard-building"
+    },
+    {
+      "id": "report-generation"
+    },
+    {
+      "id": "alert-automation"
+    },
+    {
+      "id": "workflow-automation"
+    },
+    {
+      "id": "machine-learning"
+    },
+    {
+      "id": "deep-learning"
+    },
+    {
+      "id": "neural-networks"
+    },
+    {
+      "id": "transformers"
+    },
+    {
+      "id": "diffusion-models"
+    },
+    {
+      "id": "generative-ai"
+    },
+    {
+      "id": "computer-vision"
+    },
+    {
+      "id": "object-detection"
+    },
+    {
+      "id": "image-classification"
+    },
+    {
+      "id": "face-recognition"
+    },
+    {
+      "id": "ocr"
+    },
+    {
+      "id": "speech-recognition"
+    },
+    {
+      "id": "text-to-speech"
+    },
+    {
+      "id": "voice-cloning"
+    },
+    {
+      "id": "natural-language-processing"
+    },
+    {
+      "id": "sentiment-analysis"
+    },
+    {
+      "id": "named-entity-recognition"
+    },
+    {
+      "id": "text-classification"
+    },
+    {
+      "id": "summarization-ai"
+    },
+    {
+      "id": "translation-ai"
+    },
+    {
+      "id": "question-answering"
+    },
+    {
+      "id": "chatbots"
+    },
+    {
+      "id": "virtual-assistants"
+    },
+    {
+      "id": "agent-orchestration"
+    },
+    {
+      "id": "multi-agent-systems"
+    },
+    {
+      "id": "tool-calling"
+    },
+    {
+      "id": "function-calling"
+    },
+    {
+      "id": "mcp-servers"
+    },
+    {
+      "id": "prompt-engineering"
+    },
+    {
+      "id": "fine-tuning"
+    },
+    {
+      "id": "lora"
+    },
+    {
+      "id": "quantization"
+    },
+    {
+      "id": "model-deployment"
+    },
+    {
+      "id": "model-evaluation"
+    },
+    {
+      "id": "embeddings"
+    },
+    {
+      "id": "vector-search"
+    },
+    {
+      "id": "semantic-search"
+    },
+    {
+      "id": "knowledge-graphs"
+    },
+    {
+      "id": "recommender-systems"
+    },
+    {
+      "id": "anomaly-detection"
+    },
+    {
+      "id": "time-series"
+    },
+    {
+      "id": "forecasting-ai"
+    },
+    {
+      "id": "reinforcement-learning"
+    },
+    {
+      "id": "robotics-ai"
+    },
+    {
+      "id": "autonomous-vehicles"
+    },
+    {
+      "id": "drones-ai"
+    },
+    {
+      "id": "medical-imaging"
+    },
+    {
+      "id": "bioinformatics"
+    },
+    {
+      "id": "genomics"
+    },
+    {
+      "id": "drug-discovery"
+    },
+    {
+      "id": "materials-science"
+    },
+    {
+      "id": "climate-modeling"
+    },
+    {
+      "id": "weather-forecasting"
+    },
+    {
+      "id": "fraud-detection"
+    },
+    {
+      "id": "spam-detection"
+    },
+    {
+      "id": "content-moderation"
+    },
+    {
+      "id": "personalization"
+    },
+    {
+      "id": "dynamic-pricing"
+    },
+    {
+      "id": "demand-forecasting"
+    },
+    {
+      "id": "predictive-maintenance"
+    },
+    {
+      "id": "quality-inspection"
+    },
+    {
+      "id": "action-adventure"
+    },
+    {
+      "id": "role-playing"
+    },
+    {
+      "id": "strategy"
+    },
+    {
+      "id": "simulation"
+    },
+    {
+      "id": "puzzle"
+    },
+    {
+      "id": "platformer"
+    },
+    {
+      "id": "racing"
+    },
+    {
+      "id": "fighting"
+    },
+    {
+      "id": "shooter"
+    },
+    {
+      "id": "horror"
+    },
+    {
+      "id": "survival"
+    },
+    {
+      "id": "sandbox"
+    },
+    {
+      "id": "roguelike"
+    },
+    {
+      "id": "metroidvania"
+    },
+    {
+      "id": "visual-novel"
+    },
+    {
+      "id": "idle-game"
+    },
+    {
+      "id": "clicker"
+    },
+    {
+      "id": "tower-defense"
+    },
+    {
+      "id": "card-game"
+    },
+    {
+      "id": "board-game"
+    },
+    {
+      "id": "party-game"
+    },
+    {
+      "id": "rhythm-game"
+    },
+    {
+      "id": "stealth"
+    },
+    {
+      "id": "battle-royale"
+    },
+    {
+      "id": "mmo"
+    },
+    {
+      "id": "moba"
+    },
+    {
+      "id": "fps"
+    },
+    {
+      "id": "tps"
+    },
+    {
+      "id": "rts"
+    },
+    {
+      "id": "turn-based"
+    },
+    {
+      "id": "real-time-strategy"
+    },
+    {
+      "id": "city-builder"
+    },
+    {
+      "id": "farming-sim"
+    },
+    {
+      "id": "dating-sim"
+    },
+    {
+      "id": "horror-game"
+    },
+    {
+      "id": "indie-game"
+    },
+    {
+      "id": "mobile-game"
+    },
+    {
+      "id": "browser-game"
+    },
+    {
+      "id": "vr-game"
+    },
+    {
+      "id": "ar-game"
+    },
+    {
+      "id": "esports"
+    },
+    {
+      "id": "game-monetization"
+    },
+    {
+      "id": "game-analytics"
+    },
+    {
+      "id": "game-testing"
+    },
+    {
+      "id": "game-audio"
+    },
+    {
+      "id": "game-art"
+    },
+    {
+      "id": "pixel-art"
+    },
+    {
+      "id": "voxel"
+    },
+    {
+      "id": "procedural-generation"
+    },
+    {
+      "id": "npc-behavior"
+    },
+    {
+      "id": "quest-design"
+    },
+    {
+      "id": "inventory-systems"
+    },
+    {
+      "id": "combat-systems"
+    },
+    {
+      "id": "physics-engine"
+    },
+    {
+      "id": "graphic-design"
+    },
+    {
+      "id": "web-design-ui"
+    },
+    {
+      "id": "mobile-ui"
+    },
+    {
+      "id": "dashboard-design"
+    },
+    {
+      "id": "landing-page"
+    },
+    {
+      "id": "email-design"
+    },
+    {
+      "id": "print-design"
+    },
+    {
+      "id": "packaging-design"
+    },
+    {
+      "id": "editorial-design"
+    },
+    {
+      "id": "infographic"
+    },
+    {
+      "id": "poster-design"
+    },
+    {
+      "id": "banner-design"
+    },
+    {
+      "id": "thumbnail-design"
+    },
+    {
+      "id": "avatar-design"
+    },
+    {
+      "id": "emoji-design"
+    },
+    {
+      "id": "sticker-design"
+    },
+    {
+      "id": "wallpaper-design"
+    },
+    {
+      "id": "font-design"
+    },
+    {
+      "id": "color-theory"
+    },
+    {
+      "id": "layout-design"
+    },
+    {
+      "id": "grid-systems"
+    },
+    {
+      "id": "design-systems"
+    },
+    {
+      "id": "component-library"
+    },
+    {
+      "id": "icon-set"
+    },
+    {
+      "id": "illustration-style"
+    },
+    {
+      "id": "character-illustration"
+    },
+    {
+      "id": "background-art"
+    },
+    {
+      "id": "concept-art"
+    },
+    {
+      "id": "storyboard"
+    },
+    {
+      "id": "animatic"
+    },
+    {
+      "id": "motion-graphics"
+    },
+    {
+      "id": "explainer-video"
+    },
+    {
+      "id": "product-video"
+    },
+    {
+      "id": "tutorial-video"
+    },
+    {
+      "id": "livestream-overlay"
+    },
+    {
+      "id": "youtube-content"
+    },
+    {
+      "id": "tiktok-content"
+    },
+    {
+      "id": "instagram-content"
+    },
+    {
+      "id": "podcast-production"
+    },
+    {
+      "id": "audiobook"
+    },
+    {
+      "id": "music-composition"
+    },
+    {
+      "id": "beat-making"
+    },
+    {
+      "id": "sound-effects"
+    },
+    {
+      "id": "voice-acting"
+    },
+    {
+      "id": "mixing"
+    },
+    {
+      "id": "mastering"
+    },
+    {
+      "id": "color-grading"
+    },
+    {
+      "id": "photo-retouching"
+    },
+    {
+      "id": "background-removal"
+    },
+    {
+      "id": "upscaling"
+    },
+    {
+      "id": "style-transfer"
+    },
+    {
+      "id": "physics"
+    },
+    {
+      "id": "chemistry"
+    },
+    {
+      "id": "biology"
+    },
+    {
+      "id": "astronomy"
+    },
+    {
+      "id": "geology"
+    },
+    {
+      "id": "meteorology"
+    },
+    {
+      "id": "oceanography"
+    },
+    {
+      "id": "ecology"
+    },
+    {
+      "id": "evolution"
+    },
+    {
+      "id": "genetics"
+    },
+    {
+      "id": "neuroscience"
+    },
+    {
+      "id": "psychology-sci"
+    },
+    {
+      "id": "sociology"
+    },
+    {
+      "id": "anthropology"
+    },
+    {
+      "id": "archaeology"
+    },
+    {
+      "id": "history"
+    },
+    {
+      "id": "geography"
+    },
+    {
+      "id": "linguistics"
+    },
+    {
+      "id": "philosophy"
+    },
+    {
+      "id": "mathematics"
+    },
+    {
+      "id": "statistics"
+    },
+    {
+      "id": "probability"
+    },
+    {
+      "id": "calculus"
+    },
+    {
+      "id": "algebra"
+    },
+    {
+      "id": "geometry"
+    },
+    {
+      "id": "topology"
+    },
+    {
+      "id": "number-theory"
+    },
+    {
+      "id": "combinatorics"
+    },
+    {
+      "id": "graph-theory"
+    },
+    {
+      "id": "cryptography"
+    },
+    {
+      "id": "quantum-computing"
+    },
+    {
+      "id": "relativity"
+    },
+    {
+      "id": "thermodynamics"
+    },
+    {
+      "id": "electromagnetism"
+    },
+    {
+      "id": "optics"
+    },
+    {
+      "id": "acoustics"
+    },
+    {
+      "id": "fluid-dynamics"
+    },
+    {
+      "id": "materials-physics"
+    },
+    {
+      "id": "particle-physics"
+    },
+    {
+      "id": "astrophysics"
+    },
+    {
+      "id": "cosmology"
+    },
+    {
+      "id": "paleontology"
+    },
+    {
+      "id": "botany"
+    },
+    {
+      "id": "zoology"
+    },
+    {
+      "id": "microbiology"
+    },
+    {
+      "id": "immunology"
+    },
+    {
+      "id": "pharmacology"
+    },
+    {
+      "id": "epidemiology"
+    },
+    {
+      "id": "public-health"
+    },
+    {
+      "id": "nutrition-science"
+    },
+    {
+      "id": "sports-science"
+    },
+    {
+      "id": "cognitive-science"
+    },
+    {
+      "id": "behavioral-science"
+    },
+    {
+      "id": "economics"
+    },
+    {
+      "id": "political-science"
+    },
+    {
+      "id": "red-team"
+    },
+    {
+      "id": "blue-team"
+    },
+    {
+      "id": "soc"
+    },
+    {
+      "id": "siem"
+    },
+    {
+      "id": "threat-intelligence"
+    },
+    {
+      "id": "malware-analysis"
+    },
+    {
+      "id": "reverse-engineering"
+    },
+    {
+      "id": "forensics"
+    },
+    {
+      "id": "incident-response"
+    },
+    {
+      "id": "vulnerability-management"
+    },
+    {
+      "id": "patch-management"
+    },
+    {
+      "id": "identity-access-management"
+    },
+    {
+      "id": "single-sign-on"
+    },
+    {
+      "id": "oauth"
+    },
+    {
+      "id": "jwt"
+    },
+    {
+      "id": "session-security"
+    },
+    {
+      "id": "api-security"
+    },
+    {
+      "id": "web-security"
+    },
+    {
+      "id": "mobile-security"
+    },
+    {
+      "id": "cloud-security"
+    },
+    {
+      "id": "network-security"
+    },
+    {
+      "id": "firewall"
+    },
+    {
+      "id": "vpn"
+    },
+    {
+      "id": "zero-trust"
+    },
+    {
+      "id": "secrets-management"
+    },
+    {
+      "id": "supply-chain-security"
+    },
+    {
+      "id": "sbom"
+    },
+    {
+      "id": "dependency-scanning"
+    },
+    {
+      "id": "container-security"
+    },
+    {
+      "id": "kubernetes-security"
+    },
+    {
+      "id": "infrastructure-as-code"
+    },
+    {
+      "id": "ansible"
+    },
+    {
+      "id": "puppet"
+    },
+    {
+      "id": "vagrant"
+    },
+    {
+      "id": "packer"
+    },
+    {
+      "id": "consul"
+    },
+    {
+      "id": "vault"
+    },
+    {
+      "id": "prometheus"
+    },
+    {
+      "id": "grafana"
+    },
+    {
+      "id": "elk-stack"
+    },
+    {
+      "id": "sentry"
+    },
+    {
+      "id": "datadog"
+    },
+    {
+      "id": "new-relic"
+    },
+    {
+      "id": "pagerduty"
+    },
+    {
+      "id": "incident-management"
+    },
+    {
+      "id": "chaos-engineering"
+    },
+    {
+      "id": "site-reliability"
+    },
+    {
+      "id": "load-balancing"
+    },
+    {
+      "id": "cdn-management"
+    },
+    {
+      "id": "dns-management"
+    },
+    {
+      "id": "ssl-certificates"
+    },
+    {
+      "id": "backup-strategy"
+    },
+    {
+      "id": "disaster-recovery"
+    },
+    {
+      "id": "cooking"
+    },
+    {
+      "id": "recipes"
+    },
+    {
+      "id": "meal-planning"
+    },
+    {
+      "id": "grocery-shopping"
+    },
+    {
+      "id": "home-organization"
+    },
+    {
+      "id": "cleaning-schedules"
+    },
+    {
+      "id": "gardening"
+    },
+    {
+      "id": "plant-care"
+    },
+    {
+      "id": "pet-care"
+    },
+    {
+      "id": "dog-training"
+    },
+    {
+      "id": "cat-care"
+    },
+    {
+      "id": "parenting-tips"
+    },
+    {
+      "id": "baby-care"
+    },
+    {
+      "id": "pregnancy"
+    },
+    {
+      "id": "wedding-planning-life"
+    },
+    {
+      "id": "birthday-planning"
+    },
+    {
+      "id": "gift-ideas"
+    },
+    {
+      "id": "travel-planning"
+    },
+    {
+      "id": "flight-booking"
+    },
+    {
+      "id": "hotel-booking"
+    },
+    {
+      "id": "itinerary-design"
+    },
+    {
+      "id": "language-learning"
+    },
+    {
+      "id": "exam-preparation"
+    },
+    {
+      "id": "study-skills"
+    },
+    {
+      "id": "memory-training"
+    },
+    {
+      "id": "speed-reading"
+    },
+    {
+      "id": "public-speaking"
+    },
+    {
+      "id": "negotiation"
+    },
+    {
+      "id": "leadership"
+    },
+    {
+      "id": "communication-skills"
+    },
+    {
+      "id": "conflict-resolution"
+    },
+    {
+      "id": "mindfulness"
+    },
+    {
+      "id": "meditation"
+    },
+    {
+      "id": "yoga"
+    },
+    {
+      "id": "strength-training"
+    },
+    {
+      "id": "running"
+    },
+    {
+      "id": "cycling-life"
+    },
+    {
+      "id": "swimming"
+    },
+    {
+      "id": "martial-arts"
+    },
+    {
+      "id": "dance"
+    },
+    {
+      "id": "hiking"
+    },
+    {
+      "id": "camping"
+    },
+    {
+      "id": "fishing-life"
+    },
+    {
+      "id": "hunting"
+    },
+    {
+      "id": "survival-skills"
+    },
+    {
+      "id": "first-aid"
+    },
+    {
+      "id": "emergency-preparedness"
+    },
+    {
+      "id": "personal-finance"
+    },
+    {
+      "id": "investing-basics"
+    },
+    {
+      "id": "retirement-planning"
+    },
+    {
+      "id": "tax-planning"
+    },
+    {
+      "id": "insurance-planning"
+    },
+    {
+      "id": "estate-planning"
+    },
+    {
+      "id": "career-change"
+    },
+    {
+      "id": "resume-writing"
+    },
+    {
+      "id": "interview-preparation"
+    },
+    {
+      "id": "salary-negotiation"
+    },
+    {
+      "id": "remote-work"
+    },
+    {
+      "id": "digital-nomad"
+    },
+    {
+      "id": "minimalism"
+    },
+    {
+      "id": "productivity-hacks"
+    },
+    {
+      "id": "game-automation"
+    },
+    {
+      "id": "game-security"
+    },
+    {
+      "id": "game-optimization"
+    },
+    {
+      "id": "game-documentation"
+    },
+    {
+      "id": "game-planning"
+    },
+    {
+      "id": "game-research"
+    },
+    {
+      "id": "game-development"
+    },
+    {
+      "id": "game-deployment"
+    },
+    {
+      "id": "game-monitoring"
+    },
+    {
+      "id": "game-accessibility"
+    },
+    {
+      "id": "game-localization"
+    },
+    {
+      "id": "game-performance"
+    },
+    {
+      "id": "game-integration"
+    },
+    {
+      "id": "ui-testing"
+    },
+    {
+      "id": "ui-design"
+    },
+    {
+      "id": "ui-automation"
+    },
+    {
+      "id": "ui-analytics"
+    },
+    {
+      "id": "ui-security"
+    },
+    {
+      "id": "ui-optimization"
+    },
+    {
+      "id": "ui-documentation"
+    },
+    {
+      "id": "ui-planning"
+    },
+    {
+      "id": "ui-research"
+    },
+    {
+      "id": "ui-development"
+    },
+    {
+      "id": "ui-deployment"
+    },
+    {
+      "id": "ui-monitoring"
+    },
+    {
+      "id": "ui-accessibility"
+    },
+    {
+      "id": "ui-localization"
+    },
+    {
+      "id": "ui-performance"
+    },
+    {
+      "id": "ui-integration"
+    },
+    {
+      "id": "web-testing"
+    },
+    {
+      "id": "web-automation"
+    },
+    {
+      "id": "web-analytics"
+    },
+    {
+      "id": "web-optimization"
+    },
+    {
+      "id": "web-documentation"
+    },
+    {
+      "id": "web-planning"
+    },
+    {
+      "id": "web-research"
+    },
+    {
+      "id": "web-development"
+    },
+    {
+      "id": "web-deployment"
+    },
+    {
+      "id": "web-monitoring"
+    },
+    {
+      "id": "web-accessibility"
+    },
+    {
+      "id": "web-localization"
+    },
+    {
+      "id": "web-performance"
+    },
+    {
+      "id": "web-integration"
+    },
+    {
+      "id": "mobile-testing"
+    },
+    {
+      "id": "mobile-design"
+    },
+    {
+      "id": "mobile-automation"
+    },
+    {
+      "id": "mobile-analytics"
+    },
+    {
+      "id": "mobile-optimization"
+    },
+    {
+      "id": "mobile-documentation"
+    },
+    {
+      "id": "mobile-planning"
+    },
+    {
+      "id": "mobile-research"
+    },
+    {
+      "id": "mobile-development"
+    },
+    {
+      "id": "mobile-deployment"
+    },
+    {
+      "id": "mobile-monitoring"
+    },
+    {
+      "id": "mobile-accessibility"
+    },
+    {
+      "id": "mobile-localization"
+    },
+    {
+      "id": "mobile-performance"
+    },
+    {
+      "id": "mobile-integration"
+    },
+    {
+      "id": "ai-testing"
+    },
+    {
+      "id": "ai-design"
+    },
+    {
+      "id": "ai-automation"
+    },
+    {
+      "id": "ai-analytics"
+    },
+    {
+      "id": "ai-security"
+    },
+    {
+      "id": "ai-optimization"
+    },
+    {
+      "id": "ai-documentation"
+    },
+    {
+      "id": "ai-planning"
+    },
+    {
+      "id": "ai-research"
+    },
+    {
+      "id": "ai-development"
+    },
+    {
+      "id": "ai-deployment"
+    },
+    {
+      "id": "ai-monitoring"
+    },
+    {
+      "id": "ai-accessibility"
+    },
+    {
+      "id": "ai-localization"
+    },
+    {
+      "id": "ai-performance"
+    },
+    {
+      "id": "ai-integration"
+    },
+    {
+      "id": "data-testing"
+    },
+    {
+      "id": "data-design"
+    },
+    {
+      "id": "data-automation"
+    },
+    {
+      "id": "data-analytics"
+    },
+    {
+      "id": "data-security"
+    },
+    {
+      "id": "data-optimization"
+    },
+    {
+      "id": "data-documentation"
+    },
+    {
+      "id": "data-planning"
+    },
+    {
+      "id": "data-research"
+    },
+    {
+      "id": "data-development"
+    },
+    {
+      "id": "data-deployment"
+    },
+    {
+      "id": "data-monitoring"
+    },
+    {
+      "id": "data-accessibility"
+    },
+    {
+      "id": "data-localization"
+    },
+    {
+      "id": "data-performance"
+    },
+    {
+      "id": "data-integration"
+    },
+    {
+      "id": "security-testing"
+    },
+    {
+      "id": "security-design"
+    },
+    {
+      "id": "security-automation"
+    },
+    {
+      "id": "security-analytics"
+    },
+    {
+      "id": "security-security"
+    },
+    {
+      "id": "security-optimization"
+    },
+    {
+      "id": "security-documentation"
+    },
+    {
+      "id": "security-planning"
+    },
+    {
+      "id": "security-research"
+    },
+    {
+      "id": "security-development"
+    },
+    {
+      "id": "security-deployment"
+    },
+    {
+      "id": "security-monitoring"
+    },
+    {
+      "id": "security-accessibility"
+    },
+    {
+      "id": "security-localization"
+    },
+    {
+      "id": "security-performance"
+    },
+    {
+      "id": "security-integration"
+    },
+    {
+      "id": "design-testing"
+    },
+    {
+      "id": "design-design"
+    },
+    {
+      "id": "design-automation"
+    },
+    {
+      "id": "design-analytics"
+    },
+    {
+      "id": "design-security"
+    },
+    {
+      "id": "design-optimization"
+    },
+    {
+      "id": "design-documentation"
+    },
+    {
+      "id": "design-planning"
+    },
+    {
+      "id": "design-research"
+    },
+    {
+      "id": "design-development"
+    },
+    {
+      "id": "design-deployment"
+    },
+    {
+      "id": "design-monitoring"
+    },
+    {
+      "id": "design-accessibility"
+    },
+    {
+      "id": "design-localization"
+    },
+    {
+      "id": "design-performance"
+    },
+    {
+      "id": "design-integration"
+    },
+    {
+      "id": "marketing-testing"
+    },
+    {
+      "id": "marketing-design"
+    },
+    {
+      "id": "marketing-automation"
+    },
+    {
+      "id": "marketing-analytics"
+    },
+    {
+      "id": "marketing-security"
     }
   ]
 }

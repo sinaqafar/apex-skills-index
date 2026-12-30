@@ -23,7 +23,7 @@ def test_multi_category_pages_from_one_record(tmp_path):
         "license": "MIT",
         "categories": ["game", "ui"],
     }]
-    counts = build(skills, out_dir=tmp_path)
+    counts = build(skills, out_dir=tmp_path, taxonomy=["game", "ui"])
     assert counts == {"game": 1, "ui": 1}
     assert "game-hud-designer" in (tmp_path / "game.md").read_text()
     assert "game-hud-designer" in (tmp_path / "ui.md").read_text()
@@ -34,6 +34,19 @@ def test_merge_preserves_manual_categories():
     discovered = [{"name": "s", "source_repo": "a/b", "categories": ["ai"]}]
     merged = merge(existing, discovered)
     assert merged[0]["categories"] == ["ai", "game", "ui"]
+
+
+def test_taxonomy_is_exactly_1000_flat_main_categories():
+    import json
+    from pathlib import Path
+    path = Path(__file__).resolve().parent.parent / "data" / "taxonomy.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    cats = [c["id"] for c in data["categories"]]
+    assert len(cats) == 1000
+    assert len(set(cats)) == 1000
+    assert all("/" not in c for c in cats)  # no subcategories
+    assert all("parent" not in c for c in data["categories"])
+    assert "game" in cats and "ui" in cats
 
 
 def test_classifier_is_multi_label_not_single():

@@ -3,90 +3,90 @@
 44 skill(s) in this category.
 
 - [agent](https://github.com/taisly/agent) — Taisly Agent Kit: MCP server, CLI, SDK, and agent docs for publishing videos to TikTok, Reels, Shorts, X, and Facebook.
-  - Source: `taisly/agent` · License: MIT · Categories: `ai`, `automation`, `backend`, `marketing`, `media`, `skills`
+  - Source: `taisly/agent` · License: MIT · Categories: `ai`, `automation`, `backend`, `marketing`, `media`, `publishing`, `skills`
 - [Agentic-SEO-Skill](https://github.com/Bhanunamikaze/Agentic-SEO-Skill) — An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-skills, 10 specialist agents, and 88 optional utility scripts used as evidence collectors.
-  - Source: `Bhanunamikaze/Agentic-SEO-Skill` · License: MIT · Categories: `ai`, `marketing`, `skills`
+  - Source: `Bhanunamikaze/Agentic-SEO-Skill` · License: MIT · Categories: `agents`, `ai`, `llm`, `marketing`, `seo`, `skills`
 - [ai-marketing-skills](https://github.com/BrianRWagner/ai-marketing-skills) — 20 free marketing skills that AI actually executes. Built for Claude Code; also works with Codex, ChatGPT, Cursor and Grok. MIT licensed.
   - Source: `BrianRWagner/ai-marketing-skills` · License: MIT · Categories: `ai`, `marketing`, `skills`
 - [AI-Skills](https://github.com/MarcoNasi/AI-Skills) — A curated collection of  150+ specialized AI Skills for software development, frontend, backend, automation, UI/UX, SEO, and DevOps. Each skill encapsulates a focused capability: generating code, templates, scripts, and production-ready workflows.
-  - Source: `MarcoNasi/AI-Skills` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `devops`, `marketing`, `skills`, `ui`, `ux`, `web`
+  - Source: `MarcoNasi/AI-Skills` · License: NOASSERTION · Categories: `ai`, `ai-automation`, `ai-development`, `automation`, `backend`, `devops`, `frontend`, `marketing`, `seo`, `skills`, `ui`, `ui-automation`, `ui-development`, `ux`, `web`
 - [arvancloud-agent-skill](https://github.com/erfnzdeh/arvancloud-agent-skill) — Unofficial Agent Skill for Claude Code and other SKILL.md-compatible agents, driving ArvanCloud's APIs (CDN, DNS, IaaS, Object Storage, Edge, CaaS, VOD/Live/Video Ads) and Let's Encrypt DNS-01 certs via acme.sh.
-  - Source: `erfnzdeh/arvancloud-agent-skill` · License: MIT · Categories: `ai`, `marketing`, `media`, `skills`
+  - Source: `erfnzdeh/arvancloud-agent-skill` · License: MIT · Categories: `agents`, `ai`, `edge`, `marketing`, `media`, `skills`, `storage`, `video`
 - [astro-conversion-kit](https://github.com/ethanplusai/astro-conversion-kit) — Agent Skills that convert a WordPress site (or any live site) into a static Astro site with URL, SEO, content and pixel parity, then take it through launch. Works in Claude Code, Codex and any agent that reads SKILL.md.
-  - Source: `ethanplusai/astro-conversion-kit` · License: MIT · Categories: `ai`, `marketing`, `skills`, `testing`, `web`
+  - Source: `ethanplusai/astro-conversion-kit` · License: MIT · Categories: `ai`, `astro`, `marketing`, `seo`, `skills`, `testing`, `web`, `wordpress`
 - [awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) — 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer success, procurement & document processing
-  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `data`, `documents`, `marketing`, `productivity`, `research`, `skills`
+  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `data`, `documents`, `engineering`, `finance`, `leadership`, `legal`, `marketing`, `productivity`, `research`, `sales`, `skills`
 - [best-skills](https://github.com/LinklyAI/best-skills) — Daily-updated Top 100 Agent Skills rankings — installs, growth, and social buzz   aggregated from skills.sh, ClawHub, Tencent SkillHub, GitHub, X and 10+ communities.   Open data (CSV).
-  - Source: `LinklyAI/best-skills` · License: NOASSERTION · Categories: `ai`, `data`, `marketing`, `skills`
+  - Source: `LinklyAI/best-skills` · License: NOASSERTION · Categories: `ai`, `data`, `github`, `marketing`, `skills`, `social`
 - [beyondwords](https://github.com/beyondtahir/beyondwords) — A goal-driven AI book production house for Amazon KDP: research niches, create books, publish, manage ads and deliver client services.
-  - Source: `beyondtahir/beyondwords` · License: MIT · Categories: `ai`, `marketing`, `research`, `skills`, `writing`
+  - Source: `beyondtahir/beyondwords` · License: MIT · Categories: `ai`, `ai-research`, `marketing`, `research`, `skills`, `writing`
 - [claude-ads](https://github.com/AgriciDaniel/claude-ads) — Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.
-  - Source: `AgriciDaniel/claude-ads` · License: MIT · Categories: `ai`, `automation`, `marketing`, `skills`
+  - Source: `AgriciDaniel/claude-ads` · License: MIT · Categories: `ai`, `automation`, `marketing`, `media`, `skills`
 - [claude-skills](https://github.com/alirezarezvani/claude-skills) — 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
-  - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `ai`, `business`, `marketing`, `productivity`, `research`, `skills`
+  - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `agents`, `ai`, `business`, `engineering`, `finance`, `marketing`, `productivity`, `research`, `skills`
 - [Claude-Skills](https://github.com/borghei/Claude-Skills) — 411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.
-  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `business`, `design`, `marketing`, `research`, `skills`, `ui`, `ux`, `writing`
+  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `agents`, `ai`, `ai-design`, `ai-research`, `automation`, `backend`, `business`, `design`, `design-design`, `design-research`, `engineering`, `level-design`, `marketing`, `marketing-design`, `python`, `research`, `skills`, `ui`, `ui-design`, `ui-research`, `ux`, `writing`
 - [creative-director-skill](https://github.com/smixs/creative-director-skill) — World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Cannes Lions evaluation engine, powered by a library of 571 legendary award-winning cases.
   - Source: `smixs/creative-director-skill` · License: CC-BY-4.0 · Categories: `ai`, `marketing`, `skills`
 - [docmd](https://github.com/docmd-io/docmd) — Documentation compiler for humans and AI agents. One Markdown source to website, search, AI context, and knowledge formats together.
-  - Source: `docmd-io/docmd` · License: MIT · Categories: `ai`, `backend`, `devops`, `marketing`, `research`, `skills`, `web`, `writing`
+  - Source: `docmd-io/docmd` · License: MIT · Categories: `agents`, `ai`, `ai-documentation`, `backend`, `devops`, `documentation`, `marketing`, `research`, `skills`, `web`, `writing`
 - [Easel](https://github.com/ZJU-REAL/Easel) — An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内容、一键发布至各大平台，并学习分析哪些内容真正有效，覆盖小红书、抖音、知乎、哔哩哔哩等平台。
-  - Source: `ZJU-REAL/Easel` · License: Apache-2.0 · Categories: `ai`, `automation`, `marketing`, `skills`
+  - Source: `ZJU-REAL/Easel` · License: Apache-2.0 · Categories: `ai`, `automation`, `marketing`, `media`, `skills`, `social`
 - [ecom-details-image](https://github.com/liangdabiao/ecom-details-image) — 一个面向workbuddy / Codex 等agent 的跨境电商和国内电商通用视觉创作 Skill。我精选25个高质量案例，涵盖纯色底产品主图、场景化生活图、平铺图、电商详情图、真实场景等等，全部配完整提示词，都可以利用 GPT-Image-2 、Seedream 5.5 API生成最终效果。一键生成电商相关图片！输入产品图片和需求描述，自动生成完整的电商主图、详情页图片、社媒推广图、直播间场景图等全套视觉素材。 与众不同之处是：**Campaign Style Lock** 机制 和 **强推广** 和 **重视转化效果**。
-  - Source: `liangdabiao/ecom-details-image` · License: UNKNOWN · Categories: `ai`, `backend`, `marketing`, `media`, `skills`
+  - Source: `liangdabiao/ecom-details-image` · License: UNKNOWN · Categories: `ai`, `api`, `backend`, `image`, `marketing`, `media`, `skills`
 - [eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) — E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.
-  - Source: `nexscope-ai/eCommerce-Skills` · License: MIT · Categories: `ai`, `automation`, `business`, `data`, `marketing`, `research`, `skills`
+  - Source: `nexscope-ai/eCommerce-Skills` · License: MIT · Categories: `agents`, `ai`, `ai-analytics`, `ai-automation`, `ai-optimization`, `ai-research`, `automation`, `business`, `data`, `ecommerce`, `marketing`, `marketing-analytics`, `marketing-automation`, `optimization`, `research`, `shopify`, `skills`
 - [founder-skill](https://github.com/Jakeschincariol/founder-skill) — Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.
-  - Source: `Jakeschincariol/founder-skill` · License: MIT · Categories: `business`, `marketing`, `skills`, `testing`
+  - Source: `Jakeschincariol/founder-skill` · License: MIT · Categories: `agents`, `business`, `founder`, `marketing`, `skills`, `testing`
 - [google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) — Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTube, X) to CSV. No API key, runs locally. 2,068 leads in 19 min from one home IP. Flags who already pays for Meta or Google ads.
-  - Source: `Mahanaicoach/google-maps-scraper-kit` · License: AGPL-3.0 · Categories: `ai`, `backend`, `business`, `marketing`, `productivity`, `skills`, `web`
+  - Source: `Mahanaicoach/google-maps-scraper-kit` · License: AGPL-3.0 · Categories: `ai`, `api`, `backend`, `business`, `home`, `lead-generation`, `marketing`, `productivity`, `skills`, `social`, `web`
 - [instagram-skills](https://github.com/sergebulaev/instagram-skills) — Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.
-  - Source: `sergebulaev/instagram-skills` · License: MIT · Categories: `ai`, `automation`, `marketing`, `skills`
+  - Source: `sergebulaev/instagram-skills` · License: MIT · Categories: `ai`, `automation`, `engineering`, `instagram-content`, `marketing`, `skills`, `strategy`
 - [linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) — Eleven free Claude skills that run a LinkedIn account: posts off 21 hook formulas, comments, replies, profile score, weekly plan, and a humanizer that strips the AI fingerprint and scores the draft before it goes out.
   - Source: `Jakeschincariol/linkedin-agent-skill` · License: MIT · Categories: `ai`, `marketing`, `skills`
 - [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
-  - Source: `sergebulaev/linkedin-skills` · License: MIT · Categories: `ai`, `automation`, `marketing`, `skills`
+  - Source: `sergebulaev/linkedin-skills` · License: MIT · Categories: `ai`, `automation`, `engineering`, `marketing`, `publishing`, `skills`
 - [marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) — Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp
-  - Source: `Ryze-AI-Adgent/marketing-engineering-skills` · License: UNKNOWN · Categories: `ai`, `backend`, `marketing`, `skills`
+  - Source: `Ryze-AI-Adgent/marketing-engineering-skills` · License: UNKNOWN · Categories: `ai`, `backend`, `engineering`, `marketing`, `seo`, `skills`
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `ai`, `automation`, `data`, `marketing`, `productivity`, `skills`, `writing`
+  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `agents`, `ai`, `ai-analytics`, `automation`, `data`, `engineering`, `marketing`, `marketing-analytics`, `productivity`, `seo`, `skills`, `writing`
 - [mcp-google-map](https://github.com/cablate/mcp-google-map) — 18 Google Maps tools and 3 Agent Skills for place search, routes, travel planning, and local SEO—via MCP or standalone CLI.
-  - Source: `cablate/mcp-google-map` · License: MIT · Categories: `ai`, `backend`, `marketing`, `productivity`, `research`, `skills`
+  - Source: `cablate/mcp-google-map` · License: MIT · Categories: `ai`, `backend`, `marketing`, `planning`, `productivity`, `research`, `seo`, `skills`, `travel`, `travel-agent`, `travel-planning`
 - [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) — Open-source marketing skills for Claude, Codex and other AI agents. Manage Google Ads, Microsoft Ads, Meta Ads and more with NotFair MCP. Includes SEO, GEO and analytics.
-  - Source: `nowork-studio/notfair-plugin` · License: MIT · Categories: `ai`, `data`, `marketing`, `skills`
+  - Source: `nowork-studio/notfair-plugin` · License: MIT · Categories: `agents`, `ai`, `ai-analytics`, `data`, `marketing`, `marketing-analytics`, `seo`, `skills`
 - [open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) — Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.
-  - Source: `Ryze-AI-Adgent/open-seo-mcp-claude-skills` · License: MIT · Categories: `ai`, `backend`, `marketing`, `research`, `security`, `skills`
+  - Source: `Ryze-AI-Adgent/open-seo-mcp-claude-skills` · License: MIT · Categories: `ai`, `ai-research`, `backend`, `marketing`, `research`, `security`, `seo`, `skills`
 - [openclaw-marketing-skills](https://github.com/davidpc007/openclaw-marketing-skills) — openclaw marketing skills which ships 38 agent skills covering CRO, copywriting, SEO, paid ads, growth, and GTM
-  - Source: `davidpc007/openclaw-marketing-skills` · License: NOASSERTION · Categories: `ai`, `marketing`, `skills`, `writing`
+  - Source: `davidpc007/openclaw-marketing-skills` · License: NOASSERTION · Categories: `ai`, `marketing`, `seo`, `skills`, `writing`
 - [OpenCreator](https://github.com/krillinai/OpenCreator) — Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
-  - Source: `krillinai/OpenCreator` · License: Apache-2.0 · Categories: `ai`, `marketing`, `media`, `skills`, `writing`
+  - Source: `krillinai/OpenCreator` · License: Apache-2.0 · Categories: `agents`, `ai`, `dubbing`, `marketing`, `media`, `skills`, `social`, `translation-ai`, `video`, `writing`
 - [opengame](https://github.com/nexu-io/opengame) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
-  - Source: `nexu-io/opengame` · License: Apache-2.0 · Categories: `ai`, `game`, `marketing`, `media`, `skills`
+  - Source: `nexu-io/opengame` · License: Apache-2.0 · Categories: `3d`, `agents`, `ai`, `game`, `marketing`, `media`, `remix`, `skills`, `unity`, `unreal`
 - [pm-skills](https://github.com/phuryn/pm-skills) — PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.
-  - Source: `phuryn/pm-skills` · License: MIT · Categories: `ai`, `business`, `marketing`, `research`, `skills`
+  - Source: `phuryn/pm-skills` · License: MIT · Categories: `ai`, `business`, `marketing`, `research`, `skills`, `strategy`
 - [popost](https://github.com/PopostAI/popost) — Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.
-  - Source: `PopostAI/popost` · License: NOASSERTION · Categories: `ai`, `automation`, `marketing`, `media`, `skills`
+  - Source: `PopostAI/popost` · License: NOASSERTION · Categories: `agents`, `ai`, `automation`, `image`, `marketing`, `media`, `skills`, `support`
 - [product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) — Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2: use with Claude Opus 5.5.
-  - Source: `AbubakrChan/product-launch-motion` · License: MIT · Categories: `ai`, `design`, `marketing`, `media`, `skills`, `testing`, `ui`, `web`
+  - Source: `AbubakrChan/product-launch-motion` · License: MIT · Categories: `ai`, `design`, `fps`, `marketing`, `media`, `skills`, `testing`, `ui`, `web`
 - [saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents) — Hand your SaaS growth chores to an agent: new-term radar, keyword-to-site discovery, competitor backlinks, directory submissions, plus a social analysis pack with a Douyin comments skill. Works with Grok Bot, Muse, Dot, Hermes, OpenClaw, Claude Code and Codex.
-  - Source: `Pluviobyte/saas-growth-agents` · License: MIT · Categories: `ai`, `marketing`, `research`, `skills`
+  - Source: `Pluviobyte/saas-growth-agents` · License: MIT · Categories: `agents`, `ai`, `competitor-analysis`, `marketing`, `research`, `skills`, `social`
 - [sandbase-skills](https://github.com/sandbaseai/sandbase-skills) — 88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatible with Codex, Claude Code, Cursor, Gemini CLI, and DeepSeek Harness.
-  - Source: `sandbaseai/sandbase-skills` · License: Apache-2.0 · Categories: `ai`, `automation`, `business`, `marketing`, `research`, `skills`
+  - Source: `sandbaseai/sandbase-skills` · License: Apache-2.0 · Categories: `ai`, `automation`, `business`, `marketing`, `research`, `skills`, `social`
 - [seo-skills](https://github.com/Illyism/seo-skills) — 32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks.
-  - Source: `Illyism/seo-skills` · License: MIT · Categories: `ai`, `automation`, `marketing`, `research`, `security`, `skills`
+  - Source: `Illyism/seo-skills` · License: MIT · Categories: `ai`, `automation`, `marketing`, `research`, `security`, `seo`, `skills`
 - [skillblock](https://github.com/chen9965/skillblock) — Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。
-  - Source: `chen9965/skillblock` · License: MIT · Categories: `ai`, `backend`, `marketing`, `security`, `skills`
+  - Source: `chen9965/skillblock` · License: MIT · Categories: `ai`, `api`, `backend`, `marketing`, `security`, `skills`
 - [skills](https://github.com/publora/skills) — Official Publora skills for AI agents: post and schedule to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram from Claude Code, Codex, Cursor or OpenClaw through the Publora MCP server. 9 SKILL.md, MIT. Install: npx skills add publora/skills
-  - Source: `publora/skills` · License: MIT · Categories: `ai`, `automation`, `backend`, `marketing`, `skills`
+  - Source: `publora/skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `backend`, `marketing`, `skills`
 - [skills](https://github.com/wondelai/skills) — Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.
-  - Source: `wondelai/skills` · License: MIT · Categories: `ai`, `business`, `design`, `marketing`, `skills`, `ux`
+  - Source: `wondelai/skills` · License: MIT · Categories: `agents`, `ai`, `ai-design`, `business`, `design`, `design-design`, `marketing`, `skills`, `ux`
 - [social-account-doctor](https://github.com/JuneYaooo/social-account-doctor) — 小红书/抖音/快手/视频号/B站 自媒体账号体检+爆款拆解工具。扫同赛道找对标、拆爆款为什么爆、诊断为什么没人看，顺手出可粘贴仿写初稿。支持带货电商模式。支持codex, claude code, workbuddy
-  - Source: `JuneYaooo/social-account-doctor` · License: MIT · Categories: `ai`, `data`, `marketing`, `skills`, `writing`
+  - Source: `JuneYaooo/social-account-doctor` · License: MIT · Categories: `ai`, `data`, `doctor`, `marketing`, `skills`, `social`, `writing`
 - [social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) — AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.
-  - Source: `ScrapeCreators/social-media-research-skills` · License: MIT · Categories: `ai`, `automation`, `marketing`, `research`, `skills`
+  - Source: `ScrapeCreators/social-media-research-skills` · License: MIT · Categories: `ai`, `ai-research`, `automation`, `marketing`, `media`, `mining`, `research`, `skills`, `social`
 - [suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) — Claude Code skills and Codex skills: 67 open-source agent skills for SEO, AI search (GEO and AEO), marketing, AI code review and app delivery, plus a Claude Code plugin, a Codex plugin, an MCP server and a PyPI package. The same skills Suede and Jason Colapietro use for 6-figure contracts.
-  - Source: `JasonColapietro/suede-creator-skills` · License: MIT · Categories: `ai`, `backend`, `marketing`, `research`, `skills`
+  - Source: `JasonColapietro/suede-creator-skills` · License: MIT · Categories: `ai`, `backend`, `code-review`, `marketing`, `research`, `seo`, `skills`
 - [ultimate-seo-geo](https://github.com/mykpono/ultimate-seo-geo) — SEO + GEO/AEO skill for AI coding agents: scored site audits, AI search visibility (AI Overviews, AI Mode, ChatGPT, Perplexity), Schema.org, E-E-A-T, 68 scripts, a GitHub Action. Works with Claude Code, Codex, Cursor, Gemini CLI and any AGENTS.md tool.
-  - Source: `mykpono/ultimate-seo-geo` · License: MIT · Categories: `ai`, `marketing`, `research`, `security`, `skills`, `web`
+  - Source: `mykpono/ultimate-seo-geo` · License: MIT · Categories: `agents`, `ai`, `github`, `marketing`, `research`, `security`, `seo`, `skills`, `web`
 - [wechat-article-skills](https://github.com/aiworkskills/wechat-article-skills) — 微信公众号 AI 运营助手 | 选题、写稿、审稿、排版、配图、发布全流程 Skill，支持 OpenClaw / Claude Code / Cursor / Codex
   - Source: `aiworkskills/wechat-article-skills` · License: Apache-2.0 · Categories: `ai`, `automation`, `backend`, `marketing`, `skills`, `web`, `writing`

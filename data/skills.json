@@ -11,7 +11,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "browser-game",
         "game",
+        "game-art",
         "skills"
       ]
     },
@@ -26,7 +28,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cryptography",
+        "desktop",
         "mobile",
+        "mobile-web",
         "security",
         "skills",
         "web"
@@ -58,7 +63,9 @@
       "categories": [
         "ai",
         "media",
-        "skills"
+        "skills",
+        "storyboard",
+        "video"
       ]
     },
     {
@@ -71,6 +78,7 @@
       "updated_at": "2026-12-29T06:33:37Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -121,6 +129,7 @@
         "design",
         "education",
         "media",
+        "running",
         "skills"
       ]
     },
@@ -136,6 +145,7 @@
       "categories": [
         "ai",
         "design",
+        "fps",
         "marketing",
         "media",
         "skills",
@@ -168,7 +178,9 @@
       "updated_at": "2026-12-23T22:32:00Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "engineering",
         "skills"
       ]
     },
@@ -232,6 +244,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "github",
         "skills",
         "writing"
       ]
@@ -246,6 +259,7 @@
       "updated_at": "2026-12-27T04:10:21Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -260,6 +274,7 @@
       "updated_at": "2026-12-29T18:04:30Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills",
         "web"
@@ -276,11 +291,16 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "architecture",
         "backend",
         "database",
         "devops",
+        "docker",
+        "history",
+        "html",
         "media",
         "skills",
+        "sql",
         "web"
       ]
     },
@@ -310,6 +330,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "documentation",
         "skills",
         "writing"
       ]
@@ -340,6 +361,7 @@
       "categories": [
         "ai",
         "design",
+        "film",
         "skills",
         "web"
       ]
@@ -355,6 +377,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "caching",
+        "rust",
         "skills"
       ]
     },
@@ -371,6 +395,7 @@
         "ai",
         "automation",
         "marketing",
+        "media",
         "skills"
       ]
     },
@@ -385,6 +410,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "llm",
+        "note-taking",
         "skills"
       ]
     },
@@ -399,6 +426,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "legal",
+        "real-estate-agent",
         "skills"
       ]
     },
@@ -412,6 +441,7 @@
       "updated_at": "2026-12-28T04:51:52Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "productivity",
@@ -447,6 +477,7 @@
       "categories": [
         "ai",
         "security",
+        "security-security",
         "skills"
       ]
     },
@@ -493,7 +524,9 @@
       "updated_at": "2026-12-12T00:11:54Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "healthcare",
         "skills"
       ]
     },
@@ -507,8 +540,11 @@
       "updated_at": "2026-12-28T19:39:06Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-design",
         "design",
+        "design-design",
         "skills"
       ]
     },
@@ -540,6 +576,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "optimization",
         "skills",
         "testing"
       ]
@@ -584,8 +621,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "app-design",
         "design",
+        "design-design",
         "documents",
+        "html",
         "media",
         "skills",
         "ui",
@@ -621,6 +661,7 @@
       "categories": [
         "ai",
         "documents",
+        "html",
         "skills",
         "web"
       ]
@@ -769,6 +810,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "esp32",
         "skills"
       ]
     },
@@ -783,8 +825,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "architecture",
+        "code-review",
         "database",
-        "skills"
+        "llm",
+        "skills",
+        "sql"
       ]
     },
     {
@@ -813,8 +859,11 @@
       "updated_at": "2026-12-05T05:05:04Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "business",
+        "engineering",
+        "finance",
         "marketing",
         "productivity",
         "research",
@@ -848,8 +897,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
-        "skills"
+        "skills",
+        "trading"
       ]
     },
     {
@@ -896,6 +947,8 @@
         "business",
         "documents",
         "education",
+        "github",
+        "machine-learning",
         "skills"
       ]
     },
@@ -925,6 +978,7 @@
       "categories": [
         "ai",
         "automation",
+        "code-review",
         "research",
         "skills",
         "writing"
@@ -943,6 +997,7 @@
         "ai",
         "design",
         "mobile",
+        "researcher",
         "skills",
         "ui",
         "web"
@@ -958,6 +1013,7 @@
       "updated_at": "2026-12-29T16:04:39Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -972,6 +1028,7 @@
       "updated_at": "2026-12-23T18:10:44Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -986,7 +1043,10 @@
       "updated_at": "2026-12-17T03:55:35Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
+        "image",
+        "lora",
         "media",
         "skills"
       ]
@@ -1002,6 +1062,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "blender",
         "game",
         "media",
         "skills"
@@ -1018,8 +1079,16 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-security",
+        "ai-testing",
         "education",
+        "reinforcement-learning",
+        "robotics",
+        "robotics-ai",
         "security",
+        "security-security",
+        "security-testing",
+        "simulation",
         "skills",
         "testing"
       ]
@@ -1034,6 +1103,7 @@
       "updated_at": "2026-12-14T01:59:55Z",
       "kind": "repository",
       "categories": [
+        "animation",
         "media",
         "skills"
       ]
@@ -1049,11 +1119,15 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
         "automation",
+        "css",
         "design",
+        "design-design",
         "security",
         "skills",
         "testing",
+        "typography",
         "ui",
         "web"
       ]
@@ -1070,6 +1144,7 @@
       "categories": [
         "ai",
         "devops",
+        "engineering",
         "skills",
         "testing"
       ]
@@ -1085,6 +1160,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "llm",
         "productivity",
         "skills"
       ]
@@ -1099,6 +1175,7 @@
       "updated_at": "2026-12-13T02:56:10Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -1115,8 +1192,15 @@
       "categories": [
         "accessibility",
         "ai",
+        "ai-accessibility",
+        "ai-automation",
+        "ai-monitoring",
+        "ai-testing",
         "automation",
+        "debugging",
+        "ios",
         "mobile",
+        "monitoring",
         "skills",
         "testing"
       ]
@@ -1132,8 +1216,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code-review",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -1146,6 +1232,7 @@
       "updated_at": "2026-12-26T08:42:14Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "research",
         "skills"
@@ -1177,6 +1264,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "engineering",
         "skills"
       ]
     },
@@ -1193,7 +1281,8 @@
         "ai",
         "devops",
         "research",
-        "skills"
+        "skills",
+        "storage"
       ]
     },
     {
@@ -1207,8 +1296,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
         "automation",
         "design",
+        "design-design",
         "research",
         "skills"
       ]
@@ -1224,7 +1315,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-security",
         "security",
+        "security-security",
         "skills"
       ]
     },
@@ -1239,6 +1332,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-research",
         "marketing",
         "research",
         "skills",
@@ -1255,8 +1349,11 @@
       "updated_at": "2026-10-14T13:06:40Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "llm",
         "marketing",
+        "seo",
         "skills"
       ]
     },
@@ -1271,9 +1368,15 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-automation",
+        "architecture",
         "automation",
+        "llm",
+        "python",
         "skills",
-        "web"
+        "web",
+        "web-automation",
+        "web-browser"
       ]
     },
     {
@@ -1289,6 +1392,8 @@
         "ai",
         "automation",
         "media",
+        "music",
+        "music-production",
         "skills"
       ]
     },
@@ -1317,9 +1422,11 @@
       "updated_at": "2026-08-09T13:17:04Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -1332,15 +1439,26 @@
       "updated_at": "2026-12-03T19:11:56Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-design",
+        "ai-research",
         "automation",
         "backend",
         "business",
         "design",
+        "design-design",
+        "design-research",
+        "engineering",
+        "level-design",
         "marketing",
+        "marketing-design",
+        "python",
         "research",
         "skills",
         "ui",
+        "ui-design",
+        "ui-research",
         "ux",
         "writing"
       ]
@@ -1356,8 +1474,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audio",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -1388,7 +1508,9 @@
         "ai",
         "education",
         "media",
-        "skills"
+        "skills",
+        "tutorial-video",
+        "video"
       ]
     },
     {
@@ -1416,7 +1538,9 @@
       "updated_at": "2026-11-04T10:27:29Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-automation",
         "automation",
         "backend",
         "data",
@@ -1437,6 +1561,7 @@
         "ai",
         "backend",
         "data",
+        "data-development",
         "research",
         "skills"
       ]
@@ -1454,9 +1579,14 @@
         "ai",
         "backend",
         "marketing",
+        "planning",
         "productivity",
         "research",
-        "skills"
+        "seo",
+        "skills",
+        "travel",
+        "travel-agent",
+        "travel-planning"
       ]
     },
     {
@@ -1470,6 +1600,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "hiring",
         "research",
         "skills"
       ]
@@ -1485,6 +1616,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "architecture",
         "skills"
       ]
     },
@@ -1501,6 +1633,10 @@
         "ai",
         "data",
         "design",
+        "design-design",
+        "editorial-design",
+        "github",
+        "html",
         "skills",
         "web"
       ]
@@ -1517,6 +1653,9 @@
       "categories": [
         "ai",
         "game",
+        "game-art",
+        "pets",
+        "pixel-art",
         "skills"
       ]
     },
@@ -1546,6 +1685,7 @@
       "categories": [
         "ai",
         "automation",
+        "home",
         "skills"
       ]
     },
@@ -1574,6 +1714,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
         "marketing",
         "security",
@@ -1590,9 +1731,12 @@
       "updated_at": "2026-12-30T02:22:48Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-automation",
         "automation",
-        "skills"
+        "skills",
+        "workflow-automation"
       ]
     },
     {
@@ -1606,6 +1750,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "coach",
+        "debugging",
         "education",
         "skills"
       ]
@@ -1623,6 +1769,7 @@
         "ai",
         "design",
         "documents",
+        "html",
         "skills",
         "web"
       ]
@@ -1637,8 +1784,11 @@
       "updated_at": "2026-09-10T11:21:47Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "architecture",
         "design",
+        "refactoring",
         "skills"
       ]
     },
@@ -1652,7 +1802,9 @@
       "updated_at": "2026-12-29T09:57:24Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-automation",
         "automation",
         "skills"
       ]
@@ -1668,6 +1820,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "engineering",
+        "prompt-engineering",
         "skills"
       ]
     },
@@ -1710,6 +1864,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
         "skills"
       ]
@@ -1739,6 +1894,7 @@
       "updated_at": "2026-12-29T00:56:12Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills",
         "writing"
@@ -1755,6 +1911,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "architecture",
+        "construction",
+        "engineering",
+        "rendering",
+        "scheduling",
         "skills"
       ]
     },
@@ -1782,11 +1943,16 @@
       "updated_at": "2026-12-29T08:53:44Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-analytics",
         "automation",
         "data",
+        "engineering",
         "marketing",
+        "marketing-analytics",
         "productivity",
+        "seo",
         "skills",
         "writing"
       ]
@@ -1817,6 +1983,7 @@
       "updated_at": "2026-12-30T00:10:09Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "skills"
@@ -1862,8 +2029,10 @@
       "updated_at": "2026-12-30T00:15:37Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "backend",
+        "desktop",
         "skills"
       ]
     },
@@ -1879,6 +2048,7 @@
       "categories": [
         "ai",
         "marketing",
+        "seo",
         "skills",
         "writing"
       ]
@@ -1893,6 +2063,7 @@
       "updated_at": "2026-12-29T21:38:32Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -1908,7 +2079,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "deployment",
         "devops",
+        "engineering",
         "skills"
       ]
     },
@@ -1923,6 +2096,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "engineer",
         "skills",
         "testing"
       ]
@@ -1952,8 +2126,10 @@
       "updated_at": "2026-12-11T00:14:52Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "business",
+        "product-manager",
         "skills"
       ]
     },
@@ -1968,6 +2144,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-development",
+        "java",
         "skills"
       ]
     },
@@ -1981,8 +2159,10 @@
       "updated_at": "2026-10-19T00:12:05Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "design",
+        "design-design",
         "skills"
       ]
     },
@@ -2011,6 +2191,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ecommerce",
         "media",
         "skills"
       ]
@@ -2025,9 +2206,12 @@
       "updated_at": "2026-12-27T13:40:37Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-documentation",
         "backend",
         "devops",
+        "documentation",
         "marketing",
         "research",
         "skills",
@@ -2045,6 +2229,7 @@
       "updated_at": "2026-12-10T23:44:06Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "productivity",
@@ -2061,13 +2246,17 @@
       "updated_at": "2026-12-29T02:31:01Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
+        "animation",
         "automation",
         "backend",
         "data",
         "design",
+        "explainer-video",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -2083,7 +2272,9 @@
         "ai",
         "automation",
         "media",
-        "skills"
+        "skills",
+        "video",
+        "voiceover"
       ]
     },
     {
@@ -2115,8 +2306,10 @@
       "categories": [
         "accessibility",
         "ai",
+        "ios",
         "mobile",
-        "skills"
+        "skills",
+        "swift"
       ]
     },
     {
@@ -2130,7 +2323,8 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "skills",
+        "social"
       ]
     },
     {
@@ -2143,6 +2337,7 @@
       "updated_at": "2026-12-25T23:42:29Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -2157,6 +2352,7 @@
       "updated_at": "2026-12-28T03:23:13Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "data",
         "design",
@@ -2188,6 +2384,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "html",
+        "llm",
         "skills",
         "web"
       ]
@@ -2204,6 +2402,7 @@
       "categories": [
         "ai",
         "backend",
+        "desktop",
         "devops",
         "skills"
       ]
@@ -2234,8 +2433,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "animation",
+        "blender",
         "game",
         "media",
+        "modeling",
         "skills",
         "testing"
       ]
@@ -2250,6 +2452,7 @@
       "updated_at": "2026-12-24T12:33:42Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "backend",
         "skills",
@@ -2267,6 +2470,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "hunting",
+        "red-team",
         "security",
         "skills",
         "web"
@@ -2282,6 +2487,7 @@
       "updated_at": "2026-11-27T08:02:31Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "productivity",
         "research",
@@ -2332,10 +2538,14 @@
       "updated_at": "2026-09-28T13:35:13Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "edge",
         "marketing",
         "media",
-        "skills"
+        "skills",
+        "storage",
+        "video"
       ]
     },
     {
@@ -2348,8 +2558,10 @@
       "updated_at": "2026-11-30T21:11:59Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
+        "github",
         "skills"
       ]
     },
@@ -2364,7 +2576,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
         "design",
+        "design-design",
         "education",
         "skills"
       ]
@@ -2381,6 +2595,7 @@
       "categories": [
         "ai",
         "design",
+        "design-design",
         "skills"
       ]
     },
@@ -2395,11 +2610,20 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
+        "ai-documentation",
+        "api",
         "automation",
         "backend",
         "design",
+        "design-design",
+        "design-documentation",
+        "documentation",
         "mobile",
         "skills",
+        "support",
+        "support-agent",
+        "swift",
         "writing"
       ]
     },
@@ -2414,8 +2638,18 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "java",
+        "javascript",
+        "kotlin",
         "mobile",
-        "skills"
+        "php",
+        "powershell",
+        "python",
+        "ruby",
+        "rust",
+        "skills",
+        "swift",
+        "typescript"
       ]
     },
     {
@@ -2431,6 +2665,8 @@
         "accessibility",
         "ai",
         "mobile",
+        "mobile-ui",
+        "mobile-web",
         "skills",
         "ui",
         "ux",
@@ -2448,7 +2684,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
+        "python",
         "research",
         "skills",
         "web"
@@ -2465,10 +2703,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "astro",
         "marketing",
+        "seo",
         "skills",
         "testing",
-        "web"
+        "web",
+        "wordpress"
       ]
     },
     {
@@ -2482,6 +2723,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code-review",
         "skills"
       ]
     },
@@ -2497,7 +2739,8 @@
       "categories": [
         "ai",
         "automation",
-        "skills"
+        "skills",
+        "typescript"
       ]
     },
     {
@@ -2511,6 +2754,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "flutter",
         "mobile",
         "skills"
       ]
@@ -2541,6 +2785,7 @@
       "updated_at": "2026-12-22T17:10:19Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -2556,10 +2801,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-localization",
         "backend",
         "design",
+        "ecommerce",
+        "image",
         "media",
         "skills",
+        "strategy",
         "writing"
       ]
     },
@@ -2575,6 +2824,7 @@
       "categories": [
         "ai",
         "automation",
+        "image",
         "media",
         "research",
         "skills"
@@ -2605,10 +2855,12 @@
       "updated_at": "2026-12-12T01:42:37Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
         "media",
         "research",
         "skills",
+        "video",
         "web"
       ]
     },
@@ -2624,6 +2876,7 @@
       "categories": [
         "ai",
         "backend",
+        "mcp-servers",
         "productivity",
         "skills"
       ]
@@ -2639,9 +2892,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-research",
+        "ai-security",
+        "auditing",
         "automation",
         "research",
         "security",
+        "security-research",
+        "security-security",
         "skills"
       ]
     },
@@ -2655,6 +2913,7 @@
       "updated_at": "2026-12-22T01:08:20Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "skills"
@@ -2671,6 +2930,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-development",
         "skills"
       ]
     },
@@ -2684,6 +2944,7 @@
       "updated_at": "2026-12-12T13:27:21Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "skills",
@@ -2715,8 +2976,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
         "business",
+        "finance",
         "skills"
       ]
     },
@@ -2732,8 +2995,13 @@
       "categories": [
         "ai",
         "game",
+        "game-development",
+        "godot",
+        "phaser",
         "research",
-        "skills"
+        "skills",
+        "unity",
+        "unreal"
       ]
     },
     {
@@ -2760,7 +3028,9 @@
       "updated_at": "2026-12-29T23:45:28Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "code-review",
         "skills",
         "testing"
       ]
@@ -2791,6 +3061,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "brainstorming",
+        "llm",
         "skills"
       ]
     },
@@ -2807,6 +3079,7 @@
         "ai",
         "media",
         "skills",
+        "video",
         "web"
       ]
     },
@@ -2837,7 +3110,11 @@
       "updated_at": "2026-12-30T00:23:37Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-development",
+        "code-review",
+        "mcp-servers",
         "skills"
       ]
     },
@@ -2852,6 +3129,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-optimization",
+        "optimization",
         "research",
         "skills"
       ]
@@ -2866,7 +3145,9 @@
       "updated_at": "2026-12-29T05:20:01Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "github",
         "skills"
       ]
     },
@@ -2912,8 +3193,15 @@
       "updated_at": "2026-09-10T11:05:54Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
-        "skills"
+        "aws",
+        "developer",
+        "java",
+        "php",
+        "python",
+        "skills",
+        "typescript"
       ]
     },
     {
@@ -2928,6 +3216,7 @@
       "categories": [
         "ai",
         "devops",
+        "frontend",
         "skills",
         "web"
       ]
@@ -2942,6 +3231,7 @@
       "updated_at": "2026-12-29T02:26:46Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -2975,6 +3265,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
         "business",
         "skills",
@@ -2992,6 +3283,7 @@
       "updated_at": "2026-12-30T02:22:45Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "skills"
       ]
     },
@@ -3021,7 +3313,10 @@
       "updated_at": "2026-12-29T20:23:11Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "engineering",
+        "github",
         "skills"
       ]
     },
@@ -3097,6 +3392,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-testing",
         "skills",
         "testing"
       ]
@@ -3143,7 +3439,9 @@
       "updated_at": "2026-12-29T06:45:10Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-integration",
         "backend",
         "skills"
       ]
@@ -3159,7 +3457,10 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "desktop",
+        "macos",
+        "skills",
+        "windows"
       ]
     },
     {
@@ -3203,6 +3504,7 @@
       "updated_at": "2026-12-29T04:39:56Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -3217,8 +3519,10 @@
       "updated_at": "2026-12-30T00:15:02Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
+        "developer",
         "research",
         "skills"
       ]
@@ -3234,8 +3538,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "editor",
+        "html",
         "media",
+        "render",
         "skills",
+        "video",
         "web"
       ]
     },
@@ -3323,7 +3631,9 @@
       "updated_at": "2026-11-01T09:05:53Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
+        "blender",
         "media",
         "skills"
       ]
@@ -3341,8 +3651,11 @@
         "ai",
         "backend",
         "game",
+        "godot",
         "security",
-        "skills"
+        "skills",
+        "unity",
+        "unreal"
       ]
     },
     {
@@ -3432,7 +3745,10 @@
       "kind": "repository",
       "categories": [
         "mobile",
+        "mobile-security",
+        "red-team",
         "security",
+        "security-security",
         "skills"
       ]
     },
@@ -3462,11 +3778,15 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "animation",
         "backend",
         "data",
         "design",
         "media",
-        "skills"
+        "motion-graphics",
+        "skills",
+        "typography",
+        "video"
       ]
     },
     {
@@ -3500,6 +3820,7 @@
         "marketing",
         "research",
         "security",
+        "seo",
         "skills"
       ]
     },
@@ -3514,6 +3835,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "chrome",
         "skills",
         "ux",
         "writing"
@@ -3529,8 +3851,11 @@
       "updated_at": "2026-04-23T16:51:14Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-development",
         "game",
+        "game-development",
         "skills"
       ]
     },
@@ -3546,6 +3871,7 @@
       "categories": [
         "ai",
         "devops",
+        "kubernetes",
         "skills"
       ]
     },
@@ -3560,7 +3886,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
         "design",
+        "design-design",
+        "html",
         "skills",
         "web"
       ]
@@ -3575,6 +3904,7 @@
       "updated_at": "2026-07-23T07:06:29Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "research",
         "skills"
@@ -3590,6 +3920,7 @@
       "updated_at": "2026-12-28T20:38:43Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -3604,12 +3935,15 @@
       "updated_at": "2026-06-27T09:02:20Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-research",
         "automation",
         "documents",
         "media",
         "research",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -3622,12 +3956,16 @@
       "updated_at": "2026-06-03T03:01:02Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-research",
         "automation",
         "documents",
+        "mcp-servers",
         "media",
         "research",
         "skills",
+        "video",
         "writing"
       ]
     },
@@ -3671,7 +4009,11 @@
       "updated_at": "2026-12-28T21:41:57Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "engineering",
+        "java",
+        "mcp-servers",
         "skills"
       ]
     },
@@ -3685,7 +4027,9 @@
       "updated_at": "2026-12-29T09:16:51Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
+        "ai-research",
         "backend",
         "devops",
         "media",
@@ -3703,7 +4047,9 @@
       "updated_at": "2026-10-20T14:18:00Z",
       "kind": "repository",
       "categories": [
-        "skills"
+        "skills",
+        "trader",
+        "trading"
       ]
     },
     {
@@ -3716,7 +4062,9 @@
       "updated_at": "2026-10-07T01:07:17Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "business",
+        "founder",
         "marketing",
         "skills",
         "testing"
@@ -3748,6 +4096,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "engineer",
         "skills",
         "testing"
       ]
@@ -3762,7 +4111,8 @@
       "updated_at": "2026-10-14T21:13:22Z",
       "kind": "repository",
       "categories": [
-        "skills"
+        "skills",
+        "trader"
       ]
     },
     {
@@ -3776,6 +4126,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "laravel",
+        "move",
+        "php",
+        "rust",
         "skills"
       ]
     },
@@ -3789,8 +4143,10 @@
       "updated_at": "2026-12-26T19:03:12Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "game",
+        "godot",
         "skills"
       ]
     },
@@ -3835,8 +4191,10 @@
       "categories": [
         "ai",
         "backend",
+        "code-review",
         "marketing",
         "research",
+        "seo",
         "skills"
       ]
     },
@@ -3881,6 +4239,7 @@
         "ai",
         "documents",
         "education",
+        "github",
         "skills"
       ]
     },
@@ -3895,6 +4254,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "github",
         "skills"
       ]
     },
@@ -3910,6 +4270,7 @@
       "categories": [
         "ai",
         "documents",
+        "formatting",
         "skills"
       ]
     },
@@ -3925,7 +4286,9 @@
       "categories": [
         "ai",
         "media",
-        "skills"
+        "publishing",
+        "skills",
+        "video"
       ]
     },
     {
@@ -3940,7 +4303,8 @@
       "categories": [
         "ai",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -3968,8 +4332,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "desktop",
+        "linux",
+        "macos",
         "skills",
-        "web"
+        "web",
+        "windows"
       ]
     },
     {
@@ -3998,7 +4366,9 @@
       "categories": [
         "ai",
         "media",
-        "skills"
+        "rendering",
+        "skills",
+        "video"
       ]
     },
     {
@@ -4012,9 +4382,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
         "design",
+        "design-design",
+        "design-systems",
         "skills",
         "ui",
+        "ui-design",
         "web"
       ]
     },
@@ -4029,6 +4403,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "home",
         "skills"
       ]
     },
@@ -4058,6 +4433,7 @@
       "categories": [
         "ai",
         "documents",
+        "image",
         "media",
         "skills"
       ]
@@ -4074,6 +4450,7 @@
       "categories": [
         "ai",
         "education",
+        "indexing",
         "skills"
       ]
     },
@@ -4088,8 +4465,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "engineer",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -4104,8 +4483,10 @@
       "categories": [
         "ai",
         "data",
+        "doctor",
         "marketing",
         "skills",
+        "social",
         "writing"
       ]
     },
@@ -4121,7 +4502,8 @@
       "categories": [
         "ai",
         "education",
-        "skills"
+        "skills",
+        "teacher"
       ]
     },
     {
@@ -4149,6 +4531,7 @@
       "updated_at": "2026-09-02T16:10:02Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -4164,8 +4547,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "biology",
+        "chemistry",
         "data",
+        "drug-discovery",
         "research",
+        "science",
+        "scientist",
         "skills"
       ]
     },
@@ -4195,8 +4583,14 @@
       "updated_at": "2026-12-07T13:44:54Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-design",
+        "ai-testing",
         "design",
+        "design-design",
+        "design-testing",
+        "logo-design",
         "skills",
         "testing"
       ]
@@ -4211,11 +4605,16 @@
       "updated_at": "2026-12-29T16:22:49Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "api",
         "backend",
+        "cloud",
         "devops",
         "media",
-        "skills"
+        "skills",
+        "video",
+        "video-editing"
       ]
     },
     {
@@ -4258,7 +4657,8 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "skills",
+        "strategy"
       ]
     },
     {
@@ -4272,8 +4672,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "automation",
         "backend",
+        "debugging",
         "documents",
         "productivity",
         "research",
@@ -4305,9 +4707,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ios",
         "mobile",
+        "planning",
         "productivity",
-        "skills"
+        "skills",
+        "swift"
       ]
     },
     {
@@ -4320,6 +4725,7 @@
       "updated_at": "2026-12-21T12:11:49Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -4336,6 +4742,7 @@
       "categories": [
         "ai",
         "documents",
+        "html",
         "research",
         "skills",
         "web"
@@ -4366,6 +4773,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "python",
         "skills"
       ]
     },
@@ -4394,8 +4802,10 @@
       "updated_at": "2026-12-26T11:28:38Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
-        "skills"
+        "skills",
+        "storage"
       ]
     },
     {
@@ -4410,6 +4820,7 @@
       "categories": [
         "ai",
         "business",
+        "knowledge-graphs",
         "research",
         "skills"
       ]
@@ -4424,6 +4835,7 @@
       "updated_at": "2026-10-01T23:58:47Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "research",
         "skills"
@@ -4454,9 +4866,14 @@
       "kind": "repository",
       "categories": [
         "accessibility",
+        "agents",
         "ai",
+        "ai-accessibility",
+        "ai-development",
         "skills",
         "web",
+        "web-accessibility",
+        "web-development",
         "writing"
       ]
     },
@@ -4470,10 +4887,15 @@
       "updated_at": "2026-12-29T08:37:23Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "dubbing",
         "marketing",
         "media",
         "skills",
+        "social",
+        "translation-ai",
+        "video",
         "writing"
       ]
     },
@@ -4488,6 +4910,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code-review",
         "design",
         "security",
         "skills"
@@ -4504,7 +4927,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cloud",
         "devops",
+        "edge",
+        "kubernetes",
         "skills"
       ]
     },
@@ -4535,7 +4961,8 @@
       "categories": [
         "ai",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -4551,7 +4978,8 @@
         "ai",
         "media",
         "research",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -4565,6 +4993,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "html",
         "skills",
         "web"
       ]
@@ -4580,6 +5009,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "shipping",
         "skills"
       ]
     },
@@ -4594,8 +5024,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
+        "image",
         "media",
+        "openai-api",
+        "python",
         "skills"
       ]
     },
@@ -4609,6 +5043,7 @@
       "updated_at": "2026-12-06T08:33:24Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -4624,6 +5059,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "image",
         "media",
         "skills"
       ]
@@ -4639,8 +5075,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "film",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -4655,6 +5093,7 @@
       "categories": [
         "ai",
         "design",
+        "design-design",
         "media",
         "skills"
       ]
@@ -4669,6 +5108,7 @@
       "updated_at": "2026-12-28T16:57:34Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "design",
         "skills",
@@ -4688,6 +5128,8 @@
       "categories": [
         "ai",
         "security",
+        "security-audit",
+        "security-security",
         "skills",
         "testing"
       ]
@@ -4703,6 +5145,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code-review",
         "devops",
         "productivity",
         "research",
@@ -4722,7 +5165,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
+        "image",
         "marketing",
         "media",
         "skills"
@@ -4741,6 +5186,7 @@
         "ai",
         "automation",
         "research",
+        "science",
         "skills",
         "writing"
       ]
@@ -4755,10 +5201,16 @@
       "updated_at": "2026-11-03T13:51:59Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-design",
         "business",
+        "consulting",
         "design",
+        "design-design",
         "documents",
+        "layout-design",
+        "python",
         "skills"
       ]
     },
@@ -4774,8 +5226,10 @@
       "categories": [
         "ai",
         "data",
+        "github",
         "marketing",
-        "skills"
+        "skills",
+        "social"
       ]
     },
     {
@@ -4805,8 +5259,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "image",
         "media",
-        "skills"
+        "ocr",
+        "skills",
+        "vision"
       ]
     },
     {
@@ -4820,6 +5277,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "crypto",
+        "engineering",
+        "forensics",
+        "reverse-engineering",
         "security",
         "skills",
         "web"
@@ -4836,6 +5297,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
         "skills"
       ]
@@ -4852,6 +5314,7 @@
       "categories": [
         "ai",
         "documents",
+        "edge",
         "skills",
         "testing"
       ]
@@ -4894,6 +5357,7 @@
       "updated_at": "2026-11-02T05:32:53Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "devops",
         "skills"
@@ -4925,9 +5389,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
         "data",
-        "skills"
+        "skills",
+        "sports"
       ]
     },
     {
@@ -4940,6 +5406,7 @@
       "updated_at": "2026-07-20T23:56:10Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -4955,11 +5422,15 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
         "business",
+        "home",
+        "lead-generation",
         "marketing",
         "productivity",
         "skills",
+        "social",
         "web"
       ]
     },
@@ -5006,14 +5477,26 @@
       "categories": [
         "accessibility",
         "ai",
+        "android",
         "backend",
+        "chrome",
+        "chrome-extension",
+        "css",
         "design",
+        "design-design",
+        "flutter",
+        "health",
+        "ios",
         "mobile",
         "security",
+        "shadcn",
         "skills",
+        "tailwind",
         "testing",
         "ui",
-        "web"
+        "ui-design",
+        "web",
+        "wordpress"
       ]
     },
     {
@@ -5043,6 +5526,7 @@
       "updated_at": "2026-07-17T08:33:29Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "skills"
@@ -5059,6 +5543,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-documentation",
+        "documentation",
         "skills",
         "writing"
       ]
@@ -5074,12 +5560,18 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-automation",
+        "ai-development",
         "automation",
         "backend",
         "devops",
+        "frontend",
         "marketing",
+        "seo",
         "skills",
         "ui",
+        "ui-automation",
+        "ui-development",
         "ux",
         "web"
       ]
@@ -5109,8 +5601,11 @@
       "updated_at": "2026-12-21T19:55:08Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "backend",
+        "engineering",
+        "matlab",
         "skills"
       ]
     },
@@ -5124,10 +5619,13 @@
       "updated_at": "2026-06-16T15:18:56Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
+        "brainstorming",
         "business",
-        "skills"
+        "skills",
+        "strategy"
       ]
     },
     {
@@ -5143,6 +5641,7 @@
         "ai",
         "automation",
         "data",
+        "publishing",
         "skills"
       ]
     },
@@ -5156,8 +5655,13 @@
       "updated_at": "2026-12-30T02:14:33Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-research",
+        "drug-discovery",
+        "genomics",
         "research",
+        "science",
         "skills"
       ]
     },
@@ -5172,6 +5676,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "engineering",
         "skills"
       ]
     },
@@ -5200,6 +5705,7 @@
       "updated_at": "2026-12-29T20:22:20Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "backend",
         "skills",
@@ -5231,6 +5737,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
         "skills"
       ]
@@ -5245,6 +5752,7 @@
       "updated_at": "2026-12-22T22:07:57Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -5259,7 +5767,10 @@
       "updated_at": "2026-12-30T02:19:05Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-development",
+        "github",
         "skills"
       ]
     },
@@ -5273,9 +5784,12 @@
       "updated_at": "2026-12-30T02:12:42Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "education",
-        "skills"
+        "llm",
+        "skills",
+        "space"
       ]
     },
     {
@@ -5292,6 +5806,7 @@
         "backend",
         "database",
         "devops",
+        "payments",
         "productivity",
         "skills"
       ]
@@ -5308,6 +5823,9 @@
       "categories": [
         "accessibility",
         "ai",
+        "architecture",
+        "probability",
+        "ranking",
         "research",
         "skills",
         "web",
@@ -5325,6 +5843,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "html",
+        "llm",
         "skills",
         "web"
       ]
@@ -5339,11 +5859,13 @@
       "updated_at": "2026-12-29T19:36:13Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
         "backend",
         "game",
         "media",
-        "skills"
+        "skills",
+        "threejs"
       ]
     },
     {
@@ -5374,8 +5896,11 @@
       "updated_at": "2026-05-25T18:22:38Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
-        "skills"
+        "llm",
+        "skills",
+        "space"
       ]
     },
     {
@@ -5404,11 +5929,19 @@
       "kind": "repository",
       "categories": [
         "accessibility",
+        "agents",
         "ai",
+        "ai-accessibility",
+        "ai-design",
         "design",
+        "design-accessibility",
+        "design-design",
+        "frontend",
         "game",
         "skills",
         "ui",
+        "ui-accessibility",
+        "ui-design",
         "ux",
         "web"
       ]
@@ -5440,7 +5973,12 @@
       "categories": [
         "ai",
         "automation",
-        "skills"
+        "code-review",
+        "linux",
+        "macos",
+        "rust",
+        "skills",
+        "windows"
       ]
     },
     {
@@ -5454,6 +5992,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "engineer",
         "mobile",
         "skills",
         "web"
@@ -5472,7 +6011,9 @@
         "ai",
         "design",
         "media",
-        "skills"
+        "shopify",
+        "skills",
+        "social"
       ]
     },
     {
@@ -5536,9 +6077,11 @@
       "categories": [
         "ai",
         "devops",
+        "docker",
         "media",
         "skills",
-        "testing"
+        "testing",
+        "video"
       ]
     },
     {
@@ -5566,9 +6109,11 @@
       "updated_at": "2026-05-01T17:35:43Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "game",
-        "skills"
+        "skills",
+        "unreal"
       ]
     },
     {
@@ -5581,9 +6126,12 @@
       "updated_at": "2026-12-24T04:05:16Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "api",
         "backend",
         "game",
+        "openai-api",
         "skills"
       ]
     },
@@ -5597,9 +6145,14 @@
       "updated_at": "2026-12-29T16:10:15Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "api",
         "backend",
+        "cloud",
         "devops",
+        "docker",
+        "dubbing",
         "media",
         "skills"
       ]
@@ -5618,7 +6171,8 @@
         "automation",
         "backend",
         "research",
-        "skills"
+        "skills",
+        "social"
       ]
     },
     {
@@ -5631,6 +6185,7 @@
       "updated_at": "2026-12-30T01:48:18Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -5645,6 +6200,7 @@
       "updated_at": "2026-12-22T13:21:45Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -5659,10 +6215,13 @@
       "updated_at": "2026-12-23T18:24:56Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "github",
         "marketing",
         "research",
         "security",
+        "seo",
         "skills",
         "web"
       ]
@@ -5678,7 +6237,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "copy-editing",
         "design",
+        "design-design",
+        "editorial-design",
         "skills",
         "ux",
         "writing"
@@ -5725,6 +6287,7 @@
       "updated_at": "2026-04-08T07:44:21Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -5740,8 +6303,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
-        "skills"
+        "skills",
+        "windows"
       ]
     },
     {
@@ -5754,6 +6319,7 @@
       "updated_at": "2026-12-29T13:23:37Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -5770,8 +6336,12 @@
       "categories": [
         "ai",
         "design",
+        "design-design",
+        "design-research",
         "research",
         "skills",
+        "statistics",
+        "study-skills",
         "writing"
       ]
     },
@@ -5785,12 +6355,22 @@
       "updated_at": "2026-12-04T08:12:58Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-analytics",
+        "ai-automation",
+        "ai-optimization",
+        "ai-research",
         "automation",
         "business",
         "data",
+        "ecommerce",
         "marketing",
+        "marketing-analytics",
+        "marketing-automation",
+        "optimization",
         "research",
+        "shopify",
         "skills"
       ]
     },
@@ -5805,6 +6385,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ecommerce",
         "research",
         "skills"
       ]
@@ -5820,10 +6401,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
         "design",
+        "design-design",
         "mobile",
         "skills",
         "ui",
+        "ui-design",
         "ux",
         "web"
       ]
@@ -5838,8 +6422,11 @@
       "updated_at": "2026-12-30T01:09:06Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-design",
         "design",
+        "design-design",
         "skills",
         "ui"
       ]
@@ -5854,11 +6441,16 @@
       "updated_at": "2026-12-29T19:55:14Z",
       "kind": "repository",
       "categories": [
+        "3d",
+        "agents",
         "ai",
         "game",
         "marketing",
         "media",
-        "skills"
+        "remix",
+        "skills",
+        "unity",
+        "unreal"
       ]
     },
     {
@@ -5871,9 +6463,13 @@
       "updated_at": "2026-12-30T00:35:20Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "media",
+        "motion-graphics",
         "skills",
+        "support",
+        "video",
         "web"
       ]
     },
@@ -5888,6 +6484,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "animation",
         "media",
         "skills",
         "testing",
@@ -5918,8 +6515,10 @@
       "updated_at": "2026-11-16T08:23:13Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "documents",
+        "image",
         "media",
         "skills"
       ]
@@ -5965,9 +6564,13 @@
       "updated_at": "2026-12-29T08:00:33Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-analytics",
         "data",
         "marketing",
+        "marketing-analytics",
+        "seo",
         "skills"
       ]
     },
@@ -5982,9 +6585,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-security",
         "automation",
         "research",
         "security",
+        "security-security",
         "skills"
       ]
     },
@@ -6014,10 +6619,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-security",
         "automation",
         "data",
+        "data-security",
         "security",
-        "skills"
+        "security-security",
+        "skills",
+        "supply-chain-security"
       ]
     },
     {
@@ -6030,6 +6639,7 @@
       "updated_at": "2026-12-14T20:16:24Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "devops",
@@ -6048,6 +6658,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code-review",
+        "prisma",
         "skills"
       ]
     },
@@ -6063,6 +6675,7 @@
       "categories": [
         "ai",
         "research",
+        "shadcn",
         "skills",
         "ui"
       ]
@@ -6093,6 +6706,8 @@
       "categories": [
         "ai",
         "design",
+        "design-design",
+        "github",
         "skills",
         "writing"
       ]
@@ -6109,9 +6724,11 @@
       "categories": [
         "ai",
         "design",
+        "design-design",
         "media",
         "skills",
-        "ui"
+        "ui",
+        "ui-design"
       ]
     },
     {
@@ -6127,7 +6744,8 @@
         "ai",
         "design",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -6141,6 +6759,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "icon-set",
         "media",
         "skills"
       ]
@@ -6156,6 +6775,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "animation",
         "design",
         "media",
         "skills",
@@ -6172,10 +6792,14 @@
       "updated_at": "2026-12-22T15:58:07Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-design",
         "design",
+        "design-design",
         "skills",
         "ui",
+        "ui-design",
         "ux",
         "web"
       ]
@@ -6191,6 +6815,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "geometry",
+        "github",
         "media",
         "research",
         "skills"
@@ -6206,8 +6832,11 @@
       "updated_at": "2026-12-23T10:11:01Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
+        "code-review",
+        "elixir",
         "research",
         "skills"
       ]
@@ -6222,6 +6851,7 @@
       "updated_at": "2026-12-09T23:03:06Z",
       "kind": "repository",
       "categories": [
+        "rails",
         "skills"
       ]
     },
@@ -6236,6 +6866,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "html",
         "media",
         "skills",
         "web"
@@ -6252,6 +6883,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "caching",
+        "llm",
         "skills"
       ]
     },
@@ -6267,8 +6900,10 @@
       "categories": [
         "ai",
         "design",
+        "html",
         "media",
         "skills",
+        "social",
         "testing",
         "web"
       ]
@@ -6284,9 +6919,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "architecture",
         "design",
+        "image",
         "media",
-        "skills"
+        "skills",
+        "travel"
       ]
     },
     {
@@ -6300,6 +6938,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "engineering",
         "skills"
       ]
     },
@@ -6329,8 +6968,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-planning",
         "automation",
+        "cloud",
         "devops",
+        "oracle-cloud",
+        "planning",
         "productivity",
         "skills"
       ]
@@ -6346,6 +6989,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-research",
+        "engineering",
         "research",
         "skills"
       ]
@@ -6360,7 +7005,11 @@
       "updated_at": "2026-12-29T22:35:16Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-planning",
+        "github",
+        "planning",
         "productivity",
         "skills"
       ]
@@ -6423,6 +7072,7 @@
       "updated_at": "2026-12-30T02:22:00Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "skills"
@@ -6438,10 +7088,13 @@
       "updated_at": "2026-12-29T22:01:12Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
+        "architecture",
         "backend",
         "design",
         "devops",
+        "editor",
         "media",
         "skills"
       ]
@@ -6458,6 +7111,7 @@
       "categories": [
         "ai",
         "media",
+        "pixel-art",
         "skills"
       ]
     },
@@ -6472,8 +7126,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "architecture",
+        "aws",
+        "azure",
         "backend",
+        "cloud",
         "devops",
+        "gcp",
         "skills"
       ]
     },
@@ -6487,6 +7146,7 @@
       "updated_at": "2026-08-10T14:13:56Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -6502,7 +7162,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
         "design",
+        "design-design",
         "security",
         "skills"
       ]
@@ -6534,9 +7196,12 @@
       "categories": [
         "ai",
         "automation",
+        "code-review",
         "data",
+        "data-research",
         "documents",
         "education",
+        "python",
         "research",
         "skills",
         "writing"
@@ -6552,7 +7217,10 @@
       "updated_at": "2026-12-11T11:14:02Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
+        "animation",
+        "blender",
         "game",
         "media",
         "skills"
@@ -6572,7 +7240,8 @@
         "business",
         "marketing",
         "research",
-        "skills"
+        "skills",
+        "strategy"
       ]
     },
     {
@@ -6586,8 +7255,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-security",
         "research",
         "security",
+        "security-security",
         "skills"
       ]
     },
@@ -6604,8 +7275,11 @@
         "accessibility",
         "ai",
         "design",
+        "design-design",
+        "design-systems",
         "skills",
         "ui",
+        "ui-design",
         "ux",
         "web"
       ]
@@ -6620,10 +7294,13 @@
       "updated_at": "2026-11-10T14:18:47Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "competitor-analysis",
         "marketing",
         "research",
-        "skills"
+        "skills",
+        "social"
       ]
     },
     {
@@ -6636,6 +7313,7 @@
       "updated_at": "2026-12-27T16:36:48Z",
       "kind": "repository",
       "categories": [
+        "agent-orchestration",
         "ai",
         "skills"
       ]
@@ -6650,11 +7328,14 @@
       "updated_at": "2026-12-29T16:20:17Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
+        "image",
         "marketing",
         "media",
-        "skills"
+        "skills",
+        "support"
       ]
     },
     {
@@ -6667,9 +7348,12 @@
       "updated_at": "2026-12-29T01:23:37Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-design",
         "business",
         "design",
+        "design-design",
         "skills"
       ]
     },
@@ -6696,6 +7380,7 @@
       "updated_at": "2026-12-29T10:23:31Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "backend",
@@ -6729,7 +7414,9 @@
       "kind": "repository",
       "categories": [
         "accessibility",
+        "agents",
         "ai",
+        "css",
         "skills",
         "web"
       ]
@@ -6745,6 +7432,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "html",
         "skills",
         "web"
       ]
@@ -6776,7 +7464,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "css",
         "design",
+        "design-design",
         "skills",
         "ui",
         "web"
@@ -6792,7 +7482,9 @@
       "updated_at": "2026-06-25T08:57:33Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "frontend",
         "skills",
         "web"
       ]
@@ -6841,6 +7533,7 @@
         "ai",
         "automation",
         "backend",
+        "desktop",
         "skills",
         "testing"
       ]
@@ -6888,6 +7581,7 @@
       "updated_at": "2026-12-24T10:54:35Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "research",
         "skills"
@@ -6905,6 +7599,7 @@
       "categories": [
         "ai",
         "automation",
+        "engineering",
         "productivity",
         "skills"
       ]
@@ -6919,6 +7614,7 @@
       "updated_at": "2026-12-22T21:06:46Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "skills"
@@ -6952,7 +7648,8 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "skills",
+        "spring"
       ]
     },
     {
@@ -6966,7 +7663,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "fastapi",
+        "macos",
+        "react",
         "skills",
+        "tauri",
         "web"
       ]
     },
@@ -6982,7 +7683,9 @@
       "categories": [
         "ai",
         "backend",
+        "engineering",
         "marketing",
+        "seo",
         "skills"
       ]
     },
@@ -6997,10 +7700,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-research",
         "backend",
         "marketing",
         "research",
         "security",
+        "seo",
         "skills"
       ]
     },
@@ -7016,6 +7721,9 @@
       "categories": [
         "ai",
         "design",
+        "design-design",
+        "design-development",
+        "design-research",
         "media",
         "research",
         "skills"
@@ -7024,9 +7732,12 @@
     {
       "categories": [
         "ai",
+        "ai-security",
         "automation",
+        "mcp-servers",
         "research",
         "security",
+        "security-security",
         "skills"
       ],
       "description": "AI-readable directory of open-source AI agent skills, MCP servers and tools with daily auto-discovery and security ratings.",
@@ -7067,7 +7778,8 @@
         "business",
         "marketing",
         "research",
-        "skills"
+        "skills",
+        "social"
       ]
     },
     {
@@ -7081,6 +7793,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-research",
         "database",
         "devops",
         "research",
@@ -7099,7 +7812,9 @@
       "categories": [
         "ai",
         "media",
-        "skills"
+        "render",
+        "skills",
+        "video"
       ]
     },
     {
@@ -7112,10 +7827,18 @@
       "updated_at": "2026-12-29T18:25:36Z",
       "kind": "repository",
       "categories": [
+        "3d",
+        "agents",
         "ai",
+        "audio",
+        "blender",
         "game",
+        "godot",
         "media",
-        "skills"
+        "skills",
+        "unity",
+        "unreal",
+        "video"
       ]
     },
     {
@@ -7129,10 +7852,14 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-research",
         "automation",
         "marketing",
+        "media",
+        "mining",
         "research",
-        "skills"
+        "skills",
+        "social"
       ]
     },
     {
@@ -7146,6 +7873,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "github",
         "research",
         "skills"
       ]
@@ -7161,6 +7889,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-analytics",
+        "ai-development",
+        "cloud",
         "data",
         "devops",
         "skills"
@@ -7194,8 +7925,11 @@
       "categories": [
         "ai",
         "automation",
+        "engineering",
+        "instagram-content",
         "marketing",
-        "skills"
+        "skills",
+        "strategy"
       ]
     },
     {
@@ -7210,7 +7944,9 @@
       "categories": [
         "ai",
         "automation",
+        "engineering",
         "marketing",
+        "publishing",
         "skills"
       ]
     },
@@ -7226,6 +7962,7 @@
       "categories": [
         "ai",
         "documents",
+        "python",
         "skills",
         "writing"
       ]
@@ -7256,6 +7993,7 @@
       "categories": [
         "ai",
         "automation",
+        "engineering",
         "skills"
       ]
     },
@@ -7319,6 +8057,8 @@
       "categories": [
         "ai",
         "media",
+        "music",
+        "music-composition",
         "skills"
       ]
     },
@@ -7378,6 +8118,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-planning",
+        "planning",
         "productivity",
         "research",
         "skills"
@@ -7394,7 +8136,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
+        "ai-research",
         "design",
+        "design-design",
+        "design-research",
         "research",
         "skills",
         "testing"
@@ -7412,6 +8158,7 @@
       "categories": [
         "ai",
         "game",
+        "pixel-art",
         "skills",
         "testing"
       ]
@@ -7443,6 +8190,7 @@
       "categories": [
         "ai",
         "skills",
+        "symfony",
         "ux",
         "web"
       ]
@@ -7459,6 +8207,8 @@
       "categories": [
         "ai",
         "security",
+        "security-development",
+        "security-security",
         "skills"
       ]
     },
@@ -7473,7 +8223,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code-review",
         "education",
+        "less",
         "skills"
       ]
     },
@@ -7487,8 +8239,10 @@
       "updated_at": "2026-05-26T04:37:44Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "backend",
+        "documents",
         "skills"
       ]
     },
@@ -7503,6 +8257,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "code-review",
         "education",
         "skills"
       ]
@@ -7517,6 +8272,7 @@
       "updated_at": "2026-12-29T22:50:15Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -7546,6 +8302,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "cloud",
         "devops",
         "skills"
       ]
@@ -7560,6 +8317,7 @@
       "updated_at": "2026-12-25T09:50:33Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
         "game",
         "media",
@@ -7591,8 +8349,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
         "design",
+        "design-design",
         "documents",
+        "image",
+        "image-generation",
         "media",
         "skills"
       ]
@@ -7608,7 +8370,9 @@
       "kind": "repository",
       "categories": [
         "accessibility",
+        "agents",
         "ai",
+        "ai-testing",
         "skills",
         "testing"
       ]
@@ -7624,7 +8388,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-planning",
         "devops",
+        "engineer",
+        "planning",
         "productivity",
         "skills",
         "ux"
@@ -7642,6 +8409,8 @@
       "categories": [
         "ai",
         "business",
+        "llm",
+        "quantization",
         "skills"
       ]
     },
@@ -7670,8 +8439,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "electron",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -7686,6 +8457,7 @@
       "categories": [
         "ai",
         "game",
+        "game-development",
         "skills"
       ]
     },
@@ -7704,6 +8476,7 @@
         "backend",
         "marketing",
         "media",
+        "publishing",
         "skills"
       ]
     },
@@ -7760,8 +8533,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
         "automation",
         "design",
+        "design-design",
+        "engineering",
         "skills"
       ]
     },
@@ -7776,6 +8552,8 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "evolution",
+        "history",
         "skills"
       ]
     },
@@ -7789,8 +8567,12 @@
       "updated_at": "2026-12-27T22:03:22Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "api",
         "backend",
+        "gemini-api",
+        "python",
         "skills",
         "ui",
         "web"
@@ -7835,7 +8617,10 @@
       "updated_at": "2026-12-21T19:27:24Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "formatting",
+        "llm",
         "skills"
       ]
     },
@@ -7867,6 +8652,7 @@
         "accessibility",
         "ai",
         "design",
+        "frontend",
         "skills",
         "testing",
         "web"
@@ -7897,6 +8683,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "engineering",
         "skills"
       ]
     },
@@ -7925,9 +8712,11 @@
       "updated_at": "2026-12-21T21:40:05Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "automation",
         "backend",
+        "legal",
         "research",
         "skills"
       ]
@@ -7942,6 +8731,7 @@
       "updated_at": "2026-12-28T13:37:54Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "education",
         "skills"
@@ -7959,6 +8749,7 @@
       "categories": [
         "ai",
         "design",
+        "design-design",
         "research",
         "skills"
       ]
@@ -8002,6 +8793,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-research",
+        "history",
+        "linguistics",
+        "philosophy",
         "research",
         "skills",
         "writing"
@@ -8045,6 +8840,7 @@
       "updated_at": "2026-12-28T21:09:08Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "database",
         "skills"
@@ -8061,7 +8857,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
+        "flight-booking",
+        "hotel-booking",
+        "payments",
         "research",
         "skills"
       ]
@@ -8077,7 +8877,9 @@
       "kind": "repository",
       "categories": [
         "ai",
-        "skills"
+        "skills",
+        "strategy",
+        "trading"
       ]
     },
     {
@@ -8093,6 +8895,9 @@
         "ai",
         "research",
         "security",
+        "security-audit",
+        "security-research",
+        "security-security",
         "skills"
       ]
     },
@@ -8122,7 +8927,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
+        "github",
         "skills"
       ]
     },
@@ -8139,6 +8946,9 @@
         "ai",
         "data",
         "design",
+        "design-analytics",
+        "design-design",
+        "engineer",
         "skills",
         "testing",
         "ux"
@@ -8155,10 +8965,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "architecture",
         "data",
         "design",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -8171,6 +8983,7 @@
       "updated_at": "2026-12-26T15:42:49Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "design",
         "documents",
@@ -8206,7 +9019,8 @@
         "ai",
         "media",
         "research",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -8220,6 +9034,7 @@
       "kind": "repository",
       "categories": [
         "accessibility",
+        "agents",
         "ai",
         "design",
         "security",
@@ -8239,6 +9054,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
         "skills"
       ]
@@ -8267,9 +9083,12 @@
       "updated_at": "2026-09-11T01:01:12Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
+        "blender",
         "data",
         "media",
+        "recipes",
         "skills"
       ]
     },
@@ -8285,7 +9104,9 @@
       "categories": [
         "ai",
         "backend",
-        "skills"
+        "github",
+        "skills",
+        "vscode-extension"
       ]
     },
     {
@@ -8314,9 +9135,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
         "design",
+        "design-design",
         "media",
-        "skills"
+        "product-video",
+        "skills",
+        "video"
       ]
     },
     {
@@ -8329,9 +9154,11 @@
       "updated_at": "2026-12-28T13:15:09Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "documents",
-        "skills"
+        "skills",
+        "study-skills"
       ]
     },
     {
@@ -8345,6 +9172,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "api",
         "backend",
         "media",
         "skills"
@@ -8424,9 +9252,14 @@
         "business",
         "data",
         "documents",
+        "engineering",
+        "finance",
+        "leadership",
+        "legal",
         "marketing",
         "productivity",
         "research",
+        "sales",
         "skills"
       ]
     },
@@ -8443,7 +9276,9 @@
         "ai",
         "automation",
         "backend",
+        "code-review",
         "education",
+        "llm",
         "research",
         "skills",
         "writing"
@@ -8475,8 +9310,13 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-design",
+        "ai-research",
         "automation",
+        "code-review",
         "design",
+        "design-design",
+        "design-research",
         "research",
         "skills",
         "writing"
@@ -8494,6 +9334,8 @@
       "categories": [
         "ai",
         "education",
+        "llm",
+        "multi-agent-systems",
         "research",
         "skills"
       ]
@@ -8538,6 +9380,7 @@
       "updated_at": "2026-10-18T20:20:24Z",
       "kind": "repository",
       "categories": [
+        "3d",
         "ai",
         "media",
         "skills"
@@ -8553,6 +9396,7 @@
       "updated_at": "2026-07-29T03:23:05Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "skills"
       ]
@@ -8568,8 +9412,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "audio",
         "media",
-        "skills"
+        "python",
+        "skills",
+        "video"
       ]
     },
     {
@@ -8582,9 +9429,12 @@
       "updated_at": "2026-12-25T19:49:36Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "ai-design",
         "business",
         "design",
+        "design-design",
         "marketing",
         "skills",
         "ux"
@@ -8601,6 +9451,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "image",
         "media",
         "skills"
       ]
@@ -8616,6 +9467,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "css",
         "design",
         "media",
         "skills",
@@ -8651,6 +9503,7 @@
       "categories": [
         "ai",
         "automation",
+        "publishing",
         "skills"
       ]
     },
@@ -8664,7 +9517,9 @@
       "updated_at": "2026-12-28T01:06:30Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "github",
         "skills"
       ]
     },
@@ -8693,8 +9548,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ecommerce",
+        "edge",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -8708,6 +9566,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "desktop",
         "skills"
       ]
     },
@@ -8722,6 +9581,7 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "developer",
         "skills"
       ]
     },
@@ -8752,8 +9612,12 @@
       "categories": [
         "ai",
         "design",
+        "image",
         "media",
-        "skills"
+        "photography",
+        "skills",
+        "space",
+        "typography"
       ]
     },
     {
@@ -8780,9 +9644,12 @@
       "updated_at": "2026-12-06T10:19:35Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
+        "api",
         "backend",
         "data",
+        "desktop",
         "mobile",
         "skills"
       ]
@@ -8800,6 +9667,8 @@
         "ai",
         "automation",
         "design",
+        "design-design",
+        "design-research",
         "research",
         "skills",
         "writing"
@@ -8816,8 +9685,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "editor",
         "media",
-        "skills"
+        "skills",
+        "video"
       ]
     },
     {
@@ -8848,6 +9719,8 @@
       "categories": [
         "ai",
         "design",
+        "illustration",
+        "recipes",
         "skills"
       ]
     },
@@ -8862,7 +9735,9 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "architecture",
         "data",
+        "infographic",
         "media",
         "skills",
         "web"
@@ -8907,9 +9782,12 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-documentation",
         "automation",
         "backend",
+        "documentation",
         "documents",
+        "github",
         "skills",
         "web",
         "writing"
@@ -8942,8 +9820,10 @@
       "categories": [
         "ai",
         "design",
+        "design-design",
         "skills",
-        "ui"
+        "ui",
+        "ui-design"
       ]
     },
     {
@@ -8956,6 +9836,7 @@
       "updated_at": "2026-12-25T00:33:53Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "backend",
         "skills"
@@ -8971,9 +9852,11 @@
       "updated_at": "2026-12-26T07:30:43Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "devops",
         "security",
+        "security-security",
         "skills",
         "writing"
       ]
@@ -8989,9 +9872,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "coach",
         "documents",
         "education",
-        "skills"
+        "skills",
+        "tutor"
       ]
     },
     {
@@ -9066,8 +9951,10 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "html",
         "mobile",
         "skills",
+        "travel",
         "web"
       ]
     },
@@ -9097,9 +9984,11 @@
       "kind": "repository",
       "categories": [
         "ai",
+        "ai-automation",
         "automation",
         "backend",
         "design",
+        "desktop",
         "skills"
       ]
     },
@@ -9129,11 +10018,14 @@
       "updated_at": "2026-12-29T16:15:29Z",
       "kind": "repository",
       "categories": [
+        "agents",
         "ai",
         "media",
         "research",
         "security",
-        "skills"
+        "security-security",
+        "skills",
+        "video"
       ]
     },
     {
@@ -9149,7 +10041,9 @@
         "ai",
         "automation",
         "marketing",
-        "skills"
+        "media",
+        "skills",
+        "social"
       ]
     },
     {
@@ -9178,6 +10072,8 @@
       "categories": [
         "ai",
         "backend",
+        "legal",
+        "legal-research",
         "research",
         "skills"
       ]

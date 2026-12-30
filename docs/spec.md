@@ -15,9 +15,11 @@ that drift out of sync when the upstream skill updates.
 ## Architecture
 - `data/skills.json` — canonical registry: one record per skill
   (name, description, source repo, path, URL, license, stars, updated_at, categories[]).
-- `data/taxonomy.json` — hierarchical category taxonomy (domain → subcategories).
-  Designed to grow past 1,000 leaf categories; a category page is generated only
-  when at least one skill belongs to it, so the repo never fills with empty folders.
+- `data/taxonomy.json` — **exactly 1,000 main categories, flat, no subcategories**
+  (Owner requirement, 2026-12-29). Built by `scripts/build_taxonomy.py` from curated
+  facet lists (domains, languages, frameworks, platforms, industries, professions,
+  activities, AI/data, game, design/media, science, security/devops, life) plus
+  compound topic pairs. One page per category is generated under `categories/`.
 - `scripts/discover.py` — discovers skills via the GitHub API (repository search
   by topic/keyword + code search for `SKILL.md`), parses YAML frontmatter
   (`name`, `description` per the Agent Skills specification), classifies, merges.
@@ -40,7 +42,8 @@ that drift out of sync when the upstream skill updates.
    `categories/ui.md`, generated from one canonical record. (tested)
 2. Re-running discovery + build is idempotent: no diff when nothing changed.
 3. The scheduled workflow updates the registry and category pages automatically.
-4. Taxonomy supports 1,000+ leaf categories without empty-page bloat.
+4. Taxonomy is exactly 1,000 flat main categories with no subcategories,
+   each with a generated page. (tested)
 5. No skill content is copied without a permissive license; attribution preserved.
 
 ## Owner decisions

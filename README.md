@@ -14,7 +14,7 @@ generated views, so a game-UI skill appears in both `game` and `ui`.
 
 ## ساختار / Layout
 - `data/skills.json` — رجیستری اصلی / canonical registry
-- `data/taxonomy.json` — درخت دسته‌بندی (قابل گسترش تا ۱۰۰۰+ دسته برگ)
+- `data/taxonomy.json` — درخت دسته‌بندی (دقیقاً ۱۰۰۰ دسته اصلی، بدون زیرشاخه)
 - `categories/` — صفحه‌های دسته، تولید خودکار / generated category pages
 - `INDEX.md` — فهرست همه دسته‌ها / all categories with counts
 - `scripts/discover.py` — کشف خودکار اسکیل‌ها از GitHub API

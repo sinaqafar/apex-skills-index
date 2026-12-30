@@ -3,64 +3,64 @@
 31 skill(s) in this category.
 
 - [agent-skills](https://github.com/uxuiprinciples/agent-skills) — Five SKILL.md files that give AI agents UX expertise: evaluate interfaces, detect UX smells, audit AI interfaces, check flows. For Cursor, Windsurf, Claude Code and kx
-  - Source: `uxuiprinciples/agent-skills` · License: UNKNOWN · Categories: `accessibility`, `ai`, `design`, `security`, `skills`, `ui`, `ux`
+  - Source: `uxuiprinciples/agent-skills` · License: UNKNOWN · Categories: `accessibility`, `agents`, `ai`, `design`, `security`, `skills`, `ui`, `ux`
 - [AI-Skills](https://github.com/MarcoNasi/AI-Skills) — A curated collection of  150+ specialized AI Skills for software development, frontend, backend, automation, UI/UX, SEO, and DevOps. Each skill encapsulates a focused capability: generating code, templates, scripts, and production-ready workflows.
-  - Source: `MarcoNasi/AI-Skills` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `devops`, `marketing`, `skills`, `ui`, `ux`, `web`
+  - Source: `MarcoNasi/AI-Skills` · License: NOASSERTION · Categories: `ai`, `ai-automation`, `ai-development`, `automation`, `backend`, `devops`, `frontend`, `marketing`, `seo`, `skills`, `ui`, `ui-automation`, `ui-development`, `ux`, `web`
 - [anti-slop](https://github.com/miqdadbadjuber/anti-slop) — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
   - Source: `miqdadbadjuber/anti-slop` · License: MIT · Categories: `accessibility`, `ai`, `design`, `skills`, `ui`, `writing`
 - [antialgorithm](https://github.com/mankidev/antialgorithm) — Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.
   - Source: `mankidev/antialgorithm` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `writing`
 - [appllama-skills](https://github.com/Appllama/appllama-skills) — A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.
-  - Source: `Appllama/appllama-skills` · License: MIT · Categories: `ai`, `design`, `mobile`, `skills`, `ui`, `web`
+  - Source: `Appllama/appllama-skills` · License: MIT · Categories: `ai`, `design`, `mobile`, `researcher`, `skills`, `ui`, `web`
 - [awesome-agent-skills](https://github.com/MertGedik35/awesome-agent-skills) — Open discovery index for Agent Skills: individual skills across upstream repositories and categories, index-only with links to original publishers.
   - Source: `MertGedik35/awesome-agent-skills` · License: UNKNOWN · Categories: `ai`, `game`, `research`, `skills`, `ui`
 - [awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) — 3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com
-  - Source: `aicodedecode/awesome-muse-skills` · License: MIT · Categories: `ai`, `automation`, `productivity`, `research`, `skills`, `ui`
+  - Source: `aicodedecode/awesome-muse-skills` · License: MIT · Categories: `agents`, `ai`, `automation`, `productivity`, `research`, `skills`, `ui`
 - [better-design](https://github.com/Moddingflow/better-design) — UI/UX and frontend design skill for AI coding agents: Codex, Claude Code, Cursor. Art direction, DESIGN.md, design tokens, motion, accessibility, and real interface validation.
-  - Source: `Moddingflow/better-design` · License: MIT · Categories: `accessibility`, `ai`, `design`, `game`, `skills`, `ui`, `ux`, `web`
+  - Source: `Moddingflow/better-design` · License: MIT · Categories: `accessibility`, `agents`, `ai`, `ai-accessibility`, `ai-design`, `design`, `design-accessibility`, `design-design`, `frontend`, `game`, `skills`, `ui`, `ui-accessibility`, `ui-design`, `ux`, `web`
 - [cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui) — An agent skill that directs websites and apps the way films are made: cast a director, write a shot list, shoot it, screen the rendered frames. For Claude Code, Codex and any agent. 讓 AI 像導演一樣拍網站與後台。Live demos: cinematicskill.com
   - Source: `akseolabs-seo/cinematic-ui` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `web`
 - [Claude-Skills](https://github.com/borghei/Claude-Skills) — 411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.
-  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `business`, `design`, `marketing`, `research`, `skills`, `ui`, `ux`, `writing`
+  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `agents`, `ai`, `ai-design`, `ai-research`, `automation`, `backend`, `business`, `design`, `design-design`, `design-research`, `engineering`, `level-design`, `marketing`, `marketing-design`, `python`, `research`, `skills`, `ui`, `ui-design`, `ui-research`, `ux`, `writing`
 - [continuity-craft](https://github.com/WoYun520/continuity-craft) — 56 live 60fps UI continuity studies in WebGL2, Canvas, SVG & CSS + bilingual Agent Skill (SKILL.md) for Claude Code, Cursor, Codex & Antigravity.
-  - Source: `WoYun520/continuity-craft` · License: UNKNOWN · Categories: `ai`, `design`, `media`, `skills`, `ui`, `web`
+  - Source: `WoYun520/continuity-craft` · License: UNKNOWN · Categories: `ai`, `css`, `design`, `media`, `skills`, `ui`, `web`
 - [design-dna](https://github.com/zanwei/design-dna) — Turn reference UIs (images, screenshots, URLs) into quantified Design DNA JSON—tokens, qualitative style, visual effects—then generate matching UI from your content.
-  - Source: `zanwei/design-dna` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`
+  - Source: `zanwei/design-dna` · License: MIT · Categories: `ai`, `design`, `design-design`, `skills`, `ui`, `ui-design`
 - [design-extract](https://github.com/Manavarya09/design-extract) — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.
-  - Source: `Manavarya09/design-extract` · License: MIT · Categories: `accessibility`, `ai`, `backend`, `design`, `mobile`, `security`, `skills`, `testing`, `ui`, `web`
+  - Source: `Manavarya09/design-extract` · License: MIT · Categories: `accessibility`, `ai`, `android`, `backend`, `chrome`, `chrome-extension`, `css`, `design`, `design-design`, `flutter`, `health`, `ios`, `mobile`, `security`, `shadcn`, `skills`, `tailwind`, `testing`, `ui`, `ui-design`, `web`, `wordpress`
 - [draw-ui](https://github.com/oil-oil/draw-ui) — UI design & mockup skill for Claude Code & Codex, from screenshot to code. 帮你出 UI 设计稿并还原成页面。
-  - Source: `oil-oil/draw-ui` · License: UNKNOWN · Categories: `ai`, `design`, `media`, `skills`, `ui`
+  - Source: `oil-oil/draw-ui` · License: UNKNOWN · Categories: `ai`, `design`, `design-design`, `media`, `skills`, `ui`, `ui-design`
 - [extract-design-system](https://github.com/arvindrk/extract-design-system) — Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claude, Cursor, Codex) and standalone CLI.
-  - Source: `arvindrk/extract-design-system` · License: MIT · Categories: `ai`, `automation`, `design`, `security`, `skills`, `testing`, `ui`, `web`
+  - Source: `arvindrk/extract-design-system` · License: MIT · Categories: `ai`, `ai-design`, `automation`, `css`, `design`, `design-design`, `security`, `skills`, `testing`, `typography`, `ui`, `web`
 - [google-maps-scraper](https://github.com/gosom/google-maps-scraper) — Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.
-  - Source: `gosom/google-maps-scraper` · License: MIT · Categories: `ai`, `backend`, `business`, `skills`, `ui`, `web`
+  - Source: `gosom/google-maps-scraper` · License: MIT · Categories: `ai`, `api`, `backend`, `business`, `skills`, `ui`, `web`
 - [huashu-design](https://github.com/alchaincyf/huashu-design) — Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
-  - Source: `alchaincyf/huashu-design` · License: MIT · Categories: `ai`, `design`, `documents`, `media`, `skills`, `ui`, `ux`, `web`
+  - Source: `alchaincyf/huashu-design` · License: MIT · Categories: `ai`, `app-design`, `design`, `design-design`, `documents`, `html`, `media`, `skills`, `ui`, `ux`, `web`
 - [hyperskills](https://github.com/hyperb1iss/hyperskills) — Agent skills for the things strong models still get wrong. For Claude Code, Codex, and any agent that reads SKILL.md, with evals in the repo and the ties published too.
   - Source: `hyperb1iss/hyperskills` · License: MIT · Categories: `ai`, `skills`, `ui`
 - [noodle](https://github.com/noodle-rest/noodle) — A REST Client where the Repository is the Workspace
   - Source: `noodle-rest/noodle` · License: Apache-2.0 · Categories: `ai`, `backend`, `skills`, `ui`
 - [notebooklm-py](https://github.com/teng-lin/notebooklm-py) — Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.
-  - Source: `teng-lin/notebooklm-py` · License: MIT · Categories: `ai`, `backend`, `skills`, `ui`, `web`
+  - Source: `teng-lin/notebooklm-py` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `gemini-api`, `python`, `skills`, `ui`, `web`
 - [oil-ui](https://github.com/oil-oil/oil-ui) — UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。
-  - Source: `oil-oil/oil-ui` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `ux`, `web`
+  - Source: `oil-oil/oil-ui` · License: MIT · Categories: `agents`, `ai`, `ai-design`, `design`, `design-design`, `skills`, `ui`, `ui-design`, `ux`, `web`
 - [open-agent-hub](https://github.com/guanyang/open-agent-hub) — A lightweight, zero-dependency CLI tool to manage and activate capabilities for AI coding assistants (such as Claude Code, Cursor, Trae, etc.).
   - Source: `guanyang/open-agent-hub` · License: MIT · Categories: `ai`, `design`, `productivity`, `skills`, `ui`, `ux`
 - [open-design](https://github.com/nexu-io/open-design) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
-  - Source: `nexu-io/open-design` · License: Apache-2.0 · Categories: `ai`, `design`, `skills`, `ui`
+  - Source: `nexu-io/open-design` · License: Apache-2.0 · Categories: `agents`, `ai`, `ai-design`, `design`, `design-design`, `skills`, `ui`
 - [paper-search-pro](https://github.com/O0000-code/paper-search-pro) — Academic literature discovery as a Skill — Claude Code · Codex · any agent that loads SKILL.md. Five sources · four tiers · single-file Shadcn report.
-  - Source: `O0000-code/paper-search-pro` · License: Apache-2.0 · Categories: `ai`, `research`, `skills`, `ui`
+  - Source: `O0000-code/paper-search-pro` · License: Apache-2.0 · Categories: `ai`, `research`, `shadcn`, `skills`, `ui`
 - [product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) — Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2: use with Claude Opus 5.5.
-  - Source: `AbubakrChan/product-launch-motion` · License: MIT · Categories: `ai`, `design`, `marketing`, `media`, `skills`, `testing`, `ui`, `web`
+  - Source: `AbubakrChan/product-launch-motion` · License: MIT · Categories: `ai`, `design`, `fps`, `marketing`, `media`, `skills`, `testing`, `ui`, `web`
 - [qiaomu-design](https://github.com/joeseesun/qiaomu-design) — 偏执型设计顾问：反 AI 味设计 + 风格试衣间 + 58 站设计系统库的 Claude Code Skill | Opinionated design advisor for Claude Code: anti-generic UI, style fitting room, 58 real-site design systems.
-  - Source: `joeseesun/qiaomu-design` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `web`
+  - Source: `joeseesun/qiaomu-design` · License: MIT · Categories: `ai`, `ai-design`, `design`, `design-design`, `design-systems`, `skills`, `ui`, `ui-design`, `web`
 - [taste-skill](https://github.com/Leonxlnx/taste-skill) — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-  - Source: `Leonxlnx/taste-skill` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `web`
+  - Source: `Leonxlnx/taste-skill` · License: MIT · Categories: `agents`, `ai`, `design`, `skills`, `ui`, `web`
 - [tinte](https://github.com/Railly/tinte) — Compile your design system into an Agent Plugin. Extract an identity from any reference, emit SKILL.md + tokens.css, lint what bypasses your tokens.
-  - Source: `Railly/tinte` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `web`
+  - Source: `Railly/tinte` · License: MIT · Categories: `ai`, `css`, `design`, `design-design`, `skills`, `ui`, `web`
 - [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-  - Source: `nextlevelbuilder/ui-ux-pro-max-skill` · License: MIT · Categories: `ai`, `design`, `mobile`, `skills`, `ui`, `ux`, `web`
+  - Source: `nextlevelbuilder/ui-ux-pro-max-skill` · License: MIT · Categories: `ai`, `ai-design`, `design`, `design-design`, `mobile`, `skills`, `ui`, `ui-design`, `ux`, `web`
 - [unslop-anything](https://github.com/erkamyaman/unslop-anything) — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
-  - Source: `erkamyaman/unslop-anything` · License: MIT · Categories: `accessibility`, `ai`, `mobile`, `skills`, `ui`, `ux`, `web`
+  - Source: `erkamyaman/unslop-anything` · License: MIT · Categories: `accessibility`, `ai`, `mobile`, `mobile-ui`, `mobile-web`, `skills`, `ui`, `ux`, `web`
 - [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) — Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build instead of taking the agent's word for it.
-  - Source: `plugin87/ux-ui-agent-skills` · License: MIT · Categories: `accessibility`, `ai`, `design`, `skills`, `ui`, `ux`, `web`
+  - Source: `plugin87/ux-ui-agent-skills` · License: MIT · Categories: `accessibility`, `ai`, `design`, `design-design`, `design-systems`, `skills`, `ui`, `ui-design`, `ux`, `web`
