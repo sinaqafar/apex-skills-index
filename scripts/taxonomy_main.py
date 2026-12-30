@@ -1,0 +1,102 @@
+"""Main branches only (owner correction 2026-12-30).
+
+Categories are ONLY top-level general branches -- no sub-branches at all.
+Biology, physics, chemistry etc. are not categories; they all belong to the
+single main branch "science". Audiobook belongs to "audio". Every known
+sub-topic word maps to exactly one main branch below; a skill can still
+belong to several main branches at once (game + ui).
+"""
+
+GROUPS: dict[str, str] = {
+    "ui": "ui interface usability responsiveness layout grid wireframe prototype mockup component icon thumbnail banner",
+    "ux": "ux",
+    "design": "design typography illustration graphic concept digital pixel vector color palette style visual figma sketch invision framer webflow lettering calligraphy collage jewelry textile weaving knitting crocheting sewing embroidery quilting leatherwork papercraft origami scrapbooking pottery ceramics glassblowing woodworking metalworking designer illustrator",
+    "game": "game gameplay puzzle platformer racing fighting shooter horror survival sandbox roguelike metroidvania clicker stealth mmo moba fps tps rts esports voxel storyboard quest loot crafting dungeon boss guild clan mod tournament multiplayer singleplayer coop pvp pve leaderboard achievement adventure roleplaying strategy simulation indie vr ar speed tower defense card board party battle city farming dating gamer unity unreal godot phaser pixijs threejs babylonjs blender",
+    "web": "web browser internet website html css sass less angular svelte react vue nextjs nuxt remix astro gatsby hugo jekyll wordpress drupal joomla ghost frontend",
+    "mobile": "mobile ios android swift kotlin flutter ionic capacitor cordova xamarin maui smartwatch wearable",
+    "backend": "backend server microservices monolith runtime framework library sdk",
+    "frontend": "frontend tailwind bootstrap chakra shadcn",
+    "database": "database sql postgres mysql mongodb sqlite mariadb cassandra dynamodb redis schema migration backup storage elasticsearch solr lucene",
+    "ai": "ai llm rag prompting chatbot transformer embedding quantization lora ocr diffusion drone generation synthesis recognition detection segmentation tracking classification regression prediction inpainting outpainting colorization rigging tensorflow pytorch keras huggingface langchain llamaindex ollama vllm whisper machine learning intelligence vector semantic anomaly reinforcement",
+    "data": "data analytics telemetry dataset graph tree algorithm recursion sorting stack heap trie schema2 spark hadoop airflow dbt snowflake bigquery redshift databricks tableau powerbi looker metabase",
+    "devops": "devops docker kubernetes terraform ansible jenkins puppet vagrant packer consul vault prometheus grafana sentry datadog pagerduty deployment infrastructure container virtualization orchestration serverless scaling monitoring logging alerting tracing profiling benchmarking sysadmin zabbix nagios splunk nginx apache",
+    "security": "security privacy encryption authentication authorization identity password token session cookie firewall vpn oauth jwt sbom soc siem forensics cryptography fraud spam moderation",
+    "testing": "testing debugging refactoring validation",
+    "automation": "automation workflow scraping crawling parsing converting formatting sanitizing encrypting hashing signing compressing transcoding scheduling queue messaging realtime offline synchronization replication sharding partitioning",
+    "document": "document documentation presentation resume portfolio pdf",
+    "writing": "writing copywriting blogging newsletter proofreading scriptwriting storytelling journaling editor author writer poet copywriter",
+    "marketing": "marketing advertising branding sales seo crm pricing conversion affiliate influencer growth lead campaign",
+    "business": "business entrepreneurship startup management strategy operations compensation benefit culture diversity inclusion hr recruiting hiring onboarding training payroll invoicing budgeting procurement inventory marketplace agency outsourcing franchising retail wholesale utility telecommunication founder investor owner manager planner consultant freelancer",
+    "media": "media streaming podcast newsletter2 blogging2 broadcasting publishing journalism radio television cinema entertainment streamer podcaster creator journalist",
+    "accessibility": "accessibility",
+    "education": "education learning teaching teacher tutor student training2 school university course exam study",
+    "productivity": "productivity planning brainstorming prototyping2 retrospective task note habit goal jira confluence trello asana notion obsidian evernote todoist",
+    "research": "research researcher discovery search relevance recommendation personalization indexing ranking",
+    "skill": "skill",
+    "health": "health healthcare wellness medical disease disorder symptom diagnosis treatment therapy surgery rehabilitation prevention screening vaccine vitamin pain sleep hearing allergy anxiety arthritis asthma asthma2 autism cancer cardiovascular dementia depression diabetes dialysis disability dosage emergency epilepsy fatigue fever fracture headache hepatitis hypertension immunity infection inflammation influenza injury insomnia kidney liver lung malaria measles melanoma menopause migraine obesity osteoporosis pneumonia prognosis respiratory schizophrenia seizure stroke thyroid tuberculosis tumor wound doctor nurse surgeon dentist pharmacist veterinarian optometrist physiotherapist dietitian paramedic therapist psychologist psychiatrist anatomy physiology pathology toxicology radiology cardiology neurology dermatology ophthalmology pediatrics geriatrics oncology hematology endocrinology gastroenterology nephrology pulmonology rheumatology urology gynecology obstetrics dentistry optometry physiotherapy psychology psychiatry pharmaceuticals biotechnology",
+    "travel": "travel tourism hospitality restaurant airline hotel flight itinerary",
+    "home": "home gardening cleaning furniture minimalism lifestyle",
+    "finance": "finance accounting auditing banking insurance payment trading mortgage loan contract2 bookkeeping taxation investing budget capital certificate commission commodity company competition corporate cost credit currency debt deficit demand deposit derivative discount dividend employee employer enterprise equity escrow estate exchange expense export fiscal franchise futures governance grant growth hedging import income inflation interest investment invoice lease lending liability lien liquidity loss market merger monopoly options partnership pension permit profit property proposal prospect purchasing quota receipt recession refund regulation rent resource retirement revenue risk royalty salary savings securities shareholder share subsidy supply tariff tender transaction treasury unemployment union valuation venture wage warranty accountant trader investor2",
+    "legal": "legal lawyer trademark patent copyright licensing litigation arbitration mediation compliance",
+    "science": "science physics chemistry biology astronomy geology meteorology oceanography ecology evolution genetics neuroscience sociology anthropology archaeology linguistics mathematics statistics probability calculus algebra geometry topology combinatorics relativity thermodynamics electromagnetism optics acoustics astrophysics cosmology paleontology botany zoology microbiology immunology pharmacology epidemiology economics aerodynamics bacteriology cartography climatology cognition crystallography cybernetics cytology demography econometrics electrochemistry embryology entomology epigenetics ergonomics ethnography geochemistry geodesy geophysics glaciology herpetology histology horticulture hydrology ichthyology kinesiology limnology logic mammalogy mineralogy morphology mycology nanotechnology ornithology osteology parasitology petrology phonetics photochemistry planetology pneumatics primatology proteomics psychometrics seismology semantics semiotics spectroscopy stratigraphy syntax systematics taxonomy tectonics trigonometry virology vulcanology biochemistry biophysics bioengineering biomechanics bioinformatics genomics scientist mathematician physicist chemist biologist geologist astronomer historian philosopher",
+    "engineering": "engineering engineer technician mechanic electrician plumber carpenter mason roofer welder machinist",
+    "cloud": "cloud aws azure gcp vercel netlify cloudflare heroku railway render digitalocean linode vultr",
+    "api": "api grpc graphql webhook",
+    "agent": "agent",
+    "programming": "programming software code developer programmer python javascript typescript java csharp cpp c rust go ruby php swift2 kotlin2 scala haskell elixir erlang clojure lua perl r matlab julia dart groovy powershell bash solidity move cairo zig nim crystal ocaml fsharp vbnet assembly fortran cobol lisp scheme racket prolog deno bun wasm webassembly django flask fastapi rails laravel symfony spring express nestjs fastify hono trpc prisma drizzle supabase firebase appwrite pocketbase strapi sanity contentful electron tauri qt gtk pwa vscode intellij pycharm webstorm androidstudio xcode compiler interpreter parser lexer assembler linker debugger emulator simulator",
+    "hardware": "hardware iot arduino esp32 arm x86 desktop wearable2 smartwatch2 kernel driver firmware",
+    "network": "network networking internet2 protocol routing switching proxy gateway dns dhcp nat tls ssh ftp smtp http https websocket mqtt kafka rabbitmq",
+    "app": "app application",
+    "language": "language translation localization internationalization subtitle grammar vocabulary pronunciation conversation listening speaking reading translator persian english arabic french german spanish italian portuguese russian chinese japanese korean hindi urdu turkish dutch swedish norwegian danish finnish polish czech slovak hungarian romanian bulgarian greek hebrew thai vietnamese indonesian malay filipino bengali tamil telugu marathi gujarati punjabi kannada malayalam sinhala nepali pashto kurdish azerbaijani uzbek kazakh kyrgyz tajik turkmen georgian armenian ukrainian belarusian lithuanian latvian estonian croatian serbian bosnian albanian macedonian slovenian icelandic irish welsh catalan basque galician swahili amharic hausa yoruba igbo zulu xhosa somali",
+    "music": "music song composition beatmaking mixing mastering piano guitar violin cello viola flute clarinet oboe bassoon trumpet trombone horn tuba saxophone drum percussion harp organ accordion harmonica banjo mandolin ukulele oud tar setar santur daf tonbak ney kamancheh dutar tanbur rabab sitar tabla mridangam veena sarod bansuri harmonium musician singer composer conductor",
+    "video": "video film videography cinematography filmmaking directing producing acting screenwriting director producer actor videographer",
+    "image": "image photography photographer photo",
+    "audio": "audio speech voice audiobook sound",
+    "animation": "animation animator animating rendering upscaling",
+    "robotics": "robotics robot",
+    "blockchain": "blockchain crypto",
+    "ecommerce": "ecommerce shopify magento woocommerce prestashop checkout billing subscription marketplace2 stripe paypal gumroad patreon substack medium",
+    "social": "social discord telegram whatsapp signal slack zoom teams meet webex skype influencer2",
+    "communication": "communication conversation2 messaging2",
+    "sports": "sports football basketball volleyball handball tennis badminton squash golf hockey rugby cricket baseball softball boxing wrestling judo karate taekwondo fencing archery shooting diving surfing sailing rowing kayaking climbing mountaineering skiing snowboarding skating marathon triathlon gymnastics weightlifting powerlifting bodybuilding pilates chess poker motorsport formula rally motocross skateboarding coach athlete",
+    "fitness": "fitness yoga running swimming hiking camping hunting",
+    "nutrition": "nutrition nutritionist diet",
+    "parenting": "parenting pregnancy childcare eldercare baby child",
+    "pet": "pet dog cat horse bird reptile amphibian insect butterfly bee ant spider snake lion tiger elephant giraffe zebra monkey panda koala kangaroo penguin owl eagle wolf bear deer rabbit turtle frog shark whale dolphin octopus jellyfish coral",
+    "fashion": "fashion beauty",
+    "film": "film2 cinema2 anime manga theater opera ballet",
+    "photography": "photography2",
+    "illustration": "illustration2",
+    "typography": "typography2",
+    "geography": "geography iran iraq turkey egypt saudi qatar kuwait oman bahrain jordan lebanon syria yemen israel palestine afghanistan pakistan india bangladesh nepal bhutan srilanka maldives china japan korea taiwan mongolia vietnam thailand laos cambodia myanmar malaysia singapore indonesia philippines brunei australia fiji samoa tonga vanuatu solomon papua germany france italy spain portugal britain ireland netherlands belgium luxembourg switzerland austria poland czechia slovakia hungary romania bulgaria greece croatia serbia bosnia albania macedonia montenegro slovenia ukraine belarus lithuania latvia estonia finland sweden norway denmark iceland russia georgia armenia azerbaijan kazakhstan uzbekistan turkmenistan kyrgyzstan tajikistan canada mexico guatemala honduras nicaragua costarica panama cuba jamaica haiti bahamas barbados trinidad colombia venezuela ecuador peru bolivia paraguay uruguay argentina chile brazil guyana suriname morocco algeria tunisia libya sudan ethiopia eritrea djibouti somalia kenya tanzania uganda rwanda burundi mozambique zambia zimbabwe botswana namibia angola nigeria ghana cameroon senegal mali burkina niger chad gabon congo madagascar mauritius seychelles comoros usa europe asia africa oceania",
+    "history": "history",
+    "philosophy": "philosophy ethics aesthetics metaphysics epistemology logic2",
+    "religion": "religion theology mythology folklore",
+    "nature": "nature environment climate flower rose tulip sunflower orchid cactus mushroom herb spice vegetable fruit grain tree",
+    "food": "food cooking recipe chef baker rice wheat corn potato tomato onion garlic pepper cucumber carrot apple banana orange grape strawberry lemon mango pineapple avocado coffee tea chocolate honey milk cheese bread pasta pizza burger sushi kebab salad soup dessert cake",
+    "environment": "environment2 climate2 energy",
+    "space": "space",
+    "aviation": "aviation airline2 pilot",
+    "automotive": "automotive mechanic2",
+    "marine": "marine sailor fishing hunting2",
+    "agriculture": "agriculture forestry farmer",
+    "construction": "construction architecture architect plumbing landscaping carpenter2 mason2 roofer2 welder2",
+    "architecture": "architecture2",
+    "manufacturing": "manufacturing mining",
+    "logistics": "logistics shipping warehousing transportation driver",
+    "government": "government military nonprofit charity soldier police",
+    "literature": "literature novel poetry fiction nonfiction biography memoir essay criticism rhetoric prose drama comedy tragedy satire romance mystery thriller fantasy",
+    "art": "art painting sculpture drawing sketching watercolor oilpainting artist painter sculptor gallery exhibition museum",
+    "theater": "theater2 opera2 ballet2 dance dancer singer2",
+    "relationship": "relationship dating marriage divorce",
+    "lifestyle": "lifestyle2 mindfulness meditation minimalism2",
+    "technology": "technology",
+}
+
+MAIN_CATEGORIES = list(GROUPS.keys())
+
+MAIN_MAP: dict[str, str] = {}
+for _main, _words in GROUPS.items():
+    MAIN_MAP[_main] = _main
+    for _w in _words.split():
+        MAIN_MAP.setdefault(_w.rstrip("0123456789"), _main)

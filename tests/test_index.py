@@ -42,12 +42,14 @@ def test_taxonomy_is_general_flat_main_categories():
     path = Path(__file__).resolve().parent.parent / "data" / "taxonomy.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     cats = [c["id"] for c in data["categories"]]
-    assert len(cats) >= 1500
+    assert 50 <= len(cats) <= 200
     assert len(set(cats)) == len(cats)
     assert all("/" not in c for c in cats)  # no subcategories
     assert all("-" not in c for c in cats)  # no compound topics
     assert all("parent" not in c for c in data["categories"])
     assert "game" in cats and "ui" in cats
+    assert "science" in cats and "biology" not in cats and "physics" not in cats
+    assert "audio" in cats and "audiobook" not in cats
 
 
 def test_classifier_is_multi_label_not_single():

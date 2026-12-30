@@ -171,7 +171,9 @@ def canonical_category(word: str) -> str | None:
         singular = word[:-2]
     elif word.endswith("s") and not word.endswith(("ss", "us", "is", "ics")):
         singular = word[:-1]
-    return _ALIASES.get(singular, singular)
+    singular = _ALIASES.get(singular, singular)
+    from taxonomy_main import MAIN_MAP
+    return MAIN_MAP.get(singular)
 
 
 def classify(name: str, description: str = "", topics: list[str] | None = None) -> list[str]:

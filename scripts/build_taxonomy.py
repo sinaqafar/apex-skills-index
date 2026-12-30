@@ -229,49 +229,20 @@ portability interoperability extensibility modularity reusability testability de
 
 
 def build_categories() -> list[str]:
-    """Base facets + curated general topics; compound concatenations removed."""
-    from taxonomy_general import GENERAL
-    seen: list[str] = []
-    for facet in FACETS:
-        for cat in facet:
-            if "-" in cat or "/" in cat:
-                continue
-            if cat not in seen:
-                seen.append(cat)
-    words = set(seen) | set(GENERAL)
-    def is_compound(w: str) -> bool:
-        return any(w[:i] in words and w[i:] in words
-                   for i in range(3, len(w) - 2))
-    for cat in GENERAL:
-        if "-" in cat or "/" in cat or cat in seen or is_compound(cat):
-            continue
-        seen.append(cat)
-    from classify import canonical_category
-    canonical: list[str] = []
-    extra_general = """learning intelligence language voice tool search quality style
-        color sound art visual novel card board party battle city farming dating
-        indie vr ar technology machine detection recognition evaluation vector
-        semantic anomaly medical drug discovery material weather fraud spam
-        moderation maintenance inspection motion graphic concept digital pixel
-        palette quest engine behavior monetization tower defense speed manager
-        planner trainer owner creator analyst cookie trie headache potato
-        tomato mango wolf cactus alzheimer tree""".split()
-    for cat in seen + ["app", "agent", "skill"] + extra_general:
-        canon = canonical_category(cat)
-        if canon and canon not in canonical:
-            canonical.append(canon)
-    return canonical
+    """Main branches only: science (not biology/physics), audio (not audiobook)."""
+    from taxonomy_main import MAIN_CATEGORIES
+    return list(MAIN_CATEGORIES)
 
 
 def main() -> None:
     categories = build_categories()
-    assert len(categories) >= 1500, len(categories)
+    assert 50 <= len(categories) <= 200, len(categories)
     assert len(set(categories)) == len(categories)
     assert all("/" not in c for c in categories), "flat only: no subcategories"
     out = {
-        "version": 4,
+        "version": 5,
         "structure": "flat",
-        "note": "General main topics only (like game, ui), flat, no subcategories, no compound topics. A skill may belong "
+        "note": "Main branches only (science, not biology/physics; audio, not audiobook), flat, no subcategories, no compound topics. A skill may belong "
                 "to many categories at once (multi-label): a game-UI skill is in "
                 "both 'game' and 'ui'.",
         "count": len(categories),
