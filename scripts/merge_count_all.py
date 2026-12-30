@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def main() -> None:
     by_repo: dict[str, dict] = {}
-    for path in sorted((ROOT / "artifacts").rglob("results.jsonl")):
+    for path in sorted(ROOT.glob("artifacts*/**/results.jsonl")):
         for line in path.read_text(encoding="utf-8").splitlines():
             if not line.strip():
                 continue

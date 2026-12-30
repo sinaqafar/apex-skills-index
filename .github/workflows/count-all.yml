@@ -15,6 +15,9 @@ on:
       slices:
         description: 'Optional JSON list of {"start","end"} ranges to count instead of auto-slicing (for rerunning failed shards)'
         default: ""
+      failed_run_id:
+        description: Optional previous run ID; rerun only its failed shard ranges
+        default: ""
 
 permissions:
   contents: write
@@ -29,9 +32,28 @@ jobs:
         env:
           SHARDS: ${{ inputs.shards }}
           SLICES: ${{ inputs.slices }}
+          FAILED_RUN_ID: ${{ inputs.failed_run_id }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
-          import datetime as dt, json, os
+          import datetime as dt, json, os, re, urllib.request
+          if os.environ.get("FAILED_RUN_ID"):
+              slices = []
+              for page in (1, 2, 3):
+                  url = (f"https://api.github.com/repos/${{ github.repository }}"
+                         f"/actions/runs/{os.environ['FAILED_RUN_ID']}/jobs?per_page=100&page={page}")
+                  req = urllib.request.Request(url, headers={
+                      "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                      "User-Agent": "apex-skills-index"})
+                  jobs = json.loads(urllib.request.urlopen(req, timeout=30).read())["jobs"]
+                  for j in jobs:
+                      m = re.match(r"count \((\d{4}-\d{2}-\d{2}), (\d{4}-\d{2}-\d{2})\)", j["name"])
+                      if j["conclusion"] == "failure" and m:
+                          slices.append({"start": m.group(1), "end": m.group(2)})
+              print(f"rerunning {len(slices)} failed slices")
+              with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+                  fh.write("matrix=" + json.dumps({"include": slices}) + "\n")
+              raise SystemExit
           if os.environ.get("SLICES"):
               slices = json.loads(os.environ["SLICES"])
               with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
@@ -87,6 +109,13 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           path: artifacts
+      - name: Download artifacts from previous run
+        if: inputs.failed_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          path: artifacts-prev
+          run-id: ${{ inputs.failed_run_id }}
+          github-token: ${{ github.token }}
       - name: Merge shard results
         env:
           SUMMARY_FILE: ${{ inputs.slices && 'count-all-summary-partial.json' || 'count-all-summary.json' }}
@@ -97,4 +126,5 @@ jobs:
           git config user.email "actions@github.com"
           git add data/count-all-summary*.json
           git diff --cached --quiet || git commit -m "data: count-all summary from sharded collectors"
+          git pull --rebase origin main || true
           git push
