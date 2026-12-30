@@ -7,13 +7,13 @@ belongs to several topics must appear in **every** relevant category: a game-UI
 skill appears in both `game` and `ui`.
 
 ## Key design decision: one canonical record, many generated views
-A skill is stored **once** in `data/skills.json` with a list of category tags.
+A skill is stored **once** in `data/skills.json.gz` with a list of category tags.
 Category pages under `categories/` are **generated views** of that single record.
 This gives true multi-category placement (game + ui) without duplicated copies
 that drift out of sync when the upstream skill updates.
 
 ## Architecture
-- `data/skills.json` — canonical registry: one record per skill
+- `data/skills.json.gz` — canonical registry: one record per skill
   (name, description, source repo, path, URL, license, stars, updated_at, categories[]).
 - `data/taxonomy.json` — **general main categories, flat, no subcategories,
   and no compound topics** (Owner requirements, 2026-12-29). There is no

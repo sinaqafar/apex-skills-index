@@ -4,7 +4,7 @@
 An auto-updating index of AI agent skills with **multi-label categories**.
 
 ## ایده اصلی / Core idea
-هر اسکیل فقط **یک رکورد** در `data/skills.json` دارد، اما می‌تواند در چند دسته باشد.
+هر اسکیل فقط **یک رکورد** در `data/skills.json.gz` دارد، اما می‌تواند در چند دسته باشد.
 صفحه‌های `categories/` به‌صورت خودکار از همان یک رکورد ساخته می‌شوند؛
 پس اسکیلِ «game UI» هم در `categories/game.md` هست، هم در `categories/ui.md` —
 بدون کپی تکراری و بدون ناهماهنگی هنگام آپدیت.
@@ -13,7 +13,7 @@ Each skill has **one canonical record** but many categories. Category pages are
 generated views, so a game-UI skill appears in both `game` and `ui`.
 
 ## ساختار / Layout
-- `data/skills.json` — رجیستری اصلی / canonical registry
+- `data/skills.json.gz` — رجیستری اصلی / canonical registry
 - `data/taxonomy.json` — درخت دسته‌بندی (دقیقاً ۱۰۰۰ دسته اصلی، بدون زیرشاخه)
 - `categories/` — صفحه‌های دسته، تولید خودکار / generated category pages
 - `INDEX.md` — فهرست همه دسته‌ها / all categories with counts

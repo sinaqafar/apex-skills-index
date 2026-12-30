@@ -1,6 +1,6 @@
 """Generate category pages + INDEX.md from the canonical registry.
 
-One canonical record per skill in data/skills.json; every category in its
+One canonical record per skill in data/skills.json.gz; every category in its
 `categories` list gets the skill on its generated page (multi-category views,
 no duplicated copies). Pages are generated only for populated categories.
 """
@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def load_skills(path: Path | None = None) -> list[dict]:
-    path = path or ROOT / "data" / "skills.json"
-    return json.loads(path.read_text(encoding="utf-8"))["skills"]
+    from registry_io import load_registry
+    return load_registry(path)
 
 
 def category_filename(category: str) -> str:

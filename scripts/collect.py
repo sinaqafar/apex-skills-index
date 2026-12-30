@@ -103,7 +103,8 @@ def main() -> None:
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
 
-    records = json.loads((ROOT / "data" / "skills.json").read_text(encoding="utf-8"))["skills"]
+    from registry_io import load_registry
+    records = load_registry()
     shard_records = [r for i, r in enumerate(records) if i % args.shards == args.shard]
     if args.limit:
         shard_records = shard_records[:args.limit]

@@ -1,4 +1,4 @@
-"""Discover agent skills on GitHub and merge them into data/skills.json.
+"""Discover agent skills on GitHub and merge them into data/skills.json.gz.
 
 Sources (GitHub REST API, stdlib only):
   1. Repository search by topic/keyword (agent-skills, claude-skills, SKILL.md).
@@ -97,12 +97,11 @@ def merge(existing: list[dict], discovered: list[dict]) -> list[dict]:
 
 
 def main() -> None:
-    path = ROOT / "data" / "skills.json"
-    existing = json.loads(path.read_text(encoding="utf-8"))["skills"] if path.exists() else []
+    from registry_io import REGISTRY, load_registry, save_registry
+    existing = load_registry() if REGISTRY.exists() else []
     discovered = discover_repositories()
     merged = merge(existing, discovered)
-    path.write_text(json.dumps({"skills": merged}, ensure_ascii=False, separators=(",", ":")) + "\n",
-                    encoding="utf-8")
+    save_registry(merged)
     print(f"Discovered {len(discovered)} repositories; registry now holds {len(merged)} records.")
 
 

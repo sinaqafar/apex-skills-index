@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "apex-skills-bot"
           git config user.email "actions@github.com"
-          git add data/skills.json categories/ INDEX.md
+          git add data/skills.json.gz categories/ INDEX.md
           if git diff --cached --quiet; then
             echo "No changes; nothing to commit."
           else

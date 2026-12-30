@@ -1,4 +1,4 @@
-"""Build the canonical registry (data/skills.json) from shard artifacts.
+"""Build the canonical registry (data/skills.json.gz) from shard artifacts.
 
 Reads repos.jsonl (search metadata) and results.jsonl (SKILL.md counts)
 from every shard artifact, deduplicates by source_repo, classifies each
@@ -33,9 +33,9 @@ def main() -> None:
                 if prev is None or (prev["error"] and not rec["error"]):
                     counts[rec["source_repo"]] = rec
     existing: dict[str, dict] = {}
-    registry_path = ROOT / "data" / "skills.json"
-    if registry_path.exists():
-        for rec in json.loads(registry_path.read_text(encoding="utf-8"))["skills"]:
+    from registry_io import REGISTRY, load_registry, save_registry
+    if REGISTRY.exists():
+        for rec in load_registry():
             existing[rec["source_repo"]] = rec
 
     skills = []
@@ -44,7 +44,9 @@ def main() -> None:
                                   rec.get("topics", [])))
         categories.add("skill")
         if repo in existing:
-            categories |= set(existing[repo].get("categories", []))
+            from classify import canonical_category
+            categories |= {m for c in existing[repo].get("categories", [])
+                           if (m := canonical_category(c))}
         count = counts.get(repo, {})
         skills.append({
             "name": rec["name"],
@@ -64,9 +66,7 @@ def main() -> None:
         if repo not in meta:
             skills.append(rec)
     skills.sort(key=lambda r: (-(r.get("stars") or 0), r["source_repo"]))
-    registry_path.write_text(
-        json.dumps({"skills": skills}, ensure_ascii=False,
-                   separators=(",", ":")) + "\n", encoding="utf-8")
+    save_registry(skills)
     populated = len({c for r in skills for c in r["categories"]})
     placements = sum(len(r["categories"]) for r in skills)
     print(f"registry: {len(skills)} records, {populated} populated categories, "

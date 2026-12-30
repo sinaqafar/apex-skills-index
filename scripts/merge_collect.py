@@ -28,8 +28,8 @@ def main(patterns: list[str]) -> None:
             if result.get("error") is None:
                 by_repo[result["source_repo"]] = result
 
-    path = ROOT / "data" / "skills.json"
-    registry = json.loads(path.read_text(encoding="utf-8"))
+    from registry_io import load_registry, save_registry
+    registry = {"skills": load_registry()}
     updated = 0
     for record in registry["skills"]:
         result = by_repo.get(record["source_repo"])
@@ -37,7 +37,7 @@ def main(patterns: list[str]) -> None:
             record["skill_md_count"] = result["skill_md_count"]
             record["head_sha"] = result.get("head_sha")
             updated += 1
-    path.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    save_registry(registry["skills"])
     total = sum(r.get("skill_md_count") or 0 for r in registry["skills"])
     counted = sum(1 for r in registry["skills"] if r.get("skill_md_count") is not None)
     print(f"Merged {len(files)} shard file(s); updated {updated} records. "

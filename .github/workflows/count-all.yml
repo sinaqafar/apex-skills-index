@@ -131,7 +131,7 @@ jobs:
         run: |
           git config user.name "apex-skills-index[bot]"
           git config user.email "actions@github.com"
-          git add data/count-all-summary*.json data/skills.json INDEX.md categories/
+          git add data/count-all-summary*.json data/skills.json.gz INDEX.md categories/
           git diff --cached --quiet || git commit -m "data: full registry import and category pages from sharded collectors"
           git pull --rebase origin main || true
           git push
