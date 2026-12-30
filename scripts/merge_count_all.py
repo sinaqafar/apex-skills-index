@@ -31,7 +31,8 @@ def main() -> None:
         "repositories_with_skill_md": with_skill,
         "failed": failed,
     }
-    out = ROOT / "data" / "count-all-summary.json"
+    import os
+    out = ROOT / "data" / os.environ.get("SUMMARY_FILE", "count-all-summary.json")
     out.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary, indent=2))
 

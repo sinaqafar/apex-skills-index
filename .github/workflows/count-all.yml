@@ -12,6 +12,9 @@ on:
       shards:
         description: Number of shards (max 256)
         default: "256"
+      slices:
+        description: 'Optional JSON list of {"start","end"} ranges to count instead of auto-slicing (for rerunning failed shards)'
+        default: ""
 
 permissions:
   contents: write
@@ -25,9 +28,15 @@ jobs:
       - id: slices
         env:
           SHARDS: ${{ inputs.shards }}
+          SLICES: ${{ inputs.slices }}
         run: |
           python3 - <<'PY'
           import datetime as dt, json, os
+          if os.environ.get("SLICES"):
+              slices = json.loads(os.environ["SLICES"])
+              with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+                  fh.write("matrix=" + json.dumps({"include": slices}) + "\n")
+              raise SystemExit
           shards = min(int(os.environ["SHARDS"]), 256)
           today = dt.date.today()
           # Dense period holds ~111k of ~119k repositories; give it most shards.
@@ -79,11 +88,13 @@ jobs:
         with:
           path: artifacts
       - name: Merge shard results
+        env:
+          SUMMARY_FILE: ${{ inputs.slices && 'count-all-summary-partial.json' || 'count-all-summary.json' }}
         run: python scripts/merge_count_all.py
       - name: Commit summary
         run: |
           git config user.name "apex-skills-index[bot]"
           git config user.email "actions@github.com"
-          git add data/count-all-summary.json
+          git add data/count-all-summary*.json
           git diff --cached --quiet || git commit -m "data: count-all summary from sharded collectors"
           git push
