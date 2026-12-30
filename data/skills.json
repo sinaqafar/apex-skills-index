@@ -201,7 +201,7 @@
         "skills"
       ],
       "skill_md_count": 26,
-      "head_sha": "702dac3bb2282d8c88c003acb15070e21331cd08"
+      "head_sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c"
     },
     {
       "name": "web-quality-skills",
@@ -274,7 +274,7 @@
         "writing"
       ],
       "skill_md_count": 9,
-      "head_sha": "5d161b85554a878c2a25615f26120d35a8b769f6"
+      "head_sha": "f516ac74e91037ac7a8cae7d2895af6053c18d3a"
     },
     {
       "name": "agnix",
@@ -496,8 +496,8 @@
         "skills",
         "ui"
       ],
-      "skill_md_count": 3518,
-      "head_sha": "7fc5de511bd1cd0386ec0de19699d6a07c1c8608"
+      "skill_md_count": 3519,
+      "head_sha": "cb4f1b4401f0e0fd1dad00a36a61d3a7df9de4a9"
     },
     {
       "name": "Dojo-101",
@@ -530,8 +530,8 @@
         "security",
         "skills"
       ],
-      "skill_md_count": 9086,
-      "head_sha": "170bd7957df83dadef07de14b0730777324b33db"
+      "skill_md_count": 9087,
+      "head_sha": "74ebf500eb87899a76409662f26e7dbddf0905d0"
     },
     {
       "name": "lets-scroll",
@@ -981,7 +981,7 @@
         "skills"
       ],
       "skill_md_count": 0,
-      "head_sha": "8706b371382534d21029f0f05e6571b4bc5d989e"
+      "head_sha": "34dcca5958d4a663afc74e8e18914fdd00dc5b92"
     },
     {
       "name": "alpaca-skills",
@@ -1507,7 +1507,7 @@
         "web"
       ],
       "skill_md_count": 8,
-      "head_sha": "1eaf504bc4cf03a7cab8bd3cbce07bebc1c8a33b"
+      "head_sha": "ac4b806841375ad0e6599e6f536cc6ab28027bc3"
     },
     {
       "name": "claude-ai-music-skills",
@@ -1743,7 +1743,7 @@
         "skills"
       ],
       "skill_md_count": 11,
-      "head_sha": "5059ba5490a6620d302f449268809feade1bc12d"
+      "head_sha": "26be8216044adc5374e1fae70dcabe3e11902ac9"
     },
     {
       "name": "stack-diagram",
@@ -1887,7 +1887,7 @@
         "skills"
       ],
       "skill_md_count": 49,
-      "head_sha": "8cd74408f89b0081163d45b5548a6543d7e76213"
+      "head_sha": "41328c8f782838646be9914ed072ffa509f2ef8f"
     },
     {
       "name": "ai-learning-coach",
@@ -1981,7 +1981,7 @@
         "skills"
       ],
       "skill_md_count": 63,
-      "head_sha": "620a71815745e37af8250e13c3175fb3b92bcb17"
+      "head_sha": "c0c7eabd9111d568ff9e60329f4c6a5a32f76d76"
     },
     {
       "name": "claude-code",
@@ -2252,7 +2252,7 @@
         "skills"
       ],
       "skill_md_count": 937,
-      "head_sha": "fba3ae8cc8ea7f928c7cf916f996f1137fec4f02"
+      "head_sha": "eddb3e287e83e2bf26e9675e9cc7d918b1475003"
     },
     {
       "name": "ros2-engineering-skills",
@@ -3741,7 +3741,7 @@
         "skills"
       ],
       "skill_md_count": 5119,
-      "head_sha": "fb33fdd99737b3d39c22e887d96e5b9163ac1764"
+      "head_sha": "b0daa6a479deac43ebd00f0e15108df810848351"
     },
     {
       "name": "jmcomic-ai",
@@ -3797,7 +3797,7 @@
         "skills"
       ],
       "skill_md_count": 3,
-      "head_sha": "de3cd16324ca8ec5bdd9328754089382b6579ca6"
+      "head_sha": "7ef4af6cf465ebedd85d9acc9baa9602d4fd1d37"
     },
     {
       "name": "helpercraft",
@@ -3850,7 +3850,7 @@
         "skills"
       ],
       "skill_md_count": 0,
-      "head_sha": "e836d75a10c12ed5ea4abaf3b64d16f7218863b7"
+      "head_sha": "1ad261a23dc12412e3265fc9a870d83522dd1e17"
     },
     {
       "name": "hyperframes",
@@ -3872,7 +3872,7 @@
         "web"
       ],
       "skill_md_count": 30,
-      "head_sha": "16ada556f04b074bfe166c5b5516cbee3a7e42ef"
+      "head_sha": "51b95aa073c7e7fb0182fbebd222c7d6fee2347d"
     },
     {
       "name": "bambu-studio-ai",
@@ -4714,7 +4714,7 @@
         "video"
       ],
       "skill_md_count": 27,
-      "head_sha": "d86312109da5b856e9742883b887f35862037e38"
+      "head_sha": "3635398e526ebe3eb1dd08d5c063c9c943496a6e"
     },
     {
       "name": "baoyu-skills",
@@ -5050,7 +5050,7 @@
         "video"
       ],
       "skill_md_count": 1,
-      "head_sha": "5fe8167650ef35823807a020a9b971d77a57a58b"
+      "head_sha": "246cdbd2c96464ea3b989a699c2f9b74139bb26b"
     },
     {
       "name": "buffett-letters-skill",
@@ -5782,7 +5782,7 @@
         "web"
       ],
       "skill_md_count": 12,
-      "head_sha": "4d8e6e7807b56c1f2e2735afcff495e7aae7c9ab"
+      "head_sha": "0e29246660da8f9b804a26d32b29b8f63ceaf55f"
     },
     {
       "name": "claude-skills",
@@ -6556,7 +6556,7 @@
         "web"
       ],
       "skill_md_count": 8,
-      "head_sha": "20282417368b1ec9297cb13665e6d1df2ef101c3"
+      "head_sha": "fe0ba649dc13cc4733352d3fe468cfd4348cc831"
     },
     {
       "name": "product-shots",
@@ -6773,7 +6773,7 @@
         "skills"
       ],
       "skill_md_count": 103,
-      "head_sha": "ffd22c382a77c5f423f6218b4530e85c7a1e3b4d"
+      "head_sha": "a18aea843244249ed7fa3d86c956dda3a5f55c8e"
     },
     {
       "name": "ok-skills",
@@ -7144,7 +7144,7 @@
         "ui"
       ],
       "skill_md_count": 4,
-      "head_sha": "beaeb886a4e1bd672f08223652831f665728670d"
+      "head_sha": "546c96968f1fca48ee708161db81391979526898"
     },
     {
       "name": "vexjoy-agent",
@@ -7708,7 +7708,7 @@
         "skills"
       ],
       "skill_md_count": 1,
-      "head_sha": "e7e8a455f0c14efaa6990d857c56967a38f007dd"
+      "head_sha": "b3f1b53ad820b8f6f42e0d25cd4416d080b954f6"
     },
     {
       "name": "paperclip",
@@ -7726,7 +7726,7 @@
         "skills"
       ],
       "skill_md_count": 89,
-      "head_sha": "cf33e105ef8618c7986c54ff3696fa1b7614355f"
+      "head_sha": "403a67fd67574045420928032d8d5b74e8f70e89"
     },
     {
       "name": "editor",
@@ -8726,7 +8726,7 @@
         "skills"
       ],
       "skill_md_count": 9,
-      "head_sha": "94bd140b820cc05b8bc24e3877741e0176d1b06d"
+      "head_sha": "d1a7eca9876aca21d5a656d709d52d70d353a94c"
     },
     {
       "name": "claude-code-hooks",
@@ -9428,7 +9428,7 @@
         "skills"
       ],
       "skill_md_count": 61,
-      "head_sha": "0a3fc0fcff4538466f7cfb2f1679b7e5740c40f1"
+      "head_sha": "022854cac38efc22f5a0bd5d54ed63bd221e2b89"
     },
     {
       "name": "Agent-Skills",
@@ -10017,8 +10017,8 @@
         "media",
         "skills"
       ],
-      "skill_md_count": 30,
-      "head_sha": "60fd9e360320eb4d82f389cd1507dfc85102138e"
+      "skill_md_count": 31,
+      "head_sha": "e095f22286e25051d5a9b7ad34122181f8ca9095"
     },
     {
       "name": "awesome-codex-subagents",
@@ -10134,8 +10134,8 @@
         "skills",
         "writing"
       ],
-      "skill_md_count": 199,
-      "head_sha": "8233d9718d90f6a6a72c8e73a8776973c4fed56a"
+      "skill_md_count": 193,
+      "head_sha": "014d76ae6c7838bc644900f163ba1b000e211e91"
     },
     {
       "name": "Deep-Research-skills",
@@ -10282,7 +10282,7 @@
         "video"
       ],
       "skill_md_count": 3,
-      "head_sha": "c32f899fb842bc74065cdfb52f55d5530876ad72"
+      "head_sha": "02e098405d566ff9e6a07b65f4f1a84ae92523c5"
     },
     {
       "name": "skills",
