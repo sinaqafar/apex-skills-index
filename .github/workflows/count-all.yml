@@ -1,0 +1,89 @@
+name: Count all skill repositories (max speed)
+
+# Counts SKILL.md across the full topic universe
+# (topic:skill,skills,agent,agent-skills) with date-sliced shards.
+# Each shard searches unauthenticated from its own runner IP, so search
+# rate limits apply per shard, not globally; counting uses blobless
+# git clones, which consume no REST budget.
+
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: Number of shards (max 256)
+        default: "256"
+
+permissions:
+  contents: write
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.slices.outputs.matrix }}
+    steps:
+      - id: slices
+        env:
+          SHARDS: ${{ inputs.shards }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt, json, os
+          shards = min(int(os.environ["SHARDS"]), 256)
+          today = dt.date.today()
+          # Dense period holds ~111k of ~119k repositories; give it most shards.
+          dense_start = dt.date(2025, 10, 23)
+          dense_shards = max(1, round(shards * 0.94))
+          old_shards = max(1, shards - dense_shards)
+          slices = []
+          def partition(start, end, n):
+              days = (end - start).days + 1
+              for i in range(n):
+                  s = start + dt.timedelta(days=days * i // n)
+                  e = start + dt.timedelta(days=days * (i + 1) // n - 1)
+                  if e >= s:
+                      slices.append({"start": s.isoformat(), "end": e.isoformat()})
+          partition(dt.date(2008, 1, 1), dense_start - dt.timedelta(days=1), old_shards)
+          partition(dense_start, today, dense_shards)
+          print("matrix=" + json.dumps({"include": slices}))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+              fh.write("matrix=" + json.dumps({"include": slices}) + "\n")
+          PY
+
+  count:
+    needs: prepare
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 256
+      matrix: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Count shard ${{ matrix.start }}..${{ matrix.end }}
+        run: python scripts/count_all.py --start ${{ matrix.start }} --end ${{ matrix.end }} --workers 16
+      - uses: actions/upload-artifact@v4
+        with:
+          name: count-${{ matrix.start }}-${{ matrix.end }}
+          path: data/count-all/results.jsonl
+          if-no-files-found: ignore
+
+  merge:
+    needs: count
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Merge shard results
+        run: python scripts/merge_count_all.py
+      - name: Commit summary
+        run: |
+          git config user.name "apex-skills-index[bot]"
+          git config user.email "actions@github.com"
+          git add data/count-all-summary.json
+          git diff --cached --quiet || git commit -m "data: count-all summary from sharded collectors"
+          git push
