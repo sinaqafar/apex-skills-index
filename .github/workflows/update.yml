@@ -1,0 +1,44 @@
+name: Auto-update skills index
+
+on:
+  schedule:
+    # Daily at 03:17 UTC (off the busy top of the hour)
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-skills-index
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Discover skills on GitHub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/discover.py
+      - name: Rebuild category pages and index
+        run: python scripts/build_index.py
+      - name: Run tests
+        run: |
+          pip install pytest
+          python -m pytest tests/ -q
+      - name: Commit only if something changed
+        run: |
+          git config user.name "apex-skills-bot"
+          git config user.email "actions@github.com"
+          git add data/skills.json categories/ INDEX.md
+          if git diff --cached --quiet; then
+            echo "No changes; nothing to commit."
+          else
+            git commit -m "chore: auto-update skills index"
+            git push
+          fi
