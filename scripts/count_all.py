@@ -34,7 +34,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from collect import collect_one  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-WORK = ROOT / "data" / "count-all"
+WORK = Path(os.environ.get("COUNT_ALL_WORK", ROOT / "data" / "count-all"))
 BASE_QUERY = "topic:skill,skills,agent,agent-skills"
 SEARCH_INTERVAL = 60 / (29 if os.environ.get("GITHUB_TOKEN") else 9)
 _last_search = 0.0
@@ -88,20 +88,24 @@ def counted_repos() -> set[str]:
     return done
 
 
-def process_range(start: dt.date, end: dt.date, state: dict, workers: int,
-                  depth: int = 0) -> None:
-    """Discover + count one created-date range, splitting if over the cap."""
+def process_range(start: dt.datetime, end: dt.datetime, state: dict,
+                  workers: int, depth: int = 0) -> None:
+    """Discover + count one created range, splitting if over the cap.
+
+    Splits by timestamp, so even a single day with >1,000 new repositories
+    (observed 2026-12-02: 1,085) is handled.
+    """
     key = f"{start.isoformat()}..{end.isoformat()}"
     if key in state["done_ranges"]:
         return
     query = f"{BASE_QUERY} created:{start.isoformat()}..{end.isoformat()}"
     first = search(query, page=1)
     total = first.get("total_count", 0)
-    if total > 1000 and start < end:
+    if total > 1000 and end - start > dt.timedelta(minutes=1):
         mid = start + (end - start) / 2
         print(f"[{key}] {total} repos > 1000 cap, splitting at {mid}", flush=True)
         process_range(start, mid, state, workers, depth + 1)
-        process_range(mid + dt.timedelta(days=1), end, state, workers, depth + 1)
+        process_range(mid + dt.timedelta(seconds=1), end, state, workers, depth + 1)
         state["done_ranges"].append(key)
         save_state(state)
         return
@@ -146,8 +150,10 @@ def main() -> None:
     state = load_state()
     print(f"Resuming: {state['repos_counted']} counted, "
           f"{state['skill_md_total']} SKILL.md so far", flush=True)
-    process_range(dt.date.fromisoformat(args.start),
-                  dt.date.fromisoformat(args.end), state, args.workers)
+    start = dt.datetime.combine(dt.date.fromisoformat(args.start), dt.time.min)
+    end = dt.datetime.combine(dt.date.fromisoformat(args.end),
+                              dt.time(23, 59, 59))
+    process_range(start, end, state, args.workers)
     print(f"COMPLETE: {state['repos_counted']} repositories, "
           f"{state['skill_md_total']} SKILL.md files, {state['failed']} failed")
 
