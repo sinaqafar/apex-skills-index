@@ -26,8 +26,17 @@ QUERIES = [
     "topic:agent-skills",
     "topic:claude-skills",
     "topic:agent-skill",
+    "topic:claude-code-skills",
+    "topic:codex-skills",
+    "topic:ai-skills",
     '"SKILL.md" agent skills in:name,description',
 ]
+# GitHub search API returns at most 1,000 results per query and is rate-limited
+# (10 req/min unauthenticated, 30 req/min with a token). Default to a bounded
+# sweep; raise APEX_MAX_PAGES in CI for deeper backfill runs. Full coverage of
+# a topic with tens of thousands of repos requires sharding by created-date
+# ranges across runs (see docs/spec.md).
+MAX_PAGES = int(os.environ.get("APEX_MAX_PAGES", "1"))
 
 
 def gh_get(path: str) -> dict:
@@ -44,8 +53,20 @@ def gh_get(path: str) -> dict:
 def discover_repositories() -> list[dict]:
     found: dict[str, dict] = {}
     for q in QUERIES:
-        data = gh_get("/search/repositories?q=" + urllib.parse.quote(q) + "&per_page=100&sort=updated")
-        for repo in data.get("items", []):
+        items = []
+        for page in range(1, MAX_PAGES + 1):
+            try:
+                data = gh_get("/search/repositories?q=" + urllib.parse.quote(q)
+                              + f"&per_page=100&page={page}&sort=stars")
+            except Exception as exc:  # rate limit / network: keep partial results
+                print(f"WARNING: query {q!r} page {page} failed: {exc}")
+                break
+            batch = data.get("items", [])
+            items.extend(batch)
+            print(f"{q}: page {page}, {len(batch)} repos (total_count={data.get('total_count')})")
+            if len(batch) < 100:
+                break
+        for repo in items:
             if repo.get("archived") or repo.get("fork"):
                 continue
             full = repo["full_name"]

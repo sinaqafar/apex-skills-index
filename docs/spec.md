@@ -43,6 +43,17 @@ that drift out of sync when the upstream skill updates.
 4. Taxonomy supports 1,000+ leaf categories without empty-page bloat.
 5. No skill content is copied without a permissive license; attribution preserved.
 
-## Open Owner decisions
-- Source scope: all public GitHub agent skills vs. only our own created skills.
-- Repository name, visibility (public/private), and GitHub account/organization.
+## Owner decisions
+- Source scope (2026-12-29): **all public GitHub agent skills**.
+- Repository name/visibility: proposed `apex-skills-index`, public — pending Owner
+  confirmation and GitHub account connection.
+
+## Scale reality check (observed 2026-12-29)
+`topic:agent-skills` alone reports 73,767 repositories; related topics add tens of
+thousands more (with overlap). The search API caps each query at 1,000 results and
+rate-limits requests, so literal one-shot collection of "all" is impossible through
+search alone. Strategy: bounded sweeps sorted by stars for the head, then sharded
+backfill by created-date ranges across scheduled runs, with incremental
+recently-updated sweeps. Quality gates (verified `SKILL.md`, license, activity)
+separate real skills from topic spam. First bounded sweep: 586 repositories
+discovered, 588 registry records, 24 categories in use, 580 multi-category.

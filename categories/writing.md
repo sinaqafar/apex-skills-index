@@ -1,0 +1,100 @@
+# writing
+
+48 skill(s) in this category.
+
+- [ACCESSIBILITY.md](https://github.com/KreerC/ACCESSIBILITY.md) — SKILL.md for web accessibility by real accessibility experts. Make sure your AI agents develop web stuff accessibly. Will also give massive code and development quality boost.
+  - Source: `KreerC/ACCESSIBILITY.md` · License: MIT · Categories: `accessibility`, `ai`, `skills`, `web`, `writing`
+- [agentskills](https://github.com/agentskills/agentskills) — Specification and documentation for Agent Skills
+  - Source: `agentskills/agentskills` · License: Apache-2.0 · Categories: `ai`, `skills`, `writing`
+- [ai-research-skills](https://github.com/WenyuChiou/ai-research-skills) — Universal SKILL.md catalog for research workflows: literature review, research design, project memory, manuscript writing, and cross-agent delegation for Claude Code, Codex, Gemini, Cursor, OpenClaw, and generic AI clients.
+  - Source: `WenyuChiou/ai-research-skills` · License: MIT · Categories: `ai`, `automation`, `design`, `research`, `skills`, `writing`
+- [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) — Codex skill for removing defensive writing and strengthening prose.
+  - Source: `Kiterlin/anti-defensive-writing` · License: MIT · Categories: `ai`, `skills`, `writing`
+- [anti-slop](https://github.com/miqdadbadjuber/anti-slop) — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
+  - Source: `miqdadbadjuber/anti-slop` · License: MIT · Categories: `accessibility`, `ai`, `design`, `skills`, `ui`, `writing`
+- [antialgorithm](https://github.com/mankidev/antialgorithm) — Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.
+  - Source: `mankidev/antialgorithm` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `writing`
+- [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) — ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.
+  - Source: `wanshuiyin/Auto-claude-code-research-in-sleep` · License: MIT · Categories: `ai`, `automation`, `backend`, `education`, `research`, `skills`, `writing`
+- [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) — Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.
+  - Source: `conorbronsdon/avoid-ai-writing` · License: MIT · Categories: `ai`, `skills`, `writing`
+- [awesome-novel-agent](https://github.com/modoojunko/awesome-novel-agent) — 让 AI agent成为你的小说创作搭档。从世界观搭建到角色塑造，从章节规划到正文写作，一步步陪你完成整部小说。
+  - Source: `modoojunko/awesome-novel-agent` · License: AGPL-3.0 · Categories: `ai`, `skills`, `writing`
+- [awesome-research-skills](https://github.com/neverbiasu/awesome-research-skills) — Awesome list of Agent Skills (SKILL.md) for academic and scientific research: 158 skills curated one directory at a time, covering literature review, study design, experiments, statistics, figures, writing, and peer review. English, 中文, 日本語, 한국어.
+  - Source: `neverbiasu/awesome-research-skills` · License: CC0-1.0 · Categories: `ai`, `design`, `research`, `skills`, `writing`
+- [beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) — README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。
+  - Source: `oil-oil/beautify-github-readme` · License: MIT · Categories: `ai`, `design`, `skills`, `writing`
+- [beyondwords](https://github.com/beyondtahir/beyondwords) — A goal-driven AI book production house for Amazon KDP: research niches, create books, publish, manage ads and deliver client services.
+  - Source: `beyondtahir/beyondwords` · License: MIT · Categories: `ai`, `marketing`, `research`, `skills`, `writing`
+- [claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow) — A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Stata, Python), slides and teaching — with multi-agent review, enforced quality gates and replication protocols. Codex and Antigravity can use it too.
+  - Source: `pedrohcgs/claude-code-my-workflow` · License: MIT · Categories: `ai`, `automation`, `data`, `documents`, `education`, `research`, `skills`, `writing`
+- [Claude-Skills](https://github.com/borghei/Claude-Skills) — 411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.
+  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `business`, `design`, `marketing`, `research`, `skills`, `ui`, `ux`, `writing`
+- [context-docs](https://github.com/jaredchu/context-docs) — Agent skills for Codex and Claude Code that preserve project context, decisions and next steps across AI sessions in plain Markdown.
+  - Source: `jaredchu/context-docs` · License: MIT · Categories: `ai`, `skills`, `writing`
+- [designing-real-world-ai-agents-workshop](https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop) — Hands-on workshop: Build a multi-agent AI system from scratch — Deep Research Agent + Writing Workflow served as MCP servers. Includes code, slides, and video
+  - Source: `iusztinpaul/designing-real-world-ai-agents-workshop` · License: MIT · Categories: `ai`, `automation`, `documents`, `media`, `research`, `skills`, `writing`
+- [docmd](https://github.com/docmd-io/docmd) — Documentation compiler for humans and AI agents. One Markdown source to website, search, AI context, and knowledge formats together.
+  - Source: `docmd-io/docmd` · License: MIT · Categories: `ai`, `backend`, `devops`, `marketing`, `research`, `skills`, `web`, `writing`
+- [ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) — 电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts.
+  - Source: `feichanggege/ecommerce-visual-copywriting-skill` · License: MIT · Categories: `ai`, `backend`, `design`, `media`, `skills`, `writing`
+- [good-story](https://github.com/Rimagination/good-story) — 科研论文写作 Skill，梳理论文主线和图表顺序，核对结论与证据。Scientific writing agent skill for structuring a paper, ordering figures and checking claims against evidence.
+  - Source: `Rimagination/good-story` · License: MIT · Categories: `ai`, `research`, `skills`, `writing`
+- [humanities-writing-companion](https://github.com/tizzy916/humanities-writing-companion) — End-to-end humanities writing assistant — an Agent Skill (open SKILL.md format). 11 modes from Socratic research-question sharpening through AI-use disclosure. Bilingual (EN/中文), discipline-aware (literature/history/philosophy/art/religion/linguistics + cross-disciplinary). Four-layer critique, calibratable devils advocate, voice preservation.
+  - Source: `tizzy916/humanities-writing-companion` · License: NOASSERTION · Categories: `ai`, `research`, `skills`, `writing`
+- [humanizer](https://github.com/blader/humanizer) — Agent skill that removes signs of AI-generated writing from text
+  - Source: `blader/humanizer` · License: MIT · Categories: `ai`, `skills`, `writing`
+- [humanizer-ru](https://github.com/ilyautov/humanizer-ru) — Помогает очеловечить текст на русском после ChatGPT, Claude и других нейросетей. Убирает нейрослоп, сохраняя смысл и голос автора. Скилл для AI-агентов, редактор для Chrome, онлайн-проверка, CLI и MCP. | Humanize Russian text and remove AI slop.
+  - Source: `ilyautov/humanizer-ru` · License: MIT · Categories: `ai`, `skills`, `ux`, `writing`
+- [i18next-cli](https://github.com/i18next/i18next-cli) — i18next-cli is what your agent calls and your CI checks: it finds the keys in your code, writes them into the translation files and reports what is missing.
+  - Source: `i18next/i18next-cli` · License: MIT · Categories: `ai`, `skills`, `writing`
+- [iso-24495](https://github.com/GaZmagik/iso-24495) — ISO 24495 Plain Language skills and plugin
+  - Source: `GaZmagik/iso-24495` · License: MIT · Categories: `ai`, `skills`, `writing`
+- [latex-arxiv-SKILL](https://github.com/appautomaton/latex-arxiv-SKILL) — A highly customizable agentic harness for arXiv-ready ML/AI review papers (and beyond). It drives agentic AI like Codex CLI and Claude Code through a gated LaTeX workflow with verified BibTeX citations.
+  - Source: `appautomaton/latex-arxiv-SKILL` · License: MIT · Categories: `ai`, `automation`, `research`, `skills`, `writing`
+- [Light-Science](https://github.com/Light0305/Light-Science) — A research workflow skill pack connecting literature, experiments, figures, writing, memory and project coordination.
+  - Source: `Light0305/Light-Science` · License: MIT · Categories: `ai`, `automation`, `research`, `skills`, `writing`
+- [marketingskills](https://github.com/coreyhaines31/marketingskills) — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `ai`, `automation`, `data`, `marketing`, `productivity`, `skills`, `writing`
+- [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) — 面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。
+  - Source: `geekjourneyx/md2wechat-skill` · License: NOASSERTION · Categories: `ai`, `backend`, `skills`, `web`, `writing`
+- [mex](https://github.com/mex-memory/mex) — Team memory for engineers and their AI agents. Lives in your repo. Shared through Git.
+  - Source: `mex-memory/mex` · License: MIT · Categories: `ai`, `backend`, `skills`, `writing`
+- [Money-Atlas-Intelligence-OS](https://github.com/ElmatadorZ/Money-Atlas-Intelligence-OS) — Money Atlas Skill.md (Skill) For AI Agent A Genesis Protocol-powered intelligence system for financial markets, macroeconomics, and geopolitics.  Core Systems - Genesis Protocol (First Principle + System Thinking) - SMC Layer Engine (Quant price structure)
+  - Source: `ElmatadorZ/Money-Atlas-Intelligence-OS` · License: Apache-2.0 · Categories: `ai`, `automation`, `business`, `research`, `skills`, `writing`
+- [nixos-ai-skill](https://github.com/marceloeatworld/nixos-ai-skill) — Auto-updated NixOS & Nix ecosystem documentation for AI coding assistants — works with 33+ tools via the Agent Skills standard (SKILL.md)
+  - Source: `marceloeatworld/nixos-ai-skill` · License: UNKNOWN · Categories: `ai`, `skills`, `writing`
+- [oh-story](https://github.com/zenstory-ai/oh-story) — 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels
+  - Source: `zenstory-ai/oh-story` · License: MIT · Categories: `ai`, `skills`, `web`, `writing`
+- [openclaw-marketing-skills](https://github.com/davidpc007/openclaw-marketing-skills) — openclaw marketing skills which ships 38 agent skills covering CRO, copywriting, SEO, paid ads, growth, and GTM
+  - Source: `davidpc007/openclaw-marketing-skills` · License: NOASSERTION · Categories: `ai`, `marketing`, `skills`, `writing`
+- [OpenCreator](https://github.com/krillinai/OpenCreator) — Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
+  - Source: `krillinai/OpenCreator` · License: Apache-2.0 · Categories: `ai`, `marketing`, `media`, `skills`, `writing`
+- [oral-paper-skill](https://github.com/Adkid-Zephyr/oral-paper-skill) — 向顶会优秀论文学科研｜Oral Paper Skill — 从 883 篇 Oral 论文摘要中“蒸馏”共通做法，用于论文对照改进与学习复盘 · Skill + prompt pack (CN/EN). Learn from 883 Oral paper abstracts to improve your research and writing.
+  - Source: `Adkid-Zephyr/oral-paper-skill` · License: UNKNOWN · Categories: `ai`, `education`, `research`, `skills`, `writing`
+- [P-Accept](https://github.com/mikutyan4/P-Accept) — Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.
+  - Source: `mikutyan4/P-Accept` · License: MIT · Categories: `accessibility`, `ai`, `research`, `skills`, `web`, `writing`
+- [project-blueprint](https://github.com/ZeeMaicee/project-blueprint) — Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.
+  - Source: `ZeeMaicee/project-blueprint` · License: MIT · Categories: `ai`, `devops`, `security`, `skills`, `writing`
+- [redaktura-skills](https://github.com/N1arko/redaktura-skills) — Agent Skills for Russian editing, writing, editorial policy, promo copy, posts, UX copy, and page design.
+  - Source: `N1arko/redaktura-skills` · License: NOASSERTION · Categories: `ai`, `design`, `skills`, `ux`, `writing`
+- [research-starter-skills](https://github.com/YCC-Lover/research-starter-skills) — 面向科研新手的 7 个 Codex Skills，配合 Research-Starter-Kit 原教程，从选题与文献精读，到实验分析、科研作图、保留作者语气的自然润色、返修核对与可编辑学术汇报。 Research design, citation checks, scientific writing & editable presentations for Codex.
+  - Source: `YCC-Lover/research-starter-skills` · License: UNKNOWN · Categories: `ai`, `automation`, `design`, `research`, `skills`, `writing`
+- [shuorenhua](https://github.com/MrGeDiao/shuorenhua) — 说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English.
+  - Source: `MrGeDiao/shuorenhua` · License: MIT · Categories: `ai`, `skills`, `writing`
+- [Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) — Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection
+  - Source: `yusufkaraaslan/Skill_Seekers` · License: MIT · Categories: `ai`, `automation`, `backend`, `documents`, `skills`, `web`, `writing`
+- [sloptrim](https://github.com/seyedehsanhadi/sloptrim) — A local detector for AI-writing patterns. Scores every prose file your agent saves. Python standard library only, no network, no model.
+  - Source: `seyedehsanhadi/sloptrim` · License: Apache-2.0 · Categories: `ai`, `documents`, `skills`, `writing`
+- [social-account-doctor](https://github.com/JuneYaooo/social-account-doctor) — 小红书/抖音/快手/视频号/B站 自媒体账号体检+爆款拆解工具。扫同赛道找对标、拆爆款为什么爆、诊断为什么没人看，顺手出可粘贴仿写初稿。支持带货电商模式。支持codex, claude code, workbuddy
+  - Source: `JuneYaooo/social-account-doctor` · License: MIT · Categories: `ai`, `data`, `marketing`, `skills`, `writing`
+- [Swift-API-Design-Guidelines-Agent-Skill](https://github.com/Erikote04/Swift-API-Design-Guidelines-Agent-Skill) — Swift API Design Guidelines Agent Skill for AI coding tools that support the Agent Skills open format. It provides practical, structured guidance for API naming, argument labels, terminology, documentation comments, and conventions, with a workflow-driven `SKILL.md`, focused reference modules, and plugin/workflow support for team adoption.
+  - Source: `Erikote04/Swift-API-Design-Guidelines-Agent-Skill` · License: MIT · Categories: `ai`, `automation`, `backend`, `design`, `mobile`, `skills`, `writing`
+- [taishang-laojun](https://github.com/liuhaisi2026212-maker/taishang-laojun) — 太上老君 · 你的 AI 短视频编导和操盘手。辛苦拍了一整天，别人一秒就划走了？把想拍的事告诉老君，帮你判断赛道、选热点、改开头，找出播放、收藏、关注和变现卡在哪一步。抖音、小红书、视频号创作者可直接下载。提供聊天 TXT 和 Agent Skill，附 WorkBuddy、豆包工作、DeepSeek Harness、Hermes Agent、反重力、Codex 等用法。
+  - Source: `liuhaisi2026212-maker/taishang-laojun` · License: NOASSERTION · Categories: `ai`, `media`, `skills`, `writing`
+- [turkish-anti-ai-skill](https://github.com/yucezerey/turkish-anti-ai-skill) — Türkçe metinlerdeki yapay zeka izlerini (AI slop, translationese, çeviri kokan cümle mimarisi ve TDK hatalarını) temizleyen Agent Skill ve Humanizer paketi.
+  - Source: `yucezerey/turkish-anti-ai-skill` · License: MIT · Categories: `ai`, `skills`, `writing`
+- [wechat-article-skills](https://github.com/aiworkskills/wechat-article-skills) — 微信公众号 AI 运营助手 | 选题、写稿、审稿、排版、配图、发布全流程 Skill，支持 OpenClaw / Claude Code / Cursor / Codex
+  - Source: `aiworkskills/wechat-article-skills` · License: Apache-2.0 · Categories: `ai`, `automation`, `backend`, `marketing`, `skills`, `web`, `writing`
+- [WorkBuddy](https://github.com/adsorgcn/WorkBuddy) — iLang 专家与技能的 GitHub 安装源：iLang DSH 工具包（记忆体）、公众号爆文专家、X运营专家。装进 WorkBuddy 或任何能读 SKILL.md 的 Agent · iLang experts & skills for WorkBuddy
+  - Source: `adsorgcn/WorkBuddy` · License: MIT · Categories: `ai`, `skills`, `writing`

@@ -1,0 +1,68 @@
+# data
+
+32 skill(s) in this category.
+
+- [3dviz-pro-max](https://github.com/viettranx/3dviz-pro-max) — Agent skill for creative 3D visualization: turn an idea into a Three.js/Blender scene worth exploring. Claude Code + Codex plugin, 223 recipes, 440 knowledge records, 22 proved kits, 37 runnable studies.
+  - Source: `viettranx/3dviz-pro-max` · License: MIT · Categories: `ai`, `data`, `media`, `skills`
+- [agent-skills](https://github.com/oxylabs/agent-skills) — Official Agent skills of Oxylabs products
+  - Source: `oxylabs/agent-skills` · License: MIT · Categories: `ai`, `data`, `media`, `skills`, `web`
+- [AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery) — Self-evolving visual taste memory and scientific plotting reference gallery (16k+ Nature-style figures) for Claude Code, Codex, Cursor, Antigravity, and other coding agents.
+  - Source: `Dsadd4/AgentFigureGallery` · License: MIT · Categories: `ai`, `data`, `design`, `skills`
+- [archify](https://github.com/tt-a1i/archify) — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+  - Source: `tt-a1i/archify` · License: Apache-2.0 · Categories: `ai`, `data`, `design`, `media`, `skills`
+- [awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) — 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer success, procurement & document processing
+  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `data`, `documents`, `marketing`, `productivity`, `research`, `skills`
+- [best-skills](https://github.com/LinklyAI/best-skills) — Daily-updated Top 100 Agent Skills rankings — installs, growth, and social buzz   aggregated from skills.sh, ClawHub, Tencent SkillHub, GitHub, X and 10+ communities.   Open data (CSV).
+  - Source: `LinklyAI/best-skills` · License: NOASSERTION · Categories: `ai`, `data`, `marketing`, `skills`
+- [claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow) — A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Stata, Python), slides and teaching — with multi-agent review, enforced quality gates and replication protocols. Codex and Antigravity can use it too.
+  - Source: `pedrohcgs/claude-code-my-workflow` · License: MIT · Categories: `ai`, `automation`, `data`, `documents`, `education`, `research`, `skills`, `writing`
+- [diagram-design](https://github.com/cathrynlavery/diagram-design) — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+  - Source: `cathrynlavery/diagram-design` · License: MIT · Categories: `ai`, `data`, `design`, `skills`, `web`
+- [eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) — E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.
+  - Source: `nexscope-ai/eCommerce-Skills` · License: MIT · Categories: `ai`, `automation`, `business`, `data`, `marketing`, `research`, `skills`
+- [explainer-video](https://github.com/doorlessai/explainer-video) — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
+  - Source: `doorlessai/explainer-video` · License: MIT · Categories: `ai`, `automation`, `backend`, `data`, `design`, `media`, `skills`
+- [huashu-excel](https://github.com/alchaincyf/huashu-excel) — 数据分析与 Excel 全流程 skill：体检脏表、清洗、对齐需求、分析、对账、交付。让 AI 算出来的数字经得起追问。跨 agent 通用，依赖仅 openpyxl。
+  - Source: `alchaincyf/huashu-excel` · License: MIT · Categories: `ai`, `data`, `documents`, `skills`
+- [huashu-report](https://github.com/alchaincyf/huashu-report) — 机构级研究报告 Agent Skill · 规范从 2026 年顶级机构报告实物反向提炼，42 份采集／41 份进量化基线（Stanford/McKinsey/BCG/OpenAI/PwC/World Bank 等）· 六种报告原型 + 8 种图表模式 + 可复用生产流水线 · 跨 agent 通用
+  - Source: `alchaincyf/huashu-report` · License: MIT · Categories: `ai`, `data`, `research`, `skills`
+- [lgpd-skills](https://github.com/goul4rt/lgpd-skills) — Agent Skills de conformidade LGPD (Lei 13.709/2018), resoluções ANPD e ECA Digital (Lei 15.211/2025) — instaláveis em Claude Code, Codex, Gemini CLI, Cursor e OpenCode. 1 maestro (lgpd-audit) + 18 sub-skills.
+  - Source: `goul4rt/lgpd-skills` · License: MIT · Categories: `ai`, `data`, `security`, `skills`
+- [live-panel-skill](https://github.com/ythx-101/live-panel-skill) — Agent skill + renderer: turn one JSON config (or an Excalidraw file) into an animated architecture diagram — terminal-style live panel or pastel infographic — as mp4 or a looping web page. 动态架构图 / agent 架构动图，适配 X 与小红书。
+  - Source: `ythx-101/live-panel-skill` · License: MIT · Categories: `ai`, `data`, `media`, `skills`, `web`
+- [marketingskills](https://github.com/coreyhaines31/marketingskills) — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `ai`, `automation`, `data`, `marketing`, `productivity`, `skills`, `writing`
+- [motion-skills](https://github.com/iart-ai/motion-skills) — 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.
+  - Source: `iart-ai/motion-skills` · License: MIT · Categories: `ai`, `backend`, `data`, `design`, `media`, `skills`
+- [notfair-plugin](https://github.com/nowork-studio/notfair-plugin) — Open-source marketing skills for Claude, Codex and other AI agents. Manage Google Ads, Microsoft Ads, Meta Ads and more with NotFair MCP. Includes SEO, GEO and analytics.
+  - Source: `nowork-studio/notfair-plugin` · License: MIT · Categories: `ai`, `data`, `marketing`, `skills`
+- [openhop](https://github.com/naorsabag/openhop) — Interactive data-flow diagrams your AI agent can write. One SKILL.md — install in Claude Code, Cursor, Codex, and 11+ other clients via `npx openskills install naorsabag/openhop`.
+  - Source: `naorsabag/openhop` · License: MIT · Categories: `ai`, `data`, `media`, `skills`
+- [paper-figure-to-figma](https://github.com/sidiangongyuan/paper-figure-to-figma) — Agent skill that rebuilds research paper figures as editable Figma vectors — native text, curves and gradients, with SVG/PDF export.
+  - Source: `sidiangongyuan/paper-figure-to-figma` · License: MIT · Categories: `ai`, `data`, `design`, `documents`, `research`, `skills`
+- [product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills) — Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and any SKILL.md agent.
+  - Source: `Trystan-SA/product-engineer-skills` · License: MIT · Categories: `ai`, `data`, `design`, `skills`, `testing`, `ux`
+- [remove-your-data](https://github.com/k7cfo/remove-your-data) — Delete yourself from data brokers for $0. An agent skill: paste the repo URL into Grok Bot, Claude, Codex, Cursor or any coding agent.
+  - Source: `k7cfo/remove-your-data` · License: Apache-2.0 · Categories: `ai`, `data`, `research`, `skills`
+- [sap-skills](https://github.com/secondsky/sap-skills) — Production-ready plugins for SAP development with AI coding assistants — BTP, CAP, Fiori, ABAP, HANA, Analytics Cloud, Datasphere, and more
+  - Source: `secondsky/sap-skills` · License: GPL-3.0 · Categories: `ai`, `data`, `devops`, `skills`
+- [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
+  - Source: `K-Dense-AI/scientific-agent-skills` · License: MIT · Categories: `ai`, `data`, `research`, `skills`
+- [SkillCorpus](https://github.com/EverMind-AI/SkillCorpus) — Open-source infrastructure that turns scattered SKILL.md files into curated, retrieval-ready agent-skill corpora—with retrieval and evaluation tooling included.
+  - Source: `EverMind-AI/SkillCorpus` · License: Apache-2.0 · Categories: `ai`, `data`, `research`, `skills`
+- [skills](https://github.com/browser-act/skills) — Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.
+  - Source: `browser-act/skills` · License: MIT · Categories: `ai`, `automation`, `backend`, `data`, `skills`, `web`
+- [skills](https://github.com/bubu-brain-com/skills) — Agent skills for BUBU Brain memory, BUBU DATA over MCP, and PIA-mRNA skill development. Each package includes a SKILL.md, task-specific references and a versioned integrity file. Browse the public catalog and request the next skill.
+  - Source: `bubu-brain-com/skills` · License: MIT · Categories: `ai`, `backend`, `data`, `research`, `skills`
+- [SkillSpector](https://github.com/NVIDIA/SkillSpector) — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.
+  - Source: `NVIDIA/SkillSpector` · License: Apache-2.0 · Categories: `ai`, `automation`, `data`, `security`, `skills`
+- [social-account-doctor](https://github.com/JuneYaooo/social-account-doctor) — 小红书/抖音/快手/视频号/B站 自媒体账号体检+爆款拆解工具。扫同赛道找对标、拆爆款为什么爆、诊断为什么没人看，顺手出可粘贴仿写初稿。支持带货电商模式。支持codex, claude code, workbuddy
+  - Source: `JuneYaooo/social-account-doctor` · License: MIT · Categories: `ai`, `data`, `marketing`, `skills`, `writing`
+- [sports-skills](https://github.com/machina-sports/sports-skills) — Open-source agent skills for live sports data and prediction markets. Football, F1, Kalshi, Polymarket. Zero API keys. SKILL.md format.
+  - Source: `machina-sports/sports-skills` · License: MIT · Categories: `ai`, `backend`, `data`, `skills`
+- [Visualize](https://github.com/Aaryan1524/Visualize) — An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
+  - Source: `Aaryan1524/Visualize` · License: MIT · Categories: `ai`, `data`, `design`, `education`, `media`, `skills`
+- [yao](https://github.com/YaoApp/yao) — ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted.
+  - Source: `YaoApp/yao` · License: NOASSERTION · Categories: `ai`, `backend`, `data`, `mobile`, `skills`
+- [yichen-skills](https://github.com/mcncarl/yichen-skills) — 公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving, transcription and publishing. For Claude Code and Codex. Personal non-commercial use.
+  - Source: `mcncarl/yichen-skills` · License: NOASSERTION · Categories: `ai`, `automation`, `data`, `skills`

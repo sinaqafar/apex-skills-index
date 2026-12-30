@@ -1,0 +1,54 @@
+# business
+
+25 skill(s) in this category.
+
+- [alook](https://github.com/alookai/alook) — Multi-Agent Collaboration for Team and Friends
+  - Source: `alookai/alook` · License: Apache-2.0 · Categories: `ai`, `automation`, `business`, `skills`
+- [alphasift](https://github.com/ZhuLinsen/alphasift) — AI 量化选股与公开验真引擎（A股/美/港/日/韩/台/印 7市场）：YAML多因子、公告排雷、14工具 STDIO MCP 与免费定时运行 | AI stock screener (7 markets): red-flag filter, MCP & live T+N ledger
+  - Source: `ZhuLinsen/alphasift` · License: Apache-2.0 · Categories: `ai`, `backend`, `business`, `skills`
+- [awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) — 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer success, procurement & document processing
+  - Source: `w95/awesome-claude-corporate-skills` · License: MIT · Categories: `ai`, `business`, `data`, `documents`, `marketing`, `productivity`, `research`, `skills`
+- [business-plan-skill](https://github.com/huaxialucaicaizi/business-plan-skill) — 这是一个用于沉淀商业计划书、路演材料、孵化器申请材料和项目介绍口径的 Codex skill 模板。
+  - Source: `huaxialucaicaizi/business-plan-skill` · License: NOASSERTION · Categories: `ai`, `business`, `skills`
+- [claude-skills](https://github.com/alirezarezvani/claude-skills) — 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
+  - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `ai`, `business`, `marketing`, `productivity`, `research`, `skills`
+- [Claude-Skills](https://github.com/borghei/Claude-Skills) — 411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.
+  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `business`, `design`, `marketing`, `research`, `skills`, `ui`, `ux`, `writing`
+- [eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills) — E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.
+  - Source: `nexscope-ai/eCommerce-Skills` · License: MIT · Categories: `ai`, `automation`, `business`, `data`, `marketing`, `research`, `skills`
+- [founder-skill](https://github.com/Jakeschincariol/founder-skill) — Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.
+  - Source: `Jakeschincariol/founder-skill` · License: MIT · Categories: `business`, `marketing`, `skills`, `testing`
+- [google-maps-scraper](https://github.com/gosom/google-maps-scraper) — Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.
+  - Source: `gosom/google-maps-scraper` · License: MIT · Categories: `ai`, `backend`, `business`, `skills`, `ui`, `web`
+- [google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) — Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTube, X) to CSV. No API key, runs locally. 2,068 leads in 19 min from one home IP. Flags who already pays for Meta or Google ads.
+  - Source: `Mahanaicoach/google-maps-scraper-kit` · License: AGPL-3.0 · Categories: `ai`, `backend`, `business`, `marketing`, `productivity`, `skills`, `web`
+- [idea-validation-agents](https://github.com/MaxKmet/idea-validation-agents) — AI agents that act as your personal venture analyst - from startup idea brainstorming to full validation and go-to-market strategy. Built for developers who'd rather validate in 10 minutes than regret in six months. Powered by Claude Code, OpenAI Codex, and Cursor.
+  - Source: `MaxKmet/idea-validation-agents` · License: MIT · Categories: `ai`, `automation`, `business`, `skills`
+- [inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) — Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization
+  - Source: `sybil-solutions/inference-optimisation-skill` · License: MIT · Categories: `ai`, `business`, `skills`
+- [Mck-ppt-design-skill](https://github.com/likaku/Mck-ppt-design-skill) — Consulting firm-style PowerPoint design system for AI agents. 70 layout patterns, flat design, python-pptx. 麦麸风格PPT设计系统。
+  - Source: `likaku/Mck-ppt-design-skill` · License: Apache-2.0 · Categories: `ai`, `business`, `design`, `documents`, `skills`
+- [Money-Atlas-Intelligence-OS](https://github.com/ElmatadorZ/Money-Atlas-Intelligence-OS) — Money Atlas Skill.md (Skill) For AI Agent A Genesis Protocol-powered intelligence system for financial markets, macroeconomics, and geopolitics.  Core Systems - Genesis Protocol (First Principle + System Thinking) - SMC Layer Engine (Quant price structure)
+  - Source: `ElmatadorZ/Money-Atlas-Intelligence-OS` · License: Apache-2.0 · Categories: `ai`, `automation`, `business`, `research`, `skills`, `writing`
+- [pm-claude-skills](https://github.com/aakashg/pm-claude-skills) — 5 Claude Code skills for product managers. Drop them in your .claude/skills/ folder and go.
+  - Source: `aakashg/pm-claude-skills` · License: MIT · Categories: `ai`, `automation`, `business`, `skills`
+- [pm-skills](https://github.com/phuryn/pm-skills) — PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.
+  - Source: `phuryn/pm-skills` · License: MIT · Categories: `ai`, `business`, `marketing`, `research`, `skills`
+- [pm-skills](https://github.com/product-on-purpose/pm-skills) — 68 plug-and-play, best-practice product management skills for AI agents: 30 Triple Diamond phase + 11 foundation + 12 utility + 15 tool (Foundation Sprint + Design Sprint). Plus 6 sub-agents, workflows, 200+ output samples, guides, and CI-enforced contracts. Apache 2.0.
+  - Source: `product-on-purpose/pm-skills` · License: Apache-2.0 · Categories: `ai`, `business`, `design`, `skills`
+- [Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) — Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
+  - Source: `deanpeters/Product-Manager-Skills` · License: NOASSERTION · Categories: `ai`, `business`, `skills`
+- [questmeet-skill](https://github.com/QuestMeet/questmeet-skill) — This Skill lets your AI agent connect you with the right people or their bots (mostly closed-source) in the opportunity network.
+  - Source: `QuestMeet/questmeet-skill` · License: MIT · Categories: `ai`, `business`, `research`, `skills`
+- [sandbase-skills](https://github.com/sandbaseai/sandbase-skills) — 88 installable open-source Agent Skills for research, social intelligence, marketing, and business workflows—compatible with Codex, Claude Code, Cursor, Gemini CLI, and DeepSeek Harness.
+  - Source: `sandbaseai/sandbase-skills` · License: Apache-2.0 · Categories: `ai`, `automation`, `business`, `marketing`, `research`, `skills`
+- [skill](https://github.com/anbeime/skill) — 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
+  - Source: `anbeime/skill` · License: NOASSERTION · Categories: `ai`, `business`, `documents`, `education`, `skills`
+- [skills](https://github.com/wondelai/skills) — Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.
+  - Source: `wondelai/skills` · License: MIT · Categories: `ai`, `business`, `design`, `marketing`, `skills`, `ux`
+- [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) — Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
+  - Source: `KnowifyLab/Understand-Anything` · License: MIT · Categories: `ai`, `business`, `research`, `skills`
+- [xyskill](https://github.com/xyaz1313/xyskill) — 风物执守 · XY Skill —— 装进 AI 里的商业与私域顾问 + 本体论/FDE方法论。46 Skills · 28,226 条知识原子 · 333 个概念节点。遍历世间风物，执守事物本源。
+  - Source: `xyaz1313/xyskill` · License: NOASSERTION · Categories: `ai`, `business`, `skills`
+- [yahoo-finance2](https://github.com/gadicc/yahoo-finance2) — Unofficial API for Yahoo Finance with CLI, MCP and Agent Skill
+  - Source: `gadicc/yahoo-finance2` · License: MIT · Categories: `ai`, `backend`, `business`, `skills`

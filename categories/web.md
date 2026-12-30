@@ -1,0 +1,162 @@
+# web
+
+79 skill(s) in this category.
+
+- [ACCESSIBILITY.md](https://github.com/KreerC/ACCESSIBILITY.md) — SKILL.md for web accessibility by real accessibility experts. Make sure your AI agents develop web stuff accessibly. Will also give massive code and development quality boost.
+  - Source: `KreerC/ACCESSIBILITY.md` · License: MIT · Categories: `accessibility`, `ai`, `skills`, `web`, `writing`
+- [agent-skills](https://github.com/oxylabs/agent-skills) — Official Agent skills of Oxylabs products
+  - Source: `oxylabs/agent-skills` · License: MIT · Categories: `ai`, `data`, `media`, `skills`, `web`
+- [Agent-Skills](https://github.com/TheGoat395/Agent-Skills) — 80 Agent Skills for frontend, accessibility, motion and QA work, with a public benchmark graded by hidden checks. Works in Codex, Claude Code, Grok Build, Gemini CLI and Cursor.
+  - Source: `TheGoat395/Agent-Skills` · License: MIT · Categories: `accessibility`, `ai`, `design`, `skills`, `testing`, `web`
+- [agents-universe](https://github.com/agents-universe/agents-universe) — 不是问答机器人，而是能真正干活的数字分身。共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象和总结经验到项目上下文中
+  - Source: `agents-universe/agents-universe` · License: Apache-2.0 · Categories: `ai`, `skills`, `web`
+- [AI-Skills](https://github.com/MarcoNasi/AI-Skills) — A curated collection of  150+ specialized AI Skills for software development, frontend, backend, automation, UI/UX, SEO, and DevOps. Each skill encapsulates a focused capability: generating code, templates, scripts, and production-ready workflows.
+  - Source: `MarcoNasi/AI-Skills` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `devops`, `marketing`, `skills`, `ui`, `ux`, `web`
+- [AiToEarn](https://github.com/yikart/AiToEarn) — Let's use AI to Earn!
+  - Source: `yikart/AiToEarn` · License: MIT · Categories: `ai`, `backend`, `skills`, `web`
+- [aligndev](https://github.com/razr001/aligndev) — AlignDev helps AI-assisted frontend teams generate shared coding standards and SKILL.md so Claude Code, Codex, Cursor, Copilot, and other agents write consistently.
+  - Source: `razr001/aligndev` · License: UNKNOWN · Categories: `ai`, `skills`, `web`
+- [answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) — Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。
+  - Source: `QingYunA/answer-me-with-html` · License: MIT · Categories: `ai`, `skills`, `web`
+- [app-quality](https://github.com/hudagraph/app-quality) — Standar & SOP kualitas Web/App & Game dalam format Agent Skill (SKILL.md) untuk Antigravity, Claude Code, Gemini Web, ChatGPT & Claude Web.
+  - Source: `hudagraph/app-quality` · License: MIT · Categories: `ai`, `game`, `skills`, `web`
+- [appllama-skills](https://github.com/Appllama/appllama-skills) — A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.
+  - Source: `Appllama/appllama-skills` · License: MIT · Categories: `ai`, `design`, `mobile`, `skills`, `ui`, `web`
+- [astro-conversion-kit](https://github.com/ethanplusai/astro-conversion-kit) — Agent Skills that convert a WordPress site (or any live site) into a static Astro site with URL, SEO, content and pixel parity, then take it through launch. Works in Claude Code, Codex and any agent that reads SKILL.md.
+  - Source: `ethanplusai/astro-conversion-kit` · License: MIT · Categories: `ai`, `marketing`, `skills`, `testing`, `web`
+- [auteur](https://github.com/agiwhitelist/auteur) — The Claude Code skill that directs a website like a film. Commit-sheet, generated assets, build, and an executable anti-slop linter that gates every ship.
+  - Source: `agiwhitelist/auteur` · License: MIT · Categories: `ai`, `design`, `skills`, `web`
+- [awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) — Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.
+  - Source: `fengyiqicoder/awesome-fable-5.2` · License: CC0-1.0 · Categories: `ai`, `media`, `research`, `skills`, `web`
+- [bazi-ziwei-skill](https://github.com/mingze21/bazi-ziwei-skill) — AI 八字 + 紫微斗数排盘与综合印证 Skill：算法精准排盘（不靠 LLM 猜），三种分析模式，一键生成水墨风 HTML 命盘海报。兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent。
+  - Source: `mingze21/bazi-ziwei-skill` · License: MIT · Categories: `ai`, `skills`, `web`
+- [bazi-ziwei-skills](https://github.com/dzcmemory-web/bazi-ziwei-skills) — AI 八字 + 紫微斗数排盘与综合印证 Skill（基于 mingpan + iztro 开源库）：算法精准排盘（不靠 LLM 猜），三种分析模式，一键生成水墨风 HTML 命盘海报。兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent。
+  - Source: `dzcmemory-web/bazi-ziwei-skills` · License: MIT · Categories: `ai`, `skills`, `web`
+- [better-design](https://github.com/Moddingflow/better-design) — UI/UX and frontend design skill for AI coding agents: Codex, Claude Code, Cursor. Art direction, DESIGN.md, design tokens, motion, accessibility, and real interface validation.
+  - Source: `Moddingflow/better-design` · License: MIT · Categories: `accessibility`, `ai`, `design`, `game`, `skills`, `ui`, `ux`, `web`
+- [bricks-skills](https://github.com/wpgaurav/bricks-skills) — Agent skill for Bricks Builder: paste-ready JSON for layouts, templates, query loops, popups, ACF and WooCommerce, verified against the Bricks source. Works with Claude Code, Codex, Cursor and Copilot.
+  - Source: `wpgaurav/bricks-skills` · License: UNKNOWN · Categories: `ai`, `automation`, `skills`, `web`
+- [cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll) — Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.
+  - Source: `Motionsites-AI/cinematic-scroll` · License: MIT · Categories: `ai`, `media`, `skills`, `web`
+- [cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui) — An agent skill that directs websites and apps the way films are made: cast a director, write a shot list, shoot it, screen the rendered frames. For Claude Code, Codex and any agent. 讓 AI 像導演一樣拍網站與後台。Live demos: cinematicskill.com
+  - Source: `akseolabs-seo/cinematic-ui` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `web`
+- [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+  - Source: `elementalsouls/Claude-BugHunter` · License: MIT · Categories: `ai`, `security`, `skills`, `web`
+- [claude-skill](https://github.com/Motionsites-AI/claude-skill) — MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 4 free skills, 39 designs with their full prompts.
+  - Source: `Motionsites-AI/claude-skill` · License: NOASSERTION · Categories: `ai`, `design`, `media`, `skills`, `web`
+- [continuity-craft](https://github.com/WoYun520/continuity-craft) — 56 live 60fps UI continuity studies in WebGL2, Canvas, SVG & CSS + bilingual Agent Skill (SKILL.md) for Claude Code, Cursor, Codex & Antigravity.
+  - Source: `WoYun520/continuity-craft` · License: UNKNOWN · Categories: `ai`, `design`, `media`, `skills`, `ui`, `web`
+- [css-pro-tips](https://github.com/PyModel/css-pro-tips) — Baseline-aware modern CSS Agent Skill: small SKILL.md router + on-demand references. Claude Code, Codex, Cursor, Copilot, Gemini CLI, OpenCode, Pi, Kiro, Pythinker Code, Aider + 70 more agents.
+  - Source: `PyModel/css-pro-tips` · License: MIT · Categories: `accessibility`, `ai`, `skills`, `web`
+- [ctf-skills](https://github.com/ljagiello/ctf-skills) — Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more
+  - Source: `ljagiello/ctf-skills` · License: MIT · Categories: `ai`, `security`, `skills`, `web`
+- [dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) — An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.
+  - Source: `chuspeeism/dashi-ppt-skill` · License: AGPL-3.0 · Categories: `ai`, `design`, `documents`, `skills`, `web`
+- [design-extract](https://github.com/Manavarya09/design-extract) — Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.
+  - Source: `Manavarya09/design-extract` · License: MIT · Categories: `accessibility`, `ai`, `backend`, `design`, `mobile`, `security`, `skills`, `testing`, `ui`, `web`
+- [diagram-design](https://github.com/cathrynlavery/diagram-design) — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+  - Source: `cathrynlavery/diagram-design` · License: MIT · Categories: `ai`, `data`, `design`, `skills`, `web`
+- [docmd](https://github.com/docmd-io/docmd) — Documentation compiler for humans and AI agents. One Markdown source to website, search, AI context, and knowledge formats together.
+  - Source: `docmd-io/docmd` · License: MIT · Categories: `ai`, `backend`, `devops`, `marketing`, `research`, `skills`, `web`, `writing`
+- [drawio-skill](https://github.com/Agents365-ai/drawio-skill) — Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift and PR diffs, CI architecture tests, git-history timelapse, whiteboard derasterize, HTML/PPTX/Mermaid exports.
+  - Source: `Agents365-ai/drawio-skill` · License: NOASSERTION · Categories: `ai`, `backend`, `database`, `devops`, `media`, `skills`, `web`
+- [extract-design-system](https://github.com/arvindrk/extract-design-system) — Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom properties for local projects. Available as an AI agent skill (Claude, Cursor, Codex) and standalone CLI.
+  - Source: `arvindrk/extract-design-system` · License: MIT · Categories: `ai`, `automation`, `design`, `security`, `skills`, `testing`, `ui`, `web`
+- [fanqiecli](https://github.com/crispens/fanqiecli) — 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader
+  - Source: `crispens/fanqiecli` · License: NOASSERTION · Categories: `ai`, `skills`, `web`
+- [google-maps-scraper](https://github.com/gosom/google-maps-scraper) — Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.
+  - Source: `gosom/google-maps-scraper` · License: MIT · Categories: `ai`, `backend`, `business`, `skills`, `ui`, `web`
+- [google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) — Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTube, X) to CSV. No API key, runs locally. 2,068 leads in 19 min from one home IP. Flags who already pays for Meta or Google ads.
+  - Source: `Mahanaicoach/google-maps-scraper-kit` · License: AGPL-3.0 · Categories: `ai`, `backend`, `business`, `marketing`, `productivity`, `skills`, `web`
+- [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) — 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对
+  - Source: `op7418/guizang-social-card-skill` · License: AGPL-3.0 · Categories: `ai`, `design`, `media`, `skills`, `testing`, `web`
+- [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) — 把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeChat article HTML.
+  - Source: `isjiamu/gzh-design-skill` · License: NOASSERTION · Categories: `ai`, `design`, `skills`, `web`
+- [hermes-skill-deck](https://github.com/runninwithitmarketing/hermes-skill-deck) — Local macOS dashboard for your Hermes Agent skills — auto-syncs SKILL.md files from ~/.hermes, customizable top menu bar (pick your own on first launch), custom skill boxes, and a Terminal Mode AI agent. Tauri + FastAPI + React.
+  - Source: `runninwithitmarketing/hermes-skill-deck` · License: MIT · Categories: `ai`, `skills`, `web`
+- [html-explainer](https://github.com/OneMoh/html-explainer) — 把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI 编程智能体的确定性 HTML → MP4 渲染流水线。
+  - Source: `OneMoh/html-explainer` · License: MIT · Categories: `ai`, `media`, `skills`, `web`
+- [huashu-design](https://github.com/alchaincyf/huashu-design) — Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
+  - Source: `alchaincyf/huashu-design` · License: MIT · Categories: `ai`, `design`, `documents`, `media`, `skills`, `ui`, `ux`, `web`
+- [huashu-md-html](https://github.com/alchaincyf/huashu-md-html) — md/html 双向流水线 · 三个能力一站式：万物→md / md→精美html / html→md。封装 markitdown + Pandoc + html-to-markdown + trafilatura。4 套反 AI slop 主题。Claude Code skill.
+  - Source: `alchaincyf/huashu-md-html` · License: MIT · Categories: `ai`, `documents`, `skills`, `web`
+- [hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
+  - Source: `heygen-com/hyperframes` · License: Apache-2.0 · Categories: `ai`, `media`, `skills`, `web`
+- [hyperframes-motion-director](https://github.com/geekjourneyx/hyperframes-motion-director) — Agent Skill for Chinese-first HyperFrames motion-video production from articles, products, websites, and README files.
+  - Source: `geekjourneyx/hyperframes-motion-director` · License: AGPL-3.0 · Categories: `ai`, `media`, `skills`, `web`
+- [live-panel-skill](https://github.com/ythx-101/live-panel-skill) — Agent skill + renderer: turn one JSON config (or an Excalidraw file) into an animated architecture diagram — terminal-style live panel or pastel infographic — as mp4 or a looping web page. 动态架构图 / agent 架构动图，适配 X 与小红书。
+  - Source: `ythx-101/live-panel-skill` · License: MIT · Categories: `ai`, `data`, `media`, `skills`, `web`
+- [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) — 面向 AI Agent 的微信公众号创作与发布 CLI：Markdown 排版、AI 配图、预览与草稿创建；支持由浏览器 Agent 保存知乎、CSDN、头条未发布草稿。
+  - Source: `geekjourneyx/md2wechat-skill` · License: NOASSERTION · Categories: `ai`, `backend`, `skills`, `web`, `writing`
+- [mingli-master](https://github.com/learnwithu/mingli-master) — 紫微斗数命盘解读 skill · 基于 iztro-py 精确排盘，生成可视化命盘 HTML
+  - Source: `learnwithu/mingli-master` · License: MIT · Categories: `ai`, `skills`, `web`
+- [notebooklm-py](https://github.com/teng-lin/notebooklm-py) — Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.
+  - Source: `teng-lin/notebooklm-py` · License: MIT · Categories: `ai`, `backend`, `skills`, `ui`, `web`
+- [oh-story](https://github.com/zenstory-ai/oh-story) — 网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels
+  - Source: `zenstory-ai/oh-story` · License: MIT · Categories: `ai`, `skills`, `web`, `writing`
+- [oil-motion](https://github.com/oil-oil/oil-motion) — Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。
+  - Source: `oil-oil/oil-motion` · License: MIT · Categories: `ai`, `design`, `media`, `skills`, `web`
+- [oil-ui](https://github.com/oil-oil/oil-ui) — UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。
+  - Source: `oil-oil/oil-ui` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `ux`, `web`
+- [openbrowser-ai](https://github.com/billy-enrizky/openbrowser-ai) — OpenBrowser is a SOTA harness for intelligent browser automation. It combines direct CDP communication with a CodeAgent architecture, where the LLM writes Python code executed in a persistent namespace, to navigate, interact with, and extract information from web pages autonomously.
+  - Source: `billy-enrizky/openbrowser-ai` · License: MIT · Categories: `ai`, `automation`, `skills`, `web`
+- [openmotion](https://github.com/nexu-io/openmotion) — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
+  - Source: `nexu-io/openmotion` · License: Apache-2.0 · Categories: `ai`, `media`, `skills`, `web`
+- [P-Accept](https://github.com/mikutyan4/P-Accept) — Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.
+  - Source: `mikutyan4/P-Accept` · License: MIT · Categories: `accessibility`, `ai`, `research`, `skills`, `web`, `writing`
+- [Papermorph](https://github.com/DozenTwelve/Papermorph) — An AI skill that turns books into animated, narrated, interactive web experiences
+  - Source: `DozenTwelve/Papermorph` · License: MIT · Categories: `ai`, `education`, `media`, `skills`, `web`
+- [pinme](https://github.com/glitternetwork/pinme) — Deploy Your Frontend in a Single Command. Claude Code Skills supported.
+  - Source: `glitternetwork/pinme` · License: MIT · Categories: `ai`, `devops`, `skills`, `web`
+- [post-quantum-pqc-audit-skill](https://github.com/0xburn/post-quantum-pqc-audit-skill) — Agent skill (SKILL.md) and read-only OpenSSL 3.5+/4.x prober to audit any web, DB, worker, desktop, or mobile stack for Post-Quantum Cryptography (PQC / X25519MLKEM768) readiness.
+  - Source: `0xburn/post-quantum-pqc-audit-skill` · License: MIT · Categories: `ai`, `mobile`, `security`, `skills`, `web`
+- [product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) — Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2: use with Claude Opus 5.5.
+  - Source: `AbubakrChan/product-launch-motion` · License: MIT · Categories: `ai`, `design`, `marketing`, `media`, `skills`, `testing`, `ui`, `web`
+- [qiaomu-design](https://github.com/joeseesun/qiaomu-design) — 偏执型设计顾问：反 AI 味设计 + 风格试衣间 + 58 站设计系统库的 Claude Code Skill | Opinionated design advisor for Claude Code: anti-generic UI, style fitting room, 58 real-site design systems.
+  - Source: `joeseesun/qiaomu-design` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `web`
+- [rea](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+  - Source: `morluto/rea` · License: MIT · Categories: `ai`, `mobile`, `skills`, `web`
+- [reactive-resume](https://github.com/reactive-resume/reactive-resume) — A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!
+  - Source: `reactive-resume/reactive-resume` · License: MIT · Categories: `ai`, `backend`, `skills`, `web`
+- [reanimate](https://github.com/NiazMorshed2007/reanimate) — A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.
+  - Source: `NiazMorshed2007/reanimate` · License: MIT · Categories: `ai`, `media`, `skills`, `testing`, `web`
+- [skill-view](https://github.com/pc-style/skill-view) — Local-only web GUI for inspecting agent skills (SKILL.md) across user, project, plugin, cache, and marketplace sources
+  - Source: `pc-style/skill-view` · License: MIT · Categories: `ai`, `skills`, `web`
+- [Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) — Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection
+  - Source: `yusufkaraaslan/Skill_Seekers` · License: MIT · Categories: `ai`, `automation`, `backend`, `documents`, `skills`, `web`, `writing`
+- [skills](https://github.com/browser-act/skills) — Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, independent multi-session operation, isolated multi-account browsing.
+  - Source: `browser-act/skills` · License: MIT · Categories: `ai`, `automation`, `backend`, `data`, `skills`, `web`
+- [Skills-Manager](https://github.com/jiweiyeah/Skills-Manager) — Free, open-source desktop manager for AI Agent Skills. Write a skill once, sync it to 32 AI coding tools (Claude Code, Codex, Cursor, Gemini CLI, and more) via symlinks. Local-first, MIT licensed. macOS, Windows, Linux.
+  - Source: `jiweiyeah/Skills-Manager` · License: MIT · Categories: `ai`, `skills`, `web`
+- [symfony-ux-skills](https://github.com/smnandre/symfony-ux-skills) — Symfony UX Agent Skills for Claude, Gemini, Codex. Live Component, Twig Component, Turbo, Stimulus, Toolkit, Upload, Twig to create modern front-end interfaces in Symfony web apps
+  - Source: `smnandre/symfony-ux-skills` · License: MIT · Categories: `ai`, `skills`, `ux`, `web`
+- [taste-skill](https://github.com/Leonxlnx/taste-skill) — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+  - Source: `Leonxlnx/taste-skill` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `web`
+- [terminal-browser](https://github.com/zenbu-labs/terminal-browser) — A real browser inside your terminal
+  - Source: `zenbu-labs/terminal-browser` · License: MIT · Categories: `skills`, `web`
+- [tinte](https://github.com/Railly/tinte) — Compile your design system into an Agent Plugin. Extract an identity from any reference, emit SKILL.md + tokens.css, lint what bypasses your tokens.
+  - Source: `Railly/tinte` · License: MIT · Categories: `ai`, `design`, `skills`, `ui`, `web`
+- [travel-plan-viz](https://github.com/zexuanw958-svg/travel-plan-viz) — Migo · 旅行领航 —— 把旅行行程生成为单文件、可离线、手机优先的 HTML（交互地图+每日时间轴+出发前提醒）。Claude Code / Codex 通用 Skill（travel-plan-viz）。
+  - Source: `zexuanw958-svg/travel-plan-viz` · License: MIT · Categories: `ai`, `mobile`, `skills`, `web`
+- [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+  - Source: `nextlevelbuilder/ui-ux-pro-max-skill` · License: MIT · Categories: `ai`, `design`, `mobile`, `skills`, `ui`, `ux`, `web`
+- [ultimate-seo-geo](https://github.com/mykpono/ultimate-seo-geo) — SEO + GEO/AEO skill for AI coding agents: scored site audits, AI search visibility (AI Overviews, AI Mode, ChatGPT, Perplexity), Schema.org, E-E-A-T, 68 scripts, a GitHub Action. Works with Claude Code, Codex, Cursor, Gemini CLI and any AGENTS.md tool.
+  - Source: `mykpono/ultimate-seo-geo` · License: MIT · Categories: `ai`, `marketing`, `research`, `security`, `skills`, `web`
+- [unslop-anything](https://github.com/erkamyaman/unslop-anything) — Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+  - Source: `erkamyaman/unslop-anything` · License: MIT · Categories: `accessibility`, `ai`, `mobile`, `skills`, `ui`, `ux`, `web`
+- [ux-ui-agent-skills](https://github.com/plugin87/ux-ui-agent-skills) — Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skills, any-framework code, and 52 gates that fail the build instead of taking the agent's word for it.
+  - Source: `plugin87/ux-ui-agent-skills` · License: MIT · Categories: `accessibility`, `ai`, `design`, `skills`, `ui`, `ux`, `web`
+- [vibe-resume-skill](https://github.com/KevinYoung-Kw/vibe-resume-skill) — AI 简历生成与排版 Skill｜12 套可投递 HTML/PDF 模板。AI resume builder for creating, updating and tailoring resumes to any JD via Codex, Claude Code, Cursor & Trae.
+  - Source: `KevinYoung-Kw/vibe-resume-skill` · License: NOASSERTION · Categories: `ai`, `documents`, `research`, `skills`, `web`
+- [walk-in-skill](https://github.com/Motionsites-AI/walk-in-skill) — Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus seven open-source walk-in sites with their build prompts. By MotionSites.
+  - Source: `Motionsites-AI/walk-in-skill` · License: MIT · Categories: `ai`, `media`, `skills`, `web`
+- [web-quality-skills](https://github.com/addyosmani/web-quality-skills) — Agent Skills for optimizing web quality based on Lighthouse and Core Web Vitals.
+  - Source: `addyosmani/web-quality-skills` · License: MIT · Categories: `accessibility`, `ai`, `skills`, `testing`, `web`
+- [wechat-article-skills](https://github.com/aiworkskills/wechat-article-skills) — 微信公众号 AI 运营助手 | 选题、写稿、审稿、排版、配图、发布全流程 Skill，支持 OpenClaw / Claude Code / Cursor / Codex
+  - Source: `aiworkskills/wechat-article-skills` · License: Apache-2.0 · Categories: `ai`, `automation`, `backend`, `marketing`, `skills`, `web`, `writing`
+- [world-taste](https://github.com/StarKnightt/world-taste) — Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for Three.js builds.
+  - Source: `StarKnightt/world-taste` · License: MIT · Categories: `ai`, `game`, `media`, `skills`, `web`
+- [x-post-reader](https://github.com/escape9th/x-post-reader) — Read and browse X/Twitter without login or an API key - tweets, replies, threads, timelines, trending, and search. Ships as an agent skill (Claude Code / Codex / dsh), an MCP server, and a Python CLI.
+  - Source: `escape9th/x-post-reader` · License: MIT · Categories: `ai`, `backend`, `research`, `skills`, `web`
+- [zhengxi-views](https://github.com/lyra81604/zhengxi-views) — 可溯源的郑希(易方达基金经理)投研 Agent Skill——基于他全部公开观点原文 + 有原话佐证的投资方法 + 全市场基金真实数据，能溯源问答、按他框架给基金打分，绝不杜撰。⚠️仅研究学习辅助，不构成投资建议‼️website是郑希主页！
+  - Source: `lyra81604/zhengxi-views` · License: NOASSERTION · Categories: `ai`, `skills`, `web`

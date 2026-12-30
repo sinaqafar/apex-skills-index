@@ -24,6 +24,7 @@ jobs:
       - name: Discover skills on GitHub
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          APEX_MAX_PAGES: "10"
         run: python scripts/discover.py
       - name: Rebuild category pages and index
         run: python scripts/build_index.py
