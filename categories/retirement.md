@@ -1,9 +1,10 @@
 # retirement
 
-20 skill(s) in this category.
+22 skill(s) in this category.
 
 - [annuity-life-insurance-sales-skill](https://github.com/accolver/annuity-life-insurance-sales-skill) — Compliant sales enablement skill for licensed annuity and life-insurance professionals (`accolver/annuity-life-insurance-sales-skill`, ★0, MIT)
 - [bes-pilot](https://github.com/ViberProDevAI/bes-pilot) — Türkiye Bireysel Emeklilik Sistemi (BES) için Claude skill — risk profili, aylık fon sepeti revizesi, eSube otomasyonu (`ViberProDevAI/bes-pilot`, ★3, NOASSERTION)
+- [carbon-registry-skill](https://github.com/offsetmap/carbon-registry-skill) — Claude Code skill and plugin marketplace: carbon credit issuances, retirements and project counts by registry, from CC BY 4.0 open data. (`offsetmap/carbon-registry-skill`, ★0, NOASSERTION)
 - [cinderfi-mcp](https://github.com/cinderfi/cinderfi-mcp) — cinder.fi MCP server: tax-aware retirement and budget planning for Canada and the US. 100+ tools for Claude, ChatGPT and any MCP client. Endpoint: https://mcp.c (`cinderfi/cinderfi-mcp`, ★2, UNKNOWN)
 - [EffectivePasskey](https://github.com/xsignon-secure/EffectivePasskey) — Free, open-source, offline auditor for Microsoft Entra ID passkeys: shows what each user can really register and sign in with, and who the SMS/voice retirement  (`xsignon-secure/EffectivePasskey`, ★4, MIT)
 - [fable5-handoff](https://github.com/pipipip169/fable5-handoff) — The retirement handoff of Claude Fable 5 - written by the model itself. Domain-neutral discipline files that transfer flagship working method to any model, any  (`pipipip169/fable5-handoff`, ★1, NOASSERTION)
@@ -11,6 +12,7 @@
 - [harness-pruning](https://github.com/shimo4228/harness-pruning) — A dated record of what came out of one personal Claude Code harness: every skill, rule, agent and hook retirement that has a decision record behind it, with the (`shimo4228/harness-pruning`, ★0, MIT)
 - [infro-skills](https://github.com/infroio/infro-skills) — AI cost and reliability skills for Claude Code, Codex and Cursor: model retirement check, LLM cost audit, failover, coding-agent spend caps. (`infroio/infro-skills`, ★1, MIT)
 - [legal-and-general](https://github.com/api-evangelist/legal-and-general) — Legal & General — independent third-party profile of a public API surface, by API Evangelist. Legal & General Group plc is a FTSE 100 United Kingdom life insure (`api-evangelist/legal-and-general`, ★0, UNKNOWN)
+- [llm-deprecation-guard](https://github.com/BotBotBotBotBotBoo/llm-deprecation-guard) — Air-gapped GitHub Action & scanner for OpenAI GPT-4o / GPT-4.1 (Jan 14, 2027) & Claude Opus 4.5 (Jan 22, 2027) API retirements + breaking gpt-6-luna traps (`BotBotBotBotBotBoo/llm-deprecation-guard`, ★0, NOASSERTION)
 - [mcp](https://github.com/numeratica/mcp) — Thin, open-source MCP bridge to the Numeratica financial-planning API. Add retirement, tax & planning tools to any MCP client with npx. (`numeratica/mcp`, ★1, Apache-2.0)
 - [moving-box](https://github.com/Oscaracs/moving-box) — A Codex migration-readiness skill for validating task portability and source-thread retirement. (`Oscaracs/moving-box`, ★0, MIT)
 - [nomiss](https://github.com/seifelesllamseif/nomiss) — A record, in your repo, of everything your software project has decided, from idea to retirement, kept current by your AI coding agents. (`seifelesllamseif/nomiss`, ★4, MIT)

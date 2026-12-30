@@ -1,6 +1,6 @@
 # orchestration
 
-2992 skill(s) in this category.
+2993 skill(s) in this category.
 
 - [.github](https://github.com/haichi-co/.github) — Haichi — AI agent deployment and orchestration. (`haichi-co/.github`, ★1, UNKNOWN)
 - [.github](https://github.com/yogsoth-ai/.github) — Organization profile and community health files for Yogsoth AI. (`yogsoth-ai/.github`, ★1, UNKNOWN)
@@ -2773,6 +2773,7 @@
 - [terry](https://github.com/drubinstein/terry) — A collection of Claude Code skills for general software-engineering work — bug reproduction (jamie), root-cause debugging (sherlock), performance (brendan), emp (`drubinstein/terry`, ★1, MIT)
 - [TesseractCLI-Agent](https://github.com/tesseractai-lab/TesseractCLI-Agent) — A terminal-native, multi-provider coding agent — built from scratch, layer by layer. (`tesseractai-lab/TesseractCLI-Agent`, ★0, MIT)
 - [tesslane](https://github.com/Lorenzo-Coslado/tesslane) — Open-source, local-first AI coding swarm dashboard for Codex and Claude Code. Multi-agent orchestration with Git worktrees, approvals and independent reviews. (`Lorenzo-Coslado/tesslane`, ★1, MIT)
+- [text2sql-agent](https://github.com/iamoylx/text2sql-agent) — Text2SQL data-analysis agent: three handwritten LangGraph orchestrations (deterministic pipeline / autonomous ReAct loop / Supervisor multi-agent with LLM-as-Ju (`iamoylx/text2sql-agent`, ★0, MIT)
 - [the-advisor](https://github.com/alitahir6001/the-advisor) — a small plugin to have your strongest model advise, and smaller models do the work. (`alitahir6001/the-advisor`, ★0, MIT)
 - [The-Council](https://github.com/1stANUNNAKI/The-Council) — The Council (Majlis): A disciplined multi-agent software engineering system of 40 specialized AI agents and 90 curated skills with automated verification gates, (`1stANUNNAKI/The-Council`, ★1, MIT)
 - [The-Dundler-Mifflin-paper-company---multi-Agent-Workflow](https://github.com/Sneha-ban07/The-Dundler-Mifflin-paper-company---multi-Agent-Workflow) — This system handles customer orders for a paper company. A customer sends a plain-text request like "500 sheets of glossy paper, delivered by April 15". The sys (`Sneha-ban07/The-Dundler-Mifflin-paper-company---multi-Agent-Workflow`, ★0, UNKNOWN)

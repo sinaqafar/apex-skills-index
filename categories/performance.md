@@ -1,6 +1,6 @@
 # performance
 
-1476 skill(s) in this category.
+1479 skill(s) in this category.
 
 - [.NET](https://github.com/ecoAPM/.NET) — ecoAPM .NET Core Agent and ASP.NET Core Middleware (`ecoAPM/.NET`, ★6, MIT)
 - [10x-or-revert](https://github.com/joaoafonso2004/10x-or-revert) — A Claude Code skill that hunts bottlenecks with flame graphs, parallel agents and before/after benchmarks. (`joaoafonso2004/10x-or-revert`, ★0, MIT)
@@ -390,6 +390,7 @@
 - [dimension-code](https://github.com/friendlyonion/dimension-code) — A coding agent whose sole focus is local models and optimizing for best performance of those models (`friendlyonion/dimension-code`, ★1, UNKNOWN)
 - [dingtalk-performance-export](https://github.com/Bleach4Ever/dingtalk-performance-export) — Export complete DingTalk Smart Performance appraisal records as Markdown and JSON with credential-safe local session handling. (`Bleach4Ever/dingtalk-performance-export`, ★1, MIT)
 - [direct-ai-actor-performance](https://github.com/milenaaraya536-cell/direct-ai-actor-performance) — 将简单剧情转换为具有真实真人表演感的导演式 AI 视频提示词 (`milenaaraya536-cell/direct-ai-actor-performance`, ★3, UNKNOWN)
+- [direct-ai-microexpression-video](https://github.com/gerrywrittenhousea76-design/direct-ai-microexpression-video) — Open Codex Skill for directing subtle AI-video performances, storyboard anchors, prompts, continuity, and QA. (`gerrywrittenhousea76-design/direct-ai-microexpression-video`, ★0, MIT)
 - [docker-spm-client](https://github.com/sematext/docker-spm-client) — Docker Image with Sematext Agent for monitoring Docker Containers & Applications inside them (`sematext/docker-spm-client`, ★5, Apache-2.0)
 - [dockerview-go](https://github.com/zsuroy/dockerview-go) — A simple terminal-based Docker performance monitor that displays real-time container statistics in a beautiful table format. (`zsuroy/dockerview-go`, ★8, MIT)
 - [doherty-threshold](https://github.com/LeonardSEO/doherty-threshold) — Agent skill for responsive web interfaces: immediate feedback, reliable background saves, honest loading and accessible motion. (`LeonardSEO/doherty-threshold`, ★0, NOASSERTION)
@@ -599,6 +600,7 @@
 - [hasviel-vibe-coder-agents](https://github.com/hasvielsupport-droid/hasviel-vibe-coder-agents) — AI agents for vibe coders — security, SEO/GEO, UI/UX, prompt engineering, performance and accessibility agent roles for Claude Code, Cursor and AI coding tools. (`hasvielsupport-droid/hasviel-vibe-coder-agents`, ★1, MIT)
 - [HeadOrbit](https://github.com/uzielg7641/HeadOrbit) — Turn head motion from AirPods into screen blur and posture nudges, right from the menu bar. (`uzielg7641/HeadOrbit`, ★0, UNKNOWN)
 - [heapguard](https://github.com/kyle-elliott/heapguard) — Interprocedural heap-allocation effect analyzer for Rust (`kyle-elliott/heapguard`, ★1, Apache-2.0)
+- [hear-it-live](https://github.com/skrrrt-and-boom/hear-it-live) — Find live classical performances from your playlist, directly in chat. Explicit-only skill with original sources. No generated reports or computer use. (`skrrrt-and-boom/hear-it-live`, ★0, MIT)
 - [hiberius-skills](https://github.com/Hiberius/hiberius-skills) — Ten skills for Claude Code, Codex and Cursor, made by people who work in marketing. Your AI agent finds the country that loses money, the lost sale, the lead yo (`Hiberius/hiberius-skills`, ★0, MIT)
 - [highload-hunt](https://github.com/Yarfer800/highload-hunt) — AI agent skill that forces measured highload performance hunts: explicit E2E load tests, SLO gates, defect catalog, proven fixes. (`Yarfer800/highload-hunt`, ★1, MIT)
 - [Hill-Climb](https://github.com/Bil0000/Hill-Climb) — Make your coding agent prove "done". Each change is kept only if a locked test or benchmark scores it better. Claude Code and Codex skill. (`Bil0000/Hill-Climb`, ★167, MIT)
@@ -759,6 +761,7 @@
 - [martini](https://github.com/Lychee-Martini/martini) — A high-performance Rust CLI for universal format conversion (SVG, Image, PDF, Markdown). Zero-dependency and natively built for AI Agent workflows. (`Lychee-Martini/martini`, ★2, Apache-2.0)
 - [master-of-illusion](https://github.com/sauah666/master-of-illusion) — Universal Codex skill for convincing optical illusion of volume, depth, materiality, and spatial presence in 2D/2.5D (`sauah666/master-of-illusion`, ★0, MIT)
 - [mastodon-posts-skills](https://github.com/email-marketing-skills-hub/mastodon-posts-skills) — Mastodon Posts Skills - Automations.app | 12 original agent skills for federated social posts, accessibility, community and performance. (`email-marketing-skills-hub/mastodon-posts-skills`, ★1, MIT)
+- [matinee](https://github.com/benhowdle89/matinee) — Staged cursor performances for React. A programmable ghost cursor that moves, clicks, types and scrolls like a human, then exports itself as an animated SVG. (`benhowdle89/matinee`, ★24, MIT)
 - [matt-pocock-skills-with-owasp](https://github.com/ErenSeven/matt-pocock-skills-with-owasp) — Quality-first agent skills for Claude Code and GitHub Copilot — Matt Pocock's skills extended with OWASP Top 10, test-strategy and performance layers. (`ErenSeven/matt-pocock-skills-with-owasp`, ★0, MIT)
 - [MaxKB4j](https://github.com/taishan666/MaxKB4j) — MaxKB4j is an open-source LLMOps platform for LLM workflow applications and RAG developed based on the Java language. The project mainly draws on MaxKB, Dify an (`taishan666/MaxKB4j`, ★150, GPL-3.0)
 - [mcd-performance-review](https://github.com/2843453580-star/mcd-performance-review) — 麦门述职报告：用真实麦当劳订单生成年度绩效回顾 + 年度颁奖 + 省钱参谋 (`2843453580-star/mcd-performance-review`, ★9, MIT)

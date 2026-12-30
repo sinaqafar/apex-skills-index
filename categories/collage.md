@@ -1,8 +1,9 @@
 # collage
 
-116 skill(s) in this category.
+121 skill(s) in this category.
 
 - [AbstractsMV](https://github.com/zallxz/AbstractsMV) — Open-source lyric MV director: understands your song, proposes original concepts, renders beat-synced kinetic typography & AI-collage music videos. (`zallxz/AbstractsMV`, ★0, MIT)
+- [ae-32bits-showreel](https://github.com/aoisaki01/ae-32bits-showreel) — Agent Skill for 32Bits / Carlos V4-style showreels, halftone & Bayer dither collages, kinetic typography, and 60fps 3D spiral-notebook outros in Adobe After Eff (`aoisaki01/ae-32bits-showreel`, ★0, MIT)
 - [ai-collage-maker](https://github.com/collagerai/ai-collage-maker) — Photo mosaic maker and AI photo collage maker for Claude, ChatGPT and any MCP agent - MCP server, Agent Skill and Claude Code plugin by Collager.ai (`collagerai/ai-collage-maker`, ★0, MIT)
 - [albert-imagebook](https://github.com/AlbertAZ1992/albert-imagebook) — Open-source Codex Skill with 24 photo-to-art styles for illustrations, stickers, paper cutouts, prints, collage, pixel art, and comparisons. (`AlbertAZ1992/albert-imagebook`, ★10, MIT)
 - [album-cover-color-wall](https://github.com/Lumin278/album-cover-color-wall) — 专辑拼色与专辑封面配色工具：按主色把本地封面拼成 N×N 色墙。Codex skill for album-cover color walls. (`Lumin278/album-cover-color-wall`, ★0, MIT)
@@ -41,6 +42,7 @@
 - [editorial-collage-director](https://github.com/Ilm-Alan/editorial-collage-director) — Provider-independent agent skill for editorial paper-collage videos (`Ilm-Alan/editorial-collage-director`, ★0, MIT)
 - [Editorial-Fragments](https://github.com/xxwxxwxwx/Editorial-Fragments) — A Codex skill for transforming real photographs into art-directed editorial collages. (`xxwxxwxwx/Editorial-Fragments`, ★0, MIT)
 - [eian-collage-broll](https://github.com/YIAN6557/eian-collage-broll) — 将配音转化为纸张拼贴风格的画面与运动提示词 · Paper-collage frames and motion prompts from voiceover (`YIAN6557/eian-collage-broll`, ★60, MIT)
+- [evercare-ppt-skill](https://github.com/wen520-ux/evercare-ppt-skill) — Aesthetic Med-Beauty & Consumer Minimalist PPT Layout Agent Skill — Airy Klein Blue, Editorial Bento Multi-Image Collages, 4 Native Charts & Objective QA (`wen520-ux/evercare-ppt-skill`, ★0, MIT)
 - [fantasy-qiqiguaiguai-skill](https://github.com/dacnay816y62-hub/fantasy-qiqiguaiguai-skill) — FANTASY-qiqiguaiguai Codex skill for funny editorial social posts, 3:4 posters, collage, street snapshots, pets, travel and Chinese typography. (`dacnay816y62-hub/fantasy-qiqiguaiguai-skill`, ★133, MIT)
 - [festive-invite-reel](https://github.com/Chinmaya123-cyber/festive-invite-reel) — Claude skill: personalised beat-synced Diwali / festival party invite reels in an Indian-maximalism collage style. Atlabs MCP for the illustrations. (`Chinmaya123-cyber/festive-invite-reel`, ★0, MIT)
 - [flat-cartoon-photo-mashup](https://github.com/haomiaomou-cmd/flat-cartoon-photo-mashup) — WorkBuddy / Claude Code skill: turn a real photo into a real-photo x flat-cartoon-character mash-up. (`haomiaomou-cmd/flat-cartoon-photo-mashup`, ★3, NOASSERTION)
@@ -87,6 +89,7 @@
 - [papercut-studio](https://github.com/lytoos7/papercut-studio) — Zero-browser procedural stop-motion paper collage & risograph video engine. Turn JSON storyboards or .srt transcripts into 9:16 Reels/Shorts or 16:9 videos with (`lytoos7/papercut-studio`, ★0, NOASSERTION)
 - [pop-collage](https://github.com/evaspace/pop-collage) — Turn archive photographs into cut-out halftone figures, with dots, rays and starbursts for a pop collage website (`evaspace/pop-collage`, ★0, MIT)
 - [popart-comic-collage](https://github.com/DuoMi1990/popart-comic-collage) — 把任意照片变成美式复古波普漫画拼贴海报的 AI 提示词生成 Skill | Pop Art Comic Collage Skill (`DuoMi1990/popart-comic-collage`, ★0, MIT)
+- [printer-effect](https://github.com/gxq2012/printer-effect) — Local printer and instant-camera animations for photos and videos. Codex skill + CLI, bilingual guides, pastel cameras, Beijing-time postmarks and photo collage (`gxq2012/printer-effect`, ★0, MIT)
 - [relic-ink-collage](https://github.com/qingqijiete/relic-ink-collage) — AI Skill: recompose museum artifact photos into ink-black surreal collages, single pieces or connected 3x3 grids (`qingqijiete/relic-ink-collage`, ★0, MIT)
 - [scrapbook-photo-collage-skill](https://github.com/ShaineDemo/scrapbook-photo-collage-skill) — Portable Agent Skill for tactile scrapbook photo collages with faithful multi-image source control. (`ShaineDemo/scrapbook-photo-collage-skill`, ★3, MIT)
 - [scrapreel](https://github.com/Knowasiak/scrapreel) — Agent skill for Claude Code: make fast, maximalist vertical videos (Reels, TikTok, YouTube Shorts) from public-domain archive footage, collage and a glitch-effe (`Knowasiak/scrapreel`, ★1, MIT)
@@ -116,5 +119,7 @@
 - [vox-video-creator](https://github.com/zhanghuadong199-pixel/vox-video-creator) — Codex skill for turning Chinese scripts and SRT subtitles into VOX-style editorial paper-collage storyboards and Google Flow prompts. (`zhanghuadong199-pixel/vox-video-creator`, ★4, MIT)
 - [wechat-paper-collage-skill](https://github.com/DawnLck/wechat-paper-collage-skill) — Agent Skill: 纸艺拼贴风微信公众号互动长文（SVG SMIL 动效 + 一条命令存草稿） (`DawnLck/wechat-paper-collage-skill`, ★1, MIT)
 - [x-article-pro](https://github.com/cytxnyu/x-article-pro) — X文章-pro Skill：以 AIHOT 指定条目的主要事实为基础，用独立表述写中文新闻简报，相关新闻与最新进展单列，封面沿用 cover-editorial-collage。 (`cytxnyu/x-article-pro`, ★1, MIT)
+- [xxd-panel-033](https://github.com/nevertoday/xxd-panel-033) — Turn photographs into vivid layered editorial-cover collages across four combinable modes. (`nevertoday/xxd-panel-033`, ★0, NOASSERTION)
 - [year-in-hues](https://github.com/SFM12/year-in-hues) — 年色 · 用 AI Agent 把这一年的照片按颜色排成九宫格。附本地选片台，免费开源。 (`SFM12/year-in-hues`, ★0, MIT)
+- [zine-poster-skill](https://github.com/jas0nh/zine-poster-skill) — Create tactile zine posters and photo-editorial collages with Codex or any AI image agent — deterministic prompt compiler, GPT Image compatible. (`jas0nh/zine-poster-skill`, ★4, MIT)
 - [Zoom-In-poster](https://github.com/Imad7777/Zoom-In-poster) — ZOOM IN! 认知拼贴海报 Agent Skill：自拍 → 抠图 → 三色错位叠印 → 8 层拼贴合成 | Turn a selfie into a retro riso-style collage poster (cutout + 3-color offset + 8-layer compose) (`Imad7777/Zoom-In-poster`, ★2, UNKNOWN)

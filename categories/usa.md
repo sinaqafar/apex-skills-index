@@ -1,6 +1,6 @@
 # usa
 
-37 skill(s) in this category.
+38 skill(s) in this category.
 
 - [Alexa-Skill-Lavaplatos](https://github.com/javichur/Alexa-Skill-Lavaplatos) — "Lavaplatos Estado", una Skill sencilla para Amazon Alexa que usa DynamoDB, publicada en https://www.amazon.es/Javier-Campos-Lavaplatos-estado/dp/B07MXGNVRL (`javichur/Alexa-Skill-Lavaplatos`, ★3, MIT)
 - [architecture-mep-bim-skill](https://github.com/mostafamahereid1946-spec/architecture-mep-bim-skill) — Claude skill for architecture, construction, BIM & MEP: country-correct AutoCAD/DXF drawings, Revit/IFC, SketchUp, 3ds Max renders and building-code checks (Qat (`mostafamahereid1946-spec/architecture-mep-bim-skill`, ★1, MIT)
@@ -36,6 +36,7 @@
 - [skill-plantilla](https://github.com/nanoizax/skill-plantilla) — Una *skill* es **tu criterio por escrito**: cuándo se usa, qué reglas no se negocian, cómo trabajas paso a paso y qué errores ya te mordieron. Una herramienta d (`nanoizax/skill-plantilla`, ★0, MIT)
 - [skills](https://github.com/roger-nuns/skills) — Skills gratis de Claude en español: usa Claude mejor y gasta menos de tu límite (`roger-nuns/skills`, ★0, MIT)
 - [skills-claude-derecho-mx](https://github.com/migaceta/skills-claude-derecho-mx) — Skills de Claude para derecho mexicano. CC BY 4.0. Acompañan el libro 'Inteligencia Artificial para Abogados — Manual del mercado USA-México' (Cortina Ceballos  (`migaceta/skills-claude-derecho-mx`, ★1, NOASSERTION)
+- [skills-hub-orquestador](https://github.com/envyx10/skills-hub-orquestador) — Orquestador de skills para Claude Code: catálogo curado de +70 skills, una skill que te dice cuál usar y Skills Wrapped, el informe de cómo las usas. (`envyx10/skills-hub-orquestador`, ★2, MIT)
 - [UTON.IA](https://github.com/manubjb/UTON.IA) — 🧪 Duas skills para o Claude e outras IAs que organizam tarefas, tempo e prioridades do seu jeito: UTON.IA, com carinho, e Harv.IA, no papo reto. Elas perguntam  (`manubjb/UTON.IA`, ★3, MIT)
 - [vipcode](https://github.com/PabloVip/vipcode) — Agente de programación para la terminal, gratis y en español: usa las IA gratuitas de más de 20 proveedores (Gemini, NVIDIA, Cerebras, OpenRouter…), funciona si (`PabloVip/vipcode`, ★18, AGPL-3.0)
 - [youtube-agent](https://github.com/Tufantudu/youtube-agent) — YouTube Agent skill for USA faceless channels — niche research, latest competitor growth, titles, thumbnails, scripts and upload packages (`Tufantudu/youtube-agent`, ★0, UNKNOWN)

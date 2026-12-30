@@ -1,6 +1,6 @@
 # whisper
 
-929 skill(s) in this category.
+930 skill(s) in this category.
 
 - [-deepseek-skills](https://github.com/jk241282/-deepseek-skills) — 给 Claude Code + DeepSeek 装上眼睛和耳朵：本地多模态 Skills 套装，支持图片识别/OCR（Ollama minicpm-v）和语音转文字（faster-whisper large-v3-turbo），纯本地运行无需云服务 (`jk241282/-deepseek-skills`, ★0, UNKNOWN)
 - [2bft-video-editor](https://github.com/2boysfromtown/2bft-video-editor) — Claude Code video editing skills: face-tracked auto reframe 9:16, captions, SFX, stand-up laugh map, denoise, QC (`2boysfromtown/2bft-video-editor`, ★0, MIT)
@@ -317,6 +317,7 @@
 - [hnoss-voice](https://github.com/zedarvates/hnoss-voice) — Assistant vocal always-on 100% local avec Voice ID + Face ID. Wake word, STT via Whisper, LLM via Qwen MTP, TTS via Piper FR. (`zedarvates/hnoss-voice`, ★1, MIT)
 - [hojas-studio](https://github.com/rakaga66/hojas-studio) — Claude Code skill that edits Arabic talking-head videos: smart cuts, word-timed Arabic captions, explainer cards, then a browser timeline to fine-tune and expor (`rakaga66/hojas-studio`, ★31, NOASSERTION)
 - [hugo-viral](https://github.com/hugocosta200313-commits/hugo-viral) — Skill grátis para Claude Code: analisa Reels/Shorts prontos (gancho, ritmo, efeitos, conteúdo) e diz como melhorar — local, sem créditos. (`hugocosta200313-commits/hugo-viral`, ★0, MIT)
+- [hunch](https://github.com/schenkei-code/hunch) — 🧠 Hunch — a quiet second mind. A self-contained, local, proactive AI partner that watches your activity, connects the dots in its own knowledge graph, and whisp (`schenkei-code/hunch`, ★3, UNKNOWN)
 - [HyperCut](https://github.com/WesleyDev184/HyperCut) — Área de trabalho para produzir vídeos com agentes de IA: do pedido ao MP4, com HyperFrames (HTML para vídeo), FFmpeg e whisper. (`WesleyDev184/HyperCut`, ★0, MIT)
 - [ideasglow-studio](https://github.com/ideasglow/ideasglow-studio) — Open-source Vue 3 AI video node canvas, Three.js 3D previs director, browser FFmpeg WASM toolkit, local-first Whisper subtitle agent CLI, and multi-protocol AI  (`ideasglow/ideasglow-studio`, ★5, MIT)
 - [indic-voice-clone](https://github.com/2boysfromtown/indic-voice-clone) — Offline voice cloning in Tamil, Hindi, English + 9 Indian languages. Claude Code skill, NVIDIA GPU, no API key. (`2boysfromtown/indic-voice-clone`, ★0, MIT)

@@ -1,6 +1,6 @@
 # desktop
 
-3013 skill(s) in this category.
+3020 skill(s) in this category.
 
 - [.dotfiles-agents](https://github.com/msetsma/.dotfiles-agents) — Catalog-driven config that syncs MCP servers, skills, plugins, hooks, and instructions into coding agents (opencode, Claude Code, Claude Desktop, Codex). (`msetsma/.dotfiles-agents`, ★1, Apache-2.0)
 - [.github](https://github.com/Cursor-2026/.github) — f you are looking for Cursor download, Download Cursor, Cursor for Windows, or Cursor AI download, the Windows desktop application provides a dedicated environm (`Cursor-2026/.github`, ★0, UNKNOWN)
@@ -39,6 +39,7 @@
 - [agent](https://github.com/deskwand/agent) — Desktop AI Agent (`deskwand/agent`, ★5, MIT)
 - [agent](https://github.com/v7ren/agent) — fishd - a companion AI agent harness with hot-reloadable personas, an Obsidian-style memory vault, mood and state, and Discord, web, CLI and desktop-pet channel (`v7ren/agent`, ★2, UNKNOWN)
 - [agent](https://github.com/SteeinRu/agent) — PHP module desktop/mobile user agent on the basis of Mobiledetect (`SteeinRu/agent`, ★0, MIT)
+- [agent](https://github.com/sentineldesk/agent) — AI agent for SentinelDesk desktops (`sentineldesk/agent`, ★0, Apache-2.0)
 - [agent](https://github.com/skribly/agent) — The desktop workbench for AI coding agents. (`skribly/agent`, ★0, MIT)
 - [agent-baton](https://github.com/songzhuozhu/agent-baton) — One baton. Every agent. A local-first desktop skill manager for AI agents — organize skills into groups and choose what each agent uses. (`songzhuozhu/agent-baton`, ★0, MIT)
 - [agent-bridge](https://github.com/mateogon/agent-bridge) — Let the Claude and Codex desktop apps hand work to each other on macOS. Local, bidirectional, no server or API key. (`mateogon/agent-bridge`, ★0, MIT)
@@ -51,6 +52,7 @@
 - [agent-courier](https://github.com/Maravetech/agent-courier) — Courier (投递): deliver messages into Codex desktop-app sessions in the background, confirm from session logs, and continue the task. Unofficial. (`Maravetech/agent-courier`, ★0, MIT)
 - [agent-crosstalk](https://github.com/khan-umirzakoff/agent-crosstalk) — Let AI coding agents talk to each other live in their own desktop windows: Claude Code / Claude desktop, Google Antigravity (Gemini) and OpenAI Codex message ea (`khan-umirzakoff/agent-crosstalk`, ★0, MIT)
 - [agent-desktop-linux-cursor](https://github.com/Ismael-Sallami/agent-desktop-linux-cursor) — Isolated Linux desktop for AI agents: private X display, built-in accessibility engine, visible agent cursor, user hand-off and recording. Skill + Claude Code p (`Ismael-Sallami/agent-desktop-linux-cursor`, ★0, MIT)
+- [agent-desktops](https://github.com/DevNvll/agent-desktops) — Isolated Hyprland desktops for GUI automation agents (`DevNvll/agent-desktops`, ★0, UNKNOWN)
 - [agent-desktops](https://github.com/gabrielerossoni/agent-desktops) — Let AI agents work in Windows apps while you keep using your mouse and keyboard. Native Win+Tab desktops, virtual input and a local MCP server. No VM or RDP. (`gabrielerossoni/agent-desktops`, ★0, MIT)
 - [agent-eye](https://github.com/Daosi-dev/agent-eye) — High-speed 5-tier Windows desktop & browser automation skill for AI agents (Antigravity, Claude Code, Codex CLI, Gemini CLI). Pooled Raw CDP (<18ms DOM), cached (`Daosi-dev/agent-eye`, ★0, MIT)
 - [agent-flow](https://github.com/kanghelyu/agent-flow) — AgentFlow (af) — Markdown-first step workflows with deterministic logic gates, a zero-dep CLI, visual Studio canvas & desktop pet for any coding agent (ZCode /  (`kanghelyu/agent-flow`, ★7, MIT)
@@ -277,6 +279,7 @@
 - [Apricot](https://github.com/kawatan/Apricot) — Desktop Agent for Windows (`kawatan/Apricot`, ★4, MIT)
 - [aqua-data-studio](https://github.com/Streamiabarrow/aqua-data-studio) — Aqua Data Studio 2026 pre-configured environment for streamlined desktop software utility configuration and deployment. (`Streamiabarrow/aqua-data-studio`, ★0, UNKNOWN)
 - [arabic-docx-pptx-skills](https://github.com/arabic-ai-lab/arabic-docx-pptx-skills) — بلوقن لـ Claude يجعل ملفات Word وPowerPoint العربية تخرج صحيحة الاتجاه من أول مرة: الجداول تبدأ من اليمين، ونقطة نهاية الجملة في مكانها، والترقيم مثل 1.2 يظهر ب (`arabic-ai-lab/arabic-docx-pptx-skills`, ★0, NOASSERTION)
+- [arch-distro-design](https://github.com/ElectroZombie/arch-distro-design) — arch-distro-design is an AI-agent harness for building Arch Linux ISOs and .img appliances. Nine skills orchestrate design Briefs, construction, offline-first f (`ElectroZombie/arch-distro-design`, ★0, MIT)
 - [arch-updater-doctor](https://github.com/XoorZoo/arch-updater-doctor) — Safely audit and fix broken or unmanaged desktop app auto-updaters on Arch-based Linux distros (read-only first, rootless, reversible). (`XoorZoo/arch-updater-doctor`, ★1, GPL-3.0)
 - [ArchitectSkill](https://github.com/mrgnfndr-dr/ArchitectSkill) — Claude Code desktop-app skill: a strong model plans, cheaper models execute. Splits big tasks into sessions and audits instruction files to cut token use. (`mrgnfndr-dr/ArchitectSkill`, ★0, MIT)
 - [argo](https://github.com/xark-argo/argo) — ARGO is an open-source AI Agent platform that brings Local Manus to your desktop. With one-click model downloads, seamless closed LLM integration, and offline-f (`xark-argo/argo`, ★849, NOASSERTION)
@@ -903,6 +906,7 @@
 - [cross-platform-updater-skill](https://github.com/sobhanrajabi31/cross-platform-updater-skill) — Production-grade Agent Skill for building secure, cross-platform binary self-updaters with Ed25519 signing, SemVer 2.0 channels, rollback locks, and crash auto- (`sobhanrajabi31/cross-platform-updater-skill`, ★1, NOASSERTION)
 - [cruchot](https://github.com/eRom/cruchot) — Le client desktop multi-LLM qui respecte ta vie privee. 100% local, 11 providers, open source. (`eRom/cruchot`, ★0, MIT)
 - [csharp-windows-skill](https://github.com/Aonggg/csharp-windows-skill) — Agent skill (Claude Code / omp / pi): build, publish and verify C#/.NET 10 desktop & console apps on Windows; net10 vs net48, encoding pitfalls, dotnet-only wor (`Aonggg/csharp-windows-skill`, ★0, MIT)
+- [ctrl-clip](https://github.com/geanruca/ctrl-clip) — ⧉ Ctrl+click to copy Claude Code drafts to the clipboard without │ pipes, > markers or commentary. Skill + plugin for Linux desktops. (`geanruca/ctrl-clip`, ★2, MIT)
 - [cu-headless](https://github.com/FireChickenMP4/cu-headless) — Lightweight isolated Xvfb + AT-SPI computer-use CLI with frame diffing, global coordinate grids, and action batching (`FireChickenMP4/cu-headless`, ★0, MIT)
 - [cua](https://github.com/trycua/cua) — Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. (`trycua/cua`, ★37402, MIT)
 - [cua-desktop-automation-skills](https://github.com/ChrisLamDev/cua-desktop-automation-skills) — Router Learning System + macOS desktop automation skills for AI agents using Cua Driver — task routing, fallback chains, self-learning history. (`ChrisLamDev/cua-desktop-automation-skills`, ★3, MIT)
@@ -1085,6 +1089,7 @@
 - [dotbot](https://github.com/aaditri-globaltech/dotbot) — Open-source desktop workspace for agent sessions: run agents on your projects and review code, files, and Git in one window. (`aaditri-globaltech/dotbot`, ★0, Apache-2.0)
 - [dotfiles](https://github.com/louishuyng/dotfiles) — Just Louis and his stupid setup. Before AI, it was cool. Now it's just an organized fake setup. (`louishuyng/dotfiles`, ★13, UNKNOWN)
 - [dotfiles](https://github.com/timmo001/dotfiles) — An agent-driven Omarchy setup for development, desktop, and automation. (`timmo001/dotfiles`, ★11, Apache-2.0)
+- [dotfiles](https://github.com/M0rtalPhe0nix/dotfiles) — Opinionated workstation setup for Apple Silicon macOS and Debian or Ubuntu desktops. (`M0rtalPhe0nix/dotfiles`, ★1, MIT)
 - [dotfiles](https://github.com/sametcn99/dotfiles) — My Omarchy desktop configuration, patches and setup notes for coding agents. Covers Hyprland window behavior, per-monitor workspaces, shell and dock tweaks, Fla (`sametcn99/dotfiles`, ★0, UNKNOWN)
 - [dotnet-48-master-architect-skill](https://github.com/vzubcu/dotnet-48-master-architect-skill) — Universal multi-agent orchestrator for .NET Framework 4.8/4.8.1. 6 specialized sub-agents (Desktop, Web, Data, Security, Testing, Modernization). Works with Cla (`vzubcu/dotnet-48-master-architect-skill`, ★4, MIT)
 - [douban-mcp](https://github.com/jackjin1997/douban-mcp) — 面向 agent 的豆瓣 MCP server + CLI：电影/图书查询、个人收藏管理；同时支持 Claude Desktop (stdio/SSE) 与 Claude Code/OpenClaw 等命令行 agent。 (`jackjin1997/douban-mcp`, ★22, MIT)
@@ -1925,6 +1930,7 @@
 - [nftdata-mcp](https://github.com/Nomad07/nftdata-mcp) — An MCP server that exposes the NFT Data API to AI clients (Claude Desktop, Cursor, etc.) as a single tool. It handles the selected x402 and MPP payment flow aut (`Nomad07/nftdata-mcp`, ★2, MIT)
 - [nib](https://github.com/caezium/nib) — Turn any idea or article into hand-drawn editorial illustrations starring your own character — free on your ChatGPT/Codex sub. An agent skill (Claude Code, Code (`caezium/nib`, ★11, MIT)
 - [nightskill](https://github.com/melih-unsal/nightskill) — Your AI does the job once. After that, it's one command, no model, $0. Turns web and desktop apps, even ones with no API, into tested MCP tools and skills for C (`melih-unsal/nightskill`, ★88, Apache-2.0)
+- [nimble-fox-plugin](https://github.com/nimble-fox-ai/nimble-fox-plugin) — High-quality web games that work on phones and desktops, hosted on Nimble Fox with multiplayer, saves, leaderboards, in-app purchases, listing in Explore and sh (`nimble-fox-ai/nimble-fox-plugin`, ★0, MIT)
 - [ninox-agent-skill](https://github.com/christianphilie/ninox-agent-skill) — Ninox scripting Agent Skill for AI coding assistants (Cursor, Claude Desktop). Follows Agent Skills standard (agentskills.io) and uses progressive disclosure to (`christianphilie/ninox-agent-skill`, ★2, NOASSERTION)
 - [niri-dms-skill](https://github.com/satoshoe-dev/niri-dms-skill) — Agent skill for customizing a niri + DankMaterialShell desktop (Claude Code and other SKILL.md agents) (`satoshoe-dev/niri-dms-skill`, ★0, MIT)
 - [nl2sql-excel-exporter](https://github.com/terry960302/nl2sql-excel-exporter) — (개발중) AI를 활용해 자연어를 SQL로 변환하고, 에이전트가 연결된 데이터베이스에 해당 쿼리를 실행한 뒤, 결과를 다운로드 가능한 Excel 파일로 제공하는 SaaS 파이프라인을 구축하는 MSA + Desktop App프로젝트입니다. (`terry960302/nl2sql-excel-exporter`, ★0, UNKNOWN)
@@ -2906,6 +2912,7 @@
 - [winux-kit](https://github.com/1511170/winux-kit) — Convierte Xubuntu/XFCE en un escritorio familiar estilo Windows 11 usando Claude Code u OpenCode. (`1511170/winux-kit`, ★0, MIT)
 - [WireMagic](https://github.com/WireMagic-AI/WireMagic) — Desktop app for wireframes and diagrams that Claude Code, Codex, Cursor and other MCP clients can draw on and edit. (`WireMagic-AI/WireMagic`, ★1, UNKNOWN)
 - [wizget-mcp](https://github.com/aqeelshamz/wizget-mcp) — Let your AI build live widgets on your desktop and phone, through the Wizget app's MCP server. (`aqeelshamz/wizget-mcp`, ★0, NOASSERTION)
+- [wj-3c-exploded-explorer](https://github.com/bestwangjing/wj-3c-exploded-explorer) — Agent Skill for detailed interactive 3D exploded views of phones, laptops, desktops and other digital devices. (`bestwangjing/wj-3c-exploded-explorer`, ★0, MIT)
 - [wollama](https://github.com/medyll/wollama) — cross-platform AI chat application designed to run locally with Ollama. It supports text and voice interactions (Speech-to-Text & Text-to-Speech) and is built f (`medyll/wollama`, ★2, UNKNOWN)
 - [Wonder-Pill](https://github.com/ara-mkr/Wonder-Pill) — A Claude skill that turns brainstorming into an interactive mind map of inverted assumptions — no answers, no ranking, just provocations. (`ara-mkr/Wonder-Pill`, ★138, MIT)
 - [Wonder-Pill](https://github.com/maravil5768/Wonder-Pill) — Turn confusing questions into interactive mind maps with Claude, not answers. (`maravil5768/Wonder-Pill`, ★0, MIT)

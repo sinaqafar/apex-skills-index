@@ -1,6 +1,6 @@
 # data
 
-9278 skill(s) in this category.
+9279 skill(s) in this category.
 
 - [-Day-1-30-10-000-](https://github.com/krithika1608/-Day-1-30-10-000-) — An interactive Gen Z budget simulator with financial decision modeling built using Claude. (`krithika1608/-Day-1-30-10-000-`, ★0, UNKNOWN)
 - [-RugRadar-AI-For-Binance-](https://github.com/DomXInsights/-RugRadar-AI-For-Binance-) — RugRadar AI is an on-chain analysis assistant that detects potential team dumping before retail investors notice. Using Binance Web3 data, it audits contracts,  (`DomXInsights/-RugRadar-AI-For-Binance-`, ★0, MIT)
@@ -2706,6 +2706,7 @@
 - [douyin-data-insight](https://github.com/engheng-art/douyin-data-insight) — 实时掌握平台热点，快速响应热门话题｜抖音公开数据只读：关键词搜视频/图文、用户搜索、博主作品、作品详情、评论、热榜，输出结构化 JSON (`engheng-art/douyin-data-insight`, ★0, UNKNOWN)
 - [douyin-data-research](https://github.com/why20261/douyin-data-research) — 抖音数据智能助手。自媒体从业者的数据获取工具，提供抖音搜索、作品获取、实时评论数据等实时数据的批量获取，为后续的内容研究、选题分析、用户痛点、数据分析、市场调研、对标账号监控、舆情分析、抖音增长等场景提供真实可靠的数据支撑。 (`why20261/douyin-data-research`, ★0, MIT)
 - [douyin-data-scraper](https://github.com/why20261/douyin-data-scraper) — 当用户需要做抖音内容研究、抖音选题、热点观察、竞品内容对比、趋势判断或素材整理时使用。面向内容运营、品牌调研和创作者。支持四大能力： (1) 关键词搜索视频/图文，可按点赞数、发布时间、时长、内容类型筛选排序； (2) 实时热榜查询，获取抖音热搜词条与热度数据； (3) 博主作品抓取，按主页链接或 sec_uid 获取 (`why20261/douyin-data-scraper`, ★1, MIT)
+- [douyin-datas-insight](https://github.com/why20261/douyin-datas-insight) — 抖音公开数据只读工具箱，提供4个能力：①关键词搜索（可按点赞/最新排序、时间窗、时长、图文类型筛选）②博主主页作品抓取 ③视频/图文评论抓取 ④实时热榜。输出结构化 JSON（含作者、互动数据、标签、链接）。当用户需要搜抖音视频、抓博主作品、看抖音评论、查抖音热榜、做竞品/对标账号监控、短视频选题调研、评论舆情分析、热 (`why20261/douyin-datas-insight`, ★1, MIT)
 - [douyin-deai](https://github.com/guaikei/douyin-deai) — 抖音文案去AI味内容舆情：去AI味/AI改写/降AI率/文案润色关键词搜索返回公开内容与互动字段，公开数据只读、输出结构化 JSON，按需取回、非行情数据 (Douyin de-AI writing content data: keyword search for de-AI writing, humanizer an (`guaikei/douyin-deai`, ★0, UNKNOWN)
 - [douyin-digital-human](https://github.com/guaikei/douyin-digital-human) — 抖音数字人口播舆情：数字人/虚拟主播/AI口播/数字分身关键词搜索返回公开内容与互动字段，公开数据只读、输出结构化 JSON，按需取回、非行情数据 (Douyin digital human content data: keyword search for digital human, AI avatar and vi (`guaikei/douyin-digital-human`, ★0, UNKNOWN)
 - [douyin-discover](https://github.com/guaikei/douyin-discover) — 抖音发现数据：内容发现 · 热点发现（热榜） · 账号发现 · 按需取回，按需取回不自动更新，公开数据只读，输出结构化 JSON (Douyin discover data: content discovery, hot topics via hot list, account discovery, on-demand (`guaikei/douyin-discover`, ★0, UNKNOWN)

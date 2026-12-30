@@ -1,6 +1,6 @@
 # infrastructure
 
-696 skill(s) in this category.
+698 skill(s) in this category.
 
 - [-CLAUDE-BUG-HUNTER](https://github.com/atharv-sketch/-CLAUDE-BUG-HUNTER) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulne (`atharv-sketch/-CLAUDE-BUG-HUNTER`, ★0, MIT)
 - [.github](https://github.com/trustgraph-ai/.github) — The Context Operating System for AI (`trustgraph-ai/.github`, ★7, UNKNOWN)
@@ -172,6 +172,7 @@
 - [censys-ai-skills](https://github.com/censys/censys-ai-skills) — Censys CLI skills for AI agents: search, pivot, timeline, and investigate internet infrastructure. (`censys/censys-ai-skills`, ★15, Apache-2.0)
 - [centricmem-skill](https://github.com/zeyu-j/centricmem-skill) — A human-driven memory infrastructure for AI agents: shared context across agents, workspaces and teammates. Unified decisions, notes and session units as search (`zeyu-j/centricmem-skill`, ★2, NOASSERTION)
 - [Ceph-AIops](https://github.com/AIops-tools/Ceph-AIops) — Governed Ceph mgr Dashboard ops: HEALTH_WARN RCA, OSD/PG/pool/RBD/CephFS/RGW, 35 MCP tools (preview) (`AIops-tools/Ceph-AIops`, ★1, MIT)
+- [Chicken](https://github.com/alemarzosw/Chicken) — Chicken is a local AI agent that optimises VRAM and GPU usage through its structure and logic. Hardware restrictions in AI infrastructures are many, good proces (`alemarzosw/Chicken`, ★3, Apache-2.0)
 - [ChiffonUpdater](https://github.com/ExplodingBottle/ChiffonUpdater) — A flexible update infrastructure for software editors, made in Java. (`ExplodingBottle/ChiffonUpdater`, ★2, MIT)
 - [china-construction-fintax-skills](https://github.com/philip-wong2026/china-construction-fintax-skills) — AI Finance & Tax Skill Pack for Chinese Construction Enterprises (97 domain skills for trial balance, cost variance, VAT & contract settlements) | 中国施工企业财税 AI 技 (`philip-wong2026/china-construction-fintax-skills`, ★3, AGPL-3.0)
 - [chip-tco-agent](https://github.com/silicon-analysts/chip-tco-agent) — Compare H100, H200, B200, MI300X TCO across cloud providers and on-prem — open-source MCP agent demo. (`silicon-analysts/chip-tco-agent`, ★0, MIT)
@@ -655,6 +656,7 @@
 - [topprismwiki](https://github.com/topprismdata/topprismwiki) — Evidence-governed knowledge infrastructure for enterprise AI agents, with approved sources, traceable facts, review-gated publication, and agent-ready context. (`topprismdata/topprismwiki`, ★3, Apache-2.0)
 - [transactional-email-deliverability-skills](https://github.com/email-marketing-skills-hub/transactional-email-deliverability-skills) — 8 skills for transactional email templates, receipts, password resets, booking reminders, delivery troubleshooting, and safe sender migration. (`email-marketing-skills-hub/transactional-email-deliverability-skills`, ★0, MIT)
 - [treadstone](https://github.com/earayu/treadstone) — Agent-native sandbox infrastructure. Sandboxes for agents that don't wait for humans. (`earayu/treadstone`, ★33, Apache-2.0)
+- [trion-protocol](https://github.com/SwapnaliKanade/trion-protocol) — TRION Protocol: Portable Self-Verifying Behavioral Identity System for Desktop (`SwapnaliKanade/trion-protocol`, ★164, MIT)
 - [tunl](https://github.com/sootboot12-hub/tunl) — Instant 1-line multiplayer infrastructure for any game — Web, Godot, Unity & Unreal. (`sootboot12-hub/tunl`, ★0, UNKNOWN)
 - [tutelary](https://github.com/Ember452/tutelary) — Decomposable agent infrastructure: context governance, memory, sandbox, policy and LLM adapters as independently installable packages, stitched by a zero-depend (`Ember452/tutelary`, ★0, Apache-2.0)
 - [tygarun-cli](https://github.com/jyswee/tygarun-cli) — SaaS infrastructure for coding agents — 48 modules, 4,600+ endpoints, zero dependencies (`jyswee/tygarun-cli`, ★1, NOASSERTION)

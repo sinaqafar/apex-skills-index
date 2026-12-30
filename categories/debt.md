@@ -1,6 +1,6 @@
 # debt
 
-204 skill(s) in this category.
+205 skill(s) in this category.
 
 - [adaptive-audit](https://github.com/kajisho5/adaptive-audit) — Claude Code skills that turn bug-check requests into scoped, verified code audits with audit-debt tracking. (`kajisho5/adaptive-audit`, ★2, MIT)
 - [addlightness](https://github.com/88plug/addlightness) — AI code fat trim for Claude Code & Grok — measure weight, trim, verify equivalence, and benchmark. (`88plug/addlightness`, ★0, NOASSERTION)
@@ -35,6 +35,7 @@
 - [bootstrap-startup-skills](https://github.com/ficilcom/bootstrap-startup-skills) — Practical AI skills for founders building capital-efficient companies with revenue, debt, grants, automation, and disciplined hiring. (`ficilcom/bootstrap-startup-skills`, ★3, MIT)
 - [brooks-lint](https://github.com/hyhmrright/brooks-lint) — Six Agent Skills for AI code review, architecture, technical debt, test quality and project health, plus Lean 4 proofs and counterexamples. Built on 14 engineer (`hyhmrright/brooks-lint`, ★1634, MIT)
 - [business-compliance-kit](https://github.com/LorchZachery/business-compliance-kit) — Eight compliance skills in one: 1099s under the new $2,000 threshold, AI hiring notices (CO SB 26-189), California right to a human (AB 1609), California SaaS t (`LorchZachery/business-compliance-kit`, ★0, MIT)
+- [Cali](https://github.com/catursetyo/Cali) — A local-first personal finance ledger for Hermes Agent, featuring transaction tracking, budgets, bills, debts, reports, imports, and encrypted backups. (`catursetyo/Cali`, ★0, MIT)
 - [can-i-delete-this](https://github.com/lilyshin/can-i-delete-this) — git 이력을 추적해 '이 코드 지워도 되나'에 커밋 근거로 답하는 Claude Code 스킬. 포매터·스쿼시·코드 이동 노이즈를 넘어 진짜 도입 커밋을 찾습니다. (`lilyshin/can-i-delete-this`, ★0, MIT)
 - [chief-technology-officer-agent](https://github.com/bhaweshtibrewal/chief-technology-officer-agent) — Chief Technology Officer Agent: AI CTO agent, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It turns a business goal into an  (`bhaweshtibrewal/chief-technology-officer-agent`, ★0, Apache-2.0)
 - [claude-code-cleanup-skills](https://github.com/danhuaxiansheng/claude-code-cleanup-skills) — Claude Code agent skills for code cleanup, dead-code audits, necessary-code review, and page-flow simplification (`danhuaxiansheng/claude-code-cleanup-skills`, ★1, MIT)

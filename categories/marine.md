@@ -1,6 +1,6 @@
 # marine
 
-13 skill(s) in this category.
+14 skill(s) in this category.
 
 - [aveva-dev-skills](https://github.com/yang827/aveva-dev-skills) — Agent Skills for AVEVA Marine & PDMS secondary development (.NET CAF, PML 1/2, DABACON, marAPI) (`yang827/aveva-dev-skills`, ★11, NOASSERTION)
 - [DiveDEX](https://github.com/killernay/DiveDEX) — 🤿 Free AI skill: identify any fish, nudibranch, coral or freshwater critter from a name, description, or photo — verified against WoRMS/FishBase/GBIF, never gue (`killernay/DiveDEX`, ★0, NOASSERTION)
@@ -14,4 +14,5 @@
 - [reefer-open-top-flat-calc](https://github.com/supercalculator-org/reefer-open-top-flat-calc) — Runnable Reefer Open Top Flat Rack Tank Container Stowage 40FR Flat Rack Overwidth Cargo Pre-Cooling Time calculator kit: 2 dependency-free JS/Python functions  (`supercalculator-org/reefer-open-top-flat-calc`, ★0, MIT)
 - [surf-pal](https://github.com/matheusgalvao1/surf-pal) — MCP server that turns marine data into surf forecasts for AI agents (`matheusgalvao1/surf-pal`, ★0, MIT)
 - [vehicle-sales-opportunity-skill](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill) — Agent Skill for visualizing vehicle populations and sales opportunities across cars, motorcycles, UTVs, ATVs, and marine markets. (`PDBen-Auto/vehicle-sales-opportunity-skill`, ★0, UNKNOWN)
+- [wh40k-list-builder](https://github.com/Djcloveml/wh40k-list-builder) — Portable AI agent skill (SKILL.md): Warhammer 40k 11th Edition competitive army list builder - BSData points, meta research, collection-aware brainstorming. Wor (`Djcloveml/wh40k-list-builder`, ★1, UNKNOWN)
 - [xnk-cargo-marine-insurance-claim](https://github.com/vbc-official/xnk-cargo-marine-insurance-claim) — Mua bảo hiểm hàng hóa quốc tế (ICC A/B/C) và xử lý bồi thường tổn thất - Tư vấn lựa chọn điều kiện bảo hiểm hàng hóa quốc tế | AI Skill Xuất nhập khẩu & Hải qua (`vbc-official/xnk-cargo-marine-insurance-claim`, ★0, MIT)

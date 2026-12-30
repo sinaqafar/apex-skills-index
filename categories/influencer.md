@@ -1,6 +1,6 @@
 # influencer
 
-158 skill(s) in this category.
+162 skill(s) in this category.
 
 - [100-ai-it-girls](https://github.com/flowith-ai/100-ai-it-girls) — 100 AI it girls who do not exist. Ten looks, text only, every Muse Video prompt free to copy. (`flowith-ai/100-ai-it-girls`, ★0, MIT)
 - [aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) — 120 marketing skills as an AI marketing staff — plugin, portable skills, or an 8-bot team across 7 disciplines (narrative, SEO/GEO, social, email, paid, influen (`aaron-he-zhu/aaron-marketing-skills`, ★3334, Apache-2.0)
@@ -33,12 +33,14 @@
 - [cross-border-ecommerce-skills](https://github.com/noique/cross-border-ecommerce-skills) — 58 个跨境电商 · DTC 品牌出海 AI 技能库:Amazon 运营、SEO/GEO、广告归因、财务、联盟、红人、线下零售、VOC、众筹。事实均标来源与日期,内置证据闸——数据不足时说「数据不足」,而不是编一个数字。| 58 skills for cross-border e-commerce & DTC: sou (`noique/cross-border-ecommerce-skills`, ★123, NOASSERTION)
 - [datafortok-skills](https://github.com/DataForTok/datafortok-skills) — TikTok research skills for AI agents: analyze and compare creators, track video stats and report on campaigns from public TikTok profiles and videos. Agent Skil (`DataForTok/datafortok-skills`, ★0, MIT)
 - [doddle-social-media-skills](https://github.com/DoddleHQ/doddle-social-media-skills) — Doddle Social Media OS — 30 skills + 5 agents for social media marketing, with a deterministic stdlib-only evidence toolkit (dsocial). SKILL.md + DoddleOS bluep (`DoddleHQ/doddle-social-media-skills`, ★0, MIT)
+- [dry-launch](https://github.com/YunusErdemSihhatli/dry-launch) — A pre-launch dry run for Claude Code: simulated buyers, users and influencers hear your keynote, rate features, answer press-conference questions, and walk task (`YunusErdemSihhatli/dry-launch`, ★1, MIT)
 - [dy-koc](https://github.com/guaikei/dy-koc) — 抖音达人筛选：博主查找 / 粉丝画像 / 作品数据 / 互动率，公开数据只读，输出结构化 JSON (Douyin KOC finder: creator lookup, audience profile, video data, engagement rate) (`guaikei/dy-koc`, ★0, UNKNOWN)
 - [expo-mobile-app-builder](https://github.com/khadinakbarlabs/expo-mobile-app-builder) — Mobile App Builder: 189 workflows and 16 specialist roles for iOS/Android research, UI/UX, Expo development, QA, store assets, Apify intelligence, influencers,  (`khadinakbarlabs/expo-mobile-app-builder`, ★4, MIT)
 - [find-influencer-skill](https://github.com/guzhezao/find-influencer-skill) — 跨平台达人发现与内容评估工作流 Skill (`guzhezao/find-influencer-skill`, ★92, UNKNOWN)
 - [finfluencer-audit](https://github.com/Faust-Donf/finfluencer-audit) — Audit a financial influencer's public calls: pre-registered sampling, blind claim coding, and market backtesting against honest baselines. (`Faust-Donf/finfluencer-audit`, ★1, MIT)
 - [free100influencerleads.com](https://github.com/ExpatslistORG/free100influencerleads.com) — Claude skill: how to use Free100InfluencerLeads, 300K+ Instagram micro-influencer contacts. (`ExpatslistORG/free100influencerleads.com`, ★1, UNKNOWN)
 - [free100influencerleads.com](https://github.com/jimhouserock/free100influencerleads.com) — free100influencerleads.com AI skill (`jimhouserock/free100influencerleads.com`, ★0, UNKNOWN)
+- [futureplace-skills](https://github.com/Futureplace-tv/futureplace-skills) — Public FuturePlace agent skills for customers, influencers, and brands (`Futureplace-tv/futureplace-skills`, ★1, UNKNOWN)
 - [google-vids-api](https://github.com/useapi/google-vids-api) — Google Vids API examples by useapi.net: Gemini Omni 1.2 Flash video up to 15 s with talking AI avatars in 30 voices, extend to about 34 s, 1080p upscale, on you (`useapi/google-vids-api`, ★7, MIT)
 - [gro-influencer-creator-sponsorship-roi](https://github.com/vbc-official/gro-influencer-creator-sponsorship-roi) — Vetting Creators, Structuring Briefs, and Tracking Sponsorship ROI | Thẩm định Creator, lập Brief hiệu suất và đo lường ROI tài trợ - Sàng lọc influencer dựa tr (`vbc-official/gro-influencer-creator-sponsorship-roi`, ★0, MIT)
 - [groundsocial-skills](https://github.com/groundsocial/groundsocial-skills) — Agent skills for social media research: viral outliers, Reddit pain points, competitor ad teardowns, influencer shortlists, app reviews, trend radar, launch buz (`groundsocial/groundsocial-skills`, ★0, MIT)
@@ -61,6 +63,7 @@
 - [jedar-script-writer](https://github.com/imMamdouhaboammar/jedar-script-writer) — Influencer talking-head video scriptwriting agent skill in Gulf & Egyptian dialects for crisis management, PR defense, and Ping-Pong video rhythm. (`imMamdouhaboammar/jedar-script-writer`, ★1, MIT)
 - [kiko-public-skills](https://github.com/DannyQuick/kiko-public-skills) — Ten free Claude skills for creator marketing and growth, from Kiko (meetkiko.com) (`DannyQuick/kiko-public-skills`, ★0, MIT)
 - [kiko-skills](https://github.com/DannyQuick/kiko-skills) — Ten free Claude skills for creator marketing and growth, from Kiko (meetkiko.com) (`DannyQuick/kiko-skills`, ★0, UNKNOWN)
+- [linkedin-growth-skills](https://github.com/9heaven/linkedin-growth-skills) — Six agent skills to audit and grow LinkedIn for founders, creators, and influencers: profile audit, company page audit, content strategy, lead gen, authority, m (`9heaven/linkedin-growth-skills`, ★2, MIT)
 - [marketing-skills](https://github.com/kostja94/marketing-skills) — Agent Skills for Marketing — SEO, Social, Influencer & More. 160+ open-source skills for SEO, content, 40+ page types, paid ads, channels, and strategies. Add p (`kostja94/marketing-skills`, ★1220, MIT)
 - [mentiondock-skill](https://github.com/pietrastudio/mentiondock-skill) — Find Instagram and TikTok creators, monitor posts and ads, and read saved analyses through MCP or Skill. (`pietrastudio/mentiondock-skill`, ★0, UNKNOWN)
 - [microwave-plugin](https://github.com/TwoStepsAheadOrg/microwave-plugin) — Open-source supporter for finding and recruiting global influencers. MCP server, agent skills and plugin. 글로벌 인플루언서 추천과 모집을 돕는 서포터 (`TwoStepsAheadOrg/microwave-plugin`, ★0, MIT)
@@ -68,6 +71,7 @@
 - [octomarketer](https://github.com/olgandrienko/octomarketer) — Claude skills for marketing teams. influencer-validator checks creators on fresh Apify data (median engagement, bots, who really engages vs your ICP) and return (`olgandrienko/octomarketer`, ★0, UNKNOWN)
 - [open-ai-social-agent](https://github.com/SamurAIGPT/open-ai-social-agent) — An AI agent for social media management — listening, creator discovery, multi-platform publishing, and trend research across X, Instagram, TikTok, Reddit, and Y (`SamurAIGPT/open-ai-social-agent`, ★4, MIT)
 - [openclaw-genpark-influencer-tracker](https://github.com/Alpha-Park/openclaw-genpark-influencer-tracker) — Official GenPark Protocol Skill: openclaw-genpark-influencer-tracker (`Alpha-Park/openclaw-genpark-influencer-tracker`, ★0, UNKNOWN)
+- [opinion-alpha](https://github.com/opinionalpha/opinion-alpha) — Finance influencers' stock calls, sourced and scored, in your AI assistant: MCP server, research skill and Claude Code plugin (`opinionalpha/opinion-alpha`, ★0, MIT)
 - [overnight-ideas](https://github.com/SuperteamCanada/overnight-ideas) — Overnight idea builder CLI. Give it a one-line idea; wake up to a brief, market read, brand kit, deployable landing page, and influencer list. Powered end-to-en (`SuperteamCanada/overnight-ideas`, ★0, MIT)
 - [partnerships-skills](https://github.com/mbfinotti/partnerships-skills) — Agent Skills for partner ecosystem operations: affiliate programs, influencer partnerships, channel alliances, joint GTM, partner enablement, and ecosystem meas (`mbfinotti/partnerships-skills`, ★2, MIT)
 - [pgy-blogger-analyzer](https://github.com/kinkinBB/pgy-blogger-analyzer) — 小红书蒲公英平台博主合作评估工具 (`kinkinBB/pgy-blogger-analyzer`, ★2, MIT)

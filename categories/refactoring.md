@@ -1,6 +1,6 @@
 # refactoring
 
-502 skill(s) in this category.
+503 skill(s) in this category.
 
 - [5-minutes-or-less-refactoring](https://github.com/mikaelvesavuori/5-minutes-or-less-refactoring) — Learn refactorings in just a few minutes - putting words to those neat, tidy things you hopefully do to your code! (`mikaelvesavuori/5-minutes-or-less-refactoring`, ★3, UNKNOWN)
 - [AdaptiveUI-SKILL](https://github.com/ksukie/AdaptiveUI-SKILL) — A portable Agent Skill for auditing, refactoring, and verifying resilient responsive web interfaces. (`ksukie/AdaptiveUI-SKILL`, ★4, Apache-2.0)
@@ -38,6 +38,7 @@
 - [anti-machinery](https://github.com/CodingCossack/anti-machinery) — Agent skill that keeps temporary tests, scripts, flags, adapters, and process artefacts from becoming permanent maintenance debt. (`CodingCossack/anti-machinery`, ★1, MIT)
 - [anti-slop-skills](https://github.com/Sujitsarkar16/anti-slop-skills) — Agent Skills for evidence-based code review and safe refactoring in Rust, Node.js, TypeScript, and Python. (`Sujitsarkar16/anti-slop-skills`, ★3, MIT)
 - [antidote](https://github.com/Avtr99/antidote) — Catch and fix AI-written patchwork code before it ships, in any language or stack. (`Avtr99/antidote`, ★25, MIT)
+- [Anubis](https://github.com/LuPaLa-Coder/Anubis) — Structured .NET code reviewer: shared severity scale, evidence-based findings and concrete refactorings. (`LuPaLa-Coder/Anubis`, ★0, MIT)
 - [apex-code-architect](https://github.com/Emincanozen/apex-code-architect) — Agent skill and script: which files and tests depend on the file you are about to change, and did the edit break anything? Python, JS, TS. (`Emincanozen/apex-code-architect`, ★1, MIT)
 - [architecture-doctor](https://github.com/milad-ahmd/architecture-doctor) — 🏛️ Rank coupling, cycles, god files and hidden coupling by git churn, then plan small safe refactors - Agent Skill for Claude Code, Cline, Cursor, Codex (`milad-ahmd/architecture-doctor`, ★0, MIT)
 - [architecture-refactoring](https://github.com/4iKZ/architecture-refactoring) — Agent Skill for refactoring existing codebases toward higher cohesion, lower harmful coupling, clearer ownership, and a smaller change blast radius. Evidence-ba (`4iKZ/architecture-refactoring`, ★1, Apache-2.0)

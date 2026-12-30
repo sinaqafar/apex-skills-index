@@ -1,6 +1,6 @@
 # firewall
 
-129 skill(s) in this category.
+131 skill(s) in this category.
 
 - [aegisgate-agent-firewall](https://github.com/myceldigital/aegisgate-agent-firewall) — Personal AI agent firewall skill for blocking prompt injection, unsafe tool calls, data exfiltration, malicious skills, and memory poisoning. (`myceldigital/aegisgate-agent-firewall`, ★2, MIT)
 - [aevloc-skills](https://github.com/hoytnix/aevloc-skills) — Automate sub-account provisioning, review firewall setup, and client funnel routing on Aevloc via the Agency REST API (`hoytnix/aevloc-skills`, ★1, Unlicense)
@@ -69,6 +69,7 @@
 - [llm-source-firewall](https://github.com/skunkworks-powerweave/llm-source-firewall) — Safe agentic file tools that let an LLM read/grep/bash over a repo without ever leaking Python source: AST-summary reads, hidden grep lines, a shell-free argv-a (`skunkworks-powerweave/llm-source-firewall`, ★0, MIT)
 - [lockkeeper](https://github.com/Hannay001/lockkeeper) — Skill router and prompt-injection firewall for AI coding agents: gives Claude Code, Codex and Cursor the few skills, MCP servers and tools each task needs. (`Hannay001/lockkeeper`, ★24, NOASSERTION)
 - [maga](https://github.com/lidge-jun/maga) — MAGA (Make Any Game Advanced) — Engine-agnostic game-dev agent skill, zero-dep CLI, license firewall, active play-loop verifier & studio polish playbooks (`lidge-jun/maga`, ★2, MIT)
+- [mamori](https://github.com/datenwissenschaften/mamori) — Hardening skill for AI agents that run a small fleet of Dokku servers. Fleet allowlists, Docker-aware firewalls, lockout-safe SSH, a second nameserver, and secr (`datenwissenschaften/mamori`, ★0, MIT)
 - [marketing-automation-agent](https://github.com/anthonyonazure/marketing-automation-agent) — LangGraph B2B cold-outreach agent. Enriches targets, drafts anchored on real public signals, runs a brand-voice firewall (no marketing tropes, one CTA, signal-a (`anthonyonazure/marketing-automation-agent`, ★0, UNKNOWN)
 - [mcp-firewall](https://github.com/AgentOpsSec/mcp-firewall) — MCP Firewall is a local policy gateway for MCP tool calls. It sits between AI clients and MCP servers, applies project policies, blocks dangerous actions, suppo (`AgentOpsSec/mcp-firewall`, ★1, MIT)
 - [mcpfence](https://github.com/zyk200536-eng/mcpfence) — Local-first MCP permission firewall: observe, tighten, intercept. Sits between your agent client and MCP servers. (`zyk200536-eng/mcpfence`, ★0, MIT)
@@ -117,6 +118,7 @@
 - [unifi-map](https://github.com/Josiecontrolling326/unifi-map) — Export UniFi network topologies as zoomable vector diagrams and editable draw.io files using real device data. (`Josiecontrolling326/unifi-map`, ★1, MIT)
 - [unifi-skills](https://github.com/t3chnaztea/unifi-skills) — Agent skills for administering a real UniFi network over its local API: auth, zone firewall, Wi-Fi, clients, and the site map. (`t3chnaztea/unifi-skills`, ★48, MIT)
 - [untaint](https://github.com/md1qamar/untaint) — Zero-LLM indirect prompt-injection firewall, Unicode steganography decoder, hidden-channel scanner, and diff/PR sanitizer for AI coding agents. (`md1qamar/untaint`, ★0, MIT)
+- [v8-agent-os](https://github.com/justForever17/v8-agent-os) — The epoch-making Agent Runtime OS. Features Zero-Trust firewalls, Omni-Memory Graph, dynamic MCP/Skills pre-filtering. (`justForever17/v8-agent-os`, ★3, MIT)
 - [venona](https://github.com/codefresh-io/venona) — Codefresh runtime-environment agent (`codefresh-io/venona`, ★44, MIT)
 - [VMware-NSX-Security](https://github.com/vmware-skills/VMware-NSX-Security) — MCP server and CLI for VMware NSX/vDefend firewall policies, security groups, microsegmentation, Traceflow and IDPS operations. (`vmware-skills/VMware-NSX-Security`, ★5, MIT)
 - [vps-forge](https://github.com/mountain-beaver/vps-forge) — Agent Skill that lets Claude Code, Codex, Cursor, Copilot and other AI agents set up and harden a Debian/Ubuntu VPS without locking you out: SSH, firewall, fail (`mountain-beaver/vps-forge`, ★45, MIT)

@@ -1,6 +1,6 @@
 # cinema
 
-87 skill(s) in this category.
+88 skill(s) in this category.
 
 - [3d-interactive-website-skill](https://github.com/Kaushal830/3d-interactive-website-skill) — Agent skill for building cinema-grade 3D interactive websites with React Three Fiber: scroll story, particles, sound, multi-page, SEO, contact form. Works in Cl (`Kaushal830/3d-interactive-website-skill`, ★3, MIT)
 - [agent-media-craft](https://github.com/twbst/agent-media-craft) — Modular SKILL.md skills for video editing, podcast audio mastering, color-science photo retouching, and cinema-grade Blender 3D workflows (`twbst/agent-media-craft`, ★0, MIT)
@@ -55,6 +55,7 @@
 - [marquee](https://github.com/Westwood-S/marquee) — A one-seat cinema: a local-first film recommender that picks exactly one film for tonight, with the evidence behind it and an honest note on what you might hate (`Westwood-S/marquee`, ★0, MIT)
 - [mastertools](https://github.com/jolordpro/mastertools) — Master Tools is a free set of Claude Code plugins for creative work: a core of working rules, plus modules for After Effects, Cinema 4D and Redshift, motion, de (`jolordpro/mastertools`, ★1, MIT)
 - [movie-coupon](https://github.com/moooai/movie-coupon) — Movie ticket coupons - Fetch coupons from Taopiaopiao, Maoyan and other platforms (`moooai/movie-coupon`, ★0, MIT-0)
+- [movie-info-agent](https://github.com/mohammed-alhusaini/movie-info-agent) — Scrapes VOX Cinemas to show live movie listings with a Gradio interface (`mohammed-alhusaini/movie-info-agent`, ★0, UNKNOWN)
 - [nature-or-nothing-skill](https://github.com/yutianchenc-create/nature-or-nothing-skill) — Nature or Nothing 模仿技能 — AI Agent Skill & procedural Python cinema pipeline for Mercedes-Benz / Audi style brand & university emblem promotional videos (`yutianchenc-create/nature-or-nothing-skill`, ★0, MIT)
 - [omni-cinema-studio](https://github.com/junbaor/omni-cinema-studio) — Style-agnostic micro-film director & 1080p FFmpeg mastering studio with 48-style visual gallery, interactive Web UI, zero-injection Chrome Side Panel (MV3), and (`junbaor/omni-cinema-studio`, ★0, MIT)
 - [open-cinema-skills](https://github.com/jethac/open-cinema-skills) — Vendor-neutral MIT Agent Skills for cinema direction, camera craft, character continuity, MiniMax H3 prompting, and multi-minute simulated-gameplay trailer asse (`jethac/open-cinema-skills`, ★1, MIT)

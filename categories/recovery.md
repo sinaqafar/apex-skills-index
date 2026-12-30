@@ -1,6 +1,6 @@
 # recovery
 
-559 skill(s) in this category.
+560 skill(s) in this category.
 
 - [acceptora-agent-skill](https://github.com/Elvesora/acceptora-agent-skill) — Secure Acceptora verification skill for Codex, Claude Code, and Gemini CLI with MCP, REST, completion gates, and offline recovery. (`Elvesora/acceptora-agent-skill`, ★0, MIT)
 - [ace-kit](https://github.com/tsuchiyang/ace-kit) — Six portable agent workflows for engineering strategy, evidence, review and recovery. (`tsuchiyang/ace-kit`, ★0, MIT)
@@ -526,6 +526,7 @@
 - [unfinished-botness](https://github.com/brefledev/unfinished-botness) — Unfinished Botness — Grok Bot import, export & skill sharing. Prepare creator-owned profile and skill bundles, verify source, review screenshot reconstructions  (`brefledev/unfinished-botness`, ★1, MIT)
 - [unhappen](https://github.com/mustashar-dz/unhappen) — Undo for AI coding agents. Take back any one step of Claude Code, including rm -rf and other shell commands and subagent edits, and keep the work that came afte (`mustashar-dz/unhappen`, ★1, MIT)
 - [unhappy-path](https://github.com/Jackpopc/unhappy-path) — Exercise failure states and recovery paths in web applications, with reproducible browser evidence. (`Jackpopc/unhappy-path`, ★0, MIT)
+- [update-impact-measurement](https://github.com/rebelytics/update-impact-measurement) — Agent skill that attributes movements in search performance to their causes without overclaiming: algorithm updates and recoveries, controls and before-windows, (`rebelytics/update-impact-measurement`, ★1, CC-BY-4.0)
 - [ux-optimization](https://github.com/laohiog/ux-optimization) — Evidence-based UX optimization Skill for AI coding agents: accessibility, states, visual review, and recovery-safe UI changes. (`laohiog/ux-optimization`, ★1, Apache-2.0)
 - [uxd-search-filter-faceted-ux](https://github.com/vbc-official/uxd-search-filter-faceted-ux) — Fast Faceted Search, Applied Filter Chips, and Zero-Result Recovery | Thiết kế tìm kiếm đa diện nhanh, thẻ lọc đang chọn và phục hồi khi không có kết quả - Thiế (`vbc-official/uxd-search-filter-faceted-ux`, ★0, MIT)
 - [Varin](https://github.com/Astrmira/Varin) — The open-source agent harness, ready out of the box and customizable in depth. Tools, context, durable execution, permissions and recovery for code, research an (`Astrmira/Varin`, ★247, AGPL-3.0)

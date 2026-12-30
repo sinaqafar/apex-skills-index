@@ -1,6 +1,6 @@
 # html
 
-3844 skill(s) in this category.
+3845 skill(s) in this category.
 
 - [02-Homework](https://github.com/charvey0/02-Homework) — This is the second assignment for UW Coding Bootcamp. (`charvey0/02-Homework`, ★0, UNKNOWN)
 - [12apps-skills](https://github.com/jdubb118/12apps-skills) — Free Claude Code skills: HTML to editable InDesign (IDML/INDD), beat-synced video editing, motion graphics from HTML, Apple Vision subject cut-outs, award-winni (`jdubb118/12apps-skills`, ★0, MIT)
@@ -1923,6 +1923,7 @@
 - [learn-template](https://github.com/sgomez/learn-template) — Plantilla para aprender un tema con la skill teach: lecciones HTML publicadas en GitHub Pages (`sgomez/learn-template`, ★0, UNKNOWN)
 - [learn-to-interview](https://github.com/SlamWeb/learn-to-interview) — One topic in. One great handbook out. (`SlamWeb/learn-to-interview`, ★1, MIT)
 - [learning-hub-builder](https://github.com/bytellurion/learning-hub-builder) — Turn course material into one HTML file to study from: guide, quiz, flashcards, practice exam. Works with any strong AI model (ChatGPT, Gemini, Grok, Claude, et (`bytellurion/learning-hub-builder`, ★2, MIT)
+- [Learning-Skills---Claude](https://github.com/CondoriPaulo/Learning-Skills---Claude) — A list of skills focused on creating HTMLs (Works for mobile or Laptop) to can teach you any subject and provide problems for you. (`CondoriPaulo/Learning-Skills---Claude`, ★0, UNKNOWN)
 - [learning-with-dev](https://github.com/Starnever0/learning-with-dev) — A Claude Code skill that generates HTML summaries of AI coding sessions — review what was built without reading code. (`Starnever0/learning-with-dev`, ★0, MIT)
 - [learningskill-ppt-html](https://github.com/CBRR38/learningskill-ppt-html) — 零依赖纯静态数学交互课件 Agent Skill：一句指令生成带 KaTeX 公式与 Plotly 2D/3D 可视化的 HTML 幻灯片。 (`CBRR38/learningskill-ppt-html`, ★6, UNKNOWN)
 - [lecture-forge](https://github.com/JimmyWangJimmy/lecture-forge) — 把 PPT/PDF/DOCX/Markdown 重写成分层、可自测、可离线打开的单文件 HTML 讲义 (`JimmyWangJimmy/lecture-forge`, ★0, MIT)

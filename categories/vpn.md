@@ -1,6 +1,6 @@
 # vpn
 
-105 skill(s) in this category.
+107 skill(s) in this category.
 
 - [3x-ui-admin-skill](https://github.com/rokokol/3x-ui-admin-skill) — Administer a 3x-ui panel over its HTTP API (`rokokol/3x-ui-admin-skill`, ★1, MIT)
 - [3x-ui-skills](https://github.com/JonesPitkin/3x-ui-skills) — Codex Skills for 3X-UI, Xray, sing-box, VLESS, Reality, Routing, Security and Cloudflare. (`JonesPitkin/3x-ui-skills`, ★2, MIT)
@@ -28,6 +28,7 @@
 - [connect-torch](https://github.com/chenghaoYang/connect-torch) — Codex and Claude Code skill for secure NYU Torch VPN, device-code MFA, and SSH ControlMaster automation (`chenghaoYang/connect-torch`, ★0, MIT)
 - [cross-border-network-best-practices](https://github.com/XKHoshizora/cross-border-network-best-practices) — AI Agent Skills for cross-border networking and censorship circumvention, made for ordinary users — install, harden, configure, and troubleshoot tools like 3X-U (`XKHoshizora/cross-border-network-best-practices`, ★6, MIT)
 - [docker-wireguard-killswitch](https://github.com/jjuniornoc-rgb/docker-wireguard-killswitch) — Agent skill & templates to isolate Docker containers behind a WireGuard VPN sidecar with Unbound tunnel-only DNS and an iptables/ip6tables Kill Switch. (`jjuniornoc-rgb/docker-wireguard-killswitch`, ★1, MIT)
+- [doesitworkin-mcp](https://github.com/doesitworkin/doesitworkin-mcp) — Remote MCP server and Agent Skill for Does It Work In: verified travel compatibility for eSIMs, VPNs, Alipay/WeChat Pay, IC cards and maps. (`doesitworkin/doesitworkin-mcp`, ★0, MIT)
 - [dsh-vps](https://github.com/AIcivilization/dsh-vps) — One-command DeepSeek Harness on your VPS: a zero-dependency login gateway puts the stock DSH web UI - settings, API keys, plugin market - behind HTTPS and a pas (`AIcivilization/dsh-vps`, ★16, MIT)
 - [dvo-ssh-bastion-tailscale-access](https://github.com/vbc-official/dvo-ssh-bastion-tailscale-access) — Zero-Trust Private Admin Access with Tailscale and SSH Bastions | Truy cập quản trị nội bộ Zero-Trust với Tailscale và SSH Bastion - Thay thế cổng SSH công khai (`vbc-official/dvo-ssh-bastion-tailscale-access`, ★0, MIT)
 - [easiest-claw](https://github.com/Liviastrange489/easiest-claw) — Provide a desktop GUI for OpenClaw to run and manage AI agent teams without coding or extra setup across Windows and macOS. (`Liviastrange489/easiest-claw`, ★2, MIT)
@@ -47,6 +48,7 @@
 - [ip-reputation-check](https://github.com/FelixDSH/ip-reputation-check) — Multi-source IP reputation screening + egress verification + node health (18 sources, privacy-hardened, zero-dep SOCKS5/SOCKS5h, local Web UI, evidence grading) (`FelixDSH/ip-reputation-check`, ★0, MIT)
 - [ipure-skills](https://github.com/milesqi88/ipure-skills) — Agent Skills for checking IP purity & proxy quality — score, residential vs datacenter, proxy/VPN/Tor, blocklists, suitability for ChatGPT, X sign-up, streaming (`milesqi88/ipure-skills`, ★0, MIT)
 - [ishosting-manager](https://github.com/ishosting/ishosting-manager) — Complete is*hosting infrastructure management via API. Order and configure VPS, Dedicated, Storage, VPN servers with custom hardware. Install OS, control panels (`ishosting/ishosting-manager`, ★6, MIT)
+- [komando](https://github.com/sgnd/komando) — Komando: one command line for your servers, databases, caches, queues, storage, clusters and VPNs, with an encrypted vault and safety controls for people and AI (`sgnd/komando`, ★11, AGPL-3.0)
 - [kwai-agent-skills](https://github.com/Jest3r666/kwai-agent-skills) — 快手(kuaishou)内部 Agent 技能集与运维工具:提示词优化、日志排障、发布巡检、热点盘点;办公区外无需 VPN,统一经 SSO 网关。供 @kuaishou.com 域同事与内部 agent 使用。Kuaishou internal agent skills & ops tools: prompt tuni (`Jest3r666/kwai-agent-skills`, ★1, UNKNOWN)
 - [lan-direct](https://github.com/farshadmomo/lan-direct) — Skill + browser MCP for Claude Code and Codex: your app and browser reach domestic services over the real ISP while the agent stays on the VPN. Per-socket bindi (`farshadmomo/lan-direct`, ★4, MIT)
 - [Langate](https://github.com/VoyagerVPN/Langate) — Langate — self-hosted private virtual LAN for Windows x64 on your own VPS: LAN gaming with friends (Radmin VPN / Hamachi alternative), multi-network adapter, pe (`VoyagerVPN/Langate`, ★0, GPL-3.0)

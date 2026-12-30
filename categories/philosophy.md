@@ -1,6 +1,6 @@
 # philosophy
 
-284 skill(s) in this category.
+286 skill(s) in this category.
 
 - [agent-engineering-philosophy](https://github.com/Onenightcarnival/agent-engineering-philosophy) — An engineering philosophy that treats the agent as a worker: the system prompt is a JD, skills are certifications, model tiers are degrees, memory is a career r (`Onenightcarnival/agent-engineering-philosophy`, ★136, NOASSERTION)
 - [agora](https://github.com/geekjourneyx/agora) — 31 位思想家组成的多 Agent 审议系统，覆盖工程、商业、人生抉择、关系、心理、创作六大领域。黑格尔正反合结构，一个命令开启深度辩证。 (`geekjourneyx/agora`, ★173, MIT)
@@ -202,6 +202,7 @@
 - [shisaku](https://github.com/nomuman/shisaku) — Should a five-minute timer mark a page as read? See the votes and objections in a sample app review. (`nomuman/shisaku`, ★0, MIT)
 - [sima-guang-restraint-skill](https://github.com/constantin2088/sima-guang-restraint-skill) — 司马光·节用与持续负担：必要支出、惯性升级、收入变化下的持续性。Chinese Thinkers as Skills 系列。 (`constantin2088/sima-guang-restraint-skill`, ★1, MIT)
 - [sima-qian-history-skill](https://github.com/constantin2088/sima-qian-history-skill) — 司马迁·把事件写成有证据的历史：整理机构历史、人物故事或长期变化叙事。Chinese Thinkers as Skills 系列。 (`constantin2088/sima-qian-history-skill`, ★1, MIT)
+- [sk1llz](https://github.com/copyleftdev/sk1llz) — The skills of the gods, encoded for mortals. Legendary engineer coding philosophies as Anthropic-compatible Skills. (`copyleftdev/sk1llz`, ★2, Apache-2.0)
 - [skills](https://github.com/iannil/skills) — AI agent skills for fde, software, fiction, product analysis, and philosophy. (`iannil/skills`, ★7, MIT)
 - [skillsync](https://github.com/sylver/skillsync) — Simple CLI to manage local AI Agents skills with GNU Stow philosophy in mind. (`sylver/skillsync`, ★2, MIT)
 - [socrates-skill](https://github.com/nuwa-skills/socrates-skill) — 苏格拉底.skill — 提问术/批判性思维/认知谦逊的思维操作系统 (`nuwa-skills/socrates-skill`, ★20, MIT)
@@ -234,6 +235,7 @@
 - [tiyon-philosophy-skill](https://github.com/yeeeshiuan/tiyon-philosophy-skill) — 體用哲學思考框架 (`yeeeshiuan/tiyon-philosophy-skill`, ★0, MIT)
 - [TopoLogos](https://github.com/Nigmat-future/TopoLogos) — A spatial transcriptomics agent skill. Not a tool executor — a thinking partner. Three modes named after Greek philosophers: Aristotle (empiricist), Plato (dial (`Nigmat-future/TopoLogos`, ★0, MIT)
 - [tractatus-skills](https://github.com/maciejszulia/tractatus-skills) — Claude Code skills based on Wittgenstein's Tractatus: truth-conditions of a request, truth table for a claim (`maciejszulia/tractatus-skills`, ★0, UNKNOWN)
+- [ui-sensei](https://github.com/gbrasil720/ui-sensei) — Different philosophies. Your choice. Lasting clarity. (`gbrasil720/ui-sensei`, ★5, NOASSERTION)
 - [user-mind](https://github.com/varun-productmanager/user-mind) — Turn the art of UX into a science: an agent skill that tests a design, PRD or rough idea from inside the user's head, with 74 evidence-graded principles, philos (`varun-productmanager/user-mind`, ★0, MIT)
 - [vibe-generator](https://github.com/Gazerrr03/vibe-generator) — A Plan-Mode-first Codex skill for extracting project philosophy, anti-goals, and mental harnesses through guided dialogue. (`Gazerrr03/vibe-generator`, ★1, MIT)
 - [wang-anshi-change-skill](https://github.com/constantin2088/wang-anshi-change-skill) — 王安石·改革名实与执行：改革定义、权限、实施负担与异议复核。Chinese Thinkers as Skills 系列。 (`constantin2088/wang-anshi-change-skill`, ★1, MIT)

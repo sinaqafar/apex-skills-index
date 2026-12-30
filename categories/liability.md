@@ -1,0 +1,13 @@
+# liability
+
+9 skill(s) in this category.
+
+- [cli](https://github.com/Delegance-Brokerage/cli) — Business insurance quotes from your terminal or your AI coding agent. Real carrier quotes with no API key: general liability, workers comp, BOP, cyber. CLI + MC (`Delegance-Brokerage/cli`, ★0, MIT)
+- [contract-review-skills](https://github.com/saizul/contract-review-skills) — Agent Skills for contract review: check defined terms and cross-references, flag risky clauses (indemnity, uncapped liability, auto-renewal, non-compete, IP) wi (`saizul/contract-review-skills`, ★0, MIT)
+- [contract-risk-redline](https://github.com/AdelBattah/contract-risk-redline) — An adversarial contract review rubric designed to help freelance developers, designers, and agency founders identify liability traps, missing safe harbors, and  (`AdelBattah/contract-risk-redline`, ★0, NOASSERTION)
+- [dont-get-sued-skill](https://github.com/Eyokurt/dont-get-sued-skill) — Multi-agent architectural compliance auditor protecting software projects against regulatory fines, consumer lawsuits, and accessibility liabilities. (`Eyokurt/dont-get-sued-skill`, ★1, MIT)
+- [governance-board-minutes-distiller](https://github.com/ameer-agent-dev/governance-board-minutes-distiller) — Agent Skill that distills raw board/HOA/nonprofit transcripts into Robert's Rules minutes with Python anti-liability linting, resolution logs, and executive-ses (`ameer-agent-dev/governance-board-minutes-distiller`, ★0, MIT)
+- [lk-ramis-tax-skills](https://github.com/LahiruSenevirathne/lk-ramis-tax-skills) — Claude skills + plugin marketplace for filing a Sri Lankan RAMIS individual income tax return (AIT/WHT, CSE shares, bank balances & liabilities, final review).  (`LahiruSenevirathne/lk-ramis-tax-skills`, ★6, MIT)
+- [reb-defect-liability-warranty-track](https://github.com/vbc-official/reb-defect-liability-warranty-track) — Theo dõi thời hạn bảo hành công trình và giải tỏa tiền giữ lại (Retention) - Quản lý giai đoạn bảo hành công trình (Defect Liability Period - DLP) | AI Skill BĐ (`vbc-official/reb-defect-liability-warranty-track`, ★0, MIT)
+- [reviewing-contract-clauses](https://github.com/Claude-Booster/reviewing-contract-clauses) — Reviews a contract against a clause playbook to flag missing, non-standard or risky terms (liability, indemnity, termination, data protection, IP) and suggests  (`Claude-Booster/reviewing-contract-clauses`, ★0, MIT)
+- [skills](https://github.com/insurance-panda/skills) — Public Agent Skills (agentskills.io) by Insurance Panda covering US car insurance shopping checklists, 2026 state minimum liability rules, and teen or high-risk (`insurance-panda/skills`, ★0, MIT)

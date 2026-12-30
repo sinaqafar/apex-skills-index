@@ -1,6 +1,6 @@
 # radio
 
-56 skill(s) in this category.
+57 skill(s) in this category.
 
 - [ac878-openclaw-skills](https://github.com/ac878media/ac878-openclaw-skills) — Custom OpenClaw skills for AC878 Media Group radio automation (`ac878media/ac878-openclaw-skills`, ★0, UNKNOWN)
 - [aeon-radio-drama](https://github.com/AEON-7/aeon-radio-drama) — Full-pipeline radio drama / audiobook production. Dialogue (Qwen3-TTS) + music (ACE) + SFX (MMAudio/SAO/ACE) + sidechain mix in one command. (`AEON-7/aeon-radio-drama`, ★7, MIT)
@@ -50,6 +50,7 @@
 - [soundtouch-decloud](https://github.com/bitranox/soundtouch-decloud) — Claude Code skill: bring Bose SoundTouch speakers back after the SoundTouch cloud shutdown - self-hosted replacement service, recovering each station's direct s (`bitranox/soundtouch-decloud`, ★1, MIT)
 - [soviet-jokes](https://github.com/plbbl/soviet-jokes) — Sourced Soviet-joke structures and a news-to-satire rewriting skill (`plbbl/soviet-jokes`, ★0, UNKNOWN)
 - [spotify-skills](https://github.com/gvenk/spotify-skills) — Eight agent skills for the Spotify desktop app: text to playlist, radio-show DJ, playlist Venn diagrams, change tracking, birthday #1s, on-this-day lists, ranke (`gvenk/spotify-skills`, ★1, MIT)
+- [tactile-modernism](https://github.com/cipriantitire/tactile-modernism) — A free agent skill: design interfaces the way Braun made radios. Aluminium or graphite, no brand colour, colour only where a lamp is lit. From Tactile UI. (`cipriantitire/tactile-modernism`, ★1, MIT)
 - [thinking-radio](https://github.com/2boysfromtown/thinking-radio) — The Thinking Radio: a 1930s rubber-hose cartoon series made entirely in code. If AI existed in 1932. English, Hindi and Tamil. (`2boysfromtown/thinking-radio`, ★0, UNKNOWN)
 - [thinking-radio-skill](https://github.com/2boysfromtown/thinking-radio-skill) — Make your own episode of The Thinking Radio: a Claude Code skill for 1930s rubber-hose cartoons drawn entirely in code. Made with just a Claude subscription. (`2boysfromtown/thinking-radio-skill`, ★0, NOASSERTION)
 - [TxFingerprint_DINOv3](https://github.com/cyy-nb/TxFingerprint_DINOv3) — Transmitter-fingerprint presence detection with frozen DINOv3 representations (`cyy-nb/TxFingerprint_DINOv3`, ★0, MIT)

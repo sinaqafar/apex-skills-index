@@ -1,6 +1,6 @@
 # producer
 
-44 skill(s) in this category.
+47 skill(s) in this category.
 
 - [ableton-skills](https://github.com/glincker/ableton-skills) — Claude Skills for Ableton Live producers. Workflows for Claude Code, Cursor, Codex, and Gemini CLI. Pairs with any Ableton MCP server. MIT. (`glincker/ableton-skills`, ★71, MIT)
 - [ai-drama-producer](https://github.com/jiduge9-coder/ai-drama-producer) — AI短剧制片班底技能：剧本→看点设计→角色一致性→分镜→七段式提示词→配音→剪辑清单。含合规硬闸门/四层QC/18条失败模式库/双金样示例。MIT开源。 (`jiduge9-coder/ai-drama-producer`, ★0, MIT)
@@ -8,6 +8,7 @@
 - [ai-video-producer-engine](https://github.com/gulshkr/ai-video-producer-engine) — Open-source AI agent skills & Three.js workflow for scripting, animating, voiceover-syncing, packaging, and optimizing 9:16 YouTube Shorts & Reels. (`gulshkr/ai-video-producer-engine`, ★1, MIT)
 - [ai-video-producer-skill](https://github.com/zysilm/ai-video-producer-skill) — LLM Agent skill to create videos via local diffusion models (`zysilm/ai-video-producer-skill`, ★11, MIT)
 - [api-contract-governor](https://github.com/satishTheLegend/api-contract-governor) — Governs API evolution across producer and consumers: detects breaking changes, blocks them at the gate, and orchestrates a versioned deprecation lifecycle nobod (`satishTheLegend/api-contract-governor`, ★0, MIT)
+- [autopunk-media-skills](https://github.com/ur-grue/autopunk-media-skills) — 400+ free AI skills and 9 agents for media professionals — journalists, producers, podcasters, YouTubers. Quality-tested. Works with Claude, ChatGPT, Cursor, an (`ur-grue/autopunk-media-skills`, ★54, MIT)
 - [awesome-minimax-h3](https://github.com/joeVenner/awesome-minimax-h3) — Production-ready Agent Skills for MiniMax H3 & Music 3.0 — turn any AI agent into a video director and music producer. Portable to any agent harness. (`joeVenner/awesome-minimax-h3`, ★11, MIT)
 - [brand-studio](https://github.com/Sma1lboy/brand-studio) — Generate → review → settle: brand assets as a repeatable pipeline, not a lucky prompt. An agent skill that reads your repo's brand state, hands structured weigh (`Sma1lboy/brand-studio`, ★3, UNKNOWN)
 - [brand-video](https://github.com/Sma1lboy/brand-video) — Brand video producer: script or reference footage in, storyboarded Remotion film out — standalone or as brand-studio's video engine. (`Sma1lboy/brand-video`, ★0, UNKNOWN)
@@ -17,8 +18,10 @@
 - [course-producer](https://github.com/Ivor-NCUT/course-producer) — 面向 Codex Goal 长时运行的课程制作 Agent Skill：课程定位、专家访谈、材料加工、逐字稿、审校与课程海报。 (`Ivor-NCUT/course-producer`, ★1, MIT)
 - [creative-producer](https://github.com/loook/creative-producer) — Claude skill that reverse-engineers a competitor's video ad library: sorts hundreds of downloaded ads (e.g. Meta Ad Library) into formats and scripts, flags dup (`loook/creative-producer`, ★5, MIT)
 - [cubase-ai-producer](https://github.com/sddffl/cubase-ai-producer) — AI Music Producer toolkit, Agent Skill, Chinese Cubase 15 MCP patch, anti-separation mix engine, and acoustic QA gate for Cubase 15 (`sddffl/cubase-ai-producer`, ★0, MIT)
+- [data-engineer-mind](https://github.com/mrigankad/data-engineer-mind) — How a strong data engineer thinks: idempotent jobs, contracts with producers, late data, backfills, freshness SLAs, cost per TB. (`mrigankad/data-engineer-mind`, ★1, MIT)
 - [dsh-memory-pack](https://github.com/yehuioc/dsh-memory-pack) — File-based layered memory skill pack for DeepSeek Harness and skill-driven agent runtimes: 11-layer directory model, Maps-first navigation, producer/review meta (`yehuioc/dsh-memory-pack`, ★1, MIT)
 - [gtavi-aiproducer](https://github.com/steven-van-opus/gtavi-aiproducer) — Claude Code plugin with a one-paste prompt for turning GTA 6 VODs into captioned 1080x1920 clips. Scan and cut moments locally, then open each edit in AI Produc (`steven-van-opus/gtavi-aiproducer`, ★5, MIT)
+- [instagram-comment-dm](https://github.com/vividfeverdreams/instagram-comment-dm) — Claude skill: self-hosted Instagram comment-to-DM bot. Comment a keyword, get a DM with your link. Your own Meta app, free Vercel hosting, signed webhooks. (`vividfeverdreams/instagram-comment-dm`, ★0, MIT)
 - [kafka-topic-allow](https://github.com/Arshadiqball/kafka-topic-allow) — Checks that every Kafka topic is on the cluster list. Use when writing a producer, a consumer, or a topic config. (`Arshadiqball/kafka-topic-allow`, ★0, MIT)
 - [launch-video-agent](https://github.com/bhaweshtibrewal/launch-video-agent) — Launch Video Producer Agent: launch video planner, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It plans and helps produce l (`bhaweshtibrewal/launch-video-agent`, ★0, Apache-2.0)
 - [lesson-video-producer-skill](https://github.com/chuonglife/lesson-video-producer-skill) — Free Claude Skill (Agent Skill) that turns lesson slides into a narrated 1080p teaching video: free local text-to-speech (Kokoro, VieNeu), reveals in sync with  (`chuonglife/lesson-video-producer-skill`, ★2, MIT)

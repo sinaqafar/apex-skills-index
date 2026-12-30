@@ -1,6 +1,6 @@
 # capital
 
-158 skill(s) in this category.
+159 skill(s) in this category.
 
 - [20vc-claude-skill](https://github.com/sboghossian/20vc-claude-skill) — Claude Code skill synthesized from 200+ episodes of 20VC — 13 frameworks for founders, operators & investors (`sboghossian/20vc-claude-skill`, ★3, UNKNOWN)
 - [a-share-flow-timing](https://github.com/raphiphopgreen/a-share-flow-timing) — A 股资金面择时与仓位纪律的通用方法论 | A-share capital-flow timing & position-discipline framework (`raphiphopgreen/a-share-flow-timing`, ★0, UNKNOWN)
@@ -144,6 +144,7 @@
 - [thiel-zero-to-one](https://github.com/wowsergei/thiel-zero-to-one) — Peter Thiel's Zero to One frameworks as an AI-ready playbook — evaluate ventures with the 7 Questions scorecard, audit strategies for durability, hunt contraria (`wowsergei/thiel-zero-to-one`, ★0, NOASSERTION)
 - [think-like-a-vc](https://github.com/ryaneverton/think-like-a-vc) — Claude skill: how the best VCs actually decide, run on your next deal or your own company. Companion to my free book, How to Think Like a VC. (`ryaneverton/think-like-a-vc`, ★0, MIT)
 - [trackiq-amazon-excess-inventory](https://github.com/TrackIQ-HQ/trackiq-amazon-excess-inventory) — Finds the Amazon inventory sitting too long — products with cover far beyond target, stock stranded on SKUs that no longer sell, and unfulfillable units — and r (`TrackIQ-HQ/trackiq-amazon-excess-inventory`, ★0, MIT)
+- [typo-fr](https://github.com/JohnJackHouzi/typo-fr) — French typography that survives an AI: no em dashes, correct apostrophes, accented capitals, non-breaking spaces. A linter that never touches your code. (`JohnJackHouzi/typo-fr`, ★0, MIT)
 - [vc-diligence-harness](https://github.com/gkmr/vc-diligence-harness) — Data-room diligence as a Claude skill plus small checkers: evidence layer per document, contradictions first, four gates, staged recommendation. Synthetic examp (`gkmr/vc-diligence-harness`, ★0, MIT)
 - [vc-diligence-skill](https://github.com/harryl6798/vc-diligence-skill) —  (`harryl6798/vc-diligence-skill`, ★4, UNKNOWN)
 - [vc-founder-exit-skills](https://github.com/tomvitalbridge-commits/vc-founder-exit-skills) — VC × Founder dual-perspective exit & negotiation playbook (Claude Skills, CC BY-NC-SA 4.0) (`tomvitalbridge-commits/vc-founder-exit-skills`, ★1, NOASSERTION)

@@ -1,8 +1,9 @@
 # jwt
 
-84 skill(s) in this category.
+87 skill(s) in this category.
 
 - [acuris-agent-context](https://github.com/Acuris-GmbH/acuris-agent-context) — Acuris Address Validation & Geocoding agent context — Claude Code plugin, Cursor rules/docs, and open Agent Skill (agentskills.io) packaged from one source of t (`Acuris-GmbH/acuris-agent-context`, ★0, MIT)
+- [aflock-tui](https://github.com/manzil-infinity180/aflock-tui) — Terminal UI for inspecting aflock sessions — browse sessions, decode DSSE attestations & JWTs, replay Claude Code sessions against policies, live-watch agent se (`manzil-infinity180/aflock-tui`, ★1, UNKNOWN)
 - [AGENT-HARNESS](https://github.com/noorfathimamusthafac/AGENT-HARNESS) — AI agent harness engineering platform designed to orchestrate autonomous coding, execution and testing workflows. notes-mcp (`noorfathimamusthafac/AGENT-HARNESS`, ★1, UNKNOWN)
 - [agent-skill-fastapi-hardening](https://github.com/biswajitkundu93/agent-skill-fastapi-hardening) — AI agent skill for security-hardening FastAPI services with rate limiting, JWT auth, CORS, and structured audit logging. (`biswajitkundu93/agent-skill-fastapi-hardening`, ★0, MIT)
 - [agent-skills](https://github.com/Jeff-Tian/agent-skills) — A collection of agent skills for GitHub Copilot, Claude, and other AI coding assistants (`Jeff-Tian/agent-skills`, ★1, MIT)
@@ -55,6 +56,7 @@
 - [Notifyr](https://github.com/princee1/Notifyr) — Multi-Channel Message Relay with AI Customer Service 🚀 A FastAPI-powered messaging system for Email ✉️, SMS 📲, and Voice 🎙️, featuring Redis scheduling ⏰, imple (`princee1/Notifyr`, ★14, Apache-2.0)
 - [oauth-jwt-bounty-hunter-skill](https://github.com/rjrajput-web3/oauth-jwt-bounty-hunter-skill) — OAuth 2.0 / OIDC and JWT audit skill for bug bounty hunters and AI agents: redirect URI, state, JWT validation, refresh lifecycle, account linking (`rjrajput-web3/oauth-jwt-bounty-hunter-skill`, ★0, MIT)
 - [Panic_Design](https://github.com/AndrewWangDev/Panic_Design) — AI-native chaos engineering with instant agent integration via MCP and Agent Skills. Inject, observe, and predict failures. AI 原生混沌工程平台，支持 Agent 快速接入、故障实验、可视化面板 (`AndrewWangDev/Panic_Design`, ★1, MIT)
+- [phishclean-skills](https://github.com/chidhu07/phishclean-skills) — Agent skill: check links, emails, headers, JWTs and code for phishing and leaked secrets with the PhishClean API (`chidhu07/phishclean-skills`, ★0, MIT)
 - [pocketledger-openspec](https://github.com/vitoriarntrindade/pocketledger-openspec) — Backend de controle financeiro pessoal com FastAPI, PostgreSQL e SQLAlchemy 2.x. Inclui autenticação JWT, isolamento de dados por usuário e observabilidade com  (`vitoriarntrindade/pocketledger-openspec`, ★0, UNKNOWN)
 - [postgres-auth-security-review](https://github.com/maherukhislam/postgres-auth-security-review) — An Agent Skill that reviews and writes PostgreSQL/Supabase authentication code against a researched set of common and uncommon security mistakes - before it shi (`maherukhislam/postgres-auth-security-review`, ★1, MIT)
 - [pulse-lifecycle](https://github.com/mzt123456/pulse-lifecycle) — 设备全生命周期管理系统（剪切阀脉冲器）：FastAPI + Vue 3 的设备维保平台，叠加 RAG 故障诊断、LangGraph Agent 编排与 MCP Server (`mzt123456/pulse-lifecycle`, ★0, UNKNOWN)
@@ -77,6 +79,7 @@
 - [social-media-api](https://github.com/Elleined/social-media-api) — Social Media API written in Java with Spring Boot Framework (`Elleined/social-media-api`, ★3, UNKNOWN)
 - [summerrs-admin](https://github.com/ouywm/summerrs-admin) — Rust admin system (`ouywm/summerrs-admin`, ★11, MIT)
 - [Swopzies](https://github.com/j-ack-bennett/Swopzies) — An online platform for exchanging skills and knowledge, through bartering goods and services without the need for money. (`j-ack-bennett/Swopzies`, ★3, UNKNOWN)
+- [timebomb](https://github.com/aymrnlac/timebomb) — Claude Code agent skill: authoritative UTC clock & expiry scanner for dates, JWTs, PEM certs, and EOL runtimes (`aymrnlac/timebomb`, ★0, MIT)
 - [toolbelt](https://github.com/maxgfr/toolbelt) — Private toolbox of 100+ everyday utilities in your browser: diff, JSON/YAML/CSV, hashes, JWT, regex, cron, colors, CSS, images, VAT, salary, loan, timers, dice, (`maxgfr/toolbelt`, ★0, MIT)
 - [Utils](https://github.com/Kaiser-Inc/Utils) — Boilerplates de produção para APIs (FastAPI, Fastify, Rails) e frontends (Next.js, Expo) com auth dual-token JWT, Docker multi-stage, OpenTelemetry e métricas d (`Kaiser-Inc/Utils`, ★0, UNKNOWN)
 - [vibecheck](https://github.com/ArisRhiannon/vibecheck) — Offline, no-AI "safe to ship?" gate for vibe-coded apps — finds the security mistakes AI coding agents make (secrets, unprotected routes, eval-RCE, SQLi, CORS,  (`ArisRhiannon/vibecheck`, ★2, MIT)

@@ -1,6 +1,6 @@
 # software
 
-3821 skill(s) in this category.
+3822 skill(s) in this category.
 
 - [-Skills-for-Agents](https://github.com/Rahulchaube1/-Skills-for-Agents) — Production-grade AI agent workflow system for coding, planning, testing, reviewing, and shipping software faster with advanced developer-focused skills. (`Rahulchaube1/-Skills-for-Agents`, ★2, NOASSERTION)
 - [.agents](https://github.com/JacobPEvans-ai/.agents) — Reusable agent skills and guidance for consistent software work across AI coding tools. (`JacobPEvans-ai/.agents`, ★0, Apache-2.0)
@@ -2484,6 +2484,7 @@
 - [professional-agent-skills](https://github.com/Crypt0xDev/professional-agent-skills) — 129 skills for coding agents in 13 installable packages: software, security, design, engineering, education and AI. (`Crypt0xDev/professional-agent-skills`, ★0, MIT)
 - [professional-web-engineer](https://github.com/daraoje79-cmd/professional-web-engineer) — Free AI coding agent skill for real software engineering on the web: 12-phase process (requirements, design, coding standards, testing, SCM), SEO, SSR, security (`daraoje79-cmd/professional-web-engineer`, ★2, MIT)
 - [professional-web-engineering-skill](https://github.com/arifhossainrumi/professional-web-engineering-skill) — A modular AI agent skill for distinctive web interfaces, secure architecture, accessibility, testing, performance, SEO and evidence-based release decisions. (`arifhossainrumi/professional-web-engineering-skill`, ★0, MIT)
+- [profile](https://github.com/GabrielFrigo4/profile) — 🎨 Universal Profile: Dotfiles declarativos de softwares, configurações de editores (VSCode/Zed/Emacs/Vim) e runbooks portáteis de IA. (`GabrielFrigo4/profile`, ★0, MIT)
 - [programacao-saved-lessons](https://github.com/tcalgarotto/programacao-saved-lessons) — Codex skill: architecture, scale, security and operations lessons distilled from saved Instagram posts (`tcalgarotto/programacao-saved-lessons`, ★0, MIT)
 - [programmatic-scene-blueprint-by-hanzla](https://github.com/hunny46/programmatic-scene-blueprint-by-hanzla) — Create a short software launch video from observable project behavior using reusable programmatic scenes. (`hunny46/programmatic-scene-blueprint-by-hanzla`, ★0, UNKNOWN)
 - [programming_prompts](https://github.com/mikaeltorni/programming_prompts) — Programming Prompts is a prompt library that provides reusable AI coding-agent prompts and engineering guidance for Codex and Claude Code users. (`mikaeltorni/programming_prompts`, ★1, MIT)

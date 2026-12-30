@@ -1,6 +1,6 @@
 # therapy
 
-26 skill(s) in this category.
+27 skill(s) in this category.
 
 - [brandvoice](https://github.com/jaimeschwarz/brandvoice) — A free Claude skill that builds a governed brand voice through the Brand Therapy discipline — eight stages, birth ritual, child-skill generation. By Jaime Schwa (`jaimeschwarz/brandvoice`, ★2, NOASSERTION)
 - [capymind-therapy](https://github.com/maximbilan/capymind-therapy) — AI therapy agent built with Google ADK (`maximbilan/capymind-therapy`, ★2, UNKNOWN)
@@ -23,6 +23,7 @@
 - [Professional-Hater](https://github.com/lazyfoxjumps/Professional-Hater) — A Claude Code skill that talks to you like Regina George if she got her PhD in psychology and decided to use her meanness for good. Hates who you hate, holds wh (`lazyfoxjumps/Professional-Hater`, ★1, MIT)
 - [recoupr-out-of-network-claims](https://github.com/recouprlee/recoupr-out-of-network-claims) — A free skill for the AI you already use: prepare your own out-of-network therapy claim or appeal from your superbill. recoupr.ai (`recouprlee/recoupr-out-of-network-claims`, ★1, Apache-2.0)
 - [Satori](https://github.com/MetcalfSolutions/Satori) — Free, open-source AI wisdom skill for Claude Code, Cursor, Gemini CLI, Codex and web chat. 18 traditions, local SQLite memory, 350-case benchmark, Apache 2.0. I (`MetcalfSolutions/Satori`, ★137, Apache-2.0)
+- [skills](https://github.com/chia-health/skills) — Installable skills.sh skills for the Chia Health prescription MCP — GLP-1 weight loss (semaglutide, tirzepatide) and peptide therapies (sermorelin, NAD+, glutat (`chia-health/skills`, ★0, Apache-2.0)
 - [soul-guardian](https://github.com/taohaowei/soul-guardian) — A persistent AI counselor — it remembers you, speaks Chinese, and keeps everything local. 一位住在终端里的心理咨询师，越聊越懂你。 (`taohaowei/soul-guardian`, ★5, MIT)
 - [SPD-Helper](https://github.com/danielrosehill/SPD-Helper) — Sensory processing support skills: non-judgmental guidance, resources, PubMed research, practitioners, curated list (`danielrosehill/SPD-Helper`, ★0, MIT)
 - [sw-guardrails](https://github.com/speech-works/sw-guardrails) — A Claude Code skill that reviews Speechworks content and code for therapeutic integrity and brand voice in stuttering and stammering work. Under active developm (`speech-works/sw-guardrails`, ★0, MIT)

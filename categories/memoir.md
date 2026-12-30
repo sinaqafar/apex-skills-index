@@ -1,6 +1,6 @@
 # memoir
 
-10 skill(s) in this category.
+11 skill(s) in this category.
 
 - [as-told-to](https://github.com/elhamid/as-told-to) — A deep life-story interviewer for Claude and Codex — your story, in your words, in plain files you own. Never invents a word of your life. Free, MIT. (`elhamid/as-told-to`, ★0, MIT)
 - [autobiographical-blind-extraction](https://github.com/holarchic/autobiographical-blind-extraction) — Personality analysis of your diary or memoir by blind Claude Code and Codex raters, checked against your own Big Five test (`holarchic/autobiographical-blind-extraction`, ★1, MIT)
@@ -12,3 +12,4 @@
 - [Scribe](https://github.com/dclericc/Scribe) — "Formats non-fiction books into clean, print-ready Word documents, from numbered-principle books to straight prose like a memoir or self-help title. Works in an (`dclericc/Scribe`, ★0, MIT)
 - [storytelling](https://github.com/JacksonHe04/storytelling) — Open-source, local-first AI autobiography: it transcribes voice memos into a Markdown memoir, then asks better questions tomorrow. (`JacksonHe04/storytelling`, ★3, UNKNOWN)
 - [write-a-book](https://github.com/CottonPage/write-a-book) — Write a whole book with Claude, chapter by chapter, and see it as real book pages. A Claude plugin: writing skill and CottonPage connector. (`CottonPage/write-a-book`, ★0, MIT)
+- [yujee-magazine](https://github.com/yvaineyu9/yujee-magazine) — Zero-dependency, print-ready A4 magazine layouts for Claude Code — editorial typography, 10 style presets, photo essays & memoirs, native PDF export (`yvaineyu9/yujee-magazine`, ★1, MIT)

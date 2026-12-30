@@ -1,6 +1,6 @@
 # documentation
 
-2541 skill(s) in this category.
+2545 skill(s) in this category.
 
 - [.github](https://github.com/TheColliery/.github) — TheColliery — quality tooling for AI coding agents. The series landing page, the shared doctrine (Phoenix-13 hooks + Quantum-11), the public permission matrix a (`TheColliery/.github`, ★4, Apache-2.0)
 - [.github](https://github.com/Medxpert-org/.github) — Medical device compliance AI organization profile ｜ MedXpert 组织主页与组织级配置 (`Medxpert-org/.github`, ★0, NOASSERTION)
@@ -666,6 +666,7 @@
 - [cw-official-docs](https://github.com/NachaFromMars/cw-official-docs) — Build canonical wiki pages for fictional worlds. Encyclopedic tone, citations required, single finalized version. Character profiles, location docs, lore pages, (`NachaFromMars/cw-official-docs`, ★1, NOASSERTION)
 - [d2-diagram](https://github.com/vadbosh/d2-diagram) — Diagrams as D2 source rendered to PNG, so the picture lives in git next to the code. A skill for Claude Code, Opencode and Codex. (`vadbosh/d2-diagram`, ★0, MIT)
 - [d3](https://github.com/abuammarsami/d3) — Document-Driven Development (D³): a Claude Code plugin that keeps one docs system people and any coding agent share — init, prime, spec, capture, check, review, (`abuammarsami/d3`, ★0, MIT)
+- [daichijoubu](https://github.com/trphume/daichijoubu) — AI agent skills, hooks, and documentations (`trphume/daichijoubu`, ★0, UNKNOWN)
 - [das-cli](https://github.com/codewizwit/das-cli) — Slices documentation into context-efficient chunks with an index, so Claude loads only what it needs on demand. Point it at a GitHub URL, a Markdown file, a doc (`codewizwit/das-cli`, ★0, MIT)
 - [Dastkhat-Writing-Skill](https://github.com/dastyar-io/Dastkhat-Writing-Skill) — Dastkhat (قدرت نوشتن فارسی): Persian writing skill for AI. Three styles, Academy spelling, neutral documentation, RTL documents. (`dastyar-io/Dastkhat-Writing-Skill`, ★23, NOASSERTION)
 - [data-visual-explainer](https://github.com/spunt/data-visual-explainer) — Explain one metric so non-specialists read it correctly and specialists can reproduce it. Your agent traces the number to its code, flags where the docs and the (`spunt/data-visual-explainer`, ★1, Apache-2.0)
@@ -804,6 +805,7 @@
 - [docops-agent](https://github.com/H3108/docops-agent) — AI 项目文档智能运维与生命周期管理 Agent (`H3108/docops-agent`, ★1, MIT)
 - [docproof](https://github.com/F0Rextasy/docproof) — Run every README snippet in CI - grammar-aware, deduped, local and URL examples, zero network. (`F0Rextasy/docproof`, ★0, MIT)
 - [docs](https://github.com/taskade/docs) — Source of docs.taskade.com: build apps with Taskade Genesis, run AI agents and automate workflows. REST API, MCP server and guides. Fixes welcome. (`taskade/docs`, ★29, CC-BY-4.0)
+- [docs](https://github.com/desirecore/docs) — DesireCore Documentations. (`desirecore/docs`, ★4, NOASSERTION)
 - [docs](https://github.com/SkillPlusHQ/docs) — Official SkillPlus documentation — the source of docs.skillplus.xyz (`SkillPlusHQ/docs`, ★0, UNKNOWN)
 - [docs](https://github.com/aomi-labs/docs) — aomi documentation (`aomi-labs/docs`, ★0, MIT)
 - [docs](https://github.com/deckflow/docs) — Developer guides for the DeckFlow workspace, file processing, local tools, SDKs and agent integrations. (`deckflow/docs`, ★0, MIT)
@@ -1471,6 +1473,7 @@
 - [muse-skills](https://github.com/shunichi19990314-oss/muse-skills) — Skills I use with Muse, cleaned up for other people to use. (`shunichi19990314-oss/muse-skills`, ★0, MIT)
 - [mvge-marketplace](https://github.com/IAmNo1Special/mvge-marketplace) — Official Mvge catalog of Runes (extensions) and Mvges (agents). (`IAmNo1Special/mvge-marketplace`, ★1, MIT)
 - [my-ai-team](https://github.com/fhd-codes/my-ai-team) — Solo founder playbook for Claude Code: the order to run gstack + Founder skills from idea and validation to build, ship, marketing and launch. Includes a docs s (`fhd-codes/my-ai-team`, ★0, MIT)
+- [my-documentations-for-community](https://github.com/miguelhp373/my-documentations-for-community) — :mag_right: Welcome to my Git repo! Find docs, tips & skills for programming languages. Learn new things or enhance existing knowledge with clear explanations.  (`miguelhp373/my-documentations-for-community`, ★0, UNKNOWN)
 - [my-skills](https://github.com/aecoder-br/my-skills) — Skill Seekers config collection for generating AI skills from technical documentation, with curated JSON configs, reusable prompts, and contribution guidelines. (`aecoder-br/my-skills`, ★0, MIT)
 - [My.skills](https://github.com/thippeswammy/My.skills) — Personal notes for coding agents and Git: a git-committer skill that groups working-tree changes by layer and commits them with Conventional Commits, and a guid (`thippeswammy/My.skills`, ★0, UNKNOWN)
 - [myco-notes](https://github.com/LuzianMe/myco-notes) — Myco Notes: linked, versioned, secret-free project notes for you and your AI agents. Method, starter tree, tools and an agent skill (Claude Code, Codex, others) (`LuzianMe/myco-notes`, ★4, Apache-2.0)
@@ -2024,6 +2027,7 @@
 - [sefx-layout](https://github.com/sefxvn16/sefx-layout) — Skill Claude Code (tiếng Việt) quy định cấu trúc thư mục, ngưỡng kích thước file, mã nguồn độc lập và dọn _backup, giúp AI tìm đúng file, đọc ít mà đủ. Kèm scri (`sefxvn16/sefx-layout`, ★0, MIT)
 - [seins-sops](https://github.com/g4lileo1/seins-sops) — Sein's SOPs: a Claude Code skill that turns notes, recordings and old docs into SOPs a rep can follow on day one. (`g4lileo1/seins-sops`, ★0, MIT)
 - [SekiroShadows-Cheats](https://github.com/RomCreatorPrevail79/SekiroShadows-Cheats) — SekiroShadows Cheats — open-source project with focused tooling and clear documentation. Keeps game overlay simple and predictable. (`RomCreatorPrevail79/SekiroShadows-Cheats`, ★0, UNKNOWN)
+- [self-documenting-codebase](https://github.com/tim-alimov/self-documenting-codebase) — A Claude Code plugin for writing and reviewing comments, docstrings, and docs in any codebase. Document the unusual, intentional, and non-obvious. Leave the obv (`tim-alimov/self-documenting-codebase`, ★0, MIT)
 - [self-documenting-democracy](https://github.com/janpereira-dev/self-documenting-democracy) — Self-Documenting Democracy. Helldivers-inspired documentation skills in English and Spanish for Claude Code and Codex. (`janpereira-dev/self-documenting-democracy`, ★1, UNKNOWN)
 - [self-updating-help-center-skill](https://github.com/zentesimal/self-updating-help-center-skill) — Free, open-source Claude Code skills that turn support tickets and your code into a help center: plan, write, screenshot, SEO/GEO-check and keep knowledge base  (`zentesimal/self-updating-help-center-skill`, ★0, MIT)
 - [self-updating-skills](https://github.com/KHAEntertainment/self-updating-skills) — Self-updating Agent Skills framework and harness authoring suite (self-updating-skills, claude-code-authoring, codex-authoring, opencode-authoring) powered by a (`KHAEntertainment/self-updating-skills`, ★1, UNKNOWN)

@@ -1,6 +1,6 @@
 # nonprofit
 
-32 skill(s) in this category.
+35 skill(s) in this category.
 
 - [aderaba-skill](https://github.com/eyalakiva/aderaba-skill) — A welcoming, multi-persona AI mentor for social entrepreneurs and non-profits (EN & HE). Bring your ideas to a virtual Parliament of six advisors and a wise, am (`eyalakiva/aderaba-skill`, ★0, NOASSERTION)
 - [ai-policy-builder](https://github.com/greencat667/ai-policy-builder) — An open AI-assistant skill that helps any organisation write its own AI ethics and sustainability policy (`greencat667/ai-policy-builder`, ★0, NOASSERTION)
@@ -15,8 +15,10 @@
 - [cv-evaluation](https://github.com/pgallagher-nsi/cv-evaluation) — SKILL.md that scores a batch of CVs against a job's qualifications with a weighted rubric and produces a ranked Excel scorecard, with an optional AI claims audi (`pgallagher-nsi/cv-evaluation`, ★0, MIT)
 - [cv-tailorer](https://github.com/pgallagher-nsi/cv-tailorer) — SKILL.md that tailors, translates and condenses CVs to the requirements of an RFP or job description, producing consistent one- or two-page PDF or Word CVs for  (`pgallagher-nsi/cv-tailorer`, ★0, MIT)
 - [dsh-go-native-check](https://github.com/Yangchengen-hub/dsh-go-native-check) — 开源公益 · 刷机环境检测（114 项）：判断 Android 设备是否已解锁/已刷机/已改机，区分临时与永久 root，给出方案与置信度。永久免费、不收集数据。极风工作室 (`Yangchengen-hub/dsh-go-native-check`, ★1, MIT)
+- [foundit-business-fees](https://github.com/bragoatski/foundit-business-fees) — State filing and recurring fees for LLCs, corporations and nonprofits in all 51 US jurisdictions, with official sources (CC BY 4.0) (`bragoatski/foundit-business-fees`, ★0, CC-BY-4.0)
 - [goods-tender-evaluation](https://github.com/pgallagher-nsi/goods-tender-evaluation) — SKILL.md which evaluates supplier bids for goods tenders lot by lot, with page-cited evidence, supply consistency checks, a per-lot ranking, a blind QA re-extra (`pgallagher-nsi/goods-tender-evaluation`, ★0, MIT)
 - [governance-board-minutes-distiller](https://github.com/ameer-agent-dev/governance-board-minutes-distiller) — Agent Skill that distills raw board/HOA/nonprofit transcripts into Robert's Rules minutes with Python anti-liability linting, resolution logs, and executive-ses (`ameer-agent-dev/governance-board-minutes-distiller`, ★0, MIT)
+- [grant-desk](https://github.com/brianshepardpss/grant-desk) — Grant writing desk for small nonprofits: free funder research from public 990-PF grantee lists and Grants.gov, source-tagged proposal drafts that never invent a (`brianshepardpss/grant-desk`, ★1, UNKNOWN)
 - [grant-finder](https://github.com/servicedaemon/grant-finder) — Free, open-source grant finder for small US nonprofits. Finds foundations that funded work like yours (IRS 990-PF) and open grants, in your own Google Sheet. Ne (`servicedaemon/grant-finder`, ★0, MIT)
 - [Grantweaver](https://github.com/wafflebytes/Grantweaver) — Slack-native grant agent for nonprofits. Finds live federal funding on Grants.gov, pulls impact evidence from your own workspace with Real-Time Search, and draf (`wafflebytes/Grantweaver`, ★0, MIT)
 - [lingxi-global-skills](https://github.com/lingxi/lingxi-global-skills) — Official LingXi Global (Hong Kong / international) plugin for AI assistants — forms, activity registrations and contacts, with guided setup. (`lingxi/lingxi-global-skills`, ★0, UNKNOWN)
@@ -30,6 +32,7 @@
 - [proposal-reviewer](https://github.com/pgallagher-nsi/proposal-reviewer) — SKILL.md that reviews your draft proposal against its RFP and returns it with Word margin comments on compliance, clarity and grammar, plus an optional complian (`pgallagher-nsi/proposal-reviewer`, ★0, MIT)
 - [red-mage-ai-spellbook](https://github.com/andersthemagi/red-mage-ai-spellbook) — Free, portable AI skills for builders who ship with intention. Plain-markdown instructions for Claude Code, Cursor, Gemini CLI or any coding agent. (`andersthemagi/red-mage-ai-spellbook`, ★0, UNKNOWN)
 - [rubysky-skills](https://github.com/Thilina099/rubysky-skills) — Free Claude Skills for local service businesses, healthcare orgs, and nonprofits. Lead follow-up, HIPAA marketing risk checks, event sponsorship revenue. By Rub (`Thilina099/rubysky-skills`, ★0, MIT)
+- [skills](https://github.com/zicula/skills) — Free Agent Skills for agencies & nonprofits: RFP responses, grant writing, agency SOPs, content-decay monitoring, cold-email deliverability — npx skills add zic (`zicula/skills`, ★0, UNKNOWN)
 - [stakeholder-analysis-skill-for-developing-partnership-strategy](https://github.com/Musengimana/stakeholder-analysis-skill-for-developing-partnership-strategy) — Free AI skill that turns stakeholder analysis into a partnership strategy: stakeholder mapping matrix (impact vs influence), evidence-based alignment, mutual-va (`Musengimana/stakeholder-analysis-skill-for-developing-partnership-strategy`, ★0, NOASSERTION)
 - [triangle-dev-skills](https://github.com/ronanpinho-ipt/triangle-dev-skills) — Niche Claude Agent Skills for nonprofit development teams in the NC Research Triangle: audit-ready CSRD/ESG impact reporting, regional funder intelligence, and  (`ronanpinho-ipt/triangle-dev-skills`, ★0, Apache-2.0)
 - [trove](https://github.com/cbetz/trove) — Open-source parsers, HTTPS Parquet datasets, and Claude Code skills for U.S. healthcare filings: IRS 990 Schedule H vs CMS HCRIS hospital charity care (2,099 sy (`cbetz/trove`, ★6, MIT)

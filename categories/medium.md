@@ -1,6 +1,6 @@
 # medium
 
-70 skill(s) in this category.
+73 skill(s) in this category.
 
 - [agent-fleet-dispatcher-agent](https://github.com/bhaweshtibrewal/agent-fleet-dispatcher-agent) — Agent Fleet Dispatcher Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It sizes each request as small, medium, large or  (`bhaweshtibrewal/agent-fleet-dispatcher-agent`, ★0, Apache-2.0)
 - [Agent-Skills](https://github.com/DevomB/Agent-Skills) — Agent skills (SKILL.md) for writing LinkedIn, X, Medium and Substack posts, plus Tectonix (`DevomB/Agent-Skills`, ★0, UNKNOWN)
@@ -9,6 +9,7 @@
 - [ai-governance-check](https://github.com/30Elevate/ai-governance-check) — First-pass AI governance check for small and medium businesses: interview, AI system inventory with EU AI Act roles and risk tiers, and a gap report you can sav (`30Elevate/ai-governance-check`, ★0, MIT)
 - [AI_Project_Status_Briefing](https://github.com/KingsleyHK0323/AI_Project_Status_Briefing) — A standardized SKILL.md specification transforming messy project updates into concise six-section executive briefings with [High]/[Medium]/[Low] inaction risk r (`KingsleyHK0323/AI_Project_Status_Briefing`, ★0, MIT)
 - [alirezarezvani](https://github.com/alirezarezvani/alirezarezvani) — Alireza Rezvani CTO and AI enthusiast - Addicted to Claude Code and Openclaw (`alirezarezvani/alirezarezvani`, ★31, UNKNOWN)
+- [anti-slop-skills](https://github.com/NathanKazen/anti-slop-skills) — First bilingual (EN + ID EYD V) deterministic anti-AI-slop suite across 5 mediums (Web, Apps, PPTX, Figures, Docs). Replaces prompt-only advice with zero-dep Py (`NathanKazen/anti-slop-skills`, ★0, Apache-2.0)
 - [arch-review-skill](https://github.com/gbrusella/arch-review-skill) — Agent Skill that reviews the architecture of medium-small applications: resilience, performance, security, deployment strategy and cloud alignment. Open Agent S (`gbrusella/arch-review-skill`, ★0, MIT)
 - [atelier](https://github.com/jangles-byte/atelier) — Elite art-direction skills for Claude Code — design direction, OKLCH color, typography, motion, structured critique, and frame-rate craft. Any medium, any stack (`jangles-byte/atelier`, ★5, MIT)
 - [bash-analyse-repo-claude-skill](https://github.com/andrewbakercloudscale/bash-analyse-repo-claude-skill) — Claude Code skill — analyse bash scripts and produce a prioritised Critical/High/Medium/Low action report (`andrewbakercloudscale/bash-analyse-repo-claude-skill`, ★0, UNKNOWN)
@@ -22,6 +23,7 @@
 - [clever-comebacks](https://github.com/avectats7/clever-comebacks) — Paste a mean message, pick a tier (soft/medium/heavy/trainwreck), get one clever sentence back. A free, open-source Claude Code skill. (`avectats7/clever-comebacks`, ★1, MIT)
 - [coloring-book](https://github.com/g0uv4/coloring-book) — Super Grok skill: translate a photo into an Open-Line Plate coloring page (simple / medium / advanced) and compose a print-ready A4 PDF. (`g0uv4/coloring-book`, ★0, MIT)
 - [Concreto](https://github.com/sanjayma4345/Concreto) — Build design structures for AI coding agents with a structured framework for complex project architectures. (`sanjayma4345/Concreto`, ★0, MIT)
+- [design-director](https://github.com/3bdulrahmanOthman/design-director) — Provider-neutral design authority and creative visual system for researching, synthesizing, generating, evaluating, and handing off design across digital and vi (`3bdulrahmanOthman/design-director`, ★17, MIT)
 - [DesignCode](https://github.com/Haruhiyuki/DesignCode) — Agent 驱动的专业级平面设计工作台 / Agent-powered graphic design workbench that uses HTML/CSS/SVG as the design medium, supporting vector-quality output, editable elements, m (`Haruhiyuki/DesignCode`, ★38, Apache-2.0)
 - [dsh-thinking-slider](https://github.com/Motuo24/dsh-thinking-slider) — DSH思考强度调节优化插件，模仿Codex中GPT5.6Terra等高级模型专属的档位吸附滑条，并解锁Low、Medium等档位。 | DSH Thinking Intensity Adjustment Optimization Plugin, which mimics the exclusive snap-to-ge (`Motuo24/dsh-thinking-slider`, ★4, MIT)
 - [EC-WorkBench](https://github.com/PHOENIX-collab-bot/EC-WorkBench) — An intelligent e-commerce dashboard designed for small and medium-sized businesses. In addition to traditional management systems, it now includes AI-powered pr (`PHOENIX-collab-bot/EC-WorkBench`, ★1, MIT)
@@ -47,6 +49,7 @@
 - [mega-skills](https://github.com/dclaumanndeveloper/mega-skills) — 450+ skills for AI coding agents: security, architecture, data, development, delivery, operations, AI, education, content and engineering management (EN/PT) (`dclaumanndeveloper/mega-skills`, ★4, MIT)
 - [model-match](https://github.com/manmohan1391/model-match) — Claude Code skill: test your own tasks on small, medium and large Claude models, and find the smallest one that passes (`manmohan1391/model-match`, ★0, MIT)
 - [ModelServerAndDevelopmentPlatform](https://github.com/LuxePlay/ModelServerAndDevelopmentPlatform) — This is a comprehensive large model service platform designed to facilitate rapid deployment and application of large model services in small and medium-sized e (`LuxePlay/ModelServerAndDevelopmentPlatform`, ★6, Apache-2.0)
+- [muriel](https://github.com/andyed/muriel) — Design skill for coding agents. It translates between design languages, expresses them in a multitude of mediums, juries its own work, and keeps every piece on  (`andyed/muriel`, ★20, MIT)
 - [nestjs-playbook-skill](https://github.com/Kianibound/nestjs-playbook-skill) — An opinionated, reasoned Claude Skill for building NestJS backends — small-to-medium projects. (`Kianibound/nestjs-playbook-skill`, ★0, MIT)
 - [not-just-x](https://github.com/farrashaykar/not-just-x) — Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier mode (`farrashaykar/not-just-x`, ★659, MIT)
 - [omnipotent-youth-society-design](https://github.com/YoungSx/omnipotent-youth-society-design) — Design skill, medium-agnostic visual system, and offline archive inspired by Omnipotent Youth Society. (`YoungSx/omnipotent-youth-society-design`, ★8, UNKNOWN)

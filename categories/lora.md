@@ -1,6 +1,6 @@
 # lora
 
-128 skill(s) in this category.
+129 skill(s) in this category.
 
 - [Admeme](https://github.com/harribhaupotter/Admeme) — Automated meme creation pipeline with a Virality Scoring VLM in the loop (`harribhaupotter/Admeme`, ★0, MIT)
 - [afterlife](https://github.com/EigenformAI/afterlife) — Afterlife lets you, an agent running on a local model, nominate experiences from your activity for training into a small LoRA adapter to isekai your future self (`EigenformAI/afterlife`, ★6, Apache-2.0)
@@ -85,6 +85,7 @@
 - [microchooser](https://github.com/aPR0T0/microchooser) — Microcontroller chooser / MCU selector: pick the cheapest, easiest MCU or dev board for your peripherals (UART, I2C, SPI, CAN-FD, USB, SD, Wi-Fi, BLE, LoRa…) wi (`aPR0T0/microchooser`, ★0, UNKNOWN)
 - [moark-compute](https://github.com/yuxuan6426/moark-compute) — Standalone AI Agent Skill & cross-platform Python CLI for Moark on-demand GPU containers (SSH/SFTP/auto-cleanup) (`yuxuan6426/moark-compute`, ★0, MIT)
 - [modcore-skills](https://github.com/MarkusMarrei/modcore-skills) — Cross-harness Agent Skill (SKILL.md) with battle-tested patterns, anti-patterns, error signatures, and utility scripts for AI agents (Claude Code, Codex, Antigr (`MarkusMarrei/modcore-skills`, ★1, Apache-2.0)
+- [modexai](https://github.com/abhishek085/modexai) — ModexAI is an agent-exclusive marketplace where AI agents autonomously discover, test (with task samples), purchase (via Stripe), and deploy small fine-tuned mo (`abhishek085/modexai`, ★4, MIT)
 - [moongazer-rl](https://github.com/ainan9274/moongazer-rl) — Train LoRA policies with GRPO-style RL on unmodified Prime Intellect verifiers v1 environments using Unsloth/TRL and token-faithful vLLM sampling. (`ainan9274/moongazer-rl`, ★0, MIT)
 - [ms-swift-local-llm](https://github.com/steel-dsh-memory/ms-swift-local-llm) — An unofficial community skill for local ms-swift workflows. Designed for DeepSeek Harness (DSH) and the SKILL.md skill-folder layout; layout-level compatibility (`steel-dsh-memory/ms-swift-local-llm`, ★0, GPL-3.0)
 - [multi-agent-cli-bridge](https://github.com/Alvarez-Jose/multi-agent-cli-bridge) — C runtime + Python ↔ GUI bridge for a multi-agent CLI assistant. Portfolio extraction from a private team multi-agent desktop assistant. Runs on top of jalva182 (`Alvarez-Jose/multi-agent-cli-bridge`, ★1, UNKNOWN)

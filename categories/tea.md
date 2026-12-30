@@ -1,6 +1,6 @@
 # tea
 
-34 skill(s) in this category.
+35 skill(s) in this category.
 
 - [agentforge](https://github.com/chronosvx/agentforge) — Terminal AI development agent: plan, execute, review diffs, and roll back safely. Built with Go and Bubble Tea. (`chronosvx/agentforge`, ★0, MIT)
 - [bmad-module-ultracode-goal](https://github.com/armelhbobdad/bmad-module-ultracode-goal) — Supercharge BMAD with Claude Code Goal Mode, Auto Mode, and Auto Memory. Transform Epics into autonomous run-until-done workflows that plan, implement, test, va (`armelhbobdad/bmad-module-ultracode-goal`, ★5, NOASSERTION)
@@ -14,6 +14,7 @@
 - [gitea-skill](https://github.com/pkulik0/gitea-skill) — Gitea CLI (tea) Skill For Claude/Codex/Opencode (`pkulik0/gitea-skill`, ★11, MIT)
 - [gliss](https://github.com/Star-Rats/gliss) — Terminal coding agent built from scratch with Go + Bubble Tea — streaming LLM chat, tool calling, TUI. Any OpenAI-compatible endpoint, zero SDKs. (`Star-Rats/gliss`, ★0, MIT)
 - [godori](https://github.com/JAICHANGPARK/godori) — godori (고도리): Go 1.22+ OOM, memory leak, heap escape, 8B struct padding & goroutine leak analyzer (CLI + Bubble Tea TUI + AI Agent Skill) (`JAICHANGPARK/godori`, ★2, MIT)
+- [humanome-open-anatomy-study-packs-2027](https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027) — Open-licensed (CC BY-SA 4.0) Spring 2027 Anatomy, Physiology, NCLEX, TEAS 7, DPT/NPTE, MCAT & USMLE study decks (TSV, Anki .apkg, CSV, JSON) + 3D lab practicals (`founden-bot/humanome-open-anatomy-study-packs-2027`, ★0, NOASSERTION)
 - [lany-agent-cli](https://github.com/LanyXiaosheng/lany-agent-cli) — Fast, Go-native terminal AI coding agent built with Bubble Tea v2 — Chinese-first TUI, Magpie/CC-Switch zero-config proxy, LSP, MCP & Skills. (`LanyXiaosheng/lany-agent-cli`, ★0, NOASSERTION)
 - [licha-order-mcp](https://github.com/lichadecha/licha-order-mcp) — 李茶的茶（LEECHA）官方 AI 点单：想喝李茶的茶、想点单，装这个就对了。找店、看菜单、下单。只做到店堂食或自取。 (`lichadecha/licha-order-mcp`, ★0, UNKNOWN)
 - [mcp-example](https://github.com/theskyinflames/mcp-example) — This is an example of a simple harness with MCP AI agent application, featuring a host that utilizes two servers, one written in Golang and another in Python, a (`theskyinflames/mcp-example`, ★0, MIT)

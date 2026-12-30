@@ -1,0 +1,25 @@
+# snake
+
+21 skill(s) in this category.
+
+- [agent-skill-csv-clean](https://github.com/Gamttae/agent-skill-csv-clean) — Portable agent skill for cleaning messy CSV files — trim, dedupe, normalize headers to snake_case, report what changed (`Gamttae/agent-skill-csv-clean`, ★0, MIT)
+- [artificialSnake](https://github.com/grypesc/artificialSnake) — Snake game in python with intelligent, self learning agents. (`grypesc/artificialSnake`, ★4, GPL-3.0)
+- [audit-core](https://github.com/wtorreshome/audit-core) — Audit the web’s DOM to identify accessibility issues and provide clear, structured results for developers to improve compliance. (`wtorreshome/audit-core`, ★1, MIT)
+- [file-organizer-skill](https://github.com/datnpq/file-organizer-skill) — Agent skill that tidies Downloads and Desktop: proposes a folder structure, renames to snake_case, and checks the file count before and after. (`datnpq/file-organizer-skill`, ★0, MIT)
+- [gnomatix-oss-skills](https://github.com/gnomatix/gnomatix-oss-skills) — A collection of Agent Skills and Claude Code plugins from GNOMATIX. This repo doubles as a Claude Code marketplace, so a single /plugin marketplace add covers e (`gnomatix/gnomatix-oss-skills`, ★0, NOASSERTION)
+- [HlibPavlyk](https://github.com/HlibPavlyk/HlibPavlyk) — My personal repository (`HlibPavlyk/HlibPavlyk`, ★0, MIT)
+- [migration-file-shape](https://github.com/Arshadiqball/migration-file-shape) — Checks that a migration filename is a date prefix plus a snake-case name. Use when adding a migration file. (`Arshadiqball/migration-file-shape`, ★0, MIT)
+- [mongo-db-name-shape](https://github.com/Arshadiqball/mongo-db-name-shape) — Checks that a database name is lowercase snake case. Use when naming a MongoDB database. (`Arshadiqball/mongo-db-name-shape`, ★0, MIT)
+- [Nokia_Snake_Game_With_Reinforcement-Learning](https://github.com/niranjana1997/Nokia_Snake_Game_With_Reinforcement-Learning) — This project is about implementing the reinforcement learning algorithm Deep Q-Learning on the Nokia's Snake Game to predict the actions. It makes use of the Py (`niranjana1997/Nokia_Snake_Game_With_Reinforcement-Learning`, ★0, UNKNOWN)
+- [pg-identifier-shape](https://github.com/Arshadiqball/pg-identifier-shape) — Checks that a Postgres identifier is lowercase snake case. Use when naming a table, a column, or an index. (`Arshadiqball/pg-identifier-shape`, ★0, MIT)
+- [playmod](https://github.com/focks/playmod) — Eight small games for Claude Code in a pane beside the chat: 2048 with Claude hints, Tetris, Snake, Sudoku, Bounce, Pong, tic-tac-toe and Tic-Tac-Go. Arrow keys (`focks/playmod`, ★3, MIT)
+- [pythonTricks](https://github.com/HuberTRoy/pythonTricks) — Python tricks. Take your Python skills to the next level. :snake: :cake: (`HuberTRoy/pythonTricks`, ★4, UNKNOWN)
+- [Snake-AI](https://github.com/Murf-y/Snake-AI) — Evolving an AI agent for the Snake Game using a Genetic algorithm (WIP) (`Murf-y/Snake-AI`, ★0, UNKNOWN)
+- [Snake-Game](https://github.com/cyber-Horcrux/Snake-Game) — A minimal Begginer game Project made by using different tools but mainly Google AI studio (`cyber-Horcrux/Snake-Game`, ★0, UNKNOWN)
+- [snake-python](https://github.com/shadetree01010100/snake-python) — Classic Snake game in Python3 (`shadetree01010100/snake-python`, ★0, MIT)
+- [snake-skill](https://github.com/henryjohnbrand/snake-skill) — Everything about your snake, decoded. Feeding schedule intelligence, shed cycle tracking, handling tolerance, enclosure microclimate management. Built on paw.sk (`henryjohnbrand/snake-skill`, ★0, MIT)
+- [snake-smooth-scroll-UI-animation-skill](https://github.com/vb-tyagi/snake-smooth-scroll-UI-animation-skill) — Momentum scrolling plus velocity-driven skew, so the page leans as it moves and springs back flat. Stack-aware intake, calibrated presets, clean teardown. (`vb-tyagi/snake-smooth-scroll-UI-animation-skill`, ★0, MIT)
+- [Snake_AI_Project](https://github.com/sobrunmoksesh/Snake_AI_Project) — A simple java snake game implementing AI agents (`sobrunmoksesh/Snake_AI_Project`, ★0, UNKNOWN)
+- [snibble-bench](https://github.com/con-dog/snibble-bench) — Can a word game become an LLM benchmark - testing spatial lexical and adversarial reasoning? Yes it can (`con-dog/snibble-bench`, ★0, UNKNOWN)
+- [vibecodeagycli](https://github.com/miozilla/vibecodeagycli) — vibecodeagycli :snake::gear::vibration_mode: : | Smart Cloud Application | Vibe Coding, Antigravity CLI, Event Talk App, MCP, Gemini Agent Ready (GEAR) Program, (`miozilla/vibecodeagycli`, ★0, UNKNOWN)
+- [windows-perf-ops](https://github.com/yuwen773/windows-perf-ops) — Evidence-first, anti-snake-oil Windows 10/11 performance, Ghost RAM, zero-WDK Non-Paged Pool, S0ix power, and background-tax operations Agent Skill with single  (`yuwen773/windows-perf-ops`, ★0, MIT)

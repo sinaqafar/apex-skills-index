@@ -1,6 +1,6 @@
 # snowflake
 
-43 skill(s) in this category.
+44 skill(s) in this category.
 
 - [agent-skills](https://github.com/preset-io/agent-skills) — Agent skills for Preset, Apache Superset and Superset MCP — `sup` CLI, HTTP/SDK and MCP workflows from a single source. (`preset-io/agent-skills`, ★15, Apache-2.0)
 - [agent-skills](https://github.com/estuary/agent-skills) — Agent skills for setting up and operating Estuary data pipelines through your AI assistant. (`estuary/agent-skills`, ★7, Apache-2.0)
@@ -18,6 +18,7 @@
 - [cloud-finops-skills](https://github.com/OptimNow/cloud-finops-skills) — Cloud FinOps Skill & MCP by OptimNow. FinOps Foundation aligned knowledge for AI agents: cloud cost (AWS/Azure/GCP/OCI), AI inference economics, Kubernetes, dat (`OptimNow/cloud-finops-skills`, ★80, CC-BY-SA-4.0)
 - [dagsmith](https://github.com/tmcwilliam707/dagsmith) — Agentic scaffolding for data engineering — turns natural-language source specs into tested Snowflake pipelines (dbt + Airflow + GE) via an LLM tool-use loop ove (`tmcwilliam707/dagsmith`, ★1, MIT)
 - [dex](https://github.com/exmergo/dex) — Dex lets your agent build your analytics. (`exmergo/dex`, ★173, Apache-2.0)
+- [discord-os](https://github.com/professorpalmer/discord-os) — Discord is the screen. This Mac is the computer: SQLite lineage, concurrency, Puppetmaster workers. Artifacts are Discord snowflakes. Phone is the remote. (`professorpalmer/discord-os`, ★5, MIT)
 - [doris](https://github.com/apache/doris) — Apache Doris is a real-time analytics and hybrid search database for AI agents. (`apache/doris`, ★16377, Apache-2.0)
 - [exhibit](https://github.com/NageshNaik92/exhibit) — Exhibit : A proof your agent actually did it. The completion gate for agent work, with data and evidences first. Your agent can't say "done" until the numbers r (`NageshNaik92/exhibit`, ★1, MIT)
 - [FlexSQL](https://github.com/StringNLPLAB/FlexSQL) — FlexSQL: Flexible Exploration and Execution Make Better Text-to-SQL Agents (COLM 2026) (`StringNLPLAB/FlexSQL`, ★12, UNKNOWN)

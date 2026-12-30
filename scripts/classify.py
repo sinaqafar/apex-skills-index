@@ -23,7 +23,7 @@ RULES: dict[str, list[str]] = {
     "security": ["security", "vulnerability", "pentest", "encryption", "authentication", "audit"],
     "testing": ["testing", "test", "qa", "e2e", "unit test", "playwright", "selenium"],
     "automation": ["automation", "workflow", "scripting", "browser automation", "rpa"],
-    "documents": ["document", "pdf", "docx", "spreadsheet", "presentation", "slides"],
+    "document": ["document", "pdf", "docx", "spreadsheet", "presentation", "slides"],
     "writing": ["writing", "copywriting", "blog", "documentation", "translation"],
     "marketing": ["marketing", "seo", "social media", "ads", "campaign", "growth"],
     "business": ["business", "finance", "sales", "crm", "startup", "product management"],
@@ -32,7 +32,7 @@ RULES: dict[str, list[str]] = {
     "education": ["education", "learning", "tutorial", "teaching", "course"],
     "productivity": ["productivity", "task management", "calendar", "email", "notes", "planning"],
     "research": ["research", "search", "discovery", "index", "catalog", "awesome list"],
-    "skills": ["skill", "skills", "skill.md", "agent skills"],
+    "skill": ["skill", "skills", "skill.md", "agent skills"],
 }
 
 
@@ -62,6 +62,60 @@ def _taxonomy_categories() -> list[str]:
     return _TAXONOMY_CACHE
 
 
+# One general category per concept: plural/variant forms merge into the
+# singular general topic (audiobooks -> audiobook, websites -> web).
+_KEEP_PLURAL = {
+    "devops", "sales", "sports", "nextjs", "rails", "nestjs", "threejs",
+    "babylonjs", "pixijs", "keras", "ios", "windows", "macos", "kubernetes",
+    "aws", "fps", "tps", "rts", "esports", "dns", "tls", "https",
+    "databricks", "nagios", "postgres", "jenkins", "teams", "pilates",
+    "maldives", "laos", "philippines", "netherlands", "honduras", "bahamas",
+    "barbados", "seychelles", "comoros", "alzheimers", "diabetes", "measles",
+    "securities", "savings", "futures", "options", "operations",
+    "microservices", "communications", "news", "physics", "mathematics",
+    "statistics", "economics", "linguistics", "robotics", "analytics",
+    "ethics", "aesthetics", "dynamics", "series", "species", "business",
+    "fitness", "wellness", "mindfulness", "accessibility", "acoustics",
+    "genetics", "genomics", "mechanics", "optics", "thermodynamics",
+    "electromagnetism", "relativity", "humanresources",
+}
+_ALIASES = {
+    "websites": "web", "website": "web", "applications": "app",
+    "application": "app", "gaming": "game", "fish": "fishing",
+    "rendering": "render", "podcasting": "podcast",
+    "storyboarding": "storyboard", "humanresources": "hr",
+    "publicrelations": "communications", "apis": "api",
+}
+_DROP = {
+    "neuralnetworks", "virtualassistants", "knowledgegraphs",
+    "recommendersystems", "timeseries", "autonomousvehicles",
+    "designsystems", "stockphotos", "pitchdecks", "inventorysystems",
+    "combatsystems", "rhythmgames", "creditcards", "cleaningschedules",
+    "parentingtips", "giftideas", "studyskills", "communicationskills",
+    "martialarts", "datastructures", "filesystems", "turnbased",
+    "sentimentanalysis", "motiongraphics", "infographics",
+    "customersuccess", "fluiddynamics", "particlephysics",
+    "emergencypreparedness", "investingbasics",
+}
+
+
+def canonical_category(word: str) -> str | None:
+    """Map a word to its single general category, or None to drop it."""
+    if word in _DROP:
+        return None
+    if word in _ALIASES:
+        return _ALIASES[word]
+    if word in _KEEP_PLURAL:
+        return word
+    if word.endswith("ies") and len(word) > 4:
+        return word[:-3] + "y"
+    if word.endswith(("ches", "shes", "xes", "zes", "sses")):
+        return word[:-2]
+    if word.endswith("s") and not word.endswith(("ss", "us", "is", "ics")):
+        return word[:-1]
+    return word
+
+
 def classify(name: str, description: str = "", topics: list[str] | None = None) -> list[str]:
     """Return sorted list of ALL matching categories (multi-label).
 
@@ -80,8 +134,11 @@ def classify(name: str, description: str = "", topics: list[str] | None = None) 
                 break
     words = set(re.findall(r"[a-z0-9]+", text))
     taxonomy = _taxonomy_set()
-    for word in words & taxonomy:
-        if len(word) < 3 and word not in {"ui", "ux", "ai", "qa", "ml", "vr", "ar", "3d"}:
+    for word in words:
+        canon = canonical_category(word)
+        if canon is None or canon not in taxonomy:
             continue
-        matched.add(word)
+        if len(canon) < 3 and canon not in {"ui", "ux", "ai", "qa", "ml", "vr", "ar", "3d"}:
+            continue
+        matched.add(canon)
     return sorted(matched)

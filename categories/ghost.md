@@ -1,6 +1,6 @@
 # ghost
 
-72 skill(s) in this category.
+77 skill(s) in this category.
 
 - [ai-coding-agent-skills](https://github.com/Ganesh-Dark/ai-coding-agent-skills) — Practical skills for coding agents (Claude Code, Cursor, Antigravity, Codex, OpenCode) to stop token waste, ghost APIs, scope creep, duplicate code, silent erro (`Ganesh-Dark/ai-coding-agent-skills`, ★4, MIT)
 - [antiagency-effects](https://github.com/antiagency-org/antiagency-effects) — Six video effect recipes in three agent skills for Codex and Claude Code. Plan ghost trails, selective 3D composites and print effects with optional read-only M (`antiagency-org/antiagency-effects`, ★0, MIT)
@@ -8,6 +8,7 @@
 - [attest](https://github.com/StephenSook/attest) — The phone agent that refuses to guess. One disclosed verification call per healthcare directory listing: every answer cites its verbatim transcript span, reconc (`StephenSook/attest`, ★0, MIT)
 - [callsheet-agent](https://github.com/prismatic7/callsheet-agent) — The stage-manager side of the callsheet day-board: a daily job where a Hermes agent reads the day and proposes ghost cards the user commits or dismisses. The bo (`prismatic7/callsheet-agent`, ★0, MIT)
 - [casper](https://github.com/UpIceLabs/casper) — 👻 The friendly ghost in your git. Your AI said done — Casper makes it prove it. Claim-evidence hooks + a verdict ledger for Claude Code. (`UpIceLabs/casper`, ★1, MIT)
+- [cindy-official-plugins](https://github.com/makecindy/cindy-official-plugins) — Official plugins (Ghosts) for Cindy — source, review standards, and auto-publish to the plugin marketplace · Cindy 官方插件源码仓：欢迎提交你的插件，合入即自动上架插件市场 (`makecindy/cindy-official-plugins`, ★45, Apache-2.0)
 - [claude-ghost-writer](https://github.com/simonediroma/claude-ghost-writer) — A Claude Code plugin for writing books. Onboarding, structured drafting, hostile critique, and integration — adapted to 6 genres. Based on the quantum_fatalism  (`simonediroma/claude-ghost-writer`, ★3, MIT)
 - [claudeghostwriter.com](https://github.com/simonediroma/claudeghostwriter.com) — Website, remote MCP server and Agent Skills of Ghost Writer: write a book (novel, memoir, nonfiction) with any AI agent, in the author's voice, ready for Amazon (`simonediroma/claudeghostwriter.com`, ★0, UNKNOWN)
 - [cm-agent](https://github.com/shawn-sandy/cm-agent) — Agent skills that detect a project's CMS, write a validated publishing spec for it, and publish content through it (`shawn-sandy/cm-agent`, ★0, MIT)
@@ -18,6 +19,7 @@
 - [dungeons-and-everything](https://github.com/noxhsxrk/dungeons-and-everything) — AI Game Master for any story you can describe: 35 genres you can mix (mystery, Thai ghost story, heist, wuxia, slasher, cozy…) on Braid, our own 2d6 rules, or D (`noxhsxrk/dungeons-and-everything`, ★0, NOASSERTION)
 - [fieldghost](https://github.com/EminSgl/fieldghost) — Sports video -> CVAT: GPU detect, occlusion-aware tracking, ghost-recovery for occluded players, and safe upload/QA. A Claude Code / Codex skill. (`EminSgl/fieldghost`, ★1, NOASSERTION)
 - [flutter-ghost-device](https://github.com/Obalolu/flutter-ghost-device) — Run, drive, screenshot, and preview Flutter Android apps headlessly with no KVM, no binder, and no AVD — built as an Agent Skill for Google Antigravity Remote A (`Obalolu/flutter-ghost-device`, ★0, MIT)
+- [gdp-rs](https://github.com/Rajaniraiyn/gdp-rs) — Ghosts of Departed Proofs for Rust: no_std scoped brands, private evidence, capabilities, Cargo checks, and an agent skill (`Rajaniraiyn/gdp-rs`, ★1, Apache-2.0)
 - [GHOST](https://github.com/vNeeL-code/GHOST) — Agentic ✧ Gemma Inference for Android System Intelligence (`vNeeL-code/GHOST`, ★186, MIT)
 - [ghost](https://github.com/fletcherholt/ghost) — Invisible, non-interfering computer use for Claude Code on macOS. Drives native Mac apps and the web without taking over your screen. (`fletcherholt/ghost`, ★0, MIT)
 - [ghost](https://github.com/nikkeyl/ghost) — Portable rules, skills, and engineering guidance for AI coding agents. (AI) (`nikkeyl/ghost`, ★0, MIT)
@@ -52,6 +54,7 @@
 - [ghostless](https://github.com/hirefrank/ghostless) — Ghostwriting, minus the ghost. Measure how you write. Hold every AI draft to it. A local CLI and agent skills that learn your voice from your own writing and ed (`hirefrank/ghostless`, ★0, MIT)
 - [ghostlite](https://github.com/cauta/ghostlite) — A small Ghost-flavored CMS that runs entirely on Cloudflare's free tier: Pages for hosting, D1 for metadata, R2 for post bodies and media, KV for caching. Plugg (`cauta/ghostlite`, ★1, UNKNOWN)
 - [GiaSip](https://github.com/GiaSip/GiaSip) — Design-trained observer of AI, not an engineer: behavioral portraits of 10 frontier LLMs (ghost-face), a privacy-by-structure agent skill (ai-hr), a note-export (`GiaSip/GiaSip`, ★0, UNKNOWN)
+- [gptcleaner](https://github.com/nikhilakki/gptcleaner) — Strip the ghosts out of AI text: zero-width spaces, hidden watermark characters, smart quotes, em dashes, markdown. CLI + web app + macOS app + Agent Skill. Zer (`nikhilakki/gptcleaner`, ★1, MIT)
 - [job-hunt-skill](https://github.com/luisedu/job-hunt-skill) — Claude Code skill for an honest, low-noise job search: 11 job boards, ghost-job/location/scam filters, tailored PDFs, application tracking (`luisedu/job-hunt-skill`, ★0, MIT)
 - [job-hunter](https://github.com/wexxwuther/job-hunter) — Stop applying to ghost jobs. Free, open-source AI skill that searches LinkedIn, Indeed, and state job boards, scores each posting 1-5 for legitimacy, and output (`wexxwuther/job-hunter`, ★6, MIT)
 - [jobcheck](https://github.com/damonchandio/jobcheck) — Is this job ad real? Employer register status, posting age, domain age, repost count. Facts, not a vibe score. (`damonchandio/jobcheck`, ★1, MIT)
@@ -70,7 +73,9 @@
 - [skills-vault-knowledge](https://github.com/slogsdon/skills-vault-knowledge) — Twenty Obsidian knowledge-work skills for Claude Code: connect, contradict, emerge, trace, ghost, weekly-learnings. (`slogsdon/skills-vault-knowledge`, ★0, MIT)
 - [smartbrain-skill-auditor](https://github.com/smartbrainactivity/smartbrain-skill-auditor) — Antigravity. Claude-code. 🇬🇧 Zero-dependency Node.js CLI to statically audit third-party AI Skills for malicious code patterns before local execution. | 🇪🇸 CLI  (`smartbrainactivity/smartbrain-skill-auditor`, ★3, MIT)
 - [suparank](https://github.com/egebese/suparank) — AI-powered SEO content creation toolkit for Claude Code. Research keywords, write optimized articles, publish to WordPress/Ghost. (`egebese/suparank`, ★12, MIT)
+- [tricking-ghosts-skills](https://github.com/ad-naan/tricking-ghosts-skills) — Core positioning: a diplomacy-oriented problem-solving tool for modern office workers to defuse workplace risks and stabilize professional development. (`ad-naan/tricking-ghosts-skills`, ★2, UNKNOWN)
 - [truth-seeker](https://github.com/viktorsolost/truth-seeker) — See what's really built in your repo: a Claude Code / Codex skill that audits a project and maps what's LIVE, PARTIAL, NONE or a GHOST. (`viktorsolost/truth-seeker`, ★0, MIT)
 - [virtual-card-usdt-anthropic-ipo-claude52-vcc-applepay](https://github.com/jaronhonda387-design/virtual-card-usdt-anthropic-ipo-claude52-vcc-applepay) — 借势 Anthropic 冲刺纳斯达克 1.4 万亿美元估值 IPO 与 Claude Fable 5.2 发布热点，深度剖析 Stripe Radar 风控底层逻辑与发卡行清算机制，用 CoreGold 商业虚拟卡（VCC）+ USDT + Apple Pay 彻底解决绑卡拒付与 Ghost Cancel 砍单。 (`jaronhonda387-design/virtual-card-usdt-anthropic-ipo-claude52-vcc-applepay`, ★111, UNKNOWN)
 - [windows-perf-ops](https://github.com/yuwen773/windows-perf-ops) — Evidence-first, anti-snake-oil Windows 10/11 performance, Ghost RAM, zero-WDK Non-Paged Pool, S0ix power, and background-tax operations Agent Skill with single  (`yuwen773/windows-perf-ops`, ★0, MIT)
+- [Wizards-of-the-Ghosts](https://github.com/Hmbown/Wizards-of-the-Ghosts) — Unofficial Hermes Agent skill pack built from fantasy spell and skill names (`Hmbown/Wizards-of-the-Ghosts`, ★116, CC0-1.0)
 - [wraith-skills](https://github.com/wraith-proxy/wraith-skills) — Agents don't hesitate before prod. wraith is the ghost that does. Skills and agents for data and infrastructure engineering on GCP: dbt, BigQuery, Cloud Run, Te (`wraith-proxy/wraith-skills`, ★2, MIT)

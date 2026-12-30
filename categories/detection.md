@@ -1,6 +1,6 @@
 # detection
 
-1514 skill(s) in this category.
+1515 skill(s) in this category.
 
 - [12apps-skills](https://github.com/jdubb118/12apps-skills) — Free Claude Code skills: HTML to editable InDesign (IDML/INDD), beat-synced video editing, motion graphics from HTML, Apple Vision subject cut-outs, award-winni (`jdubb118/12apps-skills`, ★0, MIT)
 - [2bft-video-editor](https://github.com/2boysfromtown/2bft-video-editor) — Claude Code video editing skills: face-tracked auto reframe 9:16, captions, SFX, stand-up laugh map, denoise, QC (`2boysfromtown/2bft-video-editor`, ★0, MIT)
@@ -1159,6 +1159,7 @@
 - [security-scan](https://github.com/Ray0907/security-scan) — Security scanning skill for AI coding agents. CVE vulnerability detection, OWASP Top 10 code analysis, and dependency audits. Follows agentskills.io specificati (`Ray0907/security-scan`, ★23, MIT)
 - [security-scan-skill](https://github.com/roundpilot/security-scan-skill) — An 11-stage agentic SAST pipeline that runs entirely inside Claude Code: CWE/CVSS-rated findings, exploit chains and an HTML report, with incremental rescans. (`roundpilot/security-scan-skill`, ★1, Apache-2.0)
 - [security-skills](https://github.com/NoorQureshi/security-skills) — An open library of 206 security skills for AI agents — pentest, bug bounty, CTF, reversing & defense across 23 domains, with CI-verified routing and Sigma detec (`NoorQureshi/security-skills`, ★40, MIT)
+- [security-skills](https://github.com/SIEMtune/security-skills) — Free AI agent skills for security engineering: Microsoft Sentinel workbooks, KQL detections and AWS hardening. Installs as a Claude Code plugin marketplace. (`SIEMtune/security-skills`, ★0, MIT)
 - [SeekMoney-ai](https://github.com/zykooooooooo/SeekMoney-ai) — 🔍 Discover user pain points on social media with AI-driven clustering and analysis for targeted business opportunities and product ideas. (`zykooooooooo/SeekMoney-ai`, ★10, MIT)
 - [self-healing-agent-recovery](https://github.com/Retsumdk/self-healing-agent-recovery) — Predictive fault detection and automatic recovery system for resilient agent operations (`Retsumdk/self-healing-agent-recovery`, ★0, MIT)
 - [self-healing-rag](https://github.com/pradeek1120/self-healing-rag) — OpenEnv benchmark where AI agents detect hallucinations from stale documents, identify misleading sources, repair the knowledge base, and verify corrected answe (`pradeek1120/self-healing-rag`, ★0, UNKNOWN)

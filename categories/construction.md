@@ -1,6 +1,6 @@
 # construction
 
-187 skill(s) in this category.
+189 skill(s) in this category.
 
 - [adai-sketchup-skill-mcp](https://github.com/laowang-wy/adai-sketchup-skill-mcp) — SketchUp MCP + Skill for AI modeling: managed Ruby transactions, geometry readback, source-image review and local edits. Codex/PipClaw on Windows. (`laowang-wy/adai-sketchup-skill-mcp`, ★153, NOASSERTION)
 - [agencydesk-skills-construction](https://github.com/LandrewConsulting/agencydesk-skills-construction) — AgencyDesk Skills by L&M Consulting — clerical AI agent skill sample for small businesses and industries. Full packs at landmconsultinginc.com/ai-skills (`LandrewConsulting/agencydesk-skills-construction`, ★0, MIT)
@@ -34,6 +34,7 @@
 - [cassandrach.github.io](https://github.com/CassandraCH/cassandrach.github.io) — EN COURS DE CONSTRUCTION...............Site professionnel présentant mes projets et mes compétences. (`CassandraCH/cassandrach.github.io`, ★0, UNKNOWN)
 - [charter-qs](https://github.com/kareem-sf/charter-qs) — Chartered-grade Quantity Surveying & Construction Tendering AI Agent Skills & Plugins (24 self-contained skills across 4 roles · Zero-Hardcode · Decimal · CAD/B (`kareem-sf/charter-qs`, ★1, NOASSERTION)
 - [china-construction-fintax-skills](https://github.com/philip-wong2026/china-construction-fintax-skills) — AI Finance & Tax Skill Pack for Chinese Construction Enterprises (97 domain skills for trial balance, cost variance, VAT & contract settlements) | 中国施工企业财税 AI 技 (`philip-wong2026/china-construction-fintax-skills`, ★3, AGPL-3.0)
+- [chinese-anti-ai-longform-rewrite](https://github.com/VHPSY/chinese-anti-ai-longform-rewrite) — Chinese long-form rewrite skill for removing AI-sounding templates, tutorial tone, abstract transitions, and repetitive "ba" constructions from articles and opi (`VHPSY/chinese-anti-ai-longform-rewrite`, ★1, MIT)
 - [cionejr](https://github.com/bilhokista/cionejr) — Experimental illustration skill: basic-shape construction, contextual craft review, and storybook scene staging. (`bilhokista/cionejr`, ★1, MIT)
 - [civil-buddy](https://github.com/LUOaini1213/civil-buddy) — AI workbench for civil, construction and tender work: the model routes and explains, a program does the container packing, and a person confirms high-risk work. (`LUOaini1213/civil-buddy`, ★0, MIT)
 - [civil-engineering-skills](https://github.com/TT88990/civil-engineering-skills) —  (`TT88990/civil-engineering-skills`, ★0, MIT)
@@ -126,6 +127,7 @@
 - [music-by-niche](https://github.com/RabbitDesigns22/music-by-niche) — Agent skill: background music that matches the client's niche (spa, construction, gas, school, barbershop), never repeated for a client or across clients in 3 w (`RabbitDesigns22/music-by-niche`, ★0, MIT)
 - [nacc-dementia-cohort-auditor-skill](https://github.com/Tianyu-Qu/nacc-dementia-cohort-auditor-skill) — A NACC-first Codex skill for dementia cohort design auditing, cohort construction, data-quality checks, and causal-readiness review. (`Tianyu-Qu/nacc-dementia-cohort-auditor-skill`, ★1, MIT)
 - [negotiation-trainer](https://github.com/agasi-gif/negotiation-trainer) — AI-powered negotiation sparring trainer for construction industry (`agasi-gif/negotiation-trainer`, ★1, UNKNOWN)
+- [noslop](https://github.com/Paldom/noslop) — Agent Skills that strip AI writing tells from copy - em dashes, 'it's not X, it's Y' constructions, hedging, and bloat - so text reads like a human wrote it, wi (`Paldom/noslop`, ★1, MIT)
 - [notemdpro](https://github.com/Jacobinwwey/notemdpro) — an agentic skills framework that equips any LLM coding agent (Cursor, Claude Code, Codex, OpenCode) with hardened markdown processing superpowers — auto wiki-li (`Jacobinwwey/notemdpro`, ★2, MIT)
 - [notice-day-count](https://github.com/truelinekits/notice-day-count) — Free AI agent skill: counts contract notice periods with a script and shows which verdicts are one rule away from flipping. Not legal advice. (`truelinekits/notice-day-count`, ★0, MIT-0)
 - [Novel-Setting-Runtime-Construction](https://github.com/Desdaemonia/Novel-Setting-Runtime-Construction) — Novel Setting Runtime Construction SKILL (`Desdaemonia/Novel-Setting-Runtime-Construction`, ★3, MIT)

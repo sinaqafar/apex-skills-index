@@ -1,6 +1,6 @@
 # writing
 
-9789 skill(s) in this category.
+9790 skill(s) in this category.
 
 - [-B2B-B2C-audience-strategist-and-market-researcher-Claude-Skill](https://github.com/TABARC-Code/-B2B-B2C-audience-strategist-and-market-researcher-Claude-Skill) — Create, apply, and continuously refine detailed audience personas for any newsletter, content strategy, marketing campaign, offer, pricing decision, or product  (`TABARC-Code/-B2B-B2C-audience-strategist-and-market-researcher-Claude-Skill`, ★1, MIT)
 - [-cumcm-AI-workflow-](https://github.com/star1342354/-cumcm-AI-workflow-) — 面向 CUMCM 的数模全流程工作流：建模 → 方案评审 → 代码实现/检测 → 复盘 → 国赛论文，含 Codex 技能与安装器 (`star1342354/-cumcm-AI-workflow-`, ★7, MIT)
@@ -5234,6 +5234,7 @@
 - [mind-world-map](https://github.com/Chestnuts-Sisyphus/mind-world-map) — Agent skill for engineering mind maps — closure standard a cold reader can verify, two generations of machine QA gates, and a data/build pipeline for XMind arti (`Chestnuts-Sisyphus/mind-world-map`, ★1, MIT)
 - [mindpowers](https://github.com/rohitgehe05/mindpowers) — Problem-first knowledge-work skills for Claude Code, Cowork, Codex, ChatGPT desktop, and Cursor: validate, shape, draft, review, and learn. (`rohitgehe05/mindpowers`, ★5, MIT)
 - [MindScape](https://github.com/Alleyf/MindScape) — 将 Markdown 笔记转化为可探索的思维星图。AI 隐喻、标签图谱、学习路线、参考文档预览——不是归档文章，而是在每次阅读时重新生成线索。 (`Alleyf/MindScape`, ★0, UNKNOWN)
+- [mindskill](https://github.com/fulcrel/mindskill) — Auditable, testable persona compiler for AI agents — distill verified writings, transcripts & chats into portable Agent Skills. (`fulcrel/mindskill`, ★0, MIT)
 - [minecraft-datapack](https://github.com/sinsine/minecraft-datapack) — An agent skill for writing Minecraft Java datapacks, with an offline validator that reports every problem in one run instead of one error at a time in game. (`sinsine/minecraft-datapack`, ★0, MIT)
 - [minecraft-datapack-skill](https://github.com/Liremant/minecraft-datapack-skill) — Agent skill for writing, debugging and modernizing Minecraft Java Edition data packs — mcfunction, /execute, scoreboards, markers, displays, particles, NBT/SNBT (`Liremant/minecraft-datapack-skill`, ★0, MIT)
 - [Mini-Play](https://github.com/Canyon-Li/Mini-Play) — 将复杂的技术概念、架构、流程转化为多人小剧场对话。目的是：结合具体的场景冲突，引出新的概念，从而帮助使用者更好地理解每个概念背后的需求。 (`Canyon-Li/Mini-Play`, ★3, MIT)

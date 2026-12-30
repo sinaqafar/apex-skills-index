@@ -1,6 +1,6 @@
 # blockchain
 
-269 skill(s) in this category.
+271 skill(s) in this category.
 
 - [-RugRadar-AI-For-Binance-](https://github.com/DomXInsights/-RugRadar-AI-For-Binance-) — RugRadar AI is an on-chain analysis assistant that detects potential team dumping before retail investors notice. Using Binance Web3 data, it audits contracts,  (`DomXInsights/-RugRadar-AI-For-Binance-`, ★0, MIT)
 - [.github](https://github.com/Dibachain-Company/.github) — پروفایل سازمان دیباچین در گیت‌هاب (`Dibachain-Company/.github`, ★0, UNKNOWN)
@@ -195,6 +195,7 @@
 - [pharos-token-launcher](https://github.com/DingiDinigi/pharos-token-launcher) — A Pharos Agent Skill — deploy ERC-20 tokens, verify contracts, and run batch airdrops on Pharos Atlantic Testnet and Pacific Mainnet. Full token lifecycle in on (`DingiDinigi/pharos-token-launcher`, ★0, UNKNOWN)
 - [pharos-tx-guardrail](https://github.com/hosein-ul/pharos-tx-guardrail) — Pre-execution transaction safety guardrail for Pharos Network AI Agents. 6-check pipeline returns risk score 0-100 with PROCEED/WARN/BLOCK decision. Pharos AI A (`hosein-ul/pharos-tx-guardrail`, ★0, UNKNOWN)
 - [pixagram-skill](https://github.com/pixagram-blockchain/pixagram-skill) — Claude Code / Codex skill that teaches AI agents the Pixagram blockchain: RPC endpoints, token and API renames vs Hive, system accounts, curl examples. (`pixagram-blockchain/pixagram-skill`, ★1, UNKNOWN)
+- [polkadot-agent-kit](https://github.com/elasticlabs-org/polkadot-agent-kit) — Agent kit for interacting with Polkadot-SDK based blockchains (`elasticlabs-org/polkadot-agent-kit`, ★15, MIT)
 - [Polymarket-Trading-Bot-V3](https://github.com/rayanrod/Polymarket-Trading-Bot-V3) —  (`rayanrod/Polymarket-Trading-Bot-V3`, ★2, UNKNOWN)
 - [prove-before-act-openclaw-skill](https://github.com/jasonxkensei/prove-before-act-openclaw-skill) — OpenClaw skill for xProof - proof-of-output verification for AI agents on MultiversX. (`jasonxkensei/prove-before-act-openclaw-skill`, ★0, MIT)
 - [pump-fun-frontend](https://github.com/12301530/pump-fun-frontend) — A Solana-powered pump.fun frontend interface integrated with Solana web3, designed to enable real-time interactions and seamless user engagement with pump fun b (`12301530/pump-fun-frontend`, ★0, UNKNOWN)
@@ -263,6 +264,7 @@
 - [wallet-security-review](https://github.com/Viprasol-Tech/wallet-security-review) — AI agent skill for crypto wallet security — review a signature/approval request or audit a wallet for drainer & phishing risk (Permit2, setApprovalForAll, eth_s (`Viprasol-Tech/wallet-security-review`, ★0, MIT)
 - [wdk-capability-audit](https://github.com/AgenteLabs/wdk-capability-audit) — ⚡️ Scan a project's node_modules for installed @tetherto/wdk-* packages and classify every chain each declares as mainnet, testnet, or unknown against a small h (`AgenteLabs/wdk-capability-audit`, ★7, Apache-2.0)
 - [WDK-SKILL](https://github.com/juancguerrerodev/WDK-SKILL) — Universal Agent Skill for integrating Tether's Wallet Development Kit (WDK) - Build self-custodial crypto wallets with AI coding assistants like Claude Code, Cu (`juancguerrerodev/WDK-SKILL`, ★0, Apache-2.0)
+- [web3-agent-kit-solana-trading](https://github.com/teraus111/web3-agent-kit-solana-trading) — Build autonomous AI agents that interact with blockchains — in minutes, not months. (`teraus111/web3-agent-kit-solana-trading`, ★200, MIT)
 - [web3-agent-skills](https://github.com/vaquarkhan/web3-agent-skills) — Production-grade Agent Skills for Web3 AI agents: 15 workflows, 6 MCP servers, DeFi/NFT/compliance guardrails, and VS Code/JetBrains installers. (`vaquarkhan/web3-agent-skills`, ★1, MIT)
 - [web3-daily-digest](https://github.com/HarrisHan/web3-daily-digest) — 🌐 OpenClaw Skill: Daily Web3/Crypto digest from 30+ top sources (CoinDesk, Decrypt, Vitalik, Arthur Hayes...). Zero deps, no API keys. (`HarrisHan/web3-daily-digest`, ★1, UNKNOWN)
 - [web3-glossary-translator](https://github.com/elvali-collab/web3-glossary-translator) — Web3 Slang Translator & Crypto Speak Unfiltered: A Snarky Guide to What Web3 Terms Actually Mean. (`elvali-collab/web3-glossary-translator`, ★0, MIT)

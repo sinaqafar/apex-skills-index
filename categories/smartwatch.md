@@ -1,7 +1,8 @@
 # smartwatch
 
-11 skill(s) in this category.
+12 skill(s) in this category.
 
+- [agent-skills](https://github.com/wladislaw353/agent-skills) — Practical agent skills for accessible UI, Apple and Android system surfaces, smartwatches, and secondary displays. (`wladislaw353/agent-skills`, ★0, UNKNOWN)
 - [arclyric-vela-skill](https://github.com/wuxiang999/arclyric-vela-skill) — 小米 Vela 快应用（手环/手表）开发与排错 skill —— 防文字裁切、interconnect 通道、rpk/apk 构建 (`wuxiang999/arclyric-vela-skill`, ★1, MIT)
 - [dipankara-releases](https://github.com/BTPXU/dipankara-releases) — Dipankara · 用手表说出需求，让电脑处理，到手机查收。跨设备语音助手与多智能体协作。 (`BTPXU/dipankara-releases`, ★3, UNKNOWN)
 - [dsh-watch](https://github.com/XZPRX/dsh-watch) — 把手表接到 DeepSeek Harness：实时动作流、远程指令、手表审批提权（54KB 原生 APK + 零依赖插件） (`XZPRX/dsh-watch`, ★2, MIT)

@@ -1,6 +1,6 @@
 # sysadmin
 
-93 skill(s) in this category.
+94 skill(s) in this category.
 
 - [active_directory_tools](https://github.com/adrianojiu/active_directory_tools) — Microsoft Active Directory SysAdmin tools. (`adrianojiu/active_directory_tools`, ★2, MIT)
 - [agent](https://github.com/pingniner/agent) — Open-source monitoring agent for Linux, Windows, macOS and BSD. Collects CPU, memory, disk, network, service and Docker metrics — outbound HTTPS only, no inboun (`pingniner/agent`, ★1, ISC)
@@ -80,6 +80,7 @@
 - [sx](https://github.com/malkafen/sx) — SSH connection manager and SSH TUI for humans and AI agents. Open tabs and split panes, share a terminal read-only or run parallel SSH commands with JSON output (`malkafen/sx`, ★6, Apache-2.0)
 - [sysadmin](https://github.com/2389-research/sysadmin) — [meta] system administration: structured Linux maintenance and diagnostics (`2389-research/sysadmin`, ★1, MIT)
 - [sysadmin-skills](https://github.com/bouob/sysadmin-skills) — ITIL v5-aligned IT operations skills for Claude Code: incidents, changes, problems, postmortems, and status updates. (`bouob/sysadmin-skills`, ★2, MIT)
+- [SySpectrum](https://github.com/LoayGhreep/SySpectrum) — An open-source, lightweight, agent-based system performance monitor with remote telemetry, zero bloat, and instant deploy. Built for developers, sysadmins, and  (`LoayGhreep/SySpectrum`, ★0, MIT)
 - [test-your-sysadmin-skills](https://github.com/trimstray/test-your-sysadmin-skills) — A collection of Linux Sysadmin Test Questions and Answers. Test your knowledge and skills in different fields with these Q/A. (`trimstray/test-your-sysadmin-skills`, ★11933, MIT)
 - [ubuntu-server-admin](https://github.com/igor-batrakov/ubuntu-server-admin) — Agent skill for Claude Code, Codex, Gemini CLI and Antigravity that takes an Ubuntu LTS server (24.04+) from a fresh VPS to production: read-only diagnostics, S (`igor-batrakov/ubuntu-server-admin`, ★0, MIT)
 - [ubuntu-server-audit-eu](https://github.com/bugroo/ubuntu-server-audit-eu) — Read-only Ubuntu/Linux server audit skill for MSP readiness and EU cybersecurity compliance evidence (`bugroo/ubuntu-server-audit-eu`, ★1, MIT)

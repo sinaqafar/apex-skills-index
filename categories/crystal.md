@@ -1,13 +1,15 @@
 # crystal
 
-33 skill(s) in this category.
+35 skill(s) in this category.
 
 - [agent-android](https://github.com/maulidahakmal01-alt/agent-android) — Sovereign Autonomous AI Agent & Optical Crystal Glass Launcher for Android (`maulidahakmal01-alt/agent-android`, ★1, GPL-3.0)
+- [agent-crystallize](https://github.com/stewie-sh/agent-crystallize) — Local-first checkpoints and crystals for long-running AI coding agent sessions. (`stewie-sh/agent-crystallize`, ★7, NOASSERTION)
 - [AgentC](https://github.com/crimson-knight/AgentC) — A CLI powered agent that uses llama.cpp on your system to run models that are gguf (`crimson-knight/AgentC`, ★10, MIT)
 - [analytical-figures-skill](https://github.com/TheDop/analytical-figures-skill) — Claude Code skill: publication-grade figures + gated analysis for analytical chemistry (FTIR/ATR, PXRD, calibration, chemometrics, CIF/crystal, cocrystal ID) (`TheDop/analytical-figures-skill`, ★1, MIT)
 - [ark](https://github.com/crystal-autobot/ark) — Slack gateway for AWS Bedrock Agents via Socket Mode (`crystal-autobot/ark`, ★0, MIT)
 - [azu](https://github.com/azutoolkit/azu) — Type-safe web framework for Crystal: typed request and response contracts, OpenAPI from your types, live components, WebSockets and presence. (`azutoolkit/azu`, ★25, MIT)
 - [blender-mol-render](https://github.com/Shaa-Yyu/blender-mol-render) — Automated publication-grade 3D molecular (.xyz) & crystal (.cif) rendering powered by Blender 4.x/5.x Cycles GPU (bpy) — decoupled architecture, scientific PBR  (`Shaa-Yyu/blender-mol-render`, ★1, MIT)
+- [cave-world](https://github.com/VinVirtual/cave-world) — Claude Code skill: grow an underground world in code for three.js, with crystals, waterfalls and lanterns, to ride, walk or fly through (`VinVirtual/cave-world`, ★0, MIT)
 - [Crystal](https://github.com/AgentCrystal/Crystal) — A provider-neutral C# library for text completion, chat, embeddings, tool execution, bounded Agents, and explicit Agent Harness composition. (`AgentCrystal/Crystal`, ★1, MIT)
 - [Crystal](https://github.com/YELANDAOKONG/Crystal) — A provider-neutral C# library for text completion, chat, embeddings, tool execution, bounded Agents, and explicit Agent Harness composition. (`YELANDAOKONG/Crystal`, ★0, MIT)
 - [crystal-agent](https://github.com/moorcockclostridia808/crystal-agent) — Build CrystalC2 beacon payloads for remote agent control and command execution (`moorcockclostridia808/crystal-agent`, ★1, UNKNOWN)

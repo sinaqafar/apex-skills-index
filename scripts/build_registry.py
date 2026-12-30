@@ -42,7 +42,7 @@ def main() -> None:
     for repo, rec in meta.items():
         categories = set(classify(rec["name"], rec.get("description", ""),
                                   rec.get("topics", [])))
-        categories.add("skills")
+        categories.add("skill")
         if repo in existing:
             categories |= set(existing[repo].get("categories", []))
         count = counts.get(repo, {})

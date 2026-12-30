@@ -1,6 +1,6 @@
 # multiagent
 
-142 skill(s) in this category.
+145 skill(s) in this category.
 
 - [adk-apigee-multiagent-demo](https://github.com/ricardosmh/adk-apigee-multiagent-demo) — Multi-agent demo with Google ADK on Vertex AI Agent Engine — every LLM, A2A, and MCP call routed through Apigee X for API-key auth, per-user quotas, and token a (`ricardosmh/adk-apigee-multiagent-demo`, ★13, Apache-2.0)
 - [Agent-Fusion](https://github.com/krokozyab/Agent-Fusion) — Agent Fusion is a local RAG semantic search engine that gives AI agents instant access to your code, documentation (Markdown, Word, PDF). Query your codebase fr (`krokozyab/Agent-Fusion`, ★75, MIT)
@@ -42,6 +42,7 @@
 - [CrewAI_Agents](https://github.com/Jkrunal7/CrewAI_Agents) — This project showcases CrewAI agents in action, automating workflows across different domains with intelligent, multi-agent collaboration. (`Jkrunal7/CrewAI_Agents`, ★0, UNKNOWN)
 - [crypto_market_analysis](https://github.com/tauhidislam929/crypto_market_analysis) — 💹 Analyze major cryptocurrencies' prices, market caps, and trends using Python and the CoinGecko API for informed investment decisions. (`tauhidislam929/crypto_market_analysis`, ★1, UNKNOWN)
 - [DATAGEN](https://github.com/zi-yue-1129/DATAGEN) — DATAGEN: AI-driven multi-agent research assistant automating hypothesis generation, data analysis, and report writing. (`zi-yue-1129/DATAGEN`, ★1825, MIT)
+- [DeepAgents](https://github.com/264Gaurav/DeepAgents) — DeepAgents core understandings and developement of advanced ai agents. With memory, skill, tools, subagents, multiagents flow & cababilities etc. (`264Gaurav/DeepAgents`, ★1, Apache-2.0)
 - [devto-agent](https://github.com/HeetVekariya/devto-agent) — Build and deploy an autonomous Devto Agent capable of interacting with the Dev.to platform, powered by A2A (Agent-to-Agent) and MCP (Model Context Protocol) (`HeetVekariya/devto-agent`, ★7, UNKNOWN)
 - [dingo-marketing](https://github.com/DataEval/dingo-marketing) — AI-powered marketing automation platform for GitHub-based projects. (`DataEval/dingo-marketing`, ★7, UNKNOWN)
 - [dpsframework.org](https://github.com/dpsframework/dpsframework.org) — dpsFramework website: https://dpsframework.org/ (`dpsframework/dpsframework.org`, ★0, NOASSERTION)
@@ -67,6 +68,7 @@
 - [lean-agentic](https://github.com/nvtien547/lean-agentic) — ⚙️ Combine formal verification with fast compilation for secure agent orchestration and AI-driven optimization in a powerful hybrid programming language. (`nvtien547/lean-agentic`, ★0, UNKNOWN)
 - [LearningX](https://github.com/ankonzoid/LearningX) — Deep & Classical Reinforcement Learning + Machine Learning Examples in Python (`ankonzoid/LearningX`, ★366, MIT)
 - [lllm](https://github.com/Productive-Superintelligence/lllm) — A light-weight, modular, and high-performance framework for building llm agentic systems. (`Productive-Superintelligence/lllm`, ★98, Apache-2.0)
+- [LLM_MultiAgents_Survey_Papers](https://github.com/taichengguo/LLM_MultiAgents_Survey_Papers) — Large Language Model based Multi-Agents: A Survey of Progress and Challenges (In IJCAI 2024) (`taichengguo/LLM_MultiAgents_Survey_Papers`, ★1346, UNKNOWN)
 - [llm_to_mcp_integration_engine](https://github.com/Million19/llm_to_mcp_integration_engine) — The llm_to_mcp_integration_engine is a communication layer designed to enhance the reliability of interactions between LLMs and tools (like MCP servers or funct (`Million19/llm_to_mcp_integration_engine`, ★3, UNKNOWN)
 - [LLMAgentPapers](https://github.com/zjunlp/LLMAgentPapers) — Must-read Papers on LLM Agents. (`zjunlp/LLMAgentPapers`, ★3156, UNKNOWN)
 - [LLMs-awesome-paper](https://github.com/XiaoDu-flying/LLMs-awesome-paper) — A repository for great paper across various domaini in LLMs. (`XiaoDu-flying/LLMs-awesome-paper`, ★2, UNKNOWN)
@@ -106,6 +108,7 @@
 - [multiagent-stock-research](https://github.com/chenhab03/multiagent-stock-research) — Multi-agent equity research workflow for Claude Code — 13 modules + Bull/Bear debate + self post-mortem. US/HK/A-shares. (`chenhab03/multiagent-stock-research`, ★1, NOASSERTION)
 - [Multiagent-systems](https://github.com/OscarCubeles/Multiagent-systems) — Coursework for Multi-agent systems where an emergency response system for fire incidents, coordinating fire analysis, prioritization, suppression, resource allo (`OscarCubeles/Multiagent-systems`, ★0, UNKNOWN)
 - [MultiAgent-Systems-StarCraft2-PySC2-Raw](https://github.com/thefirebanks/MultiAgent-Systems-StarCraft2-PySC2-Raw) — Code to do multi agent systems research on StarCraft II. It contains methods to deal with the Raw Interface from the SC2 API, which has not been officially adap (`thefirebanks/MultiAgent-Systems-StarCraft2-PySC2-Raw`, ★9, UNKNOWN)
+- [multiagents-workflow](https://github.com/seaninai/multiagents-workflow) — seanswarm: multi-agent workflow pack for coding agents (Claude Code / Codex / Cursor) - evidence-governed research fan-out, dual-read docs, dev delivery with in (`seaninai/multiagents-workflow`, ★5, MIT)
 - [NanoDeepresearch](https://github.com/LeonDing319/NanoDeepresearch) — Full stack Deep Research Agent. Multi agent harness with research and compare modes. (`LeonDing319/NanoDeepresearch`, ★0, MIT)
 - [newsTracker](https://github.com/TheJakov/newsTracker) — Višeagentni sustav za praćenje novosti (`TheJakov/newsTracker`, ★0, MIT)
 - [officeos](https://github.com/officeos-co/officeos) — Launch agents in seconds. Scale to hundreds. (`officeos-co/officeos`, ★14, Apache-2.0)

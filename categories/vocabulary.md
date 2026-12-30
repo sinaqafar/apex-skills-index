@@ -1,6 +1,6 @@
 # vocabulary
 
-153 skill(s) in this category.
+154 skill(s) in this category.
 
 - [academic-vocabulary-anki](https://github.com/RowanXB/academic-vocabulary-anki) — Agent skill that turns English academic vocabulary into sense-specific Anki cards through AnkiConnect (`RowanXB/academic-vocabulary-anki`, ★7, MIT)
 - [Adaptation-Teaching](https://github.com/MonsieurNikko/Adaptation-Teaching) — An adaptive tutoring agent skill: assess knowledge and vocabulary, learn step by step, track evidence-based progress, and build independence. (`MonsieurNikko/Adaptation-Teaching`, ★1, MIT)
@@ -29,6 +29,7 @@
 - [claude-pronunciation-prep](https://github.com/americanaccentus/claude-pronunciation-prep) — Practice the work words you're about to say: a Claude Code skill for presentations in English. (`americanaccentus/claude-pronunciation-prep`, ★0, MIT)
 - [claude-skill-humanizer](https://github.com/giudegio-ai/claude-skill-humanizer) — 👨 A Claude Code skill that strips the tells of AI-generated writing: 27 named pattern categories, a 70-term banned vocabulary and a 14-point self-check loop. It (`giudegio-ai/claude-skill-humanizer`, ★0, MIT)
 - [claude-warhammer-40k-skill](https://github.com/Gremoryzlk/claude-warhammer-40k-skill) — A Claude skill that rewrites every AI response in grimdark Warhammer 40K Adeptus Mechanicus voice — 5 languages, 300+ vocabulary mappings (`Gremoryzlk/claude-warhammer-40k-skill`, ★3, MIT)
+- [Collocation-Vocab-Practice-Claude-SKILL](https://github.com/ironking63/Collocation-Vocab-Practice-Claude-SKILL) — Practice most used collocations and vocabularies in lightner method by Claude SKILL. (`ironking63/Collocation-Vocab-Practice-Claude-SKILL`, ★0, MIT)
 - [concise-style](https://github.com/mz185/concise-style) — A Claude Code plugin that makes Claude explain things briefly: short bursts of info, simple vocabulary, no preamble. (`mz185/concise-style`, ★0, UNKNOWN)
 - [crafting-humor](https://github.com/songlanglang/crafting-humor) — A first-principles Codex skill for accurate, audience-aware humor and IELTS vocabulary learning. (`songlanglang/crafting-humor`, ★0, MIT)
 - [craftspec](https://github.com/StarsCG/craftspec) — CraftSpec 质感谱 — 100 interactive UI craft, motion & micro-interaction demos with live sliders, URL param sharing & AI-ready specs (offline HTML + Agent Skill) (`StarsCG/craftspec`, ★0, MIT)

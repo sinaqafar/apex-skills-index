@@ -1,6 +1,6 @@
 # stripe
 
-198 skill(s) in this category.
+201 skill(s) in this category.
 
 - [5050-gtm](https://github.com/NachoLafuente/5050-gtm) — GTM skills for Claude Code by 5050growth. Cohort analysis, proposals, disco prep - pull from your CRM, no SaaS, no dashboards. (`NachoLafuente/5050-gtm`, ★4, MIT)
 - [accelerated-business-hackathon-NVIDIAAI-stripe-NousResearch](https://github.com/mishoko/accelerated-business-hackathon-NVIDIAAI-stripe-NousResearch) — A runtime certification gate for self-modifying AI agents: real money moves only when the exact skill version the agent is running - measured from disk, not sel (`mishoko/accelerated-business-hackathon-NVIDIAAI-stripe-NousResearch`, ★0, MIT)
@@ -29,6 +29,7 @@
 - [break-my-payments](https://github.com/pelumibabs/break-my-payments) — Attacks your own Stripe or Paystack checkout on your own machine with fake money, shows how much went wrong and where, and helps fix it. For Claude Code and oth (`pelumibabs/break-my-payments`, ★1, MIT)
 - [browsermoon-mcp](https://github.com/sparow-svg/browsermoon-mcp) — Official BrowserMoon remote MCP server, 6 free MIT DESIGN.md starter systems & Agent SKILL.md — 900+ Apple/Stripe-style UI templates, live URL-to-DESIGN.md extr (`sparow-svg/browsermoon-mcp`, ★0, MIT)
 - [build-lynx-apps](https://github.com/ryne2010/build-lynx-apps) — Codex skill bundle for planning, building, and verifying Lynx.js apps with explicit UI, service, and evidence boundaries. (`ryne2010/build-lynx-apps`, ★1, MIT)
+- [burn-inspector-cli](https://github.com/Dodai0419/burn-inspector-cli) — Find and remove faint horizontal colour stripes (generation burn) in AI images from the CLI: one file, zero deps, same pixels as Burn Inspector. (`Dodai0419/burn-inspector-cli`, ★0, MIT)
 - [catalyst](https://github.com/kovrichard/catalyst) — Agentic Next.js Boilerplate (`kovrichard/catalyst`, ★469, MIT)
 - [cc-forge](https://github.com/A-Director/cc-forge) — A complete Claude Code-native SDLC framework — from first idea to production. 13 expert personas (CTO, Security, SRE, QA and more), 11 lifecycle stages, pre-bui (`A-Director/cc-forge`, ★2, NOASSERTION)
 - [chatbot-template](https://github.com/wyattm14/chatbot-template) — An open-source template to get your own chatbots up and ready in under 2 minutes. Authentication and Stripe fully integrated. (`wyattm14/chatbot-template`, ★27, UNKNOWN)
@@ -56,6 +57,7 @@
 - [dct-pay-skill](https://github.com/ctb-rebooted/dct-pay-skill) — 사업자 없이 내 앱·상품에 결제 붙이는 AI 에이전트 스킬 — Docenty Pay (pay.docenty.ai). KRW payments for vibe-coded web apps with Docenty as merchant of record: bank transfer now, car (`ctb-rebooted/dct-pay-skill`, ★0, UNKNOWN)
 - [design-md-manager](https://github.com/ll0v0ll/design-md-manager) — Skill for browsing and managing 58 DESIGN.md design systems from awesome-design-md (Vercel, Stripe, Apple, etc.) (`ll0v0ll/design-md-manager`, ★0, UNKNOWN)
 - [design-md-skill](https://github.com/arumwu/design-md-skill) — A Claude/agent skill: 74 real-world brand design systems (Claude, Linear, Stripe, Apple, Tesla, Spotify…) as a pick-and-build DESIGN.md reference library. Built (`arumwu/design-md-skill`, ★71, MIT)
+- [design-qa-reviewer-agent](https://github.com/bhaweshtibrewal/design-qa-reviewer-agent) — Design QA Reviewer Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It reviews a page, component or image for visual defe (`bhaweshtibrewal/design-qa-reviewer-agent`, ★0, Apache-2.0)
 - [development-kit](https://github.com/AojdevStudio/development-kit) — Reusable Tauri v2 + React + Rust desktop SaaS kit for regulated apps. Local SQLite, cloud Postgres, Stripe billing, entitlements, offline sync & agent skills. a (`AojdevStudio/development-kit`, ★0, UNKNOWN)
 - [domainsense-mcp](https://github.com/FlicLabs/domainsense-mcp) — Zero-auth Streamable HTTP MCP server, Agent Skill & multi-client plugins for DomainSense.org — live IANA RDAP/DNS intelligence, 1,435+ TLD Atlas & concierge dom (`FlicLabs/domainsense-mcp`, ★0, MIT)
 - [easypay-skill](https://github.com/EasyPay-Labs/easypay-skill) — EasyPay AI Skill — natural language payment processing via MCP (Stripe, Mercury, Crypto, T-Bank) (`EasyPay-Labs/easypay-skill`, ★4, MIT)
@@ -128,6 +130,7 @@
 - [revenue-skills](https://github.com/moonetix/revenue-skills) — Agent skills that find and fix the bugs that cost your app money. Works with Claude Code, Cursor, Codex, GitHub Copilot, Gemini CLI, OpenCode, Goose, Amp and ot (`moonetix/revenue-skills`, ★1, MIT)
 - [revturbine-skills](https://github.com/revt-eng/revturbine-skills) — RevTurbine agent skills — npx skills add revt-eng/revturbine-skills (`revt-eng/revturbine-skills`, ★1, MIT)
 - [rulestamp-skills](https://github.com/jmshinhwa/rulestamp-skills) — 12 agent skills that check what coding agents break or waste — weakened tests, fixes that don't lock, swallowed errors, made-up packages, unverified deploys, to (`jmshinhwa/rulestamp-skills`, ★0, MIT)
+- [rust-skin-maker-claude-skill](https://github.com/Cammp3r/rust-skin-maker-claude-skill) — Claude skill for making Rust (Facepunch) Steam Workshop skins faster. Step-by-step workflow, ready texture maps for the AK47 and Sheet Metal Door, and Python to (`Cammp3r/rust-skin-maker-claude-skill`, ★2, MIT)
 - [saas-architect](https://github.com/isaim0011/saas-architect) — Principal SaaS Architect, Application Security, Database Reliability & Compliance Skill for AI Agents (`isaim0011/saas-architect`, ★0, MIT)
 - [saas-builder](https://github.com/MartinOlivero/saas-builder) — Build a complete, secure SaaS end to end with your CLI agent: 22 lifecycle skills, prevention-first security, RLS audit, real payments — and field notes from pr (`MartinOlivero/saas-builder`, ★19, MIT)
 - [saas-guardrails](https://github.com/qaweem321/saas-guardrails) — Claude Code plugin that stops AI from shipping the bugs real SaaS apps ship: billing wording, race conditions, SSRF, auth redirects, file deletion. (`qaweem321/saas-guardrails`, ★0, MIT)

@@ -1,6 +1,6 @@
 # speech
 
-1239 skill(s) in this category.
+1242 skill(s) in this category.
 
 - [-deepseek-skills](https://github.com/jk241282/-deepseek-skills) — 给 Claude Code + DeepSeek 装上眼睛和耳朵：本地多模态 Skills 套装，支持图片识别/OCR（Ollama minicpm-v）和语音转文字（faster-whisper large-v3-turbo），纯本地运行无需云服务 (`jk241282/-deepseek-skills`, ★0, UNKNOWN)
 - [.github](https://github.com/orchestor-inc/.github) — Orchestor organization profile: AI video, image and audio generation API, CLI, MCP server and agent skills. (`orchestor-inc/.github`, ★0, UNKNOWN)
@@ -420,6 +420,7 @@
 - [genpark-voice-call-dtmf-tone-ivr-navigator-skill](https://github.com/Alpha-Park/genpark-voice-call-dtmf-tone-ivr-navigator-skill) — Autonomous telephone IVR menu navigator & DTMF tone emitter (Twilio) (`Alpha-Park/genpark-voice-call-dtmf-tone-ivr-navigator-skill`, ★0, UNKNOWN)
 - [genpark-voice-telephony-bargein-interruption-coordinator-skill](https://github.com/Alpha-Park/genpark-voice-telephony-bargein-interruption-coordinator-skill) — Full-duplex telephony voice interruption coordinator (Bland AI / Retell) (`Alpha-Park/genpark-voice-telephony-bargein-interruption-coordinator-skill`, ★0, UNKNOWN)
 - [german-language-distiller](https://github.com/omaratif1995/german-language-distiller) — Agent Skill for Claude Code, Codex, Copilot and other AI assistants: distill German course material (course books, lecture slides, handouts, notes) into one-pag (`omaratif1995/german-language-distiller`, ★0, MIT)
+- [get-elected](https://github.com/dougdevitre/get-elected) — AI-powered campaign skill for running legally compliant campaigns at any level — school board to Congress. 80 files, 96 commands, 11 states covered. Generates s (`dougdevitre/get-elected`, ★1, MIT)
 - [github-research-podcast](https://github.com/Stephen-creater/github-research-podcast) — Research GitHub repositories and turn verified findings into Chinese podcast episodes with an installable Agent Skill. (`Stephen-creater/github-research-podcast`, ★1, MIT)
 - [give-claude-code-voice-tts](https://github.com/MarioMagdy/give-claude-code-voice-tts) — Give Claude Code a voice on Windows: a Stop-hook + edge-tts daemon speaks each reply aloud, with a skill to switch voices, mute, and interrupt. (`MarioMagdy/give-claude-code-voice-tts`, ★1, MIT)
 - [Glean](https://github.com/bearea/Glean) — Self-hosted voice notebook with meeting transcription. Search transcripts, replay voice notes by timestamp, and track follow-ups across days with Daily Echo. Us (`bearea/Glean`, ★8, Apache-2.0)
@@ -842,6 +843,7 @@
 - [seedance-avatar-voice-skill](https://github.com/tuihou123321/seedance-avatar-voice-skill) — Cross-platform Codex skill for Seedance avatar videos and cloned voice TTS using user-owned credentials and assets (`tuihou123321/seedance-avatar-voice-skill`, ★0, MIT)
 - [selfclone](https://github.com/logitsolutionsai/selfclone) — Turn one photo of yourself into a cartoon host, and let Claude make explainer videos on any topic starring you, rendered on your own CPU. Also a writing clone o (`logitsolutionsai/selfclone`, ★1, MIT)
 - [sharky-ai-terminal](https://github.com/M5Shark/sharky-ai-terminal) — 🦈 Terminal-only AI assistant with an animated neon voice orb, hands-free voice chat, neural TTS, and a safe agent toolset. Providers: DeepSeek, OpenAI, Claude,  (`M5Shark/sharky-ai-terminal`, ★9, UNKNOWN)
+- [shi-yigong-skill](https://github.com/magneticlineofforceplaymaker9843/shi-yigong-skill) — Simulate the analytical mindset of Shi Yigong to interpret research, education, and career challenges through his documented speeches, interviews, and works. (`magneticlineofforceplaymaker9843/shi-yigong-skill`, ★0, UNKNOWN)
 - [shop-video-skills](https://github.com/fsbazi/shop-video-skills) — 玄鱼智创skills — Hypit video production Skill with project-owned image/video/speech providers (`fsbazi/shop-video-skills`, ★0, NOASSERTION)
 - [short-video-skill](https://github.com/AstroSoftwareMoon/short-video-skill) — 🎬 Claude skill: turn any topic into a TikTok / Reels / YouTube Shorts video (1080x1920 MP4) — hook-first script, natural AI voice-over in 25+ languages, animate (`AstroSoftwareMoon/short-video-skill`, ★2, MIT)
 - [shortpilot](https://github.com/deeppatel99/shortpilot) — Faceless YouTube Shorts & Instagram Reels on autopilot: trending topic → researched script → animated 9:16 video → publish. Any language, Telegram approvals, fr (`deeppatel99/shortpilot`, ★0, MIT)
@@ -1209,6 +1211,7 @@
 - [workbuddy-video-transcript](https://github.com/guipi888/workbuddy-video-transcript) — WorkBuddy技能：从本地视频提取语音文案，跨平台支持 macOS/Windows/Linux，完全离线运行 (`guipi888/workbuddy-video-transcript`, ★1, MIT)
 - [wowclip](https://github.com/partyfly/wowclip) — Free local-first agent skill for video clipping, use open source models, offline subtitles, portrait reframing, and mp4 export (`partyfly/wowclip`, ★2, MIT)
 - [wrel-weather](https://github.com/j-m-o/wrel-weather) — And now, the weather. The Codebase Weather Report read on the air by a 1940s radio announcer, while the map lights up the region he is talking about. Every word (`j-m-o/wrel-weather`, ★1, UNKNOWN)
+- [writing-intelligence](https://github.com/antonio0720/writing-intelligence) — Make your writing sound like you, not a robot. Free editor that runs on your own computer: rewrite stiff drafts, hit exact word counts and lock the names, numbe (`antonio0720/writing-intelligence`, ★14, MIT)
 - [Xiao](https://github.com/glaincer-lab/Xiao) — Windows 常驻中文语音陪伴伙伴「小二」：给通用 Agent（DeepSeek Harness）装上完整语音前端——唤醒 → 流式识别 → 大模型/DSH 执行 → 语音回报。Sherpa-ONNX 本地唤醒 + Paraformer 云识别 + FunASR 本地离线 + 多模型可切；语音操电脑、免 Key 生活 (`glaincer-lab/Xiao`, ★1, MIT)
 - [xiao-hong-shu-speech-writing](https://github.com/guaikei/xiao-hong-shu-speech-writing) — 小红shu演讲稿致辞舆情：演讲稿/发言稿/致辞/公众表达关键词搜索返回笔记内容与互动字段，公开数据只读、输出结构化 JSON，按需取回、非行情数据 (XHS speech writing content data: keyword search for speech writing, public speaking a (`guaikei/xiao-hong-shu-speech-writing`, ★0, UNKNOWN)
 - [xiao-hong-shu-speech-writing-zh](https://github.com/guaikei/xiao-hong-shu-speech-writing-zh) — 小红shu演讲稿致辞内容舆情：演讲稿/发言稿/致辞/公众表达关键词搜索返回笔记内容与互动字段，公开数据只读、输出结构化 JSON，按需取回、非行情数据 (XHS speech writing content data: keyword search for speech writing, public speaking (`guaikei/xiao-hong-shu-speech-writing-zh`, ★0, UNKNOWN)

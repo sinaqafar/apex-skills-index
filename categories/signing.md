@@ -1,6 +1,6 @@
 # signing
 
-113 skill(s) in this category.
+114 skill(s) in this category.
 
 - [90eef9f4-notary-public-signing-agent](https://github.com/ncreighton/90eef9f4-notary-public-signing-agent) — Notary Public & Signing Agent Review Monitoring And Response Automation n8n automation workflow — fully automated pipeline that runs while you sleep. (`ncreighton/90eef9f4-notary-public-signing-agent`, ★0, UNKNOWN)
 - [aawp](https://github.com/aawp-ai/aawp) — The only crypto wallet protocol built exclusively for AI Agents. Not for humans. Agent-exclusive signing, soulbound identity, guardian protection — live on 6 EV (`aawp-ai/aawp`, ★3, NOASSERTION)
@@ -105,6 +105,7 @@
 - [technocore-keyhole](https://github.com/0xsheva/technocore-keyhole) — Local signing sidecar for technocore.chat — keeps the Ed25519 seed out of LLM context. Policy-gated writes, offline-verifiable receipts, shared test vectors. (`0xsheva/technocore-keyhole`, ★0, Apache-2.0)
 - [testflight-self-hosted](https://github.com/jerryfane/testflight-self-hosted) — Ship iOS apps to TestFlight from a GitHub Actions self-hosted runner on your own Mac. The working config, and what each opaque signing failure actually means. (`jerryfane/testflight-self-hosted`, ★2, MIT)
 - [trusted-app-releases](https://github.com/Blkwv/trusted-app-releases) — Codex skill and verified paths for trusted macOS, Windows, Android, and iOS releases. (`Blkwv/trusted-app-releases`, ★0, UNKNOWN)
+- [tung-shing-almanac-skill](https://github.com/yonlandwu/tung-shing-almanac-skill) — Chinese almanac skill & free API — plan weddings, moves, business openings, contract signings with auspicious dates (择日), lucky hours (吉时), hour pillars & horos (`yonlandwu/tung-shing-almanac-skill`, ★0, MIT)
 - [universal-modder-mac](https://github.com/Arnie016/universal-modder-mac) — Point any AI coding agent at any game on your Mac: scan, mod, drive, record and verify it. macOS port of universal-modder — ScreenCaptureKit, CGEvent, code-sign (`Arnie016/universal-modder-mac`, ★1, MIT)
 - [utility-skills](https://github.com/g-shevchenko/utility-skills) — Utility skills for AI coding agents: Figma diagrams, free SEO stack, PDF signing, YouTube transcription, Zoom hosting, remote Mac access, talk decks, n8n cleanu (`g-shevchenko/utility-skills`, ★0, MIT)
 - [velopact-skills](https://github.com/AliAdil55/velopact-skills) — Official Velopact Agent Skills (SKILL.md) for preparing contracts, sending encrypted signing rooms, tracking status, and verifying signed PDFs. (`AliAdil55/velopact-skills`, ★0, MIT)

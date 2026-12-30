@@ -1,6 +1,6 @@
 # react
 
-3294 skill(s) in this category.
+3297 skill(s) in this category.
 
 - [1024-M-CODE](https://github.com/hsiaozzz/1024-M-CODE) — 麦麦补给局：麦当劳中国 MCP 驱动的配餐策略网页应用。三餐任务 + 约束求解 + 官方验价通关，20 类工具直连，写入操作经三段式确认网关。 (`hsiaozzz/1024-M-CODE`, ★1, MIT)
 - [10x-achievers-animation](https://github.com/ajayramxai/10x-achievers-animation) — The animation style of 10X Achievers, my 80K theme page: a Claude Code skill + Remotion code that turns a script into a cinematic 2D animated Short. (`ajayramxai/10x-achievers-animation`, ★2, NOASSERTION)
@@ -20,6 +20,7 @@
 - [3d-world-building](https://github.com/haseeb090/3d-world-building) — An agent skill that builds websites a visitor travels through by scrolling: a 3D world made in code, a product built from its own label, a film, a scanned place (`haseeb090/3d-world-building`, ★12, MIT)
 - [3dagent](https://github.com/cemal-demirci/3dagent) — 3DAgent — AI ajanlarınız için 3D çalışma ortamı. Multi-agent, sesli komut, marketplace, kanban — hepsi tek workspace'te. (`cemal-demirci/3dagent`, ★1, MIT)
 - [40c3](https://github.com/Senci/40c3) — Unofficial 40C3 Model Citizens community kit: React interface kit, citizen generator, Linux desktop theme and AI agent skills, built on the official CC0 style g (`Senci/40c3`, ★2, NOASSERTION)
+- [6-7-skill](https://github.com/Ian-bug/6-7-skill) — agent skill that reacts when 67 is mentioned. (`Ian-bug/6-7-skill`, ★1, MIT)
 - [76](https://github.com/zifala/76) — Paper on a wall. The product is the design. (`zifala/76`, ★0, MIT)
 - [8341-ui](https://github.com/tkc310/8341-ui) — アクセシブルな日本語UIのためのデザインシステム (`tkc310/8341-ui`, ★1, MIT)
 - [a11ycn](https://github.com/ZenenContreras/a11ycn) — Your coding agent, now an accessibility auditor for React, Next.js and shadcn/ui. WCAG 2.2, FREE, no API key (`ZenenContreras/a11ycn`, ★0, MIT)
@@ -1638,6 +1639,7 @@
 - [Learn-RAG-LLM-AGENT](https://github.com/learnBeep/Learn-RAG-LLM-AGENT) — 基于 LangChain 的扫地机器人领域智能客服 Agent：ReAct 工具调用 + RAG 知识库 + 动态提示词切换 (`learnBeep/Learn-RAG-LLM-AGENT`, ★1, MIT)
 - [learn-up](https://github.com/AndresParraSilva/learn-up) — Turn trusted sources into a local gamified study app with lessons, explained quizzes, labs, spaced repetition, multilingual content, badges, and progress tracki (`AndresParraSilva/learn-up`, ★0, MIT)
 - [learn.ninja](https://github.com/learn-ninja/learn.ninja) — Vibe learn anything: your AI agent turns an article, doc, or code into a short interactive lesson with a shareable link. (`learn-ninja/learn.ninja`, ★7, Apache-2.0)
+- [learnfarm](https://github.com/BenjisCollector/learnfarm) — LearnFarm: learn farming by talking to your coding agent while a live 3D farm reacts. A farm is a system, and every number is sourced. English + Arabic. (`BenjisCollector/learnfarm`, ★0, MIT)
 - [LearnMargin](https://github.com/Southwall-Tester/LearnMargin) — 将课件、教材与笔记整合为带总览、学习侧栏和参考答案的 PDF；提供无需 API 的独立 AI Skill 与本地 Web 应用。 (`Southwall-Tester/LearnMargin`, ★5, MIT)
 - [LeavesAgent-Plant-Leaves-Instance-Segmentation](https://github.com/diegoperea20/LeavesAgent-Plant-Leaves-Instance-Segmentation) — Informational (non-diagnostic) YOLO26m-seg + LLM agent that segments plant leaves across 9 classes and explains Nivel 1/2/3 metrics in the user's language (ES/E (`diegoperea20/LeavesAgent-Plant-Leaves-Instance-Segmentation`, ★1, UNKNOWN)
 - [ledger](https://github.com/totorototo/ledger) — Personal dashboard for your Garmin Connect activities, via Garmin's Personal API. (`totorototo/ledger`, ★1, MIT)
@@ -2395,6 +2397,7 @@
 - [reactbits-claude-skill](https://github.com/hwj23016021425/reactbits-claude-skill) — Claude Code Skill: 135+ animated React components from ReactBits.dev — AI-powered website builder with auto-install. Claude Code 技能：135+动画组件集成，AI网站搭建模式 (`hwj23016021425/reactbits-claude-skill`, ★5, UNKNOWN)
 - [reactedge-go](https://github.com/reactedge/reactedge-go) — A Next.js starter combining reusable ReactEdge widgets and AI coding agent skills to accelerate the development of professional, maintainable websites. (`reactedge/reactedge-go`, ★0, UNKNOWN)
 - [reactforge-demo](https://github.com/kirti/reactforge-demo) — Interactive demo for reactforge-ai-skills — 9 AI skills + 19 automation scripts for React codebase health. Accessibility, performance, TypeScript, testing, and  (`kirti/reactforge-demo`, ★2, UNKNOWN)
+- [reactive-avatar-form-skill](https://github.com/black-abys/reactive-avatar-form-skill) — AI agent skill for building signup/contact forms with a reactive blob avatar that follows the cursor, reacts to typing and celebrates on submit. Created by Katl (`black-abys/reactive-avatar-form-skill`, ★0, MIT)
 - [reactive-resume](https://github.com/reactive-resume/reactive-resume) — A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! (`reactive-resume/reactive-resume`, ★47065, MIT)
 - [ReactNative-QuickStart](https://github.com/wiroai/ReactNative-QuickStart) — Official React Native and Expo SDK for the Wiro AI API, on npm as @wiro-ai/wiro-react-native: run image, video, audio and LLM models from TypeScript. (`wiroai/ReactNative-QuickStart`, ★0, MIT)
 - [ReactNative-Skills](https://github.com/zakariaf/ReactNative-Skills) — Deep, self-verifying React Native & Expo engineering skills for AI coding agents — 79 skills with checkers that prove the work: architecture, Expo Router, Zusta (`zakariaf/ReactNative-Skills`, ★20, MIT)

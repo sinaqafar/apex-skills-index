@@ -2,7 +2,7 @@
   "version": 4,
   "structure": "flat",
   "note": "General main topics only (like game, ui), flat, no subcategories, no compound topics. A skill may belong to many categories at once (multi-label): a game-UI skill is in both 'game' and 'ui'.",
-  "count": 1757,
+  "count": 1709,
   "categories": [
     {
       "id": "ui"
@@ -53,7 +53,7 @@
       "id": "automation"
     },
     {
-      "id": "documents"
+      "id": "document"
     },
     {
       "id": "writing"
@@ -80,7 +80,7 @@
       "id": "research"
     },
     {
-      "id": "skills"
+      "id": "skill"
     },
     {
       "id": "health"
@@ -110,7 +110,7 @@
       "id": "api"
     },
     {
-      "id": "agents"
+      "id": "agent"
     },
     {
       "id": "llm"
@@ -162,9 +162,6 @@
     },
     {
       "id": "social"
-    },
-    {
-      "id": "gaming"
     },
     {
       "id": "streaming"
@@ -260,7 +257,7 @@
       "id": "parenting"
     },
     {
-      "id": "pets"
+      "id": "pet"
     },
     {
       "id": "fashion"
@@ -740,7 +737,7 @@
       "id": "desktop"
     },
     {
-      "id": "wearables"
+      "id": "wearable"
     },
     {
       "id": "smartwatch"
@@ -752,7 +749,7 @@
       "id": "healthcare"
     },
     {
-      "id": "pharmaceuticals"
+      "id": "pharmaceutical"
     },
     {
       "id": "biotechnology"
@@ -764,7 +761,7 @@
       "id": "banking"
     },
     {
-      "id": "payments"
+      "id": "payment"
     },
     {
       "id": "trading"
@@ -800,13 +797,13 @@
       "id": "hospitality"
     },
     {
-      "id": "restaurants"
+      "id": "restaurant"
     },
     {
       "id": "tourism"
     },
     {
-      "id": "airlines"
+      "id": "airline"
     },
     {
       "id": "shipping"
@@ -1115,9 +1112,6 @@
       "id": "transcoding"
     },
     {
-      "id": "rendering"
-    },
-    {
       "id": "animating"
     },
     {
@@ -1202,13 +1196,13 @@
       "id": "retrospective"
     },
     {
-      "id": "transformers"
+      "id": "transformer"
     },
     {
       "id": "ocr"
     },
     {
-      "id": "chatbots"
+      "id": "chatbot"
     },
     {
       "id": "lora"
@@ -1217,7 +1211,7 @@
       "id": "quantization"
     },
     {
-      "id": "embeddings"
+      "id": "embedding"
     },
     {
       "id": "bioinformatics"
@@ -1499,7 +1493,7 @@
       "id": "cooking"
     },
     {
-      "id": "recipes"
+      "id": "recipe"
     },
     {
       "id": "gardening"
@@ -1559,16 +1553,13 @@
       "id": "internet"
     },
     {
-      "id": "browsers"
+      "id": "browser"
     },
     {
-      "id": "websites"
+      "id": "app"
     },
     {
-      "id": "applications"
-    },
-    {
-      "id": "interfaces"
+      "id": "interface"
     },
     {
       "id": "usability"
@@ -1607,19 +1598,19 @@
       "id": "identity"
     },
     {
-      "id": "passwords"
+      "id": "password"
     },
     {
-      "id": "tokens"
+      "id": "token"
     },
     {
-      "id": "sessions"
+      "id": "session"
     },
     {
-      "id": "cookies"
+      "id": "cooky"
     },
     {
-      "id": "queues"
+      "id": "queue"
     },
     {
       "id": "messaging"
@@ -1646,7 +1637,7 @@
       "id": "relevance"
     },
     {
-      "id": "recommendations"
+      "id": "recommendation"
     },
     {
       "id": "analytics"
@@ -1661,7 +1652,7 @@
       "id": "infrastructure"
     },
     {
-      "id": "containers"
+      "id": "container"
     },
     {
       "id": "virtualization"
@@ -1673,55 +1664,49 @@
       "id": "microservices"
     },
     {
-      "id": "monoliths"
+      "id": "monolith"
     },
     {
-      "id": "apis"
+      "id": "sdk"
     },
     {
-      "id": "sdks"
+      "id": "library"
     },
     {
-      "id": "libraries"
+      "id": "framework"
     },
     {
-      "id": "frameworks"
+      "id": "runtime"
     },
     {
-      "id": "runtimes"
+      "id": "compiler"
     },
     {
-      "id": "compilers"
+      "id": "interpreter"
     },
     {
-      "id": "interpreters"
+      "id": "parser"
     },
     {
-      "id": "parsers"
+      "id": "lexer"
     },
     {
-      "id": "lexers"
+      "id": "assembler"
     },
     {
-      "id": "assemblers"
+      "id": "linker"
     },
     {
-      "id": "linkers"
+      "id": "debugger"
     },
     {
-      "id": "debuggers"
+      "id": "emulator"
     },
     {
-      "id": "emulators"
+      "id": "simulator"
     },
     {
-      "id": "simulators"
-    },
-    {
-      "id": "algorithms"
-    },
-    {
-      "id": "datastructures"
+      "id": "algorithm"
     },
     {
       "id": "recursion"
@@ -1730,46 +1715,34 @@
       "id": "sorting"
     },
     {
-      "id": "stacks"
+      "id": "stack"
     },
     {
-      "id": "heaps"
+      "id": "heap"
     },
     {
-      "id": "tries"
+      "id": "try"
     },
     {
-      "id": "graphs"
+      "id": "graph"
     },
     {
-      "id": "trees"
+      "id": "tree"
     },
     {
-      "id": "databases"
+      "id": "schema"
     },
     {
-      "id": "schemas"
+      "id": "kernel"
     },
     {
-      "id": "migrations"
-    },
-    {
-      "id": "backups"
-    },
-    {
-      "id": "filesystems"
-    },
-    {
-      "id": "kernels"
-    },
-    {
-      "id": "drivers"
+      "id": "driver"
     },
     {
       "id": "firmware"
     },
     {
-      "id": "protocols"
+      "id": "protocol"
     },
     {
       "id": "routing"
@@ -1778,13 +1751,10 @@
       "id": "switching"
     },
     {
-      "id": "proxies"
+      "id": "proxy"
     },
     {
-      "id": "gateways"
-    },
-    {
-      "id": "firewalls"
+      "id": "gateway"
     },
     {
       "id": "dns"
@@ -2048,10 +2018,10 @@
       "id": "billing"
     },
     {
-      "id": "subscriptions"
+      "id": "subscription"
     },
     {
-      "id": "marketplaces"
+      "id": "marketplace"
     },
     {
       "id": "inventory"
@@ -2067,9 +2037,6 @@
     },
     {
       "id": "deeplearning"
-    },
-    {
-      "id": "neuralnetworks"
     },
     {
       "id": "diffusion"
@@ -2096,9 +2063,6 @@
       "id": "naturallanguage"
     },
     {
-      "id": "sentimentanalysis"
-    },
-    {
       "id": "namedentityrecognition"
     },
     {
@@ -2112,9 +2076,6 @@
     },
     {
       "id": "questionanswering"
-    },
-    {
-      "id": "virtualassistants"
     },
     {
       "id": "multiagent"
@@ -2144,25 +2105,13 @@
       "id": "semanticsearch"
     },
     {
-      "id": "knowledgegraphs"
-    },
-    {
-      "id": "recommendersystems"
-    },
-    {
       "id": "anomalydetection"
-    },
-    {
-      "id": "timeseries"
     },
     {
       "id": "reinforcementlearning"
     },
     {
-      "id": "autonomousvehicles"
-    },
-    {
-      "id": "drones"
+      "id": "drone"
     },
     {
       "id": "medicalimaging"
@@ -2309,13 +2258,7 @@
       "id": "cinematography"
     },
     {
-      "id": "motiongraphics"
-    },
-    {
       "id": "copywriting"
-    },
-    {
-      "id": "podcasting"
     },
     {
       "id": "filmmaking"
@@ -2331,9 +2274,6 @@
     },
     {
       "id": "screenwriting"
-    },
-    {
-      "id": "storyboarding"
     },
     {
       "id": "conceptart"
@@ -2381,7 +2321,7 @@
       "id": "metalworking"
     },
     {
-      "id": "textiles"
+      "id": "textile"
     },
     {
       "id": "weaving"
@@ -2426,61 +2366,46 @@
       "id": "layout"
     },
     {
-      "id": "grids"
+      "id": "grid"
     },
     {
-      "id": "wireframes"
+      "id": "wireframe"
     },
     {
-      "id": "prototypes"
+      "id": "prototype"
     },
     {
-      "id": "mockups"
+      "id": "mockup"
     },
     {
-      "id": "designsystems"
+      "id": "component"
     },
     {
-      "id": "components"
+      "id": "icon"
     },
     {
-      "id": "icons"
+      "id": "thumbnail"
     },
     {
-      "id": "illustrations"
+      "id": "banner"
     },
     {
-      "id": "stockphotos"
+      "id": "presentation"
     },
     {
-      "id": "thumbnails"
+      "id": "resume"
     },
     {
-      "id": "banners"
+      "id": "portfolio"
     },
     {
-      "id": "infographics"
+      "id": "gallery"
     },
     {
-      "id": "presentations"
+      "id": "exhibition"
     },
     {
-      "id": "pitchdecks"
-    },
-    {
-      "id": "resumes"
-    },
-    {
-      "id": "portfolios"
-    },
-    {
-      "id": "galleries"
-    },
-    {
-      "id": "exhibitions"
-    },
-    {
-      "id": "museums"
+      "id": "museum"
     },
     {
       "id": "theater"
@@ -2507,12 +2432,6 @@
       "id": "voiceacting"
     },
     {
-      "id": "audiobooks"
-    },
-    {
-      "id": "podcasts"
-    },
-    {
       "id": "radio"
     },
     {
@@ -2531,7 +2450,7 @@
       "id": "comics"
     },
     {
-      "id": "novels"
+      "id": "novel"
     },
     {
       "id": "poetry"
@@ -2562,12 +2481,6 @@
     },
     {
       "id": "questdesign"
-    },
-    {
-      "id": "inventorysystems"
-    },
-    {
-      "id": "combatsystems"
     },
     {
       "id": "physicsengine"
@@ -2612,13 +2525,7 @@
       "id": "partygame"
     },
     {
-      "id": "rhythmgames"
-    },
-    {
       "id": "battleroyale"
-    },
-    {
-      "id": "turnbased"
     },
     {
       "id": "citybuilder"
@@ -2657,13 +2564,13 @@
       "id": "pve"
     },
     {
-      "id": "leaderboards"
+      "id": "leaderboard"
     },
     {
-      "id": "achievements"
+      "id": "achievement"
     },
     {
-      "id": "quests"
+      "id": "quest"
     },
     {
       "id": "loot"
@@ -2672,37 +2579,34 @@
       "id": "crafting"
     },
     {
-      "id": "dungeons"
+      "id": "dungeon"
     },
     {
-      "id": "bosses"
+      "id": "boss"
     },
     {
-      "id": "guilds"
+      "id": "guild"
     },
     {
-      "id": "clans"
+      "id": "clan"
     },
     {
-      "id": "mods"
+      "id": "mod"
     },
     {
       "id": "speedrunning"
     },
     {
-      "id": "tournaments"
+      "id": "tournament"
     },
     {
       "id": "entrepreneurship"
     },
     {
-      "id": "startups"
+      "id": "startup"
     },
     {
       "id": "management"
-    },
-    {
-      "id": "publicrelations"
     },
     {
       "id": "communications"
@@ -2721,9 +2625,6 @@
     },
     {
       "id": "customersupport"
-    },
-    {
-      "id": "customersuccess"
     },
     {
       "id": "leadgeneration"
@@ -2756,13 +2657,10 @@
       "id": "qualitycontrol"
     },
     {
-      "id": "humanresources"
-    },
-    {
       "id": "compensation"
     },
     {
-      "id": "benefits"
+      "id": "benefit"
     },
     {
       "id": "culture"
@@ -2783,16 +2681,13 @@
       "id": "investing"
     },
     {
-      "id": "mortgages"
+      "id": "mortgage"
     },
     {
-      "id": "loans"
+      "id": "loan"
     },
     {
-      "id": "creditcards"
-    },
-    {
-      "id": "contracts"
+      "id": "contract"
     },
     {
       "id": "compliance"
@@ -2801,13 +2696,13 @@
       "id": "intellectualproperty"
     },
     {
-      "id": "trademarks"
+      "id": "trademark"
     },
     {
-      "id": "patents"
+      "id": "patent"
     },
     {
-      "id": "copyrights"
+      "id": "copyright"
     },
     {
       "id": "licensing"
@@ -2825,7 +2720,7 @@
       "id": "freelancing"
     },
     {
-      "id": "agencies"
+      "id": "agency"
     },
     {
       "id": "outsourcing"
@@ -2834,10 +2729,10 @@
       "id": "franchising"
     },
     {
-      "id": "utilities"
+      "id": "utility"
     },
     {
-      "id": "telecommunications"
+      "id": "telecommunication"
     },
     {
       "id": "entertainment"
@@ -3014,9 +2909,6 @@
       "id": "sailor"
     },
     {
-      "id": "driver"
-    },
-    {
       "id": "carpenter"
     },
     {
@@ -3069,12 +2961,6 @@
     },
     {
       "id": "quantumcomputing"
-    },
-    {
-      "id": "fluiddynamics"
-    },
-    {
-      "id": "particlephysics"
     },
     {
       "id": "publichealth"
@@ -3188,9 +3074,6 @@
       "id": "homeorganization"
     },
     {
-      "id": "cleaningschedules"
-    },
-    {
       "id": "plantcare"
     },
     {
@@ -3203,9 +3086,6 @@
       "id": "catcare"
     },
     {
-      "id": "parentingtips"
-    },
-    {
       "id": "babycare"
     },
     {
@@ -3213,9 +3093,6 @@
     },
     {
       "id": "birthdayplanning"
-    },
-    {
-      "id": "giftideas"
     },
     {
       "id": "flightbooking"
@@ -3233,9 +3110,6 @@
       "id": "exampreparation"
     },
     {
-      "id": "studyskills"
-    },
-    {
       "id": "memorytraining"
     },
     {
@@ -3245,28 +3119,16 @@
       "id": "publicspeaking"
     },
     {
-      "id": "communicationskills"
-    },
-    {
       "id": "conflictresolution"
     },
     {
       "id": "strengthtraining"
     },
     {
-      "id": "martialarts"
-    },
-    {
       "id": "firstaid"
     },
     {
-      "id": "emergencypreparedness"
-    },
-    {
       "id": "personalfinance"
-    },
-    {
-      "id": "investingbasics"
     },
     {
       "id": "taxplanning"
@@ -3311,7 +3173,7 @@
       "id": "selfimprovement"
     },
     {
-      "id": "relationships"
+      "id": "relationship"
     },
     {
       "id": "dating"
@@ -3704,7 +3566,7 @@
       "id": "internationalization"
     },
     {
-      "id": "subtitles"
+      "id": "subtitle"
     },
     {
       "id": "grammar"
@@ -4370,7 +4232,7 @@
       "id": "vulcanology"
     },
     {
-      "id": "allergies"
+      "id": "allergy"
     },
     {
       "id": "alzheimers"
@@ -4415,10 +4277,10 @@
       "id": "disability"
     },
     {
-      "id": "diseases"
+      "id": "disease"
     },
     {
-      "id": "disorders"
+      "id": "disorder"
     },
     {
       "id": "dosage"
@@ -4436,10 +4298,10 @@
       "id": "fever"
     },
     {
-      "id": "fractures"
+      "id": "fracture"
     },
     {
-      "id": "headaches"
+      "id": "headach"
     },
     {
       "id": "hearing"
@@ -4454,7 +4316,7 @@
       "id": "immunity"
     },
     {
-      "id": "infections"
+      "id": "infection"
     },
     {
       "id": "inflammation"
@@ -4463,7 +4325,7 @@
       "id": "influenza"
     },
     {
-      "id": "injuries"
+      "id": "injury"
     },
     {
       "id": "insomnia"
@@ -4475,7 +4337,7 @@
       "id": "liver"
     },
     {
-      "id": "lungs"
+      "id": "lung"
     },
     {
       "id": "malaria"
@@ -4523,7 +4385,7 @@
       "id": "screening"
     },
     {
-      "id": "seizures"
+      "id": "seizure"
     },
     {
       "id": "sleep"
@@ -4535,7 +4397,7 @@
       "id": "surgery"
     },
     {
-      "id": "symptoms"
+      "id": "symptom"
     },
     {
       "id": "therapy"
@@ -4550,16 +4412,16 @@
       "id": "tuberculosis"
     },
     {
-      "id": "tumors"
+      "id": "tumor"
     },
     {
-      "id": "vaccines"
+      "id": "vaccine"
     },
     {
-      "id": "vitamins"
+      "id": "vitamin"
     },
     {
-      "id": "wounds"
+      "id": "wound"
     },
     {
       "id": "piano"
@@ -4604,7 +4466,7 @@
       "id": "saxophone"
     },
     {
-      "id": "drums"
+      "id": "drum"
     },
     {
       "id": "percussion"
@@ -4685,106 +4547,103 @@
       "id": "harmonium"
     },
     {
-      "id": "dogs"
+      "id": "dog"
     },
     {
-      "id": "cats"
+      "id": "cat"
     },
     {
-      "id": "horses"
+      "id": "horse"
     },
     {
-      "id": "birds"
+      "id": "bird"
     },
     {
-      "id": "fish"
+      "id": "reptile"
     },
     {
-      "id": "reptiles"
+      "id": "amphibian"
     },
     {
-      "id": "amphibians"
+      "id": "insect"
     },
     {
-      "id": "insects"
+      "id": "butterfly"
     },
     {
-      "id": "butterflies"
+      "id": "bee"
     },
     {
-      "id": "bees"
+      "id": "ant"
     },
     {
-      "id": "ants"
+      "id": "spider"
     },
     {
-      "id": "spiders"
+      "id": "snake"
     },
     {
-      "id": "snakes"
+      "id": "lion"
     },
     {
-      "id": "lions"
+      "id": "tiger"
     },
     {
-      "id": "tigers"
+      "id": "elephant"
     },
     {
-      "id": "elephants"
+      "id": "giraffe"
     },
     {
-      "id": "giraffes"
+      "id": "zebra"
     },
     {
-      "id": "zebras"
+      "id": "monkey"
     },
     {
-      "id": "monkeys"
+      "id": "panda"
     },
     {
-      "id": "pandas"
+      "id": "koala"
     },
     {
-      "id": "koalas"
+      "id": "kangaroo"
     },
     {
-      "id": "kangaroos"
+      "id": "penguin"
     },
     {
-      "id": "penguins"
+      "id": "owl"
     },
     {
-      "id": "owls"
+      "id": "eagle"
     },
     {
-      "id": "eagles"
+      "id": "wolve"
     },
     {
-      "id": "wolves"
-    },
-    {
-      "id": "bears"
+      "id": "bear"
     },
     {
       "id": "deer"
     },
     {
-      "id": "rabbits"
+      "id": "rabbit"
     },
     {
-      "id": "turtles"
+      "id": "turtle"
     },
     {
-      "id": "frogs"
+      "id": "frog"
     },
     {
-      "id": "sharks"
+      "id": "shark"
     },
     {
-      "id": "whales"
+      "id": "whale"
     },
     {
-      "id": "dolphins"
+      "id": "dolphin"
     },
     {
       "id": "octopus"
@@ -4793,43 +4652,43 @@
       "id": "jellyfish"
     },
     {
-      "id": "corals"
+      "id": "coral"
     },
     {
-      "id": "flowers"
+      "id": "flower"
     },
     {
-      "id": "roses"
+      "id": "rose"
     },
     {
-      "id": "tulips"
+      "id": "tulip"
     },
     {
-      "id": "sunflowers"
+      "id": "sunflower"
     },
     {
-      "id": "orchids"
+      "id": "orchid"
     },
     {
       "id": "cacti"
     },
     {
-      "id": "mushrooms"
+      "id": "mushroom"
     },
     {
-      "id": "herbs"
+      "id": "herb"
     },
     {
-      "id": "spices"
+      "id": "spice"
     },
     {
-      "id": "vegetables"
+      "id": "vegetable"
     },
     {
-      "id": "fruits"
+      "id": "fruit"
     },
     {
-      "id": "grains"
+      "id": "grain"
     },
     {
       "id": "rice"
@@ -4841,52 +4700,52 @@
       "id": "corn"
     },
     {
-      "id": "potatoes"
+      "id": "potatoe"
     },
     {
-      "id": "tomatoes"
+      "id": "tomatoe"
     },
     {
-      "id": "onions"
+      "id": "onion"
     },
     {
       "id": "garlic"
     },
     {
-      "id": "peppers"
+      "id": "pepper"
     },
     {
-      "id": "cucumbers"
+      "id": "cucumber"
     },
     {
-      "id": "carrots"
+      "id": "carrot"
     },
     {
-      "id": "apples"
+      "id": "apple"
     },
     {
-      "id": "bananas"
+      "id": "banana"
     },
     {
-      "id": "oranges"
+      "id": "orange"
     },
     {
-      "id": "grapes"
+      "id": "grape"
     },
     {
-      "id": "strawberries"
+      "id": "strawberry"
     },
     {
-      "id": "lemons"
+      "id": "lemon"
     },
     {
-      "id": "mangoes"
+      "id": "mangoe"
     },
     {
-      "id": "pineapples"
+      "id": "pineapple"
     },
     {
-      "id": "avocados"
+      "id": "avocado"
     },
     {
       "id": "coffee"
@@ -4916,7 +4775,7 @@
       "id": "pizza"
     },
     {
-      "id": "burgers"
+      "id": "burger"
     },
     {
       "id": "sushi"
@@ -4925,16 +4784,16 @@
       "id": "kebab"
     },
     {
-      "id": "salads"
+      "id": "salad"
     },
     {
-      "id": "soups"
+      "id": "soup"
     },
     {
-      "id": "desserts"
+      "id": "dessert"
     },
     {
-      "id": "cakes"
+      "id": "cake"
     },
     {
       "id": "icecream"
@@ -4994,43 +4853,43 @@
       "id": "jewelry"
     },
     {
-      "id": "acquisitions"
+      "id": "acquisition"
     },
     {
-      "id": "affiliates"
+      "id": "affiliate"
     },
     {
-      "id": "agreements"
+      "id": "agreement"
     },
     {
-      "id": "assets"
+      "id": "asset"
     },
     {
-      "id": "auctions"
+      "id": "auction"
     },
     {
       "id": "bankruptcy"
     },
     {
-      "id": "bonds"
+      "id": "bond"
     },
     {
-      "id": "budgets"
+      "id": "budget"
     },
     {
       "id": "capital"
     },
     {
-      "id": "certificates"
+      "id": "certificate"
     },
     {
-      "id": "commissions"
+      "id": "commission"
     },
     {
-      "id": "commodities"
+      "id": "commodity"
     },
     {
-      "id": "companies"
+      "id": "company"
     },
     {
       "id": "competition"
@@ -5039,67 +4898,67 @@
       "id": "corporate"
     },
     {
-      "id": "costs"
+      "id": "cost"
     },
     {
       "id": "credit"
     },
     {
-      "id": "currencies"
+      "id": "currency"
     },
     {
       "id": "debt"
     },
     {
-      "id": "deficits"
+      "id": "deficit"
     },
     {
       "id": "demand"
     },
     {
-      "id": "deposits"
+      "id": "deposit"
     },
     {
-      "id": "derivatives"
+      "id": "derivative"
     },
     {
-      "id": "discounts"
+      "id": "discount"
     },
     {
-      "id": "dividends"
+      "id": "dividend"
     },
     {
-      "id": "employees"
+      "id": "employee"
     },
     {
-      "id": "employers"
+      "id": "employer"
     },
     {
-      "id": "enterprises"
+      "id": "enterprise"
     },
     {
-      "id": "equities"
+      "id": "equity"
     },
     {
       "id": "escrow"
     },
     {
-      "id": "estates"
+      "id": "estate"
     },
     {
-      "id": "exchanges"
+      "id": "exchange"
     },
     {
-      "id": "expenses"
+      "id": "expense"
     },
     {
-      "id": "exports"
+      "id": "export"
     },
     {
       "id": "fiscal"
     },
     {
-      "id": "franchises"
+      "id": "franchise"
     },
     {
       "id": "futures"
@@ -5108,7 +4967,7 @@
       "id": "governance"
     },
     {
-      "id": "grants"
+      "id": "grant"
     },
     {
       "id": "growth"
@@ -5117,7 +4976,7 @@
       "id": "hedging"
     },
     {
-      "id": "imports"
+      "id": "import"
     },
     {
       "id": "income"
@@ -5129,88 +4988,85 @@
       "id": "interest"
     },
     {
-      "id": "investments"
+      "id": "investment"
     },
     {
-      "id": "invoices"
+      "id": "invoice"
     },
     {
-      "id": "leases"
+      "id": "lease"
     },
     {
       "id": "lending"
     },
     {
-      "id": "liabilities"
+      "id": "liability"
     },
     {
-      "id": "liens"
+      "id": "lien"
     },
     {
       "id": "liquidity"
     },
     {
-      "id": "losses"
+      "id": "loss"
     },
     {
-      "id": "markets"
+      "id": "market"
     },
     {
-      "id": "mergers"
+      "id": "merger"
     },
     {
-      "id": "monopolies"
-    },
-    {
-      "id": "negotiations"
+      "id": "monopoly"
     },
     {
       "id": "options"
     },
     {
-      "id": "partnerships"
+      "id": "partnership"
     },
     {
-      "id": "pensions"
+      "id": "pension"
     },
     {
-      "id": "permits"
+      "id": "permit"
     },
     {
-      "id": "profits"
+      "id": "profit"
     },
     {
       "id": "property"
     },
     {
-      "id": "proposals"
+      "id": "proposal"
     },
     {
-      "id": "prospects"
+      "id": "prospect"
     },
     {
       "id": "purchasing"
     },
     {
-      "id": "quotas"
+      "id": "quota"
     },
     {
-      "id": "receipts"
+      "id": "receipt"
     },
     {
       "id": "recession"
     },
     {
-      "id": "refunds"
+      "id": "refund"
     },
     {
-      "id": "regulations"
+      "id": "regulation"
     },
     {
       "id": "rent"
     },
     {
-      "id": "resources"
+      "id": "resource"
     },
     {
       "id": "retirement"
@@ -5219,13 +5075,13 @@
       "id": "revenue"
     },
     {
-      "id": "risks"
+      "id": "risk"
     },
     {
-      "id": "royalties"
+      "id": "royalty"
     },
     {
-      "id": "salaries"
+      "id": "salary"
     },
     {
       "id": "savings"
@@ -5234,25 +5090,25 @@
       "id": "securities"
     },
     {
-      "id": "shareholders"
+      "id": "shareholder"
     },
     {
-      "id": "shares"
+      "id": "share"
     },
     {
-      "id": "subsidies"
+      "id": "subsidy"
     },
     {
       "id": "supply"
     },
     {
-      "id": "tariffs"
+      "id": "tariff"
     },
     {
-      "id": "tenders"
+      "id": "tender"
     },
     {
-      "id": "transactions"
+      "id": "transaction"
     },
     {
       "id": "treasury"
@@ -5261,7 +5117,7 @@
       "id": "unemployment"
     },
     {
-      "id": "unions"
+      "id": "union"
     },
     {
       "id": "valuation"
@@ -5270,7 +5126,7 @@
       "id": "venture"
     },
     {
-      "id": "wages"
+      "id": "wage"
     },
     {
       "id": "warranty"

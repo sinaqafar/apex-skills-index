@@ -1,6 +1,6 @@
 # emergency
 
-37 skill(s) in this category.
+38 skill(s) in this category.
 
 - [Agentic-Chatbot](https://github.com/AtikaAnjum/Agentic-Chatbot) — This is an intelligent safety chatbot designed to assist users in matters of personal safety and emergency guidance. It acts as a digital safety companion that  (`AtikaAnjum/Agentic-Chatbot`, ★0, UNKNOWN)
 - [break-glass](https://github.com/Arshadiqball/break-glass) — Checks that the end of emergency access is after the start. Use when writing a break-glass approval. (`Arshadiqball/break-glass`, ★0, MIT)
@@ -37,5 +37,6 @@
 - [upgrade-guard](https://github.com/jzOcb/upgrade-guard) — Safe OpenClaw upgrades with snapshot, pre-flight checks, controlled upgrade, post-verification, and emergency rollback. Never lose a working system to a bad upd (`jzOcb/upgrade-guard`, ★10, MIT)
 - [veripane](https://github.com/f8wco/veripane) — Windows computer-use agent: voice and screen control with dry-run safety, emergency stop, and audit logs. Python core + Rust engine. (`f8wco/veripane`, ★1, MIT)
 - [vintelaific](https://github.com/miozilla/vintelaific) — vintelaific :night_with_stars::traffic_light::ambulance: : AI Traffic Light # Kaggle Google Capstone Project # Computer Vision # CCTV Camera # Agentic AI (`miozilla/vintelaific`, ★0, UNKNOWN)
+- [voice-ai-agent-skills](https://github.com/saizul/voice-ai-agent-skills) — Agent Skills for building inbound voice AI receptionists that are safe to put on a real phone line: prompt review for disclosure, emergencies, handoff and over- (`saizul/voice-ai-agent-skills`, ★0, MIT)
 - [WindownComputerUse](https://github.com/JNX03/WindownComputerUse) — MCP server giving Claude (and other MCP clients) human-like control of Windows — virtual cursor, OCR, emergency stop, Electron manager. 64 tools. (`JNX03/WindownComputerUse`, ★1, MIT)
 - [your-next-lawyer](https://github.com/NachaFromMars/your-next-lawyer) — AI legal advisor v2.0 for Vietnamese law. 3-layer Citation Gate (verified/unverified/incorrect), Red Screen emergency triage, 14 legal personas, PII protection. (`NachaFromMars/your-next-lawyer`, ★2, NOASSERTION)

@@ -1,6 +1,6 @@
 # media
 
-16762 skill(s) in this category.
+16763 skill(s) in this category.
 
 - [-](https://github.com/kemakiko9566-design/-) — 抖音 IM 聊天气泡制作 Skill：官方规范、点九切线与正文布局、透明 PNG 预检，以及长短文本和深浅色预览。 (`kemakiko9566-design/-`, ★1, UNKNOWN)
 - [-deepseek-skills](https://github.com/jk241282/-deepseek-skills) — 给 Claude Code + DeepSeek 装上眼睛和耳朵：本地多模态 Skills 套装，支持图片识别/OCR（Ollama minicpm-v）和语音转文字（faster-whisper large-v3-turbo），纯本地运行无需云服务 (`jk241282/-deepseek-skills`, ★0, UNKNOWN)
@@ -12078,6 +12078,7 @@
 - [scrapall-agent-skills](https://github.com/scrapall/scrapall-agent-skills) — Scrapall agent skills: public social data from TikTok, Instagram, YouTube, Facebook, Reddit, X and more for Claude Code, Cursor, Codex and Hermes. Star = +20 fr (`scrapall/scrapall-agent-skills`, ★2, MIT)
 - [scrapbook-photo-collage-skill](https://github.com/ShaineDemo/scrapbook-photo-collage-skill) — Portable Agent Skill for tactile scrapbook photo collages with faithful multi-image source control. (`ShaineDemo/scrapbook-photo-collage-skill`, ★3, MIT)
 - [scrapeio-agent](https://github.com/xhoantran/scrapeio-agent) — Agent skills for social media research: influencer discovery, creator vetting, competitor audits, transcripts, comments, trends, ad libraries. MCP server for Ti (`xhoantran/scrapeio-agent`, ★71, MIT)
+- [scraping-pro](https://github.com/dominiquebah/scraping-pro) — Collecte web furtive et polie sous Tor : analyse, extraction par recette YAML, crawl borne et reprenable, medias, mode fantome (11 personas), fail-closed (`dominiquebah/scraping-pro`, ★1, MIT)
 - [scrapreel](https://github.com/Knowasiak/scrapreel) — Agent skill for Claude Code: make fast, maximalist vertical videos (Reels, TikTok, YouTube Shorts) from public-domain archive footage, collage and a glitch-effe (`Knowasiak/scrapreel`, ★1, MIT)
 - [screen-demo](https://github.com/gabrielebolognese/screen-demo) — Claude Code skill: turn a URL into a polished demo video and GIF. Claude plans the tour, a script records it in Chromium with a smooth cursor, typing and scroll (`gabrielebolognese/screen-demo`, ★0, MIT)
 - [screen-recording-auto-zoom](https://github.com/Jemma-code579/screen-recording-auto-zoom) — Agent skill: turn screen recordings into cursor-following auto-zoom videos (Screen Studio style) — cursor tracking, shot planning, per-frame camera, H.264 rende (`Jemma-code579/screen-recording-auto-zoom`, ★0, MIT)

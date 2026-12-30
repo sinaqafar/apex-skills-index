@@ -1,6 +1,6 @@
 # chrome
 
-920 skill(s) in this category.
+921 skill(s) in this category.
 
 - [.github](https://github.com/staticbox-co/.github) — StaticBox organization profile (`staticbox-co/.github`, ★0, UNKNOWN)
 - [1password-cookies](https://github.com/alreshi/1password-cookies) — Agent skill: store browser session cookies in 1Password, fetch with a service account, and inject into Chrome or Playwright. (`alreshi/1password-cookies`, ★0, MIT)
@@ -286,6 +286,7 @@
 - [claudepacer](https://github.com/tbaileyxi/claudepacer) — Stop driving Claude without a speedometer. See your live token burn rate and weekly budget in a Chrome side panel — right beside claude.ai. (`tbaileyxi/claudepacer`, ★1, NOASSERTION)
 - [ClaudeSkill-ChromeMCP-SameProfile](https://github.com/monudelhi1995/ClaudeSkill-ChromeMCP-SameProfile) — Claude Code skill: drive your everyday logged-in Chrome via chrome-devtools MCP, with Chrome's "Allow remote debugging?" prompt clicked automatically. (`monudelhi1995/ClaudeSkill-ChromeMCP-SameProfile`, ★0, MIT)
 - [clawd-mv-macos](https://github.com/baocaixiaozhu-arch/clawd-mv-macos) — macOS-friendly fork of the clawd-mv skill: turns a song into a hand-drawn p5.brush animated MV. Cross-platform headless renderer + the gotchas from a real 3-min (`baocaixiaozhu-arch/clawd-mv-macos`, ★0, MIT)
+- [cleanup-chromes](https://github.com/Rayan-and-beyond/cleanup-chromes) — Reclaim GBs of disk space on macOS from Playwright/Puppeteer/Cypress/Selenium test-browser caches and macOS code_sign_clone leaks. (`Rayan-and-beyond/cleanup-chromes`, ★3, MIT)
 - [clickgravity](https://github.com/xbelkin/clickgravity) — ClickGravity — Zero-dependency, zero-debugger MCP server & browser extension (Chrome, Opera, Brave, Edge, Firefox) with AI cursor, Dynamic Notch HUD, Set-of-Mar (`xbelkin/clickgravity`, ★1, MIT)
 - [cloudtracer](https://github.com/timothyjordan/cloudtracer) — Scan a website and identify all the cloud providers it uses including domain registration, DNS, CDN, hosting, SSL/TLS, email, and third-party services. (`timothyjordan/cloudtracer`, ★4, Apache-2.0)
 - [cn-rent-skill](https://github.com/AsterZephyr/cn-rent-skill) — Read-only Chinese rental search AI Skill, zero-dependency TypeScript CLI, and minimal open-source Chrome/Edge extension (Ziroom, Wellcee, Douban groups) (`AsterZephyr/cn-rent-skill`, ★0, MIT)

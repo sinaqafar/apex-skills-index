@@ -1,6 +1,6 @@
 # localization
 
-435 skill(s) in this category.
+436 skill(s) in this category.
 
 - [-localization-skill](https://github.com/ilariaislwj-lang/-localization-skill) — Marketing transcreation skill for Claude (`ilariaislwj-lang/-localization-skill`, ★1, UNKNOWN)
 - [a-skill-github-project-release](https://github.com/huaaorain/a-skill-github-project-release) — A Codex skill for publishing GitHub projects with release-only assets, multilingual READMEs, and collapsible localized release notes. (`huaaorain/a-skill-github-project-release`, ★3, NOASSERTION)
@@ -205,6 +205,7 @@
 - [larker](https://github.com/qiadastrachen-bit/larker) — AI-driven desktop automation agent with VLM-powered visual UI understanding and dual-track localization (OpenCV + VLM). (`qiadastrachen-bit/larker`, ★2, UNKNOWN)
 - [latex-paper-zh](https://github.com/stellasuc/latex-paper-zh) — Codex skill for translating English LaTeX paper projects into Chinese with figure localization and PDF QA (`stellasuc/latex-paper-zh`, ★0, MIT)
 - [launchfit-ai](https://github.com/JuneYaooo/launchfit-ai) — Agent Skill for cross-border product launch readiness: admission checks, target-market benchmarks, localization, documents, labels, pricing, logistics, and reme (`JuneYaooo/launchfit-ai`, ★13, NOASSERTION)
+- [lazy-aso-skills](https://github.com/dyuven123/lazy-aso-skills) — One ASO skill built on measured data: 82,926 new apps, 350,712 App Store searches, 87 countries. Naming, keywords, metadata, localizations. For Claude Code, Cur (`dyuven123/lazy-aso-skills`, ★2, MIT)
 - [lingua-ludi](https://github.com/khadgar1/lingua-ludi) — A free skill for AI agents to translate a video game into a language it will never officially get. The AI does the volume, you make the choices. (`khadgar1/lingua-ludi`, ★1, MIT)
 - [lipi-skill](https://github.com/not-krishna/lipi-skill) — Indian localisation skill for Claude Code and AI agents, with a GitHub Action. Audit and localise apps for every Indian state and language: Hindi, Malayalam, Ta (`not-krishna/lipi-skill`, ★0, MIT)
 - [llm-translation-localization-memory](https://github.com/vbc-official/llm-translation-localization-memory) — Glossary-Locked Neural Translation and Localization Workflows | Quy trình dịch thuật và bản địa hóa khóa thuật ngữ với bộ nhớ dịch - Thực thi dịch thuật LLM và  (`vbc-official/llm-translation-localization-memory`, ★0, MIT)

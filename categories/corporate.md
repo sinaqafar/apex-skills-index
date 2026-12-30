@@ -1,6 +1,6 @@
 # corporate
 
-150 skill(s) in this category.
+151 skill(s) in this category.
 
 - [10xProductivity](https://github.com/ZhixiangLuo/10xProductivity) — Personal AI assistant for work inside corporate constraints, built on coding agents and the tools, sessions, and permissions you already have. (`ZhixiangLuo/10xProductivity`, ★479, MIT)
 - [agent-pack](https://github.com/jnnmia/agent-pack) — The Corporate Severance AI Survival Kit: One-click package & restore your Agent rules, skills, and MCP configs. (`jnnmia/agent-pack`, ★0, MIT)
@@ -13,6 +13,7 @@
 - [atempacer-skill](https://github.com/Rubwara93/atempacer-skill) — Skill für Claude Code und Codex: Atempacer im Corporate Design einer Firma bauen – eine HTML-Datei, Homescreen-Icon, offline. (`Rubwara93/atempacer-skill`, ★0, MIT)
 - [atlassian-browser-skills](https://github.com/baekchangjoon/atlassian-browser-skills) — Read/write Jira & Confluence from an LLM agent via your already-logged-in local browser (Safari/Chrome/Edge) — no API token, no MCP. For when corporate security (`baekchangjoon/atlassian-browser-skills`, ★0, MIT)
 - [atrium-tablinum](https://github.com/behringer24/atrium-tablinum) — Atrium Tablinum – a central AI knowledge store and searchable wiki for company knowledge, processes and documentation, plus a shared skill repository for AI ass (`behringer24/atrium-tablinum`, ★1, NOASSERTION)
+- [aussieOS](https://github.com/aussieOS/aussieOS) — Hall of Mirrors — free Claude Skill. See how VC, angels, government, grants, accelerators & corporates each read the same startup differently. (`aussieOS/aussieOS`, ★0, UNKNOWN)
 - [awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) — 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product (`w95/awesome-claude-corporate-skills`, ★396, MIT)
 - [bank-file](https://github.com/boomahora/bank-file) — A bank relationship context layer for corporate treasury. Turns fee schedules, facility agreements, emails and meeting notes into a record where every row carri (`boomahora/bank-file`, ★0, MIT)
 - [boardroom-xlsx](https://github.com/alvarovillasclaras/boardroom-xlsx) — Calm, corporate design for Excel workbooks: a Claude plugin that audits spreadsheet slop and restyles a copy in a muted navy or greyscale style. (`alvarovillasclaras/boardroom-xlsx`, ★0, MIT)

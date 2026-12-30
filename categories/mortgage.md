@@ -1,0 +1,18 @@
+# mortgage
+
+14 skill(s) in this category.
+
+- [agencydesk-skills-title-escrow](https://github.com/LandrewConsulting/agencydesk-skills-title-escrow) — AgencyDesk Skills by L&M Consulting — clerical AI agent skill sample for small businesses and industries. Full packs at landmconsultinginc.com/ai-skills (`LandrewConsulting/agencydesk-skills-title-escrow`, ★0, MIT)
+- [agent-skill](https://github.com/gettradeping/agent-skill) — Lead generation by Tradeping: agent skill for Claude and other AI agents. Lead generation for roofing, HVAC, real estate and mortgage: B2B leads with a verified (`gettradeping/agent-skill`, ★0, MIT)
+- [doc-chaser](https://github.com/TryApraxo/doc-chaser) — Doc Chaser by Apraxo: Claude plugin for client document requests, reminders and compliance paperwork (`TryApraxo/doc-chaser`, ★0, MIT)
+- [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules) — Dubai purchase, mortgage and rent rules as data, each with its official source: DLD fees, CBUAE loan-to-value caps, Decree 43/2013 rent increases, Ejari, Golden (`taza-ae/dubai-property-rules`, ★0, NOASSERTION)
+- [dubai-property-skills](https://github.com/taza-ae/dubai-property-skills) — Agent skills that answer Dubai home purchase and rent questions from cited official rules: DLD fees, mortgage caps, rent increase, notices, move-in costs. By Ta (`taza-ae/dubai-property-skills`, ★0, NOASSERTION)
+- [israeli-mortgage-analysis](https://github.com/OrrZwebner/israeli-mortgage-analysis) — Claude plugin: analyze Israeli mortgages from bank payoff statements and produce a Hebrew refinancing analysis report (Markdown + RTL PDF) (`OrrZwebner/israeli-mortgage-analysis`, ★0, MIT)
+- [mashkanta-buddy-mcp](https://github.com/omricarmel/mashkanta-buddy-mcp) — Official MCP server configuration and AI Agent Skill (SKILL.md) for Mashkanta-Buddy (משכנתא באדי) — Israeli mortgage statistics vs. Bank of Israel series and in (`omricarmel/mashkanta-buddy-mcp`, ★0, MIT)
+- [mortagate](https://github.com/Allura-Ecosystem/mortagate) — Microsoft Copilot Cowork skills for governed mortgage evidence review and audit-packet drafting (`Allura-Ecosystem/mortagate`, ★0, UNKNOWN)
+- [mortgage-assessment-agent](https://github.com/alperenerol/mortgage-assessment-agent) — Mortgage case pre-assessment agent: ReAct agent, RAG over operational policy, custom MCP case service, traced and evaluated in LangSmith. (`alperenerol/mortgage-assessment-agent`, ★0, UNKNOWN)
+- [mortgage-comparison](https://github.com/lugasrmdhn/mortgage-comparison) — [toolkit] (`lugasrmdhn/mortgage-comparison`, ★0, UNKNOWN)
+- [mortgage-social-media-skills](https://github.com/sergebulaev/mortgage-social-media-skills) — Claude skills for mortgage broker social media and loan officer marketing: weekly rate posts from the Freddie Mac survey, Reg Z, NMLS and Equal Housing check, r (`sergebulaev/mortgage-social-media-skills`, ★1, MIT)
+- [mortgage-underwriting-agent](https://github.com/matinsaedi/mortgage-underwriting-agent) — LangGraph AI agent that evaluates mortgage applications against Fannie Mae guidelines using RAG and financial calculation tools. (`matinsaedi/mortgage-underwriting-agent`, ★0, UNKNOWN)
+- [property-deep-dive](https://github.com/soreavis/property-deep-dive) — Pre-purchase property due-diligence across 126 countries × 41 user-invocable sections + 4 cross-cutting layers — tax, risks, yield, visa, mortgage, schools, sca (`soreavis/property-deep-dive`, ★4, MIT)
+- [roi-fyi-agents](https://github.com/Electric-Goat-Media/roi-fyi-agents) — Connect AI agents to ROI.fyi's 114 free financial calculators: remote MCP server, agent skill, Claude plugin and Gemini CLI extension. (`Electric-Goat-Media/roi-fyi-agents`, ★0, MIT)

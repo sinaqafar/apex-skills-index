@@ -1,6 +1,6 @@
 # vision
 
-808 skill(s) in this category.
+810 skill(s) in this category.
 
 - [-deepseek-skills](https://github.com/jk241282/-deepseek-skills) — 给 Claude Code + DeepSeek 装上眼睛和耳朵：本地多模态 Skills 套装，支持图片识别/OCR（Ollama minicpm-v）和语音转文字（faster-whisper large-v3-turbo），纯本地运行无需云服务 (`jk241282/-deepseek-skills`, ★0, UNKNOWN)
 - [100-AI-Machine-learning-Deep-learning-Computer-vision-NLP](https://github.com/darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP) — 100+ AI Machine learning Deep learning Computer vision NLP Projects with code (`darkdevil3610/100-AI-Machine-learning-Deep-learning-Computer-vision-NLP`, ★451, UNKNOWN)
@@ -87,6 +87,7 @@
 - [ariadne-product-discovery](https://github.com/jbalint/ariadne-product-discovery) — The thread through the labyrinth of your product vision — a three-stage product-discovery front-end for AI coding agents. (`jbalint/ariadne-product-discovery`, ★0, MIT)
 - [aristotle-perspective](https://github.com/tizzy916/aristotle-perspective) — Aristotle (Ἀριστοτέλης, -384 to -322) multi-perspective Claude Skill — analytical lens with 4 reception lineages (Scholastic-Aquinas / Arabic-Avicenna / Heidegg (`tizzy916/aristotle-perspective`, ★1, UNKNOWN)
 - [arknights-stronghold-protocol-toolkit](https://github.com/CuteFu/arknights-stronghold-protocol-toolkit) — 明日方舟「卫戍协议」单人模拟工具包 · 让 AI 自主选策略、经营商店、部署干员并复盘对局。支持极速模拟与标准模拟，提供本地 MCP 服务、Codex Skill 和 DeepSeek 运行器。 (`CuteFu/arknights-stronghold-protocol-toolkit`, ★1, MIT)
+- [ashborn-agent](https://github.com/blackeagle686/ashborn-agent) — Ashborn is a state-of-the-art autonomous developer environment designed to manifest complex visions into production-ready code. Built on the high-performance Ph (`blackeagle686/ashborn-agent`, ★2, MIT)
 - [astra-lie-detector](https://github.com/beyondtahir/astra-lie-detector) — Astra Lie Detector by Beyond Tahir is a face and voice analysis skill for GPT-6.3 Astra in Codex and ChatGPT Work. Review pitch, pauses, expressions and words. (`beyondtahir/astra-lie-detector`, ★22, NOASSERTION)
 - [audio4films](https://github.com/4TheDoctor/audio4films) — Put the dub from one release onto the video of a better one: multi-point audio sync, lossless mux that keeps Dolby Vision/HDR10+, verification, Stremio streamin (`4TheDoctor/audio4films`, ★0, MIT)
 - [augment-open-gateway](https://github.com/Orderosteoglossiformeslineitem518/augment-open-gateway) — Provide a high-performance API gateway with token management, load balancing, user control, and seamless AI service integration. (`Orderosteoglossiformeslineitem518/augment-open-gateway`, ★1, UNKNOWN)
@@ -194,6 +195,7 @@
 - [DeepseekComputerUse](https://github.com/CaptainIgl00/DeepseekComputerUse) — Langchain Agent that can interact with a desktop environment in a secure container. (`CaptainIgl00/DeepseekComputerUse`, ★4, UNKNOWN)
 - [DelphiAnthropic](https://github.com/MaxiDonkey/DelphiAnthropic) — The Anthropic API wrapper for Delphi leverages cutting-edge models, including Anthropic's advanced Claude series, to deliver powerful features for chat interact (`MaxiDonkey/DelphiAnthropic`, ★64, MIT)
 - [DelphiGenAI](https://github.com/MaxiDonkey/DelphiGenAI) — The GenAI API wrapper for Delphi seamlessly integrates OpenAI’s latest models (gpt-5 serie), delivering robust support for agent chats/responses, text generatio (`MaxiDonkey/DelphiGenAI`, ★91, MIT)
+- [Derick-Portfolio](https://github.com/OGENDI/Derick-Portfolio) — This repo mainly focuses on Derick's portfolio, it covers his skills, projects done and aims and visions. (`OGENDI/Derick-Portfolio`, ★0, UNKNOWN)
 - [describe-image-skill](https://github.com/foorgange/describe-image-skill) — Enable vision‑incapable models to also "understand" images. (`foorgange/describe-image-skill`, ★2, MIT)
 - [design-dna](https://github.com/OzyAcc/design-dna) — Reverse-engineer a visual design into evidence and an editable model, then adapt it without drift. Claude Code skill + deterministic measurement, rendering and  (`OzyAcc/design-dna`, ★1, MIT)
 - [Deskwisp-windows](https://github.com/Ossamahendi21/Deskwisp-windows) — AI employees that run your back office, on Windows. A team of AI agents for your small business. Each one works on its own computer, with its own email and memo (`Ossamahendi21/Deskwisp-windows`, ★0, UNKNOWN)

@@ -1,6 +1,6 @@
 # java
 
-957 skill(s) in this category.
+958 skill(s) in this category.
 
 - [.github](https://github.com/Cursor-2026/.github) — f you are looking for Cursor download, Download Cursor, Cursor for Windows, or Cursor AI download, the Windows desktop application provides a dedicated environm (`Cursor-2026/.github`, ★0, UNKNOWN)
 - [8-Puzzle](https://github.com/Mishors/8-Puzzle) — The program is implemented in Java to solve 8-Puzzle using Informed and Uninformed Search Algorithms like (BFS, DFS & A*). The solver is supported with nice GUI (`Mishors/8-Puzzle`, ★1, UNKNOWN)
@@ -556,6 +556,7 @@
 - [langchain4j-ai-assistant](https://github.com/jonykchen/langchain4j-ai-assistant) — 🤖 A production-ready AI assistant platform with multi-model load balancing, automatic failover, and complete observability (`jonykchen/langchain4j-ai-assistant`, ★1, MIT)
 - [langchat](https://github.com/LangChat/langchat) — LangChat 是Java&LangChain4j生态的开源 AI Agent 应用平台，支持多模型、Agent、知识库 RAG、Skills、MCP 与智能问数。 (`LangChat/langchat`, ★1393, Apache-2.0)
 - [LanguageTeacherAIAgent2025](https://github.com/Macieksep/LanguageTeacherAIAgent2025) — AI Agent Language Teacher - Microsoft Hackathon 2025 (`Macieksep/LanguageTeacherAIAgent2025`, ★1, UNKNOWN)
+- [layrr](https://github.com/narnia-sh/layrr) — A browser coding agent interface for selecting elements and sending instructions directly to Claude Code. (`narnia-sh/layrr`, ★267, MIT)
 - [leetcode-patterns-java](https://github.com/elchibek5/leetcode-patterns-java) — 300 LeetCode and Codeforces solutions grouped by technique, each with its key idea and time/space complexity. Includes a hints-first coach skill for Claude Code (`elchibek5/leetcode-patterns-java`, ★2, MIT)
 - [legacy-impact-audit](https://github.com/SheldonLC/legacy-impact-audit) — legacy-impact-audit is a Coding Agent skill and deterministic helper toolkit for low-token impact analysis in legacy Java/Other Lang or mixed enterprise reposit (`SheldonLC/legacy-impact-audit`, ★1, MIT)
 - [legacy-migration-navigator](https://github.com/raj-mad/legacy-migration-navigator) — Open-source MCP server and skill that analyzes legacy codebases and drafts microservice requirements and stories. (`raj-mad/legacy-migration-navigator`, ★0, MIT)

@@ -1,6 +1,6 @@
 # storage
 
-429 skill(s) in this category.
+430 skill(s) in this category.
 
 - [.github](https://github.com/video-db/.github) — Repo for public github profile. (`video-db/.github`, ★0, UNKNOWN)
 - [_red_queen](https://github.com/Strawbrryvape/_red_queen) — Red Queen v2 is a multi-agent orchestration backend powering the Red Queen Council. It features a robust consensus engine, vector mesh, and node bridge to seaml (`Strawbrryvape/_red_queen`, ★1, UNKNOWN)
@@ -129,6 +129,7 @@
 - [disk-detox](https://github.com/tilakoli/disk-detox) — Disk Detox: a Claude skill that safely frees up disk space on macOS, Windows and Linux (`tilakoli/disk-detox`, ★0, MIT)
 - [DiskSense](https://github.com/Nyaecho/DiskSense) — 便携式 AI 磁盘文件管理器 —— LLM Agent 驱动的磁盘分析/清理/回滚 CLI（Agent Skill 包，npm: disk-sense） (`Nyaecho/DiskSense`, ★1, MIT)
 - [diskzap](https://github.com/longwind48/diskzap) — Agent skill, Rust CLI and herdr plugin that reclaims GBs of regenerable package caches, build artifacts and Docker cruft. Gated deletion from an explicit catalo (`longwind48/diskzap`, ★1, MIT)
+- [django-modernize](https://github.com/InzGIBA/django-modernize) — Modernize Django projects with version-accurate idioms across Django 3.2 – 6.1 (removed settings, imports and template tags; async ORM, STORAGES, CSP, tasks): o (`InzGIBA/django-modernize`, ★0, Apache-2.0)
 - [dollhouse](https://github.com/ssskay/dollhouse) — A clickable 3D map of your storage unit, closet or garage, built by describing it to an AI. No tape measure. (`ssskay/dollhouse`, ★1, MIT)
 - [douyin-agent-workflow-kit](https://github.com/Finn763/douyin-agent-workflow-kit) — Agent-agnostic Douyin note auto-publishing workflow: 5 agents x 8 stages, industry-configurable profiles, hotspot re-verification, zero credential storage. Work (`Finn763/douyin-agent-workflow-kit`, ★0, MIT)
 - [drivekeeper](https://github.com/linad3d/drivekeeper) — DriveKeeper (C盘清理大师) — free your Windows C: drive and keep it free. Cleaners delete and the space returns in ~2 weeks (measured 0.87 GB/day); DriveKeeper reloca (`linad3d/drivekeeper`, ★5, MIT)

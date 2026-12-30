@@ -246,7 +246,13 @@ def build_categories() -> list[str]:
         if "-" in cat or "/" in cat or cat in seen or is_compound(cat):
             continue
         seen.append(cat)
-    return seen
+    from classify import canonical_category
+    canonical: list[str] = []
+    for cat in seen + ["app", "agent", "skill"]:
+        canon = canonical_category(cat)
+        if canon and canon not in canonical:
+            canonical.append(canon)
+    return canonical
 
 
 def main() -> None:

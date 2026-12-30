@@ -1,6 +1,6 @@
 # finance
 
-1198 skill(s) in this category.
+1204 skill(s) in this category.
 
 - [-Day-1-30-10-000-](https://github.com/krithika1608/-Day-1-30-10-000-) — An interactive Gen Z budget simulator with financial decision modeling built using Claude. (`krithika1608/-Day-1-30-10-000-`, ★0, UNKNOWN)
 - [0xarchive-quant](https://github.com/0xArchiveIO/0xarchive-quant) — Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test any idea: a deterministic Rust backtester, a trial ledger, a sealed hol (`0xArchiveIO/0xarchive-quant`, ★111, MIT)
@@ -300,6 +300,7 @@
 - [CodexKit](https://github.com/hoavdc/CodexKit) — A Codex-first starter repo with installable skills, templates, and workspace kits for engineering, project management, finance, legal, HR, operations, strategy, (`hoavdc/CodexKit`, ★27, MIT)
 - [Cofinance](https://github.com/creosB/Cofinance) — The Autonomous Investment Committee: A Multi-Agent System for Hybrid Asset Analysis & Interactive Visualization. (`creosB/Cofinance`, ★2, UNKNOWN)
 - [coil-board-skill](https://github.com/coiltrade/coil-board-skill) — Agent Skill: give an AI agent a top-down US stock market read — regime verdict (risk-on or stand down), ranked leaders, and per-name opportunity/entry/hold scor (`coiltrade/coil-board-skill`, ★0, MIT)
+- [collectivite-territoriale](https://github.com/brissonjo-sudo/collectivite-territoriale) — Plugin Claude Code et Codex pour les collectivités territoriales françaises : police municipale, RH, DPO, finances locales et recherche juridique sourcée. (`brissonjo-sudo/collectivite-territoriale`, ★5, EUPL-1.2)
 - [company-analyst](https://github.com/Kevin-XXX/company-analyst) — A skill that turns any company name into a structured fundamental analysis report — financial health, valuation, market sentiment, and a composite signal scorec (`Kevin-XXX/company-analyst`, ★2, UNKNOWN)
 - [company-research](https://github.com/eben0712/company-research) — Generate in-depth research reports on listed companies — covering business models, competitive moats, financial trends, and risk analysis. Exports to Markdown a (`eben0712/company-research`, ★1, UNKNOWN)
 - [compound-interest-calculator](https://github.com/arghhub666/compound-interest-calculator) — AI-agent skill: calculate compound interest growth, yearly balances and the deposit needed for a savings target. (`arghhub666/compound-interest-calculator`, ★0, UNKNOWN)
@@ -564,6 +565,7 @@
 - [FlowDesktop](https://github.com/whereq/FlowDesktop) — A self-hostable AI stock-analysis desk — NOVA chat, 34 tools, agent schedules, proactive insights and paper trading. Market data via the whereq.cloud Data API.  (`whereq/FlowDesktop`, ★1, MIT)
 - [fn2-skill](https://github.com/fn2ai/fn2-skill) — Ask FN2 AI anything about public markets from Claude Code, Codex, or Pi, then put the good questions on a schedule. Dependency-free Python skill. (`fn2ai/fn2-skill`, ★2, MIT)
 - [fomo-kernel](https://github.com/atomchung/fomo-kernel) — Weigh a trade against your own notes and your recorded book before you make it — or review the trades you already made into one behavioral card. Local, determin (`atomchung/fomo-kernel`, ★10, MIT)
+- [fondateur-ci](https://github.com/lexiftai/fondateur-ci) — Onze skills Claude pour tester une activité avant de la lancer en Côte d'Ivoire : conseil, concurrents, panel de 100 acheteurs, prix, offre, finances en FCFA, m (`lexiftai/fondateur-ci`, ★0, MIT)
 - [forced-holding-screen](https://github.com/mikepesh/forced-holding-screen) — Claude skill: find where your index funds would force you to hold a stock (e.g. SpaceX/Anthropic/OpenAI IPOs) and what clean equivalents to swap to. (`mikepesh/forced-holding-screen`, ★0, MIT)
 - [forecast-earnings-with-calibration](https://github.com/KeemoZ-lab/forecast-earnings-with-calibration) — Point-in-time probabilistic earnings forecasts with leakage controls, immutable snapshots, calibration scoring, and Chinese documentation (`KeemoZ-lab/forecast-earnings-with-calibration`, ★0, UNKNOWN)
 - [founder-skills](https://github.com/Lemma-for-Startups/founder-skills) — Four skills for lean AI startup founders: month-end close, investor update, seed data room, board deck. Drafts for human review. (`Lemma-for-Startups/founder-skills`, ★0, MIT)
@@ -593,6 +595,7 @@
 - [gevolve](https://github.com/ed20922/gevolve) — AlphaEvolve-style program evolution as a Claude Code skill, built for noisy evaluators: error margins, frozen judge, pre-registered threshold and a sealed test  (`ed20922/gevolve`, ★0, MIT)
 - [gewu](https://github.com/Young-1231/gewu) — 格物 Gewu — A股优先的金融研究多智能体框架：LangGraph 分析师团队+多空辩论+数字溯源审计+防泄漏 Point-in-Time 评测（OpenAI 兼容 API，默认 DeepSeek） (`Young-1231/gewu`, ★0, Apache-2.0)
 - [global-finance-intelligence](https://github.com/prasannasimpkin861-star/global-finance-intelligence) — Codex skill for collecting, verifying, deduplicating, clustering, and ranking global financial news. (`prasannasimpkin861-star/global-finance-intelligence`, ★1, MIT)
+- [goddowin.netlify.app](https://github.com/GoddowinGroupe/goddowin.netlify.app) — Goddowin Groupe (`GoddowinGroupe/goddowin.netlify.app`, ★0, UNKNOWN)
 - [gold-advisor](https://github.com/xiaciyiding24/gold-advisor) — 黄金投资 分析顾问｜200 年历史数据、八类因子 × 四模型集成，多资产多周期输出概率区间、目标价与可追溯回测，16 个 MCP 工具。Gold Advisor: eight factor families and a four-model ensemble over 200 years of history, ret (`xiaciyiding24/gold-advisor`, ★1, MIT)
 - [Gold-Macro-Intelligence](https://github.com/skynet518/Gold-Macro-Intelligence) — Gold drawdowns, US real yields, CFTC positioning & official reserves · 黄金宏观量化研究 · Agent Skill + Python CLI (`skynet518/Gold-Macro-Intelligence`, ★2, MIT)
 - [goldcut](https://github.com/bopii6/goldcut) — 金剪 goldcut — 华尔街式财经/科技解读短片 Agent 技能包（基于 HeyChengC/wallstreet-explainer 改名副本） (`bopii6/goldcut`, ★0, NOASSERTION)
@@ -761,6 +764,7 @@
 - [mj-scientific-intelligence-ai](https://github.com/MJ-Tech-Nexus/mj-scientific-intelligence-ai) — Claude Code plugin for scientific instrumentation businesses: 100 skills, 17 AI agents and 16 capability groups for instrument service, sales, AMC contracts, te (`MJ-Tech-Nexus/mj-scientific-intelligence-ai`, ★0, MIT)
 - [mmtickerlab](https://github.com/Fize/mmtickerlab) — 面向二级市场的投研量化与模拟交易 Agent 技能组。支持全流程 SOP 路由、多 Agent 并行投研、量化风控与内置交互式看盘看板。 (`Fize/mmtickerlab`, ★5, MIT)
 - [mochikabu](https://github.com/Siyuan-chat/mochikabu) — AI agent skill for Japanese employee stock ownership plans (社員持株会): DCF valuation, peer comparison, incentives, contribution planning, and concentration risk. (`Siyuan-chat/mochikabu`, ★0, MIT)
+- [modeling-startup-finances](https://github.com/waterdolphinkiller/modeling-startup-finances) — Deterministic AI Agent Skill & 3-Statement Excel Compiler for startup financial modeling (6-archetype FDD audit + multi-stream flywheel sandbox, $0.00 BS verifi (`waterdolphinkiller/modeling-startup-finances`, ★1, MIT)
 - [modularity](https://github.com/ardellashuddery616/modularity) — Design and analyze modular software systems with Balanced Coupling to reduce technical debt and improve architecture (`ardellashuddery616/modularity`, ★0, NOASSERTION)
 - [moedux-financas-br](https://github.com/jhonnysabino/moedux-financas-br) — Skill para agentes de IA: finanças do trabalhador brasileiro (13º, férias, rescisão, INSS, IRPF, FGTS) com as calculadoras públicas do Moedux — sem cadastro e s (`jhonnysabino/moedux-financas-br`, ★0, MIT)
 - [monetary-finance-rates](https://github.com/juice-butterfly/monetary-finance-rates) — 货币金融学 · 利率传导诊断台：把课程知识蒸馏成可复用的分析底座，配一个单文件交互应用 (`juice-butterfly/monetary-finance-rates`, ★0, UNKNOWN)
@@ -868,6 +872,7 @@
 - [pizzly](https://github.com/louisbrulenaudet/pizzly) — Pizzly, financial market analysis combining technical indicators with LLMs, featuring real-time data processing and AI-powered market insights ⚡️ (`louisbrulenaudet/pizzly`, ★15, Apache-2.0)
 - [plumb-skill](https://github.com/louiscada/plumb-skill) — A free Claude skill that grades your personal finances A–F, tracks your net worth with quick check-ins, and creates a professional financial health report. (`louiscada/plumb-skill`, ★0, Apache-2.0)
 - [pm-ai-skills-framework](https://github.com/navoditk/pm-ai-skills-framework) — Governance for agent skills on NVIDIA SkillEvaluator: ownership, duplicate detection, finance graders, and risk-tiered certification, with a free SkillEvaluator (`navoditk/pm-ai-skills-framework`, ★0, MIT)
+- [poka-ce](https://github.com/Droll-velvetosier3319/poka-ce) — Manage your personal finances offline with Poka CE, a simple, open-source Flutter app that keeps your data yours. (`Droll-velvetosier3319/poka-ce`, ★0, UNKNOWN)
 - [POLARIS](https://github.com/Rishet11/POLARIS) — FSM-governed multi-agent system for loan origination and factoring operations (`Rishet11/POLARIS`, ★0, UNKNOWN)
 - [polymarket-checks](https://github.com/millibook/polymarket-checks) — Catch wrong historical fees, Chainlink TWAP flips, V1/V2 token inversions, and 1s look-ahead leaks in Polymarket backtests — 0-dep CLI, Python lib, <500-token A (`millibook/polymarket-checks`, ★11, MIT)
 - [portfolio-mcp-skills](https://github.com/fillfolio/portfolio-mcp-skills) — Read-only AI skills for Fillfolio portfolios, holdings, cash, bank spending and budgets. (`fillfolio/portfolio-mcp-skills`, ★0, MIT)
@@ -1017,6 +1022,7 @@
 - [smartplanly-finance-skills](https://github.com/aleksey-ryzhkov/smartplanly-finance-skills) — Five finance skills for Claude: journal entries, debt payoff, freelance rates, founder time and household budgets. With practice files and known results. (`aleksey-ryzhkov/smartplanly-finance-skills`, ★0, MIT)
 - [smb-acquisition-diligence](https://github.com/bigjoecoding/smb-acquisition-diligence) — Claude Code skill for small-business acquisition due diligence — SDE normalization, valuation sanity checks, red flags, and a phased diligence checklist. (`bigjoecoding/smb-acquisition-diligence`, ★2, UNKNOWN)
 - [snowball-cli](https://github.com/baixianger/snowball-cli) — Xueqiu (雪球) stock data CLI for AI agents — 30 commands for A-shares, HK, US stocks & funds (`baixianger/snowball-cli`, ★26, UNKNOWN)
+- [solo-skills](https://github.com/ORBWEVA/solo-skills) — Solopreneur business toolkit — 15 commands for running a one-person company. Strategy, sales, operations, finances. Claude Code skill. (`ORBWEVA/solo-skills`, ★0, NOASSERTION)
 - [spectra-ai](https://github.com/perspectivefi/spectra-ai) — Spectra for AI agents: Claude Code and Codex plugin, skills, and the remote MCP server at mcp.spectra.finance (`perspectivefi/spectra-ai`, ★0, MIT)
 - [sPEG-compound-solvency-model](https://github.com/Aungkyawdna/sPEG-compound-solvency-model) — sPEG Framework 2026: AI-Powered Scarcity-Adjusted Equity Valuation Tool – GitHub (`Aungkyawdna/sPEG-compound-solvency-model`, ★0, UNKNOWN)
 - [sPEG-framework](https://github.com/Trailgenic/sPEG-framework) — sPEG framework — scarcity-adjusted PEG ratio for structural-scarcity equity valuation. Developed by Mike Ye (exmxc.ai). (`Trailgenic/sPEG-framework`, ★0, Apache-2.0)

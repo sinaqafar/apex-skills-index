@@ -1,6 +1,6 @@
 # pwa
 
-180 skill(s) in this category.
+183 skill(s) in this category.
 
 - [408-study-copilot](https://github.com/wanzemn/408-study-copilot) — Local-First 408 Study Copilot: 48-Ch Knowledge Graph, 1,453 Audited MCQs, Anti-Jargon Feynman, FSRS & Gitee Sync (PC Skill + Offline Tablet PWA · Non-Commercial (`wanzemn/408-study-copilot`, ★0, NOASSERTION)
 - [40c3](https://github.com/Senci/40c3) — Unofficial 40C3 Model Citizens community kit: React interface kit, citizen generator, Linux desktop theme and AI agent skills, built on the official CC0 style g (`Senci/40c3`, ★2, NOASSERTION)
@@ -28,6 +28,7 @@
 - [barterkin](https://github.com/Biznomad/barterkin) — Barterkin — Georgia's community skills exchange. Find Georgians offering and wanting skills; barter your way. Web app + future mobile (Capacitor). (`Biznomad/barterkin`, ★0, UNKNOWN)
 - [boss_find_skill](https://github.com/ccccty/boss_find_skill) — 把招聘岗位变成每日更新的技术考纲：抓岗位 → 筛方向 → 抽概念 → 八字段学习卡片 → 间隔重复站点 (`ccccty/boss_find_skill`, ★3, MIT)
 - [BrowserClaw](https://github.com/maxpandya/BrowserClaw) — No terminal, no code, pure browser based AI assistant. All data is stored locally. Powered by Gemini API. Skills powered by Make.com. Installable as PWA on mobi (`maxpandya/BrowserClaw`, ★2, MIT)
+- [carlos](https://github.com/trycarlos/carlos) — A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones. (`trycarlos/carlos`, ★385, AGPL-3.0)
 - [cartridge-compass-skills](https://github.com/gauravkr-io/cartridge-compass-skills) — AI Agent skills for Salesforce B2C Commerce (SFCC) development: per-site cartridge resolution, change impact, legacy and multi-repo guidance. Works with Claude  (`gauravkr-io/cartridge-compass-skills`, ★2, MIT)
 - [cashu-skill](https://github.com/eridanux/cashu-skill) — 🚀 Manage Cashu ecash tokens and interact with Bitcoin Lightning mints effortlessly using this lightweight CLI built with Node.js and SQLite. (`eridanux/cashu-skill`, ★0, MIT)
 - [claude-code-skills-pl](https://github.com/mauupa0/claude-code-skills-pl) — 10 Claude Code skills distilled from production work: Supabase RLS, Edge Functions, Stripe payouts, PWA, mobile web, deploys, Roblox on Rojo (content in Polish) (`mauupa0/claude-code-skills-pl`, ★0, MIT)
@@ -98,6 +99,7 @@
 - [mashu-notes](https://github.com/Frank-max610/mashu-notes) — 麻薯 — 本地优先、AI 原生的生活记录与复盘 App：昨日复盘、今日改进建议、可编辑生活图谱、离线助手与 Apple 健康导入，全部在 iPhone 本机完成。 (`Frank-max610/mashu-notes`, ★0, MIT)
 - [md2pdf](https://github.com/marcop135/md2pdf) — Write Markdown, save a PDF. GitHub-flavored Markdown, syntax highlighting, and Mermaid, with a live preview on desktop and phone. Runs in your browser and works (`marcop135/md2pdf`, ★3, MIT)
 - [mdprev](https://github.com/aa1skillz/mdprev) — A quiet Markdown editor and an inspector for agent skills (SKILL.md). Free, in your browser, nothing uploaded. (`aa1skillz/mdprev`, ★1, MIT)
+- [medstory-agent](https://github.com/lauyeehow1986-hub/medstory-agent) — Fat-MCP + Thin-Skill clinical storytelling platform (37 MCP tools, WCAG 2.2 AA multilingual PWAs, Central Illustration & Minigame Studio, local HyperFrames vide (`lauyeehow1986-hub/medstory-agent`, ★0, NOASSERTION)
 - [Mirror](https://github.com/yyybgs/Mirror) — 属性测试驱动的情感陪伴与自我察觉Agent：有界自主执行+对话级反幻觉 (`yyybgs/Mirror`, ★0, UNKNOWN)
 - [mister-jay](https://github.com/primeodin/mister-jay) — Mister Jay — practice shop skills Jay taught. Vehicle, electrical, plumbing, household. Installable PWA. (`primeodin/mister-jay`, ★0, UNKNOWN)
 - [moa](https://github.com/e-aleixandre/moa) — Self-hosted coding agent with web & mobile UI, persistent project owners, parallel sessions, live preview, and voice calls. (`e-aleixandre/moa`, ★6, MIT)
@@ -173,6 +175,7 @@
 - [verbatim-mirror](https://github.com/AtharvaSiddhawar/verbatim-mirror) — Cross-agent skill (Claude Code, Antigravity, Codex) for authorized 100% byte-for-byte website, SPA/PWA, and app mirroring with Playwright pixel-diff verificatio (`AtharvaSiddhawar/verbatim-mirror`, ★0, MIT)
 - [wayfarer](https://github.com/Joe91539364/wayfarer) — 行迹 Wayfarer · 可验证的行程规划 Agent：结构化行程 + 8 条可行性校验 + 定向修复 (`Joe91539364/wayfarer`, ★0, UNKNOWN)
 - [web-app-icon](https://github.com/Arrow36/web-app-icon) — AI Agent Skill for configuring & fixing iOS Safari 'Add to Home Screen' icons (apple-touch-icon) and PWA web app manifests | iPhone 主屏幕图标配置与修复 AI 技能 (`Arrow36/web-app-icon`, ★0, UNKNOWN)
+- [web-apps-ai-skill](https://github.com/adriangrantdotorg/web-apps-ai-skill) — An AI skill that turns any website into an extensible, native-feeling macOS app: custom themes, session/tab saving, window controls, sign-ins that just work, &  (`adriangrantdotorg/web-apps-ai-skill`, ★0, Apache-2.0)
 - [web-pwa-offline-service-worker](https://github.com/vbc-official/web-pwa-offline-service-worker) — Progressive Web App Caching, Offline Sync, and Service Workers | Caching PWA, Đồng bộ Offline và Service Workers - Triển khai Progressive Web App (PWA) ổn định  (`vbc-official/web-pwa-offline-service-worker`, ★0, MIT)
 - [webapp-starter](https://github.com/leolade/webapp-starter) — Agent skills to start web projects: angular-project-starter creates a verified Angular app (strict ESLint, tests, Playwright, CI, optional API/auth/DB/PWA/push, (`leolade/webapp-starter`, ★0, MIT)
 - [weimo](https://github.com/chuankkk/weimo) — 本地优先的题库与沉浸式刷题 App：题库导入、回收站、智能练习、错题回流、模拟考试；附 AI 题库制作指南与 Agent Skill。 (`chuankkk/weimo`, ★4, MIT)

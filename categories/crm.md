@@ -1,6 +1,6 @@
 # crm
 
-435 skill(s) in this category.
+439 skill(s) in this category.
 
 - [.github](https://github.com/emblelabs/.github) — Enterprise AI agent RFP template and offline tests by Emble Labs. Compare providers on clinic callbacks and bookings, healthcare referrals, inbox approvals and  (`emblelabs/.github`, ★0, UNKNOWN)
 - [5050-gtm](https://github.com/NachoLafuente/5050-gtm) — GTM skills for Claude Code by 5050growth. Cohort analysis, proposals, disco prep - pull from your CRM, no SaaS, no dashboards. (`NachoLafuente/5050-gtm`, ★4, MIT)
@@ -64,6 +64,7 @@
 - [bx-copywriting-brasil](https://github.com/leomcamilo/bx-copywriting-brasil) — Skill de agente para copywriting em português brasileiro. Exige evidência antes de escrever — CRM, PDP, anúncios, com terminologia de mercado e limites por cana (`leomcamilo/bx-copywriting-brasil`, ★3, MIT)
 - [call-debrief-agent](https://github.com/rxvkbr/call-debrief-agent) — A Claude skill that turns a customer call transcript into a summary, action items, churn and expansion signals, a CRM update and a follow-up draft. (`rxvkbr/call-debrief-agent`, ★0, UNKNOWN)
 - [call-notes-to-crm](https://github.com/Kohimedia/call-notes-to-crm) — Turns raw post-call notes or transcripts into a structured CRM update draft with fields, next step, task, and redaction flags. (`Kohimedia/call-notes-to-crm`, ★0, MIT)
+- [calm-panel](https://github.com/shq-shq/calm-panel) — A Claude skill for building calm working panels: admin panels, CRMs, dashboards (`shq-shq/calm-panel`, ★0, MIT)
 - [campaign-orchestrator-skill](https://github.com/kesslerio/campaign-orchestrator-skill) — Builds multi-channel follow-up sequences for sales campaigns. Needs CRM and email credentials. (`kesslerio/campaign-orchestrator-skill`, ★0, UNKNOWN)
 - [cargo-skills](https://github.com/getcargohq/cargo-skills) — GTM engineering skills for AI coding agents — build lead lists, find & verify emails, waterfall enrichment, lead scoring, CRM sync, and buying-signal monitoring (`getcargohq/cargo-skills`, ★29, MIT)
 - [cerb](https://github.com/jstanden/cerb) — Shared inboxes for human + AI teams Route the work, automate it, integrate it with anything, and hand it to a person or an AI teammate who sees it through. Refi (`jstanden/cerb`, ★84, NOASSERTION)
@@ -203,6 +204,7 @@
 - [jnbox](https://github.com/liangyouyiji-dev/jnbox) — Jnbox 让 AI Agent 把业务数据写入钉钉、CRM 等企业系统，团队在工作台授权并核对结果。 (`liangyouyiji-dev/jnbox`, ★0, UNKNOWN)
 - [jouleo-skills](https://github.com/helix8-io/jouleo-skills) — Agent skills for Jouleo, the CRM for UK solar, battery and EV installers — use Jouleo from Claude, ChatGPT, Codex and other AI apps. (`helix8-io/jouleo-skills`, ★1, MIT)
 - [kelin-mcp](https://github.com/Kelin-Studio/kelin-mcp) — Kelin Studio, the Singapore studio for CRM, ERP, automation and AI builds, as a plugin for ChatGPT, Claude, Claude Code, Codex, Gemini CLI, Cursor and Cline (`Kelin-Studio/kelin-mcp`, ★0, MIT)
+- [kit](https://github.com/apiway-ai/kit) — Agent skills for Claude Code, Codex, ChatGPT and Cursor: build and host websites, apps, CRMs and bots, edit reels and YouTube videos, generate images and video. (`apiway-ai/kit`, ★0, MIT)
 - [klaviyo-audit-agent-skill](https://github.com/olivalcf/klaviyo-audit-agent-skill) — Read-only Klaviyo MCP audit skill for Codex, Claude, GitHub Copilot, and other AI agents. (`olivalcf/klaviyo-audit-agent-skill`, ★1, MIT)
 - [klaviyo-lifecycle-skills](https://github.com/andrewluxem/klaviyo-lifecycle-skills) — Agent skills that encode how a senior lifecycle marketer designs Klaviyo programs: strategy, flow architecture, timing, splits, QA, and measurement. Works with  (`andrewluxem/klaviyo-lifecycle-skills`, ★2, MIT)
 - [Koclaw](https://github.com/Wyvvya/Koclaw) — - 一款面向内容创作者/MCN/品牌方的一站式社媒流量涨粉AlAgent。深度集成Gemini 3.1 Pro大模型与Image2.0图像生成能力,覆盖「账号诊断定位→竞品雷达扫描→AI智能选题→爆款 脚本/封面生成→多端矩阵分发→数据复盘追踪→私域CRM「线索沉淀」全链路内容营销工作流。旨 在实现低成本、高效率账号成 (`Wyvvya/Koclaw`, ★1, Apache-2.0)
@@ -217,6 +219,7 @@
 - [leadsales-gt-channels](https://github.com/startoheroproducts/leadsales-gt-channels) — B2B lead generation for GT/FMCG channels — evidence-backed distributor, wholesale and grocery leads, outreach drafts, CSV export (Free lite; scoring/filtering i (`startoheroproducts/leadsales-gt-channels`, ★0, MIT)
 - [leadscrub](https://github.com/Crynge/leadscrub) — Offline lead list CSV cleaning: dedupe, email syntax/role/disposable flags, name and company normalisation, clean export plus explained rejects. Free, no key, n (`Crynge/leadscrub`, ★0, MIT)
 - [leadsets-skills](https://github.com/leadsets/leadsets-skills) — Free, open-source GTM skills for AI agents: build prospect lists, enrich and verify contacts, research accounts and keep your CRM clean with Leadsets. Works in  (`leadsets/leadsets-skills`, ★1, MIT)
+- [legal-platform-skill](https://github.com/Nexuss05/legal-platform-skill) — Agent Skill & Claude Code plugin to make websites, apps, SaaS and CRMs legally publishable: privacy policy, terms, cookie banner, consent, unsubscribe, retentio (`Nexuss05/legal-platform-skill`, ★2, MIT)
 - [lifecycle-messaging-manager-agent](https://github.com/bhaweshtibrewal/lifecycle-messaging-manager-agent) — Lifecycle Messaging Manager Agent: AI lifecycle messaging writer, an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It writes the (`bhaweshtibrewal/lifecycle-messaging-manager-agent`, ★0, Apache-2.0)
 - [lifecycle-skills](https://github.com/andrewluxem/lifecycle-skills) — Open-source agent skills for lifecycle and retention marketing. Retention-Architect diagnoses the leak; Lifecycle-Programs ships the fix: welcome, cart abandon, (`andrewluxem/lifecycle-skills`, ★2, MIT)
 - [lineport-docs](https://github.com/mooshee/lineport-docs) — Public documentation and setup skill for LinePort (1:1 Mac Messages for HighLevel Conversations). Built by Moosh Works (https://mooshworks.com). (`mooshee/lineport-docs`, ★0, MIT)
@@ -281,6 +284,7 @@
 - [pipeline-pal](https://github.com/Hank-Moogy/pipeline-pal) — Roxy is an agent-native sales CRM. Humans manage deals through a clean dashboard; AI agents act on their behalf via API keys, CLI, and MCP — with full audit log (`Hank-Moogy/pipeline-pal`, ★0, UNKNOWN)
 - [pipeline-teardown](https://github.com/onedoorz7/pipeline-teardown) — Free Claude skill: turn a CRM deals export into a pipeline teardown (stage conversion, stuck deals, data-hygiene score, 3 biggest leaks). Runs locally. (`onedoorz7/pipeline-teardown`, ★0, MIT)
 - [playbooks](https://github.com/andrewluxem/playbooks) — An index of free playbooks for marketing, CRM, team-building, and leadership tasks. Each links to its full page on andrewluxem.com. (`andrewluxem/playbooks`, ★51, UNKNOWN)
+- [plugin](https://github.com/Synter-Media-AI/plugin) — Official Synter Ads Plugin & Claude Skills for Advertising: 206 MIT paid media skills + 120 free read-only MCP tools across 30+ ad platforms, GA4, Shopify & CRM (`Synter-Media-AI/plugin`, ★0, MIT)
 - [portal-architect-for-hubspot](https://github.com/Inbound-Optimization/portal-architect-for-hubspot) — Free Claude skill and read-only checker that designs, audits and plans migrations for HubSpot portals. Not affiliated with HubSpot. (`Inbound-Optimization/portal-architect-for-hubspot`, ★0, MIT)
 - [proactive-ai-agent](https://github.com/jerid-cyber/proactive-ai-agent) — Turn a goal into an employee that works on a schedule. The proactive-agent skill wakes itself up, checks your inbox, calendar, and CRM, does the safe work, queu (`jerid-cyber/proactive-ai-agent`, ★0, NOASSERTION)
 - [productivity-skills](https://github.com/aya-taleb/productivity-skills) — Claude skills to run several ventures without dropping things. Free and MIT, made by Aya Taleb for fellow founders. (`aya-taleb/productivity-skills`, ★1, MIT)

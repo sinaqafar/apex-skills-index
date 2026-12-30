@@ -1,6 +1,6 @@
 # classification
 
-197 skill(s) in this category.
+200 skill(s) in this category.
 
 - [10k-ai-audit](https://github.com/navinramharak-rgb/10k-ai-audit) — Run the AI audit consultants charge $10K for — digital twin, Agent/Copilot/Human classification, scored roadmap (`navinramharak-rgb/10k-ai-audit`, ★0, MIT)
 - [1ml](https://github.com/Kiran-980/1ml) — Free, open-source machine learning skills for AI coding agents: classification, regression, time series forecasting, clustering and reproducible Jupyter noteboo (`Kiran-980/1ml`, ★0, MIT)
@@ -108,12 +108,15 @@
 - [llm-expert-router](https://github.com/RitikPatill/llm-expert-router) — Route LLM prompts to specialized experts based on task classification — lightweight Python router inspired by Mixture-of-Experts. Automatically dispatches to op (`RitikPatill/llm-expert-router`, ★0, MIT)
 - [LLMHelper](https://github.com/burgerman/LLMHelper) — LLMHelper is a RAG-based system that integrates Spring Boot, LangChain4j, and Ollama to automate IT ticket classification. It simplifies ticket routing and proc (`burgerman/LLMHelper`, ★0, UNKNOWN)
 - [maintenance-coordinator](https://github.com/mlee1331/maintenance-coordinator) — Open-source Agent Skill that turns any LLM agent into a residential property-management maintenance coordinator: work-order intake, triage, severity classificat (`mlee1331/maintenance-coordinator`, ★3, AGPL-3.0)
+- [mcp-precheck](https://github.com/PolicyLayer/mcp-precheck) — Agent skill that checks every MCP server against the PolicyLayer registry before connecting - identity, risk grade, tool classifications and changes. (`PolicyLayer/mcp-precheck`, ★1, MIT)
 - [MedToolAgent](https://github.com/luumsk/MedToolAgent) — Agentic AI for medical imaging: MRI preprocessing + tool orchestration (extensible to segmentation/classification). (`luumsk/MedToolAgent`, ★1, UNKNOWN)
 - [music-tagger](https://github.com/alchimestre/music-tagger) — Turn a rekordbox library's flat genre field into a tiered typology (genre / subgenre / niche): agent skill + CLI (`alchimestre/music-tagger`, ★3, MIT)
 - [my-claude-maestro](https://github.com/impravin22/my-claude-maestro) — Master orchestrator plugin for Claude Code — task classification, live docs, design gate, layered security, model routing. (`impravin22/my-claude-maestro`, ★0, MIT)
 - [MyMaster](https://github.com/Amine-Smahi/MyMaster) — MyMaster is a combination of an android app and a web api that uses a classification algorithm to help students choosing the best master for their profile. (`Amine-Smahi/MyMaster`, ★22, UNKNOWN)
 - [n2i-dev-cycle](https://github.com/muneebrbaig/n2i-dev-cycle) — Full dev-lifecycle skill for Claude Code and Codex (+ Qwen variant): brainstorm or ticket to shipped code, with classification gates, TDD, systematic debugging, (`muneebrbaig/n2i-dev-cycle`, ★0, MIT)
+- [nebraska-medicaid-pdl-redline-skill](https://github.com/terravic/nebraska-medicaid-pdl-redline-skill) — Automated PDF extraction tool and SKILL for Nebraska Medicaid Preferred Drug List (PDL) redline drug updates, reason codes, and formulary classifications. (`terravic/nebraska-medicaid-pdl-redline-skill`, ★0, Apache-2.0)
 - [neuroasd](https://github.com/aaron-zhlg/neuroasd) — AI-driven brain network analysis for autism research using the ABIDE dataset. This project builds a pipeline from resting-state fMRI ROI time series to GNN clas (`aaron-zhlg/neuroasd`, ★0, UNKNOWN)
+- [nexius-document-intake-starter](https://github.com/nexiuslabspublic/nexius-document-intake-starter) — A local-first Codex starter that proposes document classifications, names, routes, and an exception queue without moving files. (`nexiuslabspublic/nexius-document-intake-starter`, ★0, MIT)
 - [NostrMind](https://github.com/anasfik/NostrMind) — NostrMind is a config-driven Nostr monitoring worker with AI classification and optional DM alerts. (`anasfik/NostrMind`, ★3, UNKNOWN)
 - [note-gen](https://github.com/Laitangtang-lab-workflows/note-gen) — Curate a research literature library with an AI in the loop: dual-zone notes (journal six-part, longform overview+TOC with line anchors), heuristic metadata ext (`Laitangtang-lab-workflows/note-gen`, ★0, CC0-1.0)
 - [omp-diataxis-jevify](https://github.com/ericjuta/omp-diataxis-jevify) — Oh My Pi plugin for Diátaxis documentation audits: rubric-first classification, anti-pattern detection, split planning and doc drift review (`ericjuta/omp-diataxis-jevify`, ★2, NOASSERTION)

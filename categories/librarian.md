@@ -1,6 +1,6 @@
 # librarian
 
-31 skill(s) in this category.
+32 skill(s) in this category.
 
 - [agent-librarian](https://github.com/ElvinMorales/agent-librarian) — A framework-neutral CLI that catalogs, de-duplicates, and reviews local collections of agent skills, prompts, tool specs, and agentic AI artifacts. (`ElvinMorales/agent-librarian`, ★3, MIT)
 - [ai-skills-librarian](https://github.com/tomkraaij/ai-skills-librarian) — Local-first Skill Library Manager. Discovers, manages and organizes Agent Skills (skills folders containing SKILL.md) (`tomkraaij/ai-skills-librarian`, ★0, NOASSERTION)
@@ -15,6 +15,7 @@
 - [libRARian](https://github.com/Daigtas/libRARian) — Catalog your components. Eliminate duplicates. (`Daigtas/libRARian`, ★0, MIT)
 - [librarian-search](https://github.com/wmyung/librarian-search) — A medical librarian's literature search, as code: line-by-line strategies with hit counts, complete PubMed/Europe PMC/ClinicalTrials.gov retrieval + Embase/Coch (`wmyung/librarian-search`, ★0, MIT)
 - [Librarian_Agent](https://github.com/evanbodner19/Librarian_Agent) — Handles files and file management in a home directory. Will evolve over time to handle larger tasks and communicate with other services. (`evanbodner19/Librarian_Agent`, ★0, UNKNOWN)
+- [literature-search-studio](https://github.com/leidson1/literature-search-studio) — AI-powered literature search strategies for systematic and scoping reviews. Inspired by professional librarians. Build, test and refine database-specific search (`leidson1/literature-search-studio`, ★0, MIT)
 - [mcp-librarian](https://github.com/penumbraforge/mcp-librarian) — Experimental zero-runtime-dependency MCP skill library with BM25 search and indexed Ed25519 status; clients must enforce that status. (`penumbraforge/mcp-librarian`, ★1, Apache-2.0)
 - [mcp-librarian-skills](https://github.com/penumbraforge/mcp-librarian-skills) — Indexed skill packs for mcp-librarian. (`penumbraforge/mcp-librarian-skills`, ★1, Apache-2.0)
 - [mp3-librarian](https://github.com/hertn/mp3-librarian) — Tidy your entire MP3 library: correct metadata, real album art, organized folders. Also organizes your Apple Music playlists, including subscription songs. (`hertn/mp3-librarian`, ★0, MIT)

@@ -1,6 +1,6 @@
 # dart
 
-203 skill(s) in this category.
+204 skill(s) in this category.
 
 - [agent-heartbeat](https://github.com/Erich956389473/agent-heartbeat) — Agent process health monitoring with heartbeat checks and alerting (`Erich956389473/agent-heartbeat`, ★1, MIT)
 - [agent-skills](https://github.com/dariomatias-dev/agent-skills) — Production-grade Agent Skills for Claude Code and any agent that reads SKILL.md. Flutter architecture, Riverpod, routing, design system, testing. (`dariomatias-dev/agent-skills`, ★1, MIT)
@@ -50,6 +50,7 @@
 - [Dart-QuickStart](https://github.com/wiroai/Dart-QuickStart) — Official Dart and Flutter SDK for the Wiro AI API, published on pub.dev as wiro: run image, video, audio and LLM models with typed requests and live task tracki (`wiroai/Dart-QuickStart`, ★0, MIT)
 - [dart-sdk-skills](https://github.com/RandalSchwartz/dart-sdk-skills) — Agent skills for Dart & Flutter SDK versioning, language features, widget migrations, and minSdk lookups (`RandalSchwartz/dart-sdk-skills`, ★42, MIT)
 - [dart_agent_core](https://github.com/memex-lab/dart_agent_core) — Dart framework for stateful AI agents: tool use, skills, sub-agent delegation, planning, streaming, evals, and multi-provider LLM support. (`memex-lab/dart_agent_core`, ★49, MIT)
+- [darts](https://github.com/alphaahad/darts) — 3,014 safety-reviewed, RSA-2048 signed AI agent skills across 19 fields — free static library, CLI, REST API v1 & remote MCP v3.1 server (`alphaahad/darts`, ★0, NOASSERTION)
 - [dash_skills](https://github.com/kevmoo/dash_skills) — Agent Skills for Dart and Flutter ecosytem (`kevmoo/dash_skills`, ★150, Apache-2.0)
 - [day-trader-skill-kr](https://github.com/sinkytiger/day-trader-skill-kr) — Claude Code skills that check one Korean stock (KOSPI/KOSDAQ) day trade before you buy: stop and target first, 10,000 replays, size from max loss, PASS/BLOCK ri (`sinkytiger/day-trader-skill-kr`, ★17, MIT)
 - [deckforge](https://github.com/Faria-Mehzabin/deckforge) — DJ with a fast native two-deck app for Pioneer DDJ-FLX4, powered by a real-time Rust audio engine and GPU waveforms. (`Faria-Mehzabin/deckforge`, ★2, Apache-2.0)

@@ -1,6 +1,6 @@
 # remix
 
-50 skill(s) in this category.
+53 skill(s) in this category.
 
 - [agent-skill-wannengcopy](https://github.com/wuxie888/agent-skill-wannengcopy) — Evidence-first website copy-remix skill for agent workflows (`wuxie888/agent-skill-wannengcopy`, ★22, MIT)
 - [agent-skill-wannengcopy](https://github.com/4clawAi/agent-skill-wannengcopy) — Evidence-first website copy-remix skill for agent workflows (`4clawAi/agent-skill-wannengcopy`, ★0, MIT)
@@ -16,6 +16,7 @@
 - [beagle](https://github.com/existential-birds/beagle) — framework-aware skills for code review, documentation, test-plan generation, AI-writing detection, architectural analysis, and git workflows — for Python, Go, R (`existential-birds/beagle`, ★93, Apache-2.0)
 - [deepquest-reel](https://github.com/deepquestai-org/deepquest-reel) — Remix real footage to match a reference video. Local-first Agent Skill for shot analysis, narrated storyboards and vertical video editing. 本地拆片、配音分镜与实拍混剪。 (`deepquestai-org/deepquest-reel`, ★0, Apache-2.0)
 - [fassa-frame](https://github.com/marcoantoniofassa/fassa-frame) — Edição de vídeo por conversa, com guias simples para marketing e gestão. Remix do Editonny de Matheus Gomes. (`marcoantoniofassa/fassa-frame`, ★0, MIT)
+- [follow-amazon-daily](https://github.com/lanfuli/follow-amazon-daily) — Daily Amazon-seller intelligence digest skill: fetches official/community/podcast/newsletter signals, the agent remixes them into a zh/en/bilingual digest, deli (`lanfuli/follow-amazon-daily`, ★2, MIT)
 - [fsd-skill](https://github.com/marzun9620/fsd-skill) — Feature-Sliced Design architecture guardian skill for React, Next.js, Remix, and React Router projects (`marzun9620/fsd-skill`, ★1, MIT)
 - [gemini-skill-image-post-remix-brief](https://github.com/Alkhasyyatulloh/gemini-skill-image-post-remix-brief) — An image post remix brief skill for Gemini that rebuilds a trending image-post format with original visuals and copy. (`Alkhasyyatulloh/gemini-skill-image-post-remix-brief`, ★0, MIT)
 - [gmusic-cli](https://github.com/junweiwu0224/gmusic-cli) — CLI and AI Agent Skill for Google Flow Music (Lyria 3.5): compose, remix, split stems, generate music videos, and download lossless audio. (`junweiwu0224/gmusic-cli`, ★0, MIT)
@@ -43,7 +44,9 @@
 - [remix-v3-pattern-library](https://github.com/Archna-QQ/remix-v3-pattern-library) — Unlock Remix v3 Mastery 2026 - Pro Plugin Dev 2 Apps Bun Builder (`Archna-QQ/remix-v3-pattern-library`, ★0, UNKNOWN)
 - [rewind](https://github.com/HaidarAli16/rewind) — Rewind any video into an editable HyperFrames project, free. Measure it, rebuild every layer in HTML, render locally and score it frame by frame. Includes a rem (`HaidarAli16/rewind`, ★1, Apache-2.0)
 - [same-wind](https://github.com/maeheelam-beep/same-wind) — 同一阵风 · One horizon, three stories. Make a one-shot animated film with Codex, or remix three offline shorts with bilingual captions and music. (`maeheelam-beep/same-wind`, ★1, UNKNOWN)
+- [scroll-stop-skills](https://github.com/tashiscool/scroll-stop-skills) — Portable agent skills for exploded-scene prompt packs, scroll-driven video landing pages, and Lovable reference remixes (`tashiscool/scroll-stop-skills`, ★1, MIT)
 - [skill-workbench](https://github.com/jiangzl1986-gif/skill-workbench) — SkillTangram｜技能七巧板 · 在无限画布上，拼出你的 AI 技能。看懂 Skill、复用模块、可视化组合，再交给 Agent 实现。Compose AI Skills on an infinite canvas: inspect sources, remix modules and hand your de (`jiangzl1986-gif/skill-workbench`, ★1, MIT)
+- [skills](https://github.com/orchestor-inc/skills) — Agent skills for AI video and image generation in Claude Code, Codex and Cursor: UGC ads, product videos, YouTube thumbnails, faceless explainers, talking avata (`orchestor-inc/skills`, ★0, MIT)
 - [Skills4QiquLab](https://github.com/0xf4vul/Skills4QiquLab) — 一个面向实践的 AI Skill 仓库，将有效的 AI 工作方法整理为可复用的 Skill 与配套资源。browse Cases and Skills as an interactive presentation layer. The repository remains the source of truth; th (`0xf4vul/Skills4QiquLab`, ★0, MIT)
 - [song-video-remix-captions](https://github.com/liadswebdesign-droid/song-video-remix-captions) — Claude skill: fix voice/instrument balance in song videos, add timed lyric captions (incl. Hebrew RTL), check for clipping (`liadswebdesign-droid/song-video-remix-captions`, ★0, MIT)
 - [suno-compose-skill](https://github.com/xliang834/suno-compose-skill) — Suno 实操经验技能（DSH 插件 + 普通 skill）：文生歌 / cover / remix / Extend / Replace Section 与常见坑；附 AGENTS 协作契约与能力台账，供多人、多 agent 共同补全。 | Suno operation know-how as a DSH bundl (`xliang834/suno-compose-skill`, ★1, MIT)

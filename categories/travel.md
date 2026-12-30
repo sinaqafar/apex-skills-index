@@ -1,9 +1,10 @@
 # travel
 
-578 skill(s) in this category.
+585 skill(s) in this category.
 
 - [12306-agent-skill](https://github.com/henrywen98/12306-agent-skill) — 12306 火车票查询 Agent Skill：余票、票价、中转、经停站，只用 curl + jq，Claude Code / Codex 可用 · China Railway 12306 train ticket skill, no Python/Node/MCP (`henrywen98/12306-agent-skill`, ★1, MIT)
 - [3d-travel-map](https://github.com/JayaHuang/3d-travel-map) — 生成任意地区可交互 3D 旅行导览地图（单文件 HTML，离线可用）：真实行政区边界 + 低多边形地形 + 景点微缩模型 + 看点/门票/游玩 Tips + 经典线路巡游 (`JayaHuang/3d-travel-map`, ★1, MIT)
+- [3d-world-building](https://github.com/haseeb090/3d-world-building) — An agent skill that builds websites a visitor travels through by scrolling: a 3D world made in code, a product built from its own label, a film, a scanned place (`haseeb090/3d-world-building`, ★12, MIT)
 - [a-better-12306-skill](https://github.com/Mirr0ch1/a-better-12306-skill) — A better 12306 skill for AI agents: full seat classes, train-model flags, stops, transfers, booking (`Mirr0ch1/a-better-12306-skill`, ★0, MIT-0)
 - [A-Full-Duplex-Voice-AI-Travel-Assistant](https://github.com/wananing/A-Full-Duplex-Voice-AI-Travel-Assistant) — Trip Toy is a real-time, multimodal AI travel assistant that supports **full-duplex voice conversation** (speak and listen simultaneously) and text chat. It int (`wananing/A-Full-Duplex-Voice-AI-Travel-Assistant`, ★0, MIT)
 - [abrartravels](https://github.com/mnadeemijaz/abrartravels) — Travel Agency Website (`mnadeemijaz/abrartravels`, ★1, Unlicense)
@@ -144,6 +145,7 @@
 - [family-travel-editor](https://github.com/denyakortunov/family-travel-editor) — AI video editing skill for Codex and Claude Code. Review travel footage with sound, choose shots and plan cuts for family films in your own editor. (`denyakortunov/family-travel-editor`, ★23, MIT)
 - [fantasy-qiqiguaiguai-skill](https://github.com/dacnay816y62-hub/fantasy-qiqiguaiguai-skill) — FANTASY-qiqiguaiguai Codex skill for funny editorial social posts, 3:4 posters, collage, street snapshots, pets, travel and Chinese typography. (`dacnay816y62-hub/fantasy-qiqiguaiguai-skill`, ★133, MIT)
 - [fare-tally](https://github.com/DaySense/fare-tally) — FareTally · 航价笔记 — A bilingual skill for finding cheaper flights with flexible dates, nearby airports and total-cost comparisons. (`DaySense/fare-tally`, ★1, MIT)
+- [feature-cycle](https://github.com/Tetteh-Yaw-Precious/feature-cycle) — Portable Agent Skill: the end-to-end loop for building a feature and never letting it go invisible. Reads a per-project profile so the loop travels and the proj (`Tetteh-Yaw-Precious/feature-cycle`, ★2, MIT)
 - [felt-travel-postcard-skill](https://github.com/xiaozhoustefanie227/felt-travel-postcard-skill) — Transform a travel photo into a minimalist needle-felt postcard — tactile wool texture, generous ivory negative space, a touch of poetic French, and a gold vint (`xiaozhoustefanie227/felt-travel-postcard-skill`, ★0, MIT)
 - [film-pilgrimage](https://github.com/fanwy16/film-pilgrimage) — 🎈 Agent skill: turn film-location trips (movie still vs. my photo) into social-media-style vertical videos with Remotion (`fanwy16/film-pilgrimage`, ★0, MIT)
 - [find-flights](https://github.com/rymc/find-flights) — Search and summarize flights using fast-flights for agent workflows. (`rymc/find-flights`, ★2, UNKNOWN)
@@ -174,6 +176,7 @@
 - [geotrave](https://github.com/linnene/geotrave) — This is a multi-node collaborative travel planning agent based on LangGraph, used to improve my own agent development skills. You can refer to my development hi (`linnene/geotrave`, ★8, UNKNOWN)
 - [gfly](https://github.com/rnwolfe/gfly) — Google Flights for agents — a read-only, JSON-first flight-search CLI an LLM can drive (no API key). (`rnwolfe/gfly`, ★2, Apache-2.0)
 - [gingerguide](https://github.com/gingerguide/gingerguide) — Gingerguide MCP server and agent skills: self-guided audio walking tours for Claude, ChatGPT, Cursor and other AI agents. (`gingerguide/gingerguide`, ★0, MIT)
+- [gistory](https://github.com/dhaupin/gistory) — Gistory: A factory and keeper that trusts you with the keys. On-device, encrypted prompt history and mounts for AI workflows; sync travels between your machines (`dhaupin/gistory`, ★4, MIT)
 - [global-travel-planner](https://github.com/DanyiZhang2002/global-travel-planner) — 以日历与时间轴为核心的旅行日程记录与规划 Web App (`DanyiZhang2002/global-travel-planner`, ★1, UNKNOWN)
 - [gongcheng-trip-agent](https://github.com/WYF1433223/gongcheng-trip-agent) — My own project规划-校验-修复闭环的行程规划 Agent (`WYF1433223/gongcheng-trip-agent`, ★0, MIT)
 - [google-maps-skills](https://github.com/belschak/google-maps-skills) — Two Claude Code / agent skills that research the best places in a city and file them into Google Maps Saved Lists through your own logged-in Chrome. map-scout r (`belschak/google-maps-skills`, ★1, MIT)
@@ -264,6 +267,7 @@
 - [omnipotent-search](https://github.com/pengboyjak/omnipotent-search) — Zero-dependency AI agent skill for universal web search, shopping, jobs, academic, news, media, maps, travel, app search + content extraction, crawling, deep re (`pengboyjak/omnipotent-search`, ★0, MIT)
 - [openclaw-genpark-voyager](https://github.com/Alpha-Park/openclaw-genpark-voyager) — Autonomous multi-modal travel itinerary optimizer evaluating carbon intensity, cost efficiency, and scheduling transit (`Alpha-Park/openclaw-genpark-voyager`, ★0, UNKNOWN)
 - [openclaw-korea-domestic-flights](https://github.com/twbeatles/openclaw-korea-domestic-flights) — 대한민국 국내선 항공권 검색·비교·가격 감시용 OpenClaw AgentSkill (`twbeatles/openclaw-korea-domestic-flights`, ★0, UNKNOWN)
+- [opsinist](https://github.com/jamillazarev/opsinist) — Run a company of AI agents out of one git repository — any craft, not just code. The team, the process, the history, the cost — all files: clone it and everythi (`jamillazarev/opsinist`, ★2, Apache-2.0)
 - [ostrovok-agent](https://github.com/cont1n3nt/ostrovok-agent) — An AI travel planning agent developed as a solution during a hackathon (`cont1n3nt/ostrovok-agent`, ★3, UNKNOWN)
 - [outdone-travel](https://github.com/sanjana-venkat/outdone-travel) — Most travel planning starts with a destination. Outdone starts with the person. By combining long-term personalization with real-time mood and intent, it create (`sanjana-venkat/outdone-travel`, ★1, MIT)
 - [paimon](https://github.com/aisk/paimon) — The best travel companion ever! (`aisk/paimon`, ★9, MIT)
@@ -314,6 +318,7 @@
 - [scenic-map-marker](https://github.com/twoer/scenic-map-marker) — Codex skill for generating share-ready scenic POI route map images with Amap and Leaflet (`twoer/scenic-map-marker`, ★0, MIT)
 - [scraping-skills](https://github.com/thirdwatch-dev/scraping-skills) — Web scraping skills for Claude & coding agents — anti-bot bypass, build-vs-buy, and ready-made scrapers for jobs, e-commerce, reviews, social, leads, real estat (`thirdwatch-dev/scraping-skills`, ★17, MIT)
 - [self-drive-planner-skill](https://github.com/leslieyeo/self-drive-planner-skill) — 中国自驾规划 Skill：高德路线、天气、社区证据与交互路书 (`leslieyeo/self-drive-planner-skill`, ★10, MIT)
+- [sheet-geek](https://github.com/Actual-Intelligence-Labs/sheet-geek) — Gives any spreadsheet a brain that travels inside the file: reads it with code, asks only what the data can't answer, and writes the answers into a tab any AI c (`Actual-Intelligence-Labs/sheet-geek`, ★0, Apache-2.0)
 - [SideBar](https://github.com/caweis/SideBar) — An engineering method for small group-coordination apps on Cloudflare's edge. Two-app coupling pattern, 22 Maxims, Claude Code agent persona, gamification mecha (`caweis/SideBar`, ★0, NOASSERTION)
 - [simientravelagency](https://github.com/Mela2112/simientravelagency) — we are the best tour agent in Ethiopia (`Mela2112/simientravelagency`, ★0, UNKNOWN)
 - [simple-react-agent](https://github.com/xuanwei123-prog/simple-react-agent) — A lightweight Python AI agent implementing the ReAct (Reasoning and Acting) pattern. Powered by Claude and equipped with weather and search tools for travel pla (`xuanwei123-prog/simple-react-agent`, ★0, UNKNOWN)
@@ -334,6 +339,7 @@
 - [smartness-brain](https://github.com/try-gaja/smartness-brain) — Smartness's go-to-market written as a brain Claude can run: 96 pages on its positioning, segments, personas, messaging and sales, read from public sources. (`try-gaja/smartness-brain`, ★0, MIT)
 - [SmartVoyage](https://github.com/dzkyl666/SmartVoyage) — 智能旅行规划 Agent | FastAPI + LangGraph + RAG + Vue3 | 真实 POI 数据、33 条用例全量评测、回归门禁与噪声量化 (`dzkyl666/SmartVoyage`, ★0, UNKNOWN)
 - [sofa-travel](https://github.com/HeiGeAi/sofa-travel) — 沙发旅行社：不出门，假装环游世界。中文旅行提示词与 AI 相册 Skill，支持 WorkBuddy、Codex、豆包和即梦。 (`HeiGeAi/sofa-travel`, ★0, NOASSERTION)
+- [Spec-Growth](https://github.com/NicolasSchkurko/Spec-Growth) — Spec-anchored change management for OpenCode, built on OpenSpec: every behavior change travels through a spec, a deterministic gate and earned evidence. The mac (`NicolasSchkurko/Spec-Growth`, ★0, MIT)
 - [static-travel-guide-skill](https://github.com/aladdin0306/static-travel-guide-skill) — 行迹 · 一句话生成在线旅行路书网页的 AI Skill (`aladdin0306/static-travel-guide-skill`, ★0, MIT)
 - [stay-finder](https://github.com/arturl95/stay-finder) — Find Airbnb stays for your dates, budget and neighbourhoods, filtered by your own rules, as one local HTML page with a map. Also a Claude Code skill. (`arturl95/stay-finder`, ★0, MIT)
 - [studio](https://github.com/fivebarn/studio) — Free Claude skills for everyday life admin: inbox, shopping, travel, scheduling (`fivebarn/studio`, ★0, MIT)
@@ -491,6 +497,7 @@
 - [TravelPlan-Skill](https://github.com/cosmic-snail/TravelPlan-Skill) — Source-led themed travel planning Skill for Codex with current POI research and day-by-day itineraries (`cosmic-snail/TravelPlan-Skill`, ★2, MIT)
 - [TravelPlanner](https://github.com/AusertDream/TravelPlanner) — 旅行规划助手：DeepSeek Harness (DSH) 的中文旅行规划 agent，实时查 12306 / 飞猪 / 途牛 / 高德，交付单文件 HTML 路书 (`AusertDream/TravelPlanner`, ★11, MIT)
 - [TravelPlannerAgent](https://github.com/UtkarshK10/TravelPlannerAgent) — Agentic AI travel planner showcasing LangGraph orchestration, MCP integrations, LLM tool calling, and real-time travel intelligence to build end-to-end personal (`UtkarshK10/TravelPlannerAgent`, ★2, UNKNOWN)
+- [travels-well](https://github.com/4KInc/travels-well) — The Taste Atlas — an agent that discovers who audiences are from Qloo's taste graph, maps them by taste rather than geography, and ranks a film slate for any bu (`4KInc/travels-well`, ★0, MIT)
 - [travelwright](https://github.com/m4bwav/travelwright) — Plans a family trip from the bookings in your email and writes a dated packing and logistics checklist (Claude Code plugin and Agent Skill) (`m4bwav/travelwright`, ★0, MIT)
 - [trello-trip-page](https://github.com/smallma/trello-trip-page) — Turn Trello travel boards into offline mobile itineraries with a travel planning skill, a Python renderer and examples in English, 繁體中文 and 日本語. (`smallma/trello-trip-page`, ★0, UNKNOWN)
 - [trimkit](https://github.com/josephfung/trimkit) — Claude Code hooks, agents, and skills. Install once, benefit everywhere. Guardrails and utilities that travel with you across every project. (`josephfung/trimkit`, ★3, MIT)

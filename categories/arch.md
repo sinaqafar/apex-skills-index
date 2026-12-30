@@ -1,6 +1,6 @@
 # arch
 
-119 skill(s) in this category.
+120 skill(s) in this category.
 
 - [agent-baton](https://github.com/skycitywu/agent-baton) — Lightweight multi-agent relay coding skill for Claude Code（轻量级多 Agent 接力 AI Coding 框架）。旨在提供一个不同 LLM/Agent 在如何协作完成复杂企业级开发项目，如何进行断点交接。核心是一套极简的BA → Arch → Dev → Te (`skycitywu/agent-baton`, ★4, MIT)
 - [AGENTCODI-Package-Edition](https://github.com/Mcpasi/AGENTCODI-Package-Edition) — Native Codex development environment for Android with Arch Linux, a built-in editor, and Git-free diffs. (`Mcpasi/AGENTCODI-Package-Edition`, ★8, Apache-2.0)
@@ -49,6 +49,7 @@
 - [Arch_web](https://github.com/pipe7mir/Arch_web) — Skill de IA que aplica el ciclo de vida del software en 6 fases para crear webs: código modular, backend seguro, pruebas, CI, OWASP, Lighthouse 90+ y SEO, con l (`pipe7mir/Arch_web`, ★1, MIT)
 - [arche](https://github.com/harshavardhan1516/arche) — Build apps with Claude using Archē, a context framework that helps it work autonomously from idea to live app (`harshavardhan1516/arche`, ★0, NOASSERTION)
 - [archlinux-upgrade-check-skill](https://github.com/zhaozihanzzh/archlinux-upgrade-check-skill) — A skill that checks Arch Linux News and the BBS "Pacman & Package Upgrade Issues" forum for anything that might require manual intervention before you run `pacm (`zhaozihanzzh/archlinux-upgrade-check-skill`, ★0, MIT)
+- [art-nouveau](https://github.com/costacx/art-nouveau) — Art nouveau skill for AI agents: whiplash stems that grow, lilies that open, golden halos, arches and ornamental letters with thick ink, all in code. (`costacx/art-nouveau`, ★0, MIT)
 - [aur-audit](https://github.com/eltociear/aur-audit) — Security-scan AUR packages (PKGBUILD, .install scriptlets, alpm hooks) for malicious patterns before you build them: pipe-to-shell, npm/bun installs in root hoo (`eltociear/aur-audit`, ★0, MIT)
 - [aur-skills](https://github.com/enihcam/aur-skills) — Agent Skills for Arch Linux AUR packaging (PKGBUILD, makepkg, submission, audit) (`enihcam/aur-skills`, ★7, MIT)
 - [BlackOmarchy](https://github.com/MahdiHedhli/BlackOmarchy) — Additive BlackArch layer for Omarchy. Not a distro and not an Omarchy fork. (`MahdiHedhli/BlackOmarchy`, ★2, MIT)

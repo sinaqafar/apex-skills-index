@@ -1,6 +1,6 @@
 # drama
 
-216 skill(s) in this category.
+224 skill(s) in this category.
 
 - [749studio-skills](https://github.com/along99518/749studio-skills) — 749studio AI 短剧创作方法论 Skill 集（视觉导演 / 剧本视听适配） (`along99518/749studio-skills`, ★2, NOASSERTION)
 - [7sir-ai-script-audit](https://github.com/mjch77/7sir-ai-script-audit) — 7先生·AI剧本前审台（开源免费 Skill）：烧 AI 视频算力前，用一线短剧/漫剧产线主编标准做「内容转化 × AI制作适配」双层分离审核与 15s/30s 短镜可拍改写。兼容 WorkBuddy / Claude Code / Codex / Cursor / Antigravity。 (`mjch77/7sir-ai-script-audit`, ★1, MIT)
@@ -41,6 +41,7 @@
 - [ai-short-drama-skills](https://github.com/zkhyww/ai-short-drama-skills) — AI short-drama writing and production skills for Chinese agent workflows (`zkhyww/ai-short-drama-skills`, ★1, MIT)
 - [AI-Short-Drama-Studio](https://github.com/QIUZHI27/AI-Short-Drama-Studio) — 面向 Codex、Claude 等 AI 助手的短剧与短视频工作室。从小说改编、分集剧本到逐镜审片，支持跨集连续性检查、Seedance / Wan / LTX 提示词编译、生成输入与成本追踪、CUDA 实片质检和双片盲评。 (`QIUZHI27/AI-Short-Drama-Studio`, ★12, MIT)
 - [ai-video-agent](https://github.com/clinchcc/ai-video-agent) — Make short dramas, talking-head videos, images and voice-overs with your AI agent: the JQSP skills (jqsp.com), guide and examples. 激情视频 AI 短剧 / 视频 agent 技能 (`clinchcc/ai-video-agent`, ★0, MIT)
+- [ai-video-director-skill](https://github.com/Yed-13/ai-video-director-skill) — Claude Code skill that directs AI short films / dramas: story → blocking → keyframes → greybox → Seedance (Jimeng web / Volcengine Ark API) or MiniMax H3 → QC → (`Yed-13/ai-video-director-skill`, ★2, MIT)
 - [ai-video-director-skills](https://github.com/inspiration-smuggler/ai-video-director-skills) — AI 视频导演与文旅宣传片技能：导演提示词、固定模板、短剧生产全流程 | AI video director & city-film skill for agents (`inspiration-smuggler/ai-video-director-skills`, ★0, NOASSERTION)
 - [ai-video-drama](https://github.com/study8677/ai-video-drama) — 🎬 MiniMax-H3 原生音画一体 AI 短剧流水线｜小说一键转剧本/角色锚点/分镜 JSON，本地质检 + Colab A100 (stable-diffusion.cpp) 首尾帧链式续演自动成片，内置 8 部即跑剧目 (`study8677/ai-video-drama`, ★2, MIT)
 - [ai-video-production-suite](https://github.com/xiaoagen/ai-video-production-suite) — 一站式 AI 视频生产 Agent Skill：剧本、分镜、角色场景资产、音频切分、视频提示词、连续性与穿帮质检。 (`xiaoagen/ai-video-production-suite`, ★5, MIT)
@@ -72,6 +73,7 @@
 - [codex-short-drama-pipeline-skill](https://github.com/ouyangevan/codex-short-drama-pipeline-skill) — AI 短剧流水线 Codex Skill：从创意、角色、分镜和提示词到 QC 与发布包 | AI short-drama production workflow (`ouyangevan/codex-short-drama-pipeline-skill`, ★8, MIT)
 - [comfyui-minimax-h3-operator](https://github.com/yvze233-commits/comfyui-minimax-h3-operator) — End-to-end Agent Skill for ComfyUI + MiniMax H3 (ref2va / AddGuide) automated short drama production with 10 deterministic quality gates (`yvze233-commits/comfyui-minimax-h3-operator`, ★3, MIT)
 - [creative-agent-skills](https://github.com/pengchengwanli2024/creative-agent-skills) — 18 RED->GREEN tested Agent Skills, 3 Antigravity-native plugins, and 3 zero-dependency Python scripts for commercial creative direction, cinema directing, short (`pengchengwanli2024/creative-agent-skills`, ★1, Apache-2.0)
+- [creator-decision-skill](https://github.com/rwGaryWei/creator-decision-skill) — Evidence-led reviews and practical next experiments for AI-assisted websites, videos, short dramas, and games. Preserve creative intent; challenge assumptions;  (`rwGaryWei/creator-decision-skill`, ★1, MIT)
 - [creator-workflows](https://github.com/clairelily2020/creator-workflows) — Skills for creators: comics, short drama, self-media publishing, long-term planning and an install gate for new tools. (`clairelily2020/creator-workflows`, ★0, MIT)
 - [culebron-latino](https://github.com/emekui/culebron-latino) — Skills para Claude Code: microdramas latinos (culebrón, teleserie, short-drama vertical) con la mecánica china y el alma de la telenovela. Basado en zenstory-ai (`emekui/culebron-latino`, ★0, MIT)
 - [dinner-problem-solving-series](https://github.com/victoralwaysyoung-cmyk/dinner-problem-solving-series) — Reusable Codex skill for high-end dinner-table problem-solving short dramas: narrative structure, dialogue density, shot language, six-second stimulus, Remotion (`victoralwaysyoung-cmyk/dinner-problem-solving-series`, ★0, MIT)
@@ -99,6 +101,7 @@
 - [face-acting-director](https://github.com/Sylviaauser/face-acting-director) — 镜中戏 · A Codex skill that turns short drama scripts into shot-by-shot facial acting cues and bilingual AI video prompts, with precise muscle movements, dialogue  (`Sylviaauser/face-acting-director`, ★1, UNKNOWN)
 - [fatloong-drama-skills](https://github.com/LAUFLO/fatloong-drama-skills) — 肥龙 AI 短片三棒 Skill：编剧 → 导演 → 提示词。改编自 @山音 的开源项目，新增 Seedance 提示词第三棒。 (`LAUFLO/fatloong-drama-skills`, ★0, MIT)
 - [fenjing-storyboard](https://github.com/jahidashok714-svg/fenjing-storyboard) — 剧本/小说 → 专业分镜表（镜号·景别·运镜·台词·素材映射），一键导出即梦 Seedance / 可灵 Kling / Sora / Veo 提示词。Once storyboard, everywhere. (`jahidashok714-svg/fenjing-storyboard`, ★3, NOASSERTION)
+- [Fiction-book-agent-skills](https://github.com/lensetek/Fiction-book-agent-skills) — Fiction Book Agent Skills is a specialized collection of 23 AI agent skills designed for authoring novels, fiction books, manga & comic graphic novels, interact (`lensetek/Fiction-book-agent-skills`, ★5, MIT)
 - [fixslop](https://github.com/JuneYaooo/fixslop) — Stop re-rolling. Fix the frame. A full checkup and repair for AI video. | 别再抽卡，哪帧坏了修哪帧——给 AI 视频做一次全身体检。 (`JuneYaooo/fixslop`, ★64, NOASSERTION)
 - [forest-laoli-h3](https://github.com/lixiaoxiao9888-create/forest-laoli-h3) — 漫剧老李 · MiniMax H3（海螺 3.0）短剧全流程 Skill v3.3.1 · forest-laoli-h3 — 剧本 → 资产参考图 → H3 分镜 → 三字段/六段式投喂稿 → 机检 → 交付包。通用型不绑定渲染端 · 导演思维 + 叙事引擎 · 多段清单逐段校验 · 去字幕双保险 H41 · 机检  (`lixiaoxiao9888-create/forest-laoli-h3`, ★182, MIT)
 - [fxai-fully-automated-creation-skills](https://github.com/fxai666/fxai-fully-automated-creation-skills) — 说一句话就出片：短剧 / MV / 数字人口播 / 广告片 / 海报 / 换脸换人 / 剪辑字幕 / 换声，从剧本到发布全链路自动化。开源全套源码，不绑定任何一家智能体。不用囤工作流、不必调画布、不抠提示词——装进你的智能体，它自己指挥算力把创意做成片。 (`fxai666/fxai-fully-automated-creation-skills`, ★5, UNKNOWN)
@@ -109,6 +112,7 @@
 - [h3-drama-studio](https://github.com/Jialei-03/h3-drama-studio) — 一张 16 GB 显卡，从剧本到成片：本地 AI 短剧的一站式 Claude Code skills（MiniMax H3 + ComfyUI） (`Jialei-03/h3-drama-studio`, ★1, NOASSERTION)
 - [HEVAIGC](https://github.com/jaanrajab05-tech/HEVAIGC) — HEV2.9.5：把中文剧本拆成 AI 漫剧/真人短剧分镜的 Muse Skill，逐字保留台词，强化表情、台词起伏与连续性。MIT 许可证。 (`jaanrajab05-tech/HEVAIGC`, ★3, MIT)
 - [hongguo-shortdrama-screenwriting](https://github.com/zhu5859243-free/hongguo-shortdrama-screenwriting) — 红果/抖音爆款短剧工业化编剧 Skill：短剧工厂引擎 + 红果官方《短剧编剧第一课》01-10 期方法论 (`zhu5859243-free/hongguo-shortdrama-screenwriting`, ★10, MIT)
+- [humanizer-th](https://github.com/inatbalthazar/humanizer-th) — Agent Skills for Thai: translate subtitles, games, apps and websites into natural Thai, write dialogue and voice scripts for AI short dramas, and edit AI-writte (`inatbalthazar/humanizer-th`, ★0, MIT)
 - [huoren-write](https://github.com/laoguo2025/huoren-write) — 短剧剧本与网文小说专属活人感打磨 Skill，用于清理 AI 味、模板腔、假精确、万能安抚腔和过度升华。 (`laoguo2025/huoren-write`, ★12, UNKNOWN)
 - [ideasglow-studio](https://github.com/ideasglow/ideasglow-studio) — Open-source Vue 3 AI video node canvas, Three.js 3D previs director, browser FFmpeg WASM toolkit, local-first Whisper subtitle agent CLI, and multi-protocol AI  (`ideasglow/ideasglow-studio`, ★5, MIT)
 - [irodori-character-asmr-sop](https://github.com/pathetic777/irodori-character-asmr-sop) — Agent Skill & 7-Stage Production SOP for 3D binaural character ASMR & drama synthesis with Irodori-TTS (`pathetic777/irodori-character-asmr-sop`, ★28, UNKNOWN)
@@ -136,6 +140,7 @@
 - [nano-banana-visuals](https://github.com/287523023qq-hue/nano-banana-visuals) — Nano Banana Video Visuals — Short-video covers, 5-beat storyboards, first/last frames & character packs for Gemini/Nano Banana & AI short drama production. (`287523023qq-hue/nano-banana-visuals`, ★0, MIT)
 - [narrator-ai-cli](https://github.com/NarratorAI-Studio/narrator-ai-cli) — AI 解说大师 — CLI 客户端；用于终端调用视频解说生成 API (`NarratorAI-Studio/narrator-ai-cli`, ★150, MIT)
 - [narrator-ai-cli-skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill) — AI 解说大师 — Agent skill；封装 narrator-ai-cli 供 Claude/Codex 等工具调用 (`NarratorAI-Studio/narrator-ai-cli-skill`, ★3537, MIT)
+- [NDM-Video-Downloader](https://github.com/zealfrank/NDM-Video-Downloader) — Based on the NDM downloader, this project automatically batch-downloads anime series, TV dramas, and movies using show titles and links, and automatically categ (`zealfrank/NDM-Video-Downloader`, ★3, MIT)
 - [novel-script-writer](https://github.com/050729-zxn/novel-script-writer) — A Claude Code skill that strips AI-slop from writing and distills any author's style: novels, web fiction, and AI short-drama scripts, plus image/video prompts. (`050729-zxn/novel-script-writer`, ★1, MIT)
 - [novel-to-drama](https://github.com/xxjrq/novel-to-drama) — 把小说片段、章节或梗概改成可排练的中文短剧脚本，同时输出 Markdown 和 JSON，包含场次、动作、对白、冲突升级和结尾钩子。 (`xxjrq/novel-to-drama`, ★1, MIT)
 - [novel-video-pipeline](https://github.com/woanderingboy/novel-video-pipeline) — Novel to AI manga-drama (16:9) generation pipeline skill. 5 stations: script -> assets -> storyboard -> audio -> composite. Asset-first, IP firewall, child-safe (`woanderingboy/novel-video-pipeline`, ★1, MIT)
@@ -155,7 +160,9 @@
 - [SceneCoAgent](https://github.com/sheenfor/SceneCoAgent) — 本地 AI 短剧协作工作台：从小说到剧本、分镜与视频。 (`sheenfor/SceneCoAgent`, ★3, Apache-2.0)
 - [screenplay-master](https://github.com/zyz254009-crypto/screenplay-master) — 使用 Codex 开发的中文微短剧全流程创作 Skill，覆盖人设、大纲、分集剧本、竖屏分镜、VFX 与质量校验，在 Codex 中效果最佳，支持二次开发。 (`zyz254009-crypto/screenplay-master`, ★2, MIT)
 - [screenwriting-buddy](https://github.com/Totlezac/screenwriting-buddy) — 剧本创作搭子｜面向抖音独立剧情短片与连续短剧的中文 Codex Skill。一次一个关键问题，吸引力优先，人工定稿。 (`Totlezac/screenwriting-buddy`, ★1, UNKNOWN)
+- [script-blind-review-skill](https://github.com/YangGao2023/script-blind-review-skill) — Free Claude Code & Codex skill: A layered manual review process for serialized scripts, short dramas, AI films or novels: blind readers, expert roles, a fresh r (`YangGao2023/script-blind-review-skill`, ★0, MIT)
 - [script-studio](https://github.com/hlyhf/script-studio) — S-grade screenwriting skill for AI agents — viral formulas, 3-second hooks, quality gates, and a per-episode creation loop. Works with any agent platform. MIT l (`hlyhf/script-studio`, ★0, NOASSERTION)
+- [script-writing-skill](https://github.com/YangGao2023/script-writing-skill) — Free Claude Code & Codex skill: A method for writing serialized series, short dramas and AI-generated films: series bible plus cross-episode ledger, per-episode (`YangGao2023/script-writing-skill`, ★0, MIT)
 - [scroll-drama](https://github.com/hemreduru/scroll-drama) — Your div faded in. Call Cannes. An MIT Agent Skill for cinematic web design, scroll-driven animation, kinetic typography and 3D product reveals. Works with Code (`hemreduru/scroll-drama`, ★0, MIT)
 - [seedance-director-community](https://github.com/bedelltracietony26477-create/seedance-director-community) — CineWeaver Director Engine — an open-source AI cinematic orchestration framework for Seedance 2.0/2.5, covering script-to-prompt, dialogue staging, blocking, co (`bedelltracietony26477-create/seedance-director-community`, ★6, NOASSERTION)
 - [seedance-shortfilm-skill](https://github.com/magixx66/seedance-shortfilm-skill) — Seedance AI short-film director, storyboard, prompt and continuity skill for Codex (`magixx66/seedance-shortfilm-skill`, ★2, MIT)
@@ -179,6 +186,7 @@
 - [shortdrama-kit](https://github.com/Dodai0419/shortdrama-kit) — Turn one sentence into a vertical animated short: 8 skills, 21 genre templates, no API key. (`Dodai0419/shortdrama-kit`, ★0, NOASSERTION)
 - [shot-check](https://github.com/sapratibhhazorika-rgb/shot-check) — 10 checks to run before you spend credits on an AI video shot. Tested on real clips, by a film editor. A free agent skill. (`sapratibhhazorika-rgb/shot-check`, ★0, MIT)
 - [skills](https://github.com/Weeexiao/skills) — AI 短剧制作 Agent Skills 合集：剧本、分镜、提示词、资产、成片，按分类存放 (`Weeexiao/skills`, ★11, UNKNOWN)
+- [skills](https://github.com/vibbit-ai/skills) — Official Vibbit Agent Skills for end-to-end content creation: turn product links, ideas, scripts, and reference videos into ecommerce images, ad creatives, talk (`vibbit-ai/skills`, ★1, UNKNOWN)
 - [skills](https://github.com/Konamiu/skills) — AI 短剧的 Claude Code skills：storyloom 写剧本，manju 拍剧（分镜、出图、配音、剪辑、真人模式） (`Konamiu/skills`, ★0, MIT)
 - [soundcheck](https://github.com/liuchong110/soundcheck) — Measure, correct and verify the audio of AI video: 7 AI audio tells (loudness, true peak, sibilance, mud, take drift), deterministic ffmpeg chain, independent v (`liuchong110/soundcheck`, ★0, MIT)
 - [stage3d-ai-cinema](https://github.com/wjdghtls95/stage3d-ai-cinema) — Zero-dependency local 3D previsualization engine (Three.js + live-reload) & AI Drama/Cinema Director agent skill for spatially consistent storyboard-to-video pr (`wjdghtls95/stage3d-ai-cinema`, ★0, MIT)

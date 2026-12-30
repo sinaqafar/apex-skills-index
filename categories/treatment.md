@@ -1,6 +1,6 @@
 # treatment
 
-24 skill(s) in this category.
+26 skill(s) in this category.
 
 - [ai-video-preproduction-skills](https://github.com/thinkalim/ai-video-preproduction-skills) — Open-source AI skills for video pre-production: treatments, scripts, pre-pro decks, storyboards, shot lists and call sheets. By Ali Murtaza. (`thinkalim/ai-video-preproduction-skills`, ★0, MIT)
 - [amycare-health-agent](https://github.com/JhanME/amycare-health-agent) — Amy is an intelligent conversational agent that accompanies oncology patients through their treatment journey handling appointment booking, medication reminders (`JhanME/amycare-health-agent`, ★1, UNKNOWN)
@@ -17,8 +17,10 @@
 - [econometric-skills](https://github.com/FabianCornejo/econometric-skills) — Econometric agent skill for Claude (consultant, teacher, reviewer): regression diagnostics, causal inference (DAGs, DiD with covariates, Goodman-Bacon, RD, synt (`FabianCornejo/econometric-skills`, ★2, NOASSERTION)
 - [FrameworX-Projects](https://github.com/tatsoft-llc/FrameworX-Projects) — The workspace Tatsoft uses to build FrameworX industrial automation projects with Claude Code: working agreement, delivery skills, templates, and a worked water (`tatsoft-llc/FrameworX-Projects`, ★1, Apache-2.0)
 - [gene_to_care_agent_skill](https://github.com/Domikohlh/gene_to_care_agent_skill) — Agent skill that turns any genetic test report into a plain-language explanation and the published care implications of what was found, with sources cited. It d (`Domikohlh/gene_to_care_agent_skill`, ★0, Apache-2.0)
+- [mary4beauty-skills](https://github.com/Mary4Beauty/mary4beauty-skills) — Official Mary4Beauty skill for current treatments, prices, first visits, directions and skincare resources. (`Mary4Beauty/mary4beauty-skills`, ★0, MIT)
 - [medical-second-opinion-assistant-Skill](https://github.com/ahmadabushaar/medical-second-opinion-assistant-Skill) — A structured medical second opinion that makes you an informed patient: differentials, tests, treatment options and health-insurance rights. Never replaces a do (`ahmadabushaar/medical-second-opinion-assistant-Skill`, ★0, MIT)
 - [motion-director](https://github.com/Rohith2989/motion-director) — A Claude Code skill that turns one line into a keynote-grade motion graphics film: research, treatment, deterministic code with real motion blur, a from-scratch (`Rohith2989/motion-director`, ★1, MIT)
+- [MuseVidPrompt](https://github.com/bella-collab11/MuseVidPrompt) — Offline music video storyboard planner. Tap C to cut a local song, edit shot prompts and export SRT, CSV, JSON or Markdown. Includes 12 treatments and 30 camera (`bella-collab11/MuseVidPrompt`, ★0, UNKNOWN)
 - [nccn-skill](https://github.com/htlin222/nccn-skill) — Convert NCCN cancer clinical practice guideline PDFs into executable Claude Code skills with semantic chunking, parallel LLM conversion, and anti-hallucination  (`htlin222/nccn-skill`, ★3, Apache-2.0)
 - [oncoskill](https://github.com/VladShifter/oncoskill) — Free, open-source toolkit (Anthropic Agent Skill) for cancer patients, their caregivers, and anyone organizing treatment — runs the operational side around the  (`VladShifter/oncoskill`, ★8, Apache-2.0)
 - [OpenAqua](https://github.com/zhaorui-bi/OpenAqua) — Water Research | OpenAqua: An automated multi-agent framework for early-stage water treatment train design with retrieval augmentation and critic-based refineme (`zhaorui-bi/OpenAqua`, ★3, MIT)

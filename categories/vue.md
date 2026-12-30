@@ -1,6 +1,6 @@
 # vue
 
-445 skill(s) in this category.
+446 skill(s) in this category.
 
 - [25DollarPhone](https://github.com/Arielsharp/25DollarPhone) — 📱 Optimize a low-cost Android smartphone for server tasks with practical tips for better reliability and performance. (`Arielsharp/25DollarPhone`, ★1, UNKNOWN)
 - [a-file-manager](https://github.com/awamwang/a-file-manager) — Lightweight, cross-platform file manager built for AI agents — open folders in your IDE, custom open providers, workspaces & tabs that stick, multi-window, and  (`awamwang/a-file-manager`, ★3, GPL-3.0)
@@ -262,6 +262,7 @@
 - [lunatickrian.github.io](https://github.com/LunaticKrian/lunatickrian.github.io) — Hello, my self blog~ Base Url is: https://lunatice.com/ (`LunaticKrian/lunatickrian.github.io`, ★0, UNKNOWN)
 - [majiang-codegen](https://github.com/hustxia/majiang-codegen) — Majiang CodeGen — database-driven code generator for Spring Boot 3 + Vue 3. DDL → compilable CRUD, menus, RBAC and i18n, with an MCP server that lets coding age (`hustxia/majiang-codegen`, ★1, MulanPSL-2.0)
 - [marketplace-agentic-sdlc](https://github.com/flpdefaria/marketplace-agentic-sdlc) — SDLC com agentes de IA no front-end: do Figma à barreira determinística. Marketplace em Vue 3 + PrimeVue + Tailwind v4 e API .NET 11, com skills para Copilot/Cl (`flpdefaria/marketplace-agentic-sdlc`, ★0, MIT)
+- [master-odoo](https://github.com/dr-spook/master-odoo) — Assistant expert pour développeurs Odoo 17, 18 et 19. Intègre une base de connaissances robuste (modèles, vues, sécurité, OWL) et un suivi précis des écarts (de (`dr-spook/master-odoo`, ★2, MIT)
 - [medical-visit-agent](https://github.com/bob587566-star/medical-visit-agent) — 知禾：中文健康沟通与就诊准备 Agent | Vue 3 + FastAPI + RAG + 工具规划 + PostgreSQL/Redis + 隐私保护 (`bob587566-star/medical-visit-agent`, ★0, UNKNOWN)
 - [MediMeowtAgent](https://github.com/ShaddockNH3/MediMeowtAgent) — MedMind：面向普通门诊的多模态预问诊 Agent（L1 规则 + MediGuard-Mini 前置守卫 + 一键 Docker）｜Vue 3 + FastAPI + gRPC + LangGraph (`ShaddockNH3/MediMeowtAgent`, ★32, MIT)
 - [Miao-AI](https://github.com/susirial/Miao-AI) — MIAO: Models, Intelligence, Assistant, Open. A local-first creative assistant for DeepSeek, GLM, Doubao, Seedream and Seedance. (`susirial/Miao-AI`, ★9, MIT)

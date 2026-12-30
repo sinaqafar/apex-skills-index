@@ -1,6 +1,6 @@
 # marathon
 
-17 skill(s) in this category.
+18 skill(s) in this category.
 
 - [agent-fitness-coach](https://github.com/kaustin923/agent-fitness-coach) — Give this repo to Claude and it becomes your training coach: real periodized plans, Strava + Apple Health data, progress tracking and grading — files are the da (`kaustin923/agent-fitness-coach`, ★0, MIT)
 - [ai-toolbox](https://github.com/TheRealCrunch3r/ai-toolbox) — The most complete LM Studio Hub plugin - turns any local model into a capable, self-managing AI agent with *Skills* (global instruction packs) and *Subagents*.  (`TheRealCrunch3r/ai-toolbox`, ★1, MIT)
@@ -18,4 +18,5 @@
 - [skill-berlari](https://github.com/saifoelloh/skill-berlari) — Agent Skill that turns an AI agent into a running coach: training plans, goal tiers, taper, heat/air adjustments, coach-not-doctor health boundary (`saifoelloh/skill-berlari`, ★1, MIT)
 - [skills](https://github.com/pacadoruns/skills) — Skills for an AI assistant that works with Pacado, a runner's training schedule: the first read of up to a year of recorded trainings from Garmin or Strava. (`pacadoruns/skills`, ★0, MIT)
 - [unpacer](https://github.com/dnovakovskiy/unpacer) — Unpacer: Your personal AI pacer, race strategist, and workout programmer on your watch (works as your full AI coach & pacer, or as a co-pilot to your human coac (`dnovakovskiy/unpacer`, ★0, UNKNOWN)
+- [used-to-take](https://github.com/tarhounikhalil-yb/used-to-take) — A Claude Code skill that tells you how long your work used to take before AI, what it took today, and what the difference is worth: in flights, marathons and tr (`tarhounikhalil-yb/used-to-take`, ★1, MIT)
 - [wispy](https://github.com/brn-mwai/wispy) — Autonomous AI Agent Platform - Marathon Mode, x402 Payments, ERC-8004 Identity, A2A Protocol. Powered by Gemini. (`brn-mwai/wispy`, ★1, MIT)

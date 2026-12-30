@@ -1,13 +1,15 @@
 # copywriter
 
-27 skill(s) in this category.
+29 skill(s) in this category.
 
 - [codex-social-copywriter-skill](https://github.com/zixun-ai/codex-social-copywriter-skill) — A Codex skill for writing and adapting evidence-based copy across social platforms. (`zixun-ai/codex-social-copywriter-skill`, ★1, MIT)
 - [copywriter](https://github.com/visualife/copywriter) — Claude skill that bypasses flat, soulless LLM copy with tone-of-voice control. 14 sliders, claim rules, no invented facts. (`visualife/copywriter`, ★2, UNKNOWN)
 - [copywriter-skill](https://github.com/Okorodavid/copywriter-skill) — Write or rewrite selling copy, then humanize it. A skill for Claude Code, claude.ai and ChatGPT. (`Okorodavid/copywriter-skill`, ★0, MIT)
+- [copywriters-handbook-skill](https://github.com/kangarooking/copywriters-handbook-skill) — 把《文案创作完全手册》的销售型文案方法蒸馏成 12 个可执行的 AI skill 工具包 (`kangarooking/copywriters-handbook-skill`, ★41, MIT)
 - [douyin-guaikei-extract-copywriter](https://github.com/engheng-art/douyin-guaikei-extract-copywriter) — 抖音视频采集与文案提取技能。支持 提取口播文案（API字幕优先，SenseVoice ASR兜底）。 触发场景：提取抖音文案、抖音口播提取、 筛选抖音爆款、抖音视频数据分析、抖音视频转文字、抖音字幕提取、抖音文案提取、 扒抖音文案、抖音口播文字、抖音视频下载可通过 Prompt 生成改写、金句、分镜头、中英翻译等。｜本 (`engheng-art/douyin-guaikei-extract-copywriter`, ★0, UNKNOWN)
 - [douyin-video-extract-copywriter](https://github.com/why20261/douyin-video-extract-copywriter) — 抖音视频文案提取技能。支持提取音频文案、提取口播文案、理解场景描述文案。 触发场景：下载抖音视频、提取抖音文案、抖音音频文案提取、抖音口播提取、抖音视频场景描述文案、抖音视频分析、抖音视频转文字、抖音字幕提取、抖音文案提取、扒抖音文案、抖音口播文字。调用大模型自动转写并剔除语气词、口误与重复内容，并可通过自定义 Pro (`why20261/douyin-video-extract-copywriter`, ★4, MIT)
 - [frontend-system-design](https://github.com/Muzammil8989/frontend-system-design) — Staff-level frontend architect + copywriter skills for Claude Code, Cursor, Copilot, Windsurf, Gemini CLI & Codex. 120-topic roadmap, 20 stacks, one-command ins (`Muzammil8989/frontend-system-design`, ★0, MIT)
+- [funnel-sales](https://github.com/mandarrari-del/funnel-sales) — Skill do Claude Code que monta funis de vendas completos: estratégia, produtos, order bump, upsells e downsells, 22 copywriters (Russell Brunson, Jon Benson, Sc (`mandarrari-del/funnel-sales`, ★38, UNKNOWN)
 - [guaike-douyin-extract-copywriter](https://github.com/engheng-art/guaike-douyin-extract-copywriter) — 视频转文字 + 文案产出二合一。用户丢来一个视频（链接或本地文件）要求转写、总结、提取文案、改写二创时使用。基于云端大模型完成语音转写与语义理解，自动过滤口误与冗余，按需输出完整文字稿或指定风格的成品文案。｜本地 mp4 或直链转干净文案，并按 Prompt 生成总结、改写、金句、分镜头与翻译 (`engheng-art/guaike-douyin-extract-copywriter`, ★0, UNKNOWN)
 - [hrih-skills](https://github.com/R-Hatim/hrih-skills) — Agent Skills for Claude Code and other agents: design-inspiration looks at real design galleries before building; copywriter writes copy from facts and edits ou (`R-Hatim/hrih-skills`, ★6, MIT)
 - [humanize-ai-copywriter](https://github.com/tmolavi/humanize-ai-copywriter) — Universal Agent Skill & CLI for Zero-Entropy, Undetectable Human Copywriting, High-Conversion Sales & Dual SEO/GEO Citations (`tmolavi/humanize-ai-copywriter`, ★0, MIT)

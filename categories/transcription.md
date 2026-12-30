@@ -1,6 +1,6 @@
 # transcription
 
-587 skill(s) in this category.
+589 skill(s) in this category.
 
 - [-deepseek-skills](https://github.com/jk241282/-deepseek-skills) — 给 Claude Code + DeepSeek 装上眼睛和耳朵：本地多模态 Skills 套装，支持图片识别/OCR（Ollama minicpm-v）和语音转文字（faster-whisper large-v3-turbo），纯本地运行无需云服务 (`jk241282/-deepseek-skills`, ★0, UNKNOWN)
 - [2026-dct-vibecodeathon](https://github.com/LITS-Digital-Collections-Team/2026-dct-vibecodeathon) — Repository for scripts and other useful (or useful-ish) output from the DCT's 2026 AI sprint. (`LITS-Digital-Collections-Team/2026-dct-vibecodeathon`, ★2, UNKNOWN)
@@ -204,6 +204,7 @@
 - [interview-audio-organizer](https://github.com/lsh33lxm/interview-audio-organizer) — 把中文面试录音整理成问答稿、问题清单和复盘总结。Local interview transcription skill for Codex & Claude Code · faster-whisper large-v3 · GPU / CPU · TXT + SRT (`lsh33lxm/interview-audio-organizer`, ★0, UNKNOWN)
 - [interview-recording-review](https://github.com/wind127/interview-recording-review) — An Agent Skill for Chinese interview practice with local Whisper transcription, timestamped Q&A review and follow-up questions. | 中文面试录屏复盘技能，本地转写，按时间戳回听原话，核对证据再 (`wind127/interview-recording-review`, ★2, MIT)
 - [interview-transcriber](https://github.com/ExLyD1/interview-transcriber) — Claude skill that transcribes interviews locally on a Mac and writes conclusions with timestamped quotes (`ExLyD1/interview-transcriber`, ★1, MIT)
+- [JARVIS](https://github.com/Ryan-Rong-24/JARVIS) — JARVIS can read your Gmail and Google Calendar, take pictures and generate transcriptions, and use this to generate music with SUNO! (`Ryan-Rong-24/JARVIS`, ★0, MIT)
 - [jaspar-database-visualize-skill](https://github.com/terravic/jaspar-database-visualize-skill) — Computational biology toolkit and agent skill for JASPAR transcription factor binding profile visualization, sequence logo rendering, PFM/PPM/PWM matrix analysi (`terravic/jaspar-database-visualize-skill`, ★0, Apache-2.0)
 - [jnanakosha-knowledge-base](https://github.com/MaisonAkasha/jnanakosha-knowledge-base) — Jñānakośa: a free, 100% local knowledge base for AI agents (Claude Code, Codex). Add notes, PDFs and audio, transcribe offline with Whisper, search by keyword a (`MaisonAkasha/jnanakosha-knowledge-base`, ★0, NOASSERTION)
 - [joinforme](https://github.com/pattern-ai-labs/joinforme) — joinfor.me skill and MCP setup: send a bot into Google Meet, Zoom or Teams from your agent (`pattern-ai-labs/joinforme`, ★2, MIT)
@@ -237,6 +238,7 @@
 - [mavpa](https://github.com/WorldInnovationsDepartment/mavpa) — Monkey see, monkey do: split any track into its parts (stems, MIDI, loops) and get an ear-first lesson to rebuild it by hand in Ableton, FL Studio or GarageBand (`WorldInnovationsDepartment/mavpa`, ★0, MIT)
 - [mcp-gemini-video](https://github.com/claudneysessa/mcp-gemini-video) — Three independent ways to turn a local video into a written report with the Google Gemini API: an MCP server over stdio, an MCP server in a container over SSE,  (`claudneysessa/mcp-gemini-video`, ★1, MIT)
 - [mdpowers-plugin](https://github.com/montymerlin/mdpowers-plugin) — Markdown skills for knowledge gardens: convert documents, clip web pages, transcribe recordings. For Claude Code, Codex and Cursor. (`montymerlin/mdpowers-plugin`, ★1, MIT)
+- [media-gen](https://github.com/onimusya/media-gen) — A production-ready CLI for multi-provider media generation. Generate images, videos, voice, and transcriptions through OpenAI, Google, Azure & others (`onimusya/media-gen`, ★8, MIT)
 - [media-notes](https://github.com/Dithob/media-notes) — Media-to-notes workspace: fetch subtitles from Bilibili/YouTube via BibiGPT, AI agent (Codex) distills them into structured notes (note/guide/manual), one-comma (`Dithob/media-notes`, ★0, UNKNOWN)
 - [media-understanding-skill](https://github.com/tonvarex/media-understanding-skill) — Agent skill that gives any LLM native-like understanding of photos, PDFs, GIFs, videos, audio and links to YouTube, TikTok, Instagram, X and more, via OpenRoute (`tonvarex/media-understanding-skill`, ★0, MIT)
 - [meetful-mcp](https://github.com/FlicLabs/meetful-mcp) — Meetful — AI Video Meetings, Per-Speaker Transcripts & Bookings MCP: Start browser video rooms, read per-mic transcripts, quote-backed recaps, bookings & live a (`FlicLabs/meetful-mcp`, ★0, MIT)

@@ -1,6 +1,6 @@
 # geography
 
-19 skill(s) in this category.
+20 skill(s) in this category.
 
 - [3d-map-animation-skill](https://github.com/ahsakib/3d-map-animation-skill) — Turn a CSV file into a 3D map animation video with Claude Code or Codex. Every country as tall as its number, flag on top. Free skill, renders on your own compu (`ahsakib/3d-map-animation-skill`, ★1, NOASSERTION)
 - [agent-auto-sci-skills](https://github.com/Lzy599775/agent-auto-sci-skills) — Auto-sci-research: 面向 Codex 的地理学+体育学科研全流程写作、综述、文献计量、GIS 暴露评估、ML/XAI 与 SCI 写作 Skills。 (`Lzy599775/agent-auto-sci-skills`, ★5, MIT)
@@ -21,3 +21,4 @@
 - [travels-well](https://github.com/4KInc/travels-well) — The Taste Atlas — an agent that discovers who audiences are from Qloo's taste graph, maps them by taste rather than geography, and ranks a film slate for any bu (`4KInc/travels-well`, ★0, MIT)
 - [trip-planner](https://github.com/freddy-jay/trip-planner) — A Claude skill that turns a trip idea into a polished, illustrated PDF - multiple itinerary versions, real Wikimedia photos, and route maps drawn on real geogra (`freddy-jay/trip-planner`, ★0, MIT)
 - [trip-planner](https://github.com/thisizmsk-png/trip-planner) — Plan a trip that survives contact with reality, then ship it as a shareable PDF with tappable Google Maps links. Geography-first, red-teamed, date-verified. A s (`thisizmsk-png/trip-planner`, ★0, MIT)
+- [uk-postcodes-scraper-skill](https://github.com/benthepythondev00/uk-postcodes-scraper-skill) — Agent Skill (SKILL.md) for looking up UK postcodes and exporting WGS84 coordinates and ONS, NHS and census geographies through the UK Postcodes Scraper Apify Ac (`benthepythondev00/uk-postcodes-scraper-skill`, ★0, MIT)

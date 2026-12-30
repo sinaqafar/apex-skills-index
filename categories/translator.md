@@ -1,6 +1,6 @@
 # translator
 
-108 skill(s) in this category.
+111 skill(s) in this category.
 
 - [agent-skills](https://github.com/maingocanh1702/agent-skills) — Unified AI Agent Skills Hub & Claude Marketplace: YouTube Knowledge Suite, Web Article Translator, and Multilingual Book-to-EPUB 3 & Neural TTS Audiobook Studio (`maingocanh1702/agent-skills`, ★0, MIT)
 - [ai-pdf-translator](https://github.com/andreadorizza/ai-pdf-translator) — AI PDF translator for scanned documents in Lao and other low-resource languages: checked OCR, token-efficient translation by your coding agent's subagents, Engl (`andreadorizza/ai-pdf-translator`, ★0, AGPL-3.0)
@@ -26,6 +26,7 @@
 - [codex-pdf-translator](https://github.com/xiaoyu-stars/codex-pdf-translator) — 在 Codex 中翻译学术 PDF，保护原图与公式，输出中文精排和中英对照版。Codex Agent + Skill for layout-aware PDF translation with BabelDOC. (`xiaoyu-stars/codex-pdf-translator`, ★0, AGPL-3.0)
 - [coding-agent-intent-translator](https://github.com/ericc2010/coding-agent-intent-translator) — Compiles rough, shorthand product intent into implementation-ready engineering tasks for autonomous coding agents. Harness-agnostic: Claude Code, Cursor, AGENTS (`ericc2010/coding-agent-intent-translator`, ★1, MIT)
 - [crchcn-translator](https://github.com/CrChCn/crchcn-translator) — GibberLink Translator for CRCHCN token with Merkle Tree integration (`CrChCn/crchcn-translator`, ★0, MIT)
+- [DBabel](https://github.com/golearnalanguage/DBabel) — DBabel helps translators, technical writers, and database teams use the right term for the right product, version, and context. (`golearnalanguage/DBabel`, ★1, Apache-2.0)
 - [design-skills](https://github.com/sxr-design/design-skills) — 产品设计师的 AI 工具链：自研求职 Skill（jd-translator / case-forge）+ 收录并策展的公开设计 Skill（impeccable、awesome-design-md），附来源、适配说明与实战检测证据 (`sxr-design/design-skills`, ★0, UNKNOWN)
 - [design-translator](https://github.com/DhiranReddy/design-translator) — Design Translator: a Claude skill that turns vague design feedback into the exact cause, term and fix. (`DhiranReddy/design-translator`, ★0, MIT)
 - [docx-template-translator-skill](https://github.com/zouchenzhen/docx-template-translator-skill) — Codex / Claude Skill for translating LaTeX, PDF, or Markdown into a specified Word template. 让 AI 将 LaTeX / PDF / Markdown 转写为指定 Word 模板格式。 (`zouchenzhen/docx-template-translator-skill`, ★85, Apache-2.0)
@@ -76,6 +77,7 @@
 - [session_translator-](https://github.com/Prince2412k2/session_translator-) — Use session across ai agents (`Prince2412k2/session_translator-`, ★1, UNKNOWN)
 - [shieldsel](https://github.com/maugab-commits/shieldsel) — A neurodivergent-friendly communication translator AI-skill that detects potential misinterpretations before you send messages. (`maugab-commits/shieldsel`, ★1, MIT)
 - [short-drama-skills](https://github.com/sonwjorn057-dot/short-drama-skills) — 13 Agent Skills for vertical drama writers. Plan a series, fix a line, catch a continuity slip, or hand a scene to a translator. · 给短剧编剧用的 13 个技能，从人物和分集，到对白、审稿与 (`sonwjorn057-dot/short-drama-skills`, ★1, MIT)
+- [sk067-i18n-extraction-audit](https://github.com/Trysac/sk067-i18n-extraction-audit) — Audit i18n readiness: hardcoded UI strings, concatenation, manual plurals, fixed date/currency formats, missing or mismatched translation keys. Use before sendi (`Trysac/sk067-i18n-extraction-audit`, ★0, MIT)
 - [skill-translator](https://github.com/spontaneousai/skill-translator) — 将Skill文件一键转译为 ChatGPT / Gemini / 任意 LLM 可用的 System Prompt，支持 .skill 文件解析与 references 资源内联。 (`spontaneousai/skill-translator`, ★4, UNKNOWN)
 - [skills-lingo](https://github.com/TurkeyPro1025/skills-lingo) — A local, read-only skill viewer & translator for .agents and 30+ agent skill directories. 本地只读的 Skill 知识库：多根扫描、lock 归属、中英对照。 (`TurkeyPro1025/skills-lingo`, ★2, MIT)
 - [soil-carbon-literature-translator](https://github.com/liuwenjun6666/soil-carbon-literature-translator) — Codex skill for evidence-faithful Chinese translation of soil carbon fractions, CUE, microbial residues, mineral protection, carbon sink vulnerability, and root (`liuwenjun6666/soil-carbon-literature-translator`, ★0, MIT)
@@ -110,3 +112,4 @@
 - [youtube-translator](https://github.com/EyanJin/youtube-translator) — Translate English YouTube videos to Chinese with AI subtitles and dubbing. Free TTS, multi-speaker detection, checkpoint resume. 英文YouTube视频自动AI翻译中文字幕+AI配音 (`EyanJin/youtube-translator`, ★1, MIT)
 - [youtube-video-translator](https://github.com/dfang/youtube-video-translator) — openclaw skill for translating youtube video (`dfang/youtube-video-translator`, ★2, UNKNOWN)
 - [zhouli-translator](https://github.com/Aspirin0000/zhouli-translator) — 合乎周礼：DeepSeek-powered Zhouli-style Chinese translator, web app, and distributable Skill package. (`Aspirin0000/zhouli-translator`, ★327, MIT)
+- [zotero-claude-skills](https://github.com/seanlawsonphd/zotero-claude-skills) — Claude Code skills for writing Zotero translators and plugins (`seanlawsonphd/zotero-claude-skills`, ★0, MIT)

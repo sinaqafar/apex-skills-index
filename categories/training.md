@@ -1,6 +1,6 @@
 # training
 
-652 skill(s) in this category.
+653 skill(s) in this category.
 
 - [-PredictAnything-AI-Skill](https://github.com/GodModeAI2025/-PredictAnything-AI-Skill) — Agent skill for exploring what-if scenarios through personas, multi-round swarm simulations and structured scenario reports inspired by MiroFish. Private resear (`GodModeAI2025/-PredictAnything-AI-Skill`, ★4, MIT)
 - [2026-H1-LLM-Agent-Training](https://github.com/HanSyngha/2026-H1-LLM-Agent-Training) — Hands-on training course materials for building LLM Agents from scratch — 2-day enterprise workshop curriculum (Korean / 한국어) (`HanSyngha/2026-H1-LLM-Agent-Training`, ★6, MIT)
@@ -388,6 +388,7 @@
 - [MedAgentGym](https://github.com/wshi83/MedAgentGym) — [ICLR'26] MedAgentGYM: Training LLM Agents for Code-Based Medical Reasoning at Scale (`wshi83/MedAgentGym`, ★140, UNKNOWN)
 - [medical-seg-debug](https://github.com/2950126474/medical-seg-debug) — Codex skill for evidence-led debugging of PyTorch and MONAI medical segmentation training. (`2950126474/medical-seg-debug`, ★0, MIT)
 - [meeting-slide-extractor](https://github.com/StaffBao/meeting-slide-extractor) — Extract clean slides and a full punctuated transcript from a screen-recording video such as Tencent Meeting, Zoom, webinars, or training recordings. (`StaffBao/meeting-slide-extractor`, ★1, MIT)
+- [Mercor](https://github.com/leniel/Mercor) — Mercor trainings (`leniel/Mercor`, ★0, UNKNOWN)
 - [meta-agent](https://github.com/canvas-org/meta-agent) — Continual harness optimization (`canvas-org/meta-agent`, ★81, MIT)
 - [meta-agent](https://github.com/StringNLPLAB/meta-agent) — A meta-agent that updates your training components while your agent trains (`StringNLPLAB/meta-agent`, ★11, MIT)
 - [mimesis](https://github.com/VietHoang1512/mimesis) — Official codebase for the paper "MIMESIS: Learning User Simulators as Training Environments for Interactive Agents" (`VietHoang1512/mimesis`, ★16, UNKNOWN)

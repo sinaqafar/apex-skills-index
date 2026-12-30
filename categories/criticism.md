@@ -1,6 +1,6 @@
 # criticism
 
-16 skill(s) in this category.
+17 skill(s) in this category.
 
 - [aesthetic-lineage-skill](https://github.com/GreenW0126/aesthetic-lineage-skill) — A text-grounded Agent Skill for tracing aesthetic lineages from criticism into films, books, and other works. (`GreenW0126/aesthetic-lineage-skill`, ★0, MIT)
 - [arabic-critic-essay-writer](https://github.com/moustafarhat/arabic-critic-essay-writer) — A reflective Arabic critic's voice as a Claude skill: long-form reviews and essays in formal MSA that read a work as an argument and end on an open question. Bu (`moustafarhat/arabic-critic-essay-writer`, ★0, MIT)
@@ -16,5 +16,6 @@
 - [music-critique](https://github.com/dnrjke/music-critique) — An AI agent skill for close listening and music criticism. Listens to recordings, compares musical passages, and discovers what makes a moment worth hearing aga (`dnrjke/music-critique`, ★0, MIT)
 - [persian-poetry-agent-skills](https://github.com/Mokhytonium/persian-poetry-agent-skills) — Agent skills for Persian poetry — classical (ghazal, masnavi, robai, qasida) and modern (free verse, Nimai): writing, revision, criticism, and prosody verificat (`Mokhytonium/persian-poetry-agent-skills`, ★1, NOASSERTION)
 - [skill-self-improving](https://github.com/theCAMML/skill-self-improving) — 🧠 Self-Improving Agent — self-reflection, self-criticism, self-learning, and self-organizing memory for OpenClaw agents. (`theCAMML/skill-self-improving`, ★0, UNKNOWN)
+- [sulcus](https://github.com/digitalforgeca/sulcus) — Markdown files are -not- a memory system. SULCUS is a persistent, proactive, intelligent context & memory engine for AI agents. SDKs, integrations, plugins, and (`digitalforgeca/sulcus`, ★2, NOASSERTION)
 - [tz-novel-analysis](https://github.com/LZB20877511/tz-novel-analysis) — 网文阅读分析工具包（中文小说）：文风量化 / 人称判定 / 题材验证 / 报告自检。读完再说，说必有据。 (`LZB20877511/tz-novel-analysis`, ★1, MIT)
 - [zero-sugar](https://github.com/edward-sh88/zero-sugar) — An honesty mode for Claude — damage-ranked findings, evidence per criticism, calibrated confidence, no politeness padding. (`edward-sh88/zero-sugar`, ★1, MIT)

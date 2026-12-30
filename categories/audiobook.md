@@ -1,6 +1,6 @@
 # audiobook
 
-46 skill(s) in this category.
+48 skill(s) in this category.
 
 - [aeon-radio-drama](https://github.com/AEON-7/aeon-radio-drama) — Full-pipeline radio drama / audiobook production. Dialogue (Qwen3-TTS) + music (ACE) + SFX (MMAudio/SAO/ACE) + sidechain mix in one command. (`AEON-7/aeon-radio-drama`, ★7, MIT)
 - [agent-real-talk](https://github.com/rubykachu/agent-real-talk) — Hand your agent a script, get back audio that sounds like real people talking. Local voice director for podcasts, stories and voice-overs: Vietnamese (VieNeu-TT (`rubykachu/agent-real-talk`, ★2, UNKNOWN)
@@ -33,11 +33,13 @@
 - [pdf-to-audiobook](https://github.com/alegp97/pdf-to-audiobook) — Give your PDFs a voice. Portable agent skill, desktop menu, and Python CLI for PDF-to-MP3 audiobooks. (`alegp97/pdf-to-audiobook`, ★0, MIT)
 - [qwen3-tts-stable-voice](https://github.com/Bf190t/qwen3-tts-stable-voice) — 让本地 Qwen3-TTS 念长文时始终是同一个人的声音 · Keep a local Qwen3-TTS narrator consistent across long texts. Claude Code / Codex skill, MLX on Apple Silicon. Idea & workflow by (`Bf190t/qwen3-tts-stable-voice`, ★0, NOASSERTION)
 - [read-the-best-first](https://github.com/annexiao/read-the-best-first) — Turn any writer's collected essays into an inspiration-ranked audiobook with a local TTS model. A Claude Code skill set. (`annexiao/read-the-best-first`, ★1, MIT)
+- [skill-horrorbabble](https://github.com/JarbasSkills/skill-horrorbabble) — horror babble, lovecraftian horror stories skill (`JarbasSkills/skill-horrorbabble`, ★1, Apache-2.0)
 - [skill-wayne-june-lovecraft](https://github.com/JarbasSkills/skill-wayne-june-lovecraft) — Wayne June readings of H. P. Lovecraft (`JarbasSkills/skill-wayne-june-lovecraft`, ★3, Apache-2.0)
 - [skills](https://github.com/vois-so/skills) — Agent Skills for audio tasks with Vois Studio: voiceovers for Remotion and HyperFrames videos, audiobooks, podcasts, Shorts, ads, dubbing and more. Claude Code  (`vois-so/skills`, ★1, MIT)
 - [skills](https://github.com/AgentSkillDeck/skills) — AgentSkillDeck: open plugins and skills for coding agents. ui designs, reviews and matches interfaces; audio makes finished multi-voice audio on your own machin (`AgentSkillDeck/skills`, ★0, Apache-2.0)
 - [souz-audiobook-skill](https://github.com/dichenko/souz-audiobook-skill) — AI agent skill: turn PDF, EPUB, DOCX & TXT books into audiobooks with SOUZ.ai, cost estimates and tagged MP3s. (`dichenko/souz-audiobook-skill`, ★0, UNKNOWN)
 - [spitfire-storybook](https://github.com/vybzai/spitfire-storybook) — Turn your own data into a brutally honest, deeply personal development book — then have it read aloud to you. Local, private, open-source. (`vybzai/spitfire-storybook`, ★0, MIT)
+- [taletwill](https://github.com/yexiyue/taletwill) — TaleTwill · 织声 — Turn TXT novels into multi-voice audiobooks with local AI. Cast voices, listen chapter by chapter, and export WAV. (`yexiyue/taletwill`, ★1, MIT)
 - [tandem-reader](https://github.com/fredchu/tandem-reader) — Read an ebook and listen to its audiobook at the same time — self-hosted read-along web app, with an AI agent skill. 電子書＋有聲書跟讀。 (`fredchu/tandem-reader`, ★1, Apache-2.0)
 - [the-mirror-hall-ai-audiobook](https://github.com/houzengtao/the-mirror-hall-ai-audiobook) — Production pipeline for The Mirror Hall (鏡廳): Chinese source and English re-creation, Edge-TTS audiobook tools, LRC/SRT subtitles, 1080x1920 chapter videos, Wor (`houzengtao/the-mirror-hall-ai-audiobook`, ★0, UNKNOWN)
 - [tiktok-podcast](https://github.com/guaikei/tiktok-podcast) — TikTok播客音频内容舆情：播客/音频/有声书/节目关键词搜索返回作品内容与互动字段，公开数据只读、输出多语言结构化 JSON，按需取回、非行情数据 (TikTok podcast content data: keyword search for podcast, audio and audiobook keywor (`guaikei/tiktok-podcast`, ★0, UNKNOWN)

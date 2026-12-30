@@ -1,8 +1,9 @@
 # therapist
 
-8 skill(s) in this category.
+9 skill(s) in this category.
 
 - [ai-breakup-recovery-agent](https://github.com/raahulrahl/ai-breakup-recovery-agent) — An AI-powered multi-agent system designed to support users through emotional recovery after a breakup. The team consists of specialized agents—Therapist, Closur (`raahulrahl/ai-breakup-recovery-agent`, ★1, Apache-2.0)
+- [consulting-skills](https://github.com/darautomation/consulting-skills) — Claude skills for consultants: pre-call brief, Zoom transcription, client recap, follow-up, progress tracking. Coaches, therapists, realtors, lawyers, financial (`darautomation/consulting-skills`, ★0, MIT)
 - [fraudi](https://github.com/marcotini/fraudi) — A Claude skill for self-reflection. Strips sycophancy and therapy-speak. Not a therapist — the name is the disclaimer. (`marcotini/fraudi`, ★1, NOASSERTION)
 - [hermes-therapist](https://github.com/imranye/hermes-therapist) — AI-assisted therapeutic conversation skills for agent platforms. Evidence-based, safety-first. (`imranye/hermes-therapist`, ★0, MIT)
 - [maya-therapeutic-support](https://github.com/realdoziedan/maya-therapeutic-support) — Maya: an AI therapy tool for adults and couples (not a licensed therapist). Supportive conversation and skills from CBT, Gottman, NVC and more, with built-in cr (`realdoziedan/maya-therapeutic-support`, ★0, NOASSERTION)

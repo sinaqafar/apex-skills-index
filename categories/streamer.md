@@ -1,14 +1,16 @@
 # streamer
 
-15 skill(s) in this category.
+17 skill(s) in this category.
 
 - [.github](https://github.com/Bor-Protocol/.github) — Bro Protocol (`Bor-Protocol/.github`, ★0, UNKNOWN)
 - [douyu-send-all-glowsticks](https://github.com/Goldloli/douyu-send-all-glowsticks) — Portable Agent Skill that uses Playwright QR login to send all Douyu fan glowsticks to a selected streamer. (`Goldloli/douyu-send-all-glowsticks`, ★0, MIT)
 - [dsh-live-studio](https://github.com/XiaoZheBrother/dsh-live-studio) — 让你的大肥鱼 / Agent 成为虚拟主播：B 站弹幕互动、语音回复、内置 Live2D 舞台与直播账本；不包含模型素材。 (`XiaoZheBrother/dsh-live-studio`, ★3, MIT)
+- [fantasy-nba-games-grid](https://github.com/dh-soft/fantasy-nba-games-grid) — Agent skill: fantasy NBA weekly games grid, back-to-backs and light days for streamers (SKILL.md + stdlib Python). (`dh-soft/fantasy-nba-games-grid`, ★0, MIT)
 - [fruit-slice-tiktok-live-game](https://github.com/livecade/fruit-slice-tiktok-live-game) — Fruit Slice: interactive TikTok Live game. You slice the fruit. Your chat sends more of it, and the bombs. (`livecade/fruit-slice-tiktok-live-game`, ★0, UNKNOWN)
 - [gta6-noface-clipper](https://github.com/DrFIRASS/gta6-noface-clipper) — Unofficial fan tool: a Claude Code skill that turns GTA 6 (or any game) streams into Shorts that show only the gameplay, never the streamer's face. Optional Hey (`DrFIRASS/gta6-noface-clipper`, ★0, MIT)
 - [gtavi-aiproducer](https://github.com/steven-van-opus/gtavi-aiproducer) — Claude Code plugin with a one-paste prompt for turning GTA 6 VODs into captioned 1080x1920 clips. Scan and cut moments locally, then open each edit in AI Produc (`steven-van-opus/gtavi-aiproducer`, ★5, MIT)
 - [gtavi-opusclip](https://github.com/steven-van-opus/gtavi-opusclip) — Claude Code plugin with a one-paste prompt for turning GTA 6 streams into 9:16 clips. Scan VODs locally with whisper.cpp, review the picks, then use OpusClip th (`steven-van-opus/gtavi-opusclip`, ★2, MIT)
+- [just-another-creator-skill](https://github.com/SendhyKurniawan/just-another-creator-skill) — AI agent skills for YouTubers, TikTokers and Twitch streamers that prove their own output (`SendhyKurniawan/just-another-creator-skill`, ★0, MIT)
 - [League-of-Legends-Clips-Kitty-Plugin](https://github.com/ColinGPT9/League-of-Legends-Clips-Kitty-Plugin) — An example of a game plugin made with the Clips Kitty SDK, to copy for your own game. Finds multikills, team fights and other big moments in League of Legends v (`ColinGPT9/League-of-Legends-Clips-Kitty-Plugin`, ★0, MIT)
 - [maquina-cortes-gta](https://github.com/pedroxcardoso/maquina-cortes-gta) — Skill do Claude Code: vídeo longo vira vários cortes de Shorts sobre GTA 6 (metade streamer, metade vídeo, legenda palavra por palavra). Remotion + whisper.cpp. (`pedroxcardoso/maquina-cortes-gta`, ★55, MIT)
 - [solana-bot-dev-skills](https://github.com/0xfnzero/solana-bot-dev-skills) — Agent skills for Codex, Claude Code, Cursor, and other coding agents building Solana bots with FnZero streamer, parser, trading, and safekey SDKs. (`0xfnzero/solana-bot-dev-skills`, ★9, UNKNOWN)

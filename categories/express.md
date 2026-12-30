@@ -1,6 +1,6 @@
 # express
 
-151 skill(s) in this category.
+152 skill(s) in this category.
 
 - [a2ui-prototype](https://github.com/ryanhast/a2ui-prototype) — A prototype of agent-generated UI: Claude picks a layout and emits structured JSON; the frontend renders a hand-crafted dashboard for it. React + Vite + Express (`ryanhast/a2ui-prototype`, ★0, MIT)
 - [adhd](https://github.com/PseudoSky/adhd) — Monorepo of @adhd packages - code-first API generation (apigen), agent orchestration, task DAG dispatch, and graph-store backlog (`PseudoSky/adhd`, ★0, MIT)
@@ -96,6 +96,7 @@
 - [mock_ten](https://github.com/ayushi9797/mock_ten) — This is mock_10 socket.io (`ayushi9797/mock_ten`, ★0, UNKNOWN)
 - [momenu-skills](https://github.com/ithustle/momenu-skills) — Agent Skills for Mom Factura Payment API — Angolan payments (MCX, E-kwanza, Bank Reference) for LLM agents (`ithustle/momenu-skills`, ★1, UNKNOWN)
 - [multi-tenant-fullstack-crud-skill](https://github.com/DevN-gr/multi-tenant-fullstack-crud-skill) — A full-stack CRUD Agent Skill for building production-ready multi-tenant web apps with role-based access, audit trails, Express, Sequelize, vanilla JS, MySQL, D (`DevN-gr/multi-tenant-fullstack-crud-skill`, ★3, MIT)
+- [muriel](https://github.com/andyed/muriel) — Design skill for coding agents. It translates between design languages, expresses them in a multitude of mediums, juries its own work, and keeps every piece on  (`andyed/muriel`, ★20, MIT)
 - [NewsPulse-AI](https://github.com/Coder-Priyan/NewsPulse-AI) — An autonomous AI agent that fetches, summarizes, and delivers personalized daily news digests using LLMs. (`Coder-Priyan/NewsPulse-AI`, ★0, UNKNOWN)
 - [nexus-agent-model-hub](https://github.com/Dajucoder/nexus-agent-model-hub) — 多租户认证与 Agent 工具平台 | Bilingual auth, Agent runtime, model hub, leaderboard, and chat demo. (`Dajucoder/nexus-agent-model-hub`, ★0, NOASSERTION)
 - [ngx-stripe](https://github.com/richnologies/ngx-stripe) — Stripe for Angular: standalone components for Payment Element, Express Checkout and every Stripe Element, plus an Observable wrapper around Stripe.js. (`richnologies/ngx-stripe`, ★243, MIT)

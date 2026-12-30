@@ -1,6 +1,6 @@
 # animator
 
-21 skill(s) in this category.
+23 skill(s) in this category.
 
 - [3d-animator-lite](https://github.com/codesiddhant/3d-animator-lite) — 3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no cr (`codesiddhant/3d-animator-lite`, ★187, NOASSERTION)
 - [ai-3d-animator-skill](https://github.com/matinsizen/ai-3d-animator-skill) — 🎬 AI Agent Skill that turns any LLM into a professional 3D artist & animator — Three.js + Blender pipelines, 14 art styles, 5 rigged example models (human, cat, (`matinsizen/ai-3d-animator-skill`, ★123, MIT)
@@ -9,6 +9,8 @@
 - [cartoon-animator-5-pipeline](https://github.com/GuptaAminata/cartoon-animator-5-pipeline) — Reallusion's Cartoon Animator 5 Pipeline packages the studio's 2D animation suite for Windows production workflows, with sprite-based character rigging and moti (`GuptaAminata/cartoon-animator-5-pipeline`, ★484, NOASSERTION)
 - [claude-3d-animator](https://github.com/usmanmahfooz/claude-3d-animator) — Free Claude 3D Animator skill by Usman Mahfooz (UsmanWithAi): 630 animation styles, searchable Style Atlas and C++ motion graphics. Make realistic 3D videos wit (`usmanmahfooz/claude-3d-animator`, ★37, NOASSERTION)
 - [claude-diagram-animator](https://github.com/flowerbed/claude-diagram-animator) — Animate explainer diagrams (flows, architectures, timelines, mind maps) from a JSON spec of nodes, edges and steps, and render them to MP4, transparent MOV or G (`flowerbed/claude-diagram-animator`, ★0, MIT)
+- [creative-director-skill](https://github.com/httpspikuchu/creative-director-skill) — AI creative director skill for Claude & ChatGPT: honest critique, sharper ideas and real professional processes for designers, photographers, filmmakers, animat (`httpspikuchu/creative-director-skill`, ★4, NOASSERTION)
+- [disney-motion-skill](https://github.com/BearThreat/disney-motion-skill) — A Skill that teaches AI agents to animate like Disney animators, with a checker that catches lifeless motion. (`BearThreat/disney-motion-skill`, ★0, MIT)
 - [flutter-animator](https://github.com/EmadBeltaje/flutter-animator) — Agent skill for Flutter: picks the right animation API (implicit, Hero, lists, routes, physics) and implements it without leaks or silent no-ops. (`EmadBeltaje/flutter-animator`, ★4, MIT)
 - [keyframe-coach](https://github.com/Guilherme-M-Mateus/keyframe-coach) — Claude Code skill that animates in Blender like a game animator: walk cycles, audits, and Unity/Unreal/Godot export. (`Guilherme-M-Mateus/keyframe-coach`, ★20, MIT)
 - [krita-mcp-animator](https://github.com/keemyhas/krita-mcp-animator) — Zero-dependency MCP server (25 tools + 4 MCP resources), Krita 5 bridge plugin, and Agent Skill for studio 2D animation, bitmap sprite compositing, auto-tweenin (`keemyhas/krita-mcp-animator`, ★2, MIT)

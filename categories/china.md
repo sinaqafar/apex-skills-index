@@ -1,6 +1,6 @@
 # china
 
-628 skill(s) in this category.
+629 skill(s) in this category.
 
 - [12306-agent-skill](https://github.com/henrywen98/12306-agent-skill) — 12306 火车票查询 Agent Skill：余票、票价、中转、经停站，只用 curl + jq，Claude Code / Codex 可用 · China Railway 12306 train ticket skill, no Python/Node/MCP (`henrywen98/12306-agent-skill`, ★1, MIT)
 - [1688-alibaba-supplier-search-ranking-skill](https://github.com/Startohero/1688-alibaba-supplier-search-ranking-skill) — AI skill to find and rank 50+ suppliers on 1688 and Alibaba, Top 5 first, with RFQ action note for the #1 supplier. (`Startohero/1688-alibaba-supplier-search-ranking-skill`, ★0, UNKNOWN)
@@ -444,6 +444,7 @@
 - [openlawkit](https://github.com/qwertyzhu/openlawkit) — 本地优先的中国法 Agent Skills：不改合同正文加 Word 原生批注，只按已核实触发事实算期限。Local-first PRC legal skills for AI agents — native Word comments, auditable deadlines. (`qwertyzhu/openlawkit`, ★2, Apache-2.0)
 - [opentax](https://github.com/huangsan2005/opentax) — Deterministic AI-agent tax calculation engine: rules-as-data YAML plugins, zero-knowledge Fraction core, out-of-scope refusal, dual-path self-verification. LLM  (`huangsan2005/opentax`, ★0, MIT)
 - [optimize-douyin-video](https://github.com/liush2yuxjtu/optimize-douyin-video) — Douyin (抖音) creator MCP + content skills — read-only analytics, experiments, and video optimization workflows. (`liush2yuxjtu/optimize-douyin-video`, ★0, UNKNOWN)
+- [oraculo-chanchin](https://github.com/riquelmechile/oraculo-chanchin) — Oráculo Chanchín — skill en español de I Ching, BaZi, lectura comparada y yangsheng cultural basada en fuentes tradicionales chinas, con límites claros y sin ve (`riquelmechile/oraculo-chanchin`, ★1, MIT)
 - [org-design-toolkit-nmc](https://github.com/namucoxc/org-design-toolkit-nmc) — 组织设计-分工矩阵交付物生成器 · Skill (`namucoxc/org-design-toolkit-nmc`, ★1, MIT)
 - [overseas-ai-guide](https://github.com/h-yu-u/overseas-ai-guide) — 海外 AI 开通指南：Claude、ChatGPT、Gemini、Grok、Muse 的注册、付款与报错处理 · Chinese-language guides with an AI agent skill (`h-yu-u/overseas-ai-guide`, ★2, MIT)
 - [pa1nrui1](https://github.com/pa1nrui1/pa1nrui1) — Pan Rui's public GitHub profile for China legal AI workflows (`pa1nrui1/pa1nrui1`, ★2, UNKNOWN)
