@@ -120,8 +120,16 @@ def process_range(start: dt.datetime, end: dt.datetime, state: dict,
     pages = (total + 99) // 100
     for page in range(2, pages + 1):
         items.extend(search(query, page=page).get("items", []))
-    repos = [{"source_repo": r["full_name"]} for r in items
-             if not r.get("archived") and not r.get("fork")]
+    repos = [{
+        "source_repo": r["full_name"],
+        "name": r["name"],
+        "description": r.get("description") or "",
+        "url": r["html_url"],
+        "stars": r.get("stargazers_count", 0),
+        "topics": r.get("topics", []),
+        "license": (r.get("license") or {}).get("spdx_id") or "UNKNOWN",
+        "updated_at": r.get("updated_at"),
+    } for r in items if not r.get("archived") and not r.get("fork")]
     already = counted_repos()
     todo = [r for r in repos if r["source_repo"] not in already]
     print(f"[{key}] {total} repos, {len(todo)} to count", flush=True)

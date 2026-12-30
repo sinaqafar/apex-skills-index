@@ -37,6 +37,14 @@ RULES: dict[str, list[str]] = {
 
 
 _TAXONOMY_CACHE: list[str] | None = None
+_TAXONOMY_SET: set[str] | None = None
+
+
+def _taxonomy_set() -> set[str]:
+    global _TAXONOMY_SET
+    if _TAXONOMY_SET is None:
+        _TAXONOMY_SET = set(_taxonomy_categories())
+    return _TAXONOMY_SET
 
 
 def _taxonomy_categories() -> list[str]:
@@ -71,10 +79,9 @@ def classify(name: str, description: str = "", topics: list[str] | None = None) 
                 matched.add(category)
                 break
     words = set(re.findall(r"[a-z0-9]+", text))
-    for category in _taxonomy_categories():
-        parts = category.split("-")
-        if len(category) < 3 and category not in {"ui", "ux", "ai", "qa", "ml", "vr", "ar", "3d"}:
+    taxonomy = _taxonomy_set()
+    for word in words & taxonomy:
+        if len(word) < 3 and word not in {"ui", "ux", "ai", "qa", "ml", "vr", "ar", "3d"}:
             continue
-        if all(part in words for part in parts):
-            matched.add(category)
+        matched.add(word)
     return sorted(matched)

@@ -51,9 +51,10 @@ def build(skills: list[dict], out_dir: Path | None = None,
     for category, items in sorted(by_category.items()):
         lines = [f"# {category}", "", f"{len(items)} skill(s) in this category.", ""]
         for s in sorted(items, key=lambda x: x["name"].lower()):
-            cats = ", ".join(f"`{c}`" for c in s.get("categories", []))
-            lines.append(f"- [{s['name']}]({s['url']}) — {s.get('description', '').strip()}")
-            lines.append(f"  - Source: `{s.get('source_repo', '')}` · License: {s.get('license', 'UNKNOWN')} · Categories: {cats}")
+            desc = " ".join((s.get("description") or "").split())[:160]
+            lines.append(f"- [{s['name']}]({s['url']}) — {desc} "
+                         f"(`{s.get('source_repo', '')}`, ★{s.get('stars', 0)}, "
+                         f"{s.get('license', 'UNKNOWN')})")
         (out_dir / category_filename(category)).write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     populated = sum(1 for v in by_category.values() if v)
