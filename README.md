@@ -12,16 +12,6 @@ An auto-updating index of AI agent skills with **multi-label categories**.
 Each skill has **one canonical record** but many categories. Category pages are
 generated views, so a game-UI skill appears in both `game` and `ui`.
 
-## ساختار / Layout
-- `data/skills.json.gz` — رجیستری اصلی / canonical registry
-- `data/taxonomy.json` — درخت دسته‌بندی (دقیقاً ۱۰۰۰ دسته اصلی، بدون زیرشاخه)
-- `categories/` — صفحه‌های دسته، تولید خودکار / generated category pages
-- `INDEX.md` — فهرست همه دسته‌ها / all categories with counts
-- `scripts/discover.py` — کشف خودکار اسکیل‌ها از GitHub API
-- `scripts/classify.py` — دسته‌بندی چندبرچسبی
-- `scripts/build_index.py` — ساخت صفحه‌های دسته
-- `.github/workflows/update.yml` — آپدیت خودکار روزانه با GitHub Actions
-
 ## آپدیت خودکار / Auto-update
 GitHub Actions هر روز اسکیل‌های جدید را کشف، دسته‌بندی و ایندکس را بازسازی می‌کند
 و فقط در صورت تغییر واقعی کامیت می‌زند.
