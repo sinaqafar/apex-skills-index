@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 data/collect-*.json
 collect-shard-*.json
+data/count-all/
