@@ -15,11 +15,11 @@ that drift out of sync when the upstream skill updates.
 ## Architecture
 - `data/skills.json` — canonical registry: one record per skill
   (name, description, source repo, path, URL, license, stars, updated_at, categories[]).
-- `data/taxonomy.json` — **exactly 1,000 main categories, flat, no subcategories**
-  (Owner requirement, 2026-12-29). Built by `scripts/build_taxonomy.py` from curated
-  facet lists (domains, languages, frameworks, platforms, industries, professions,
-  activities, AI/data, game, design/media, science, security/devops, life) plus
-  compound topic pairs. One page per category is generated under `categories/`.
+- `data/taxonomy.json` — **exactly 1,000 main categories, flat, no subcategories,
+  and no compound topics** (Owner requirements, 2026-12-29). There is no
+  `game-testing` category: a compound-topic skill is placed in **both** `game`
+  and `testing`. Built by `scripts/build_taxonomy.py` from curated single-word
+  topic lists. One page per category is generated under `categories/`.
 - `scripts/discover.py` — discovers skills via the GitHub API (repository search
   by topic/keyword + code search for `SKILL.md`), parses YAML frontmatter
   (`name`, `description` per the Agent Skills specification), classifies, merges.

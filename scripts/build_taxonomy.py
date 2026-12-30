@@ -1,9 +1,10 @@
-"""Build the flat taxonomy: exactly 1,000 main categories, NO subcategories.
+"""Build the flat taxonomy: exactly 1,000 main categories, NO subcategories,
+and NO compound topics.
 
-Owner requirement (2026-12-29): 1,000 main categories, flat. A skill may belong
-to many of them at once (multi-label). Curated facet lists below provide the
-real-world topics; compound topic pairs (e.g. "game-testing") fill the list to
-exactly 1,000 unique flat categories.
+Owner requirements (2026-12-29): 1,000 main categories, flat, and no compound
+category such as "game-testing". If a skill's topic is compound, it is placed
+in BOTH single categories (game AND testing) via multi-label classification.
+Every category here is therefore a single word with no hyphen.
 """
 from __future__ import annotations
 
@@ -134,36 +135,112 @@ interview-preparation salary-negotiation remote-work digital-nomad minimalism pr
 FACETS = [CORE, LANGUAGES, FRAMEWORKS, PLATFORMS, INDUSTRIES, PROFESSIONS, ACTIVITIES,
           AI_DATA, GAME, DESIGN_MEDIA, SCIENCE, SECURITY_DEVOPS, LIFE]
 
-# Compound flat categories: domain-activity pairs (still main categories, no hierarchy)
-COMPOUND_DOMAINS = ["game", "ui", "web", "mobile", "ai", "data", "security", "design",
-                    "marketing", "business", "education", "health", "finance", "media",
-                    "automation", "testing", "research", "writing", "devops", "database"]
-COMPOUND_ACTIVITIES = ["testing", "design", "automation", "analytics", "security", "optimization",
-                       "documentation", "planning", "research", "development", "deployment",
-                       "monitoring", "accessibility", "localization", "performance", "integration"]
+# Additional single-word topics (human languages, places, sports, nature, food,
+# instruments, professions, technology) so the list reaches 1,000 without any
+# compound category.
+EXTRA_SINGLE = """persian english arabic french german spanish italian portuguese russian chinese
+japanese korean hindi urdu turkish dutch swedish norwegian danish finnish polish czech slovak
+hungarian romanian bulgarian greek hebrew thai vietnamese indonesian malay filipino bengali
+tamil telugu marathi gujarati punjabi kannada malayalam sinhala nepali pashto kurdish azerbaijani
+uzbek kazakh kyrgyz tajik turkmen georgian armenian ukrainian belarusian lithuanian latvian
+estonian croatian serbian bosnian albanian macedonian slovenian icelandic irish welsh catalan
+basque galician swahili amharic hausa yoruba igbo zulu xhosa somali
+iran iraq turkey egypt saudi qatar kuwait oman bahrain jordan lebanon syria yemen israel palestine
+afghanistan pakistan india bangladesh nepal bhutan srilanka maldives china japan korea taiwan
+mongolia vietnam thailand laos cambodia myanmar malaysia singapore indonesia philippines brunei
+australia zealand fiji samoa tonga vanuatu solomon papua germany france italy spain portugal
+britain ireland netherlands belgium luxembourg switzerland austria poland czechia slovakia hungary
+romania bulgaria greece croatia serbia bosnia albania macedonia montenegro slovenia ukraine
+belarus lithuania latvia estonia finland sweden norway denmark iceland russia georgia armenia
+azerbaijan kazakhstan uzbekistan turkmenistan kyrgyzstan tajikistan canada mexico guatemala
+honduras nicaragua costarica panama cuba jamaica haiti dominican bahamas barbados trinidad
+colombia venezuela ecuador peru bolivia paraguay uruguay argentina chile brazil guyana suriname
+morocco algeria tunisia libya sudan ethiopia eritrea djibouti somalia kenya tanzania uganda rwanda
+burundi mozambique zambia zimbabwe botswana namibia angola nigeria ghana cameroon senegal mali
+burkina niger chad gabon congo madagascar mauritius seychelles comoros
+football soccer basketball volleyball handball tennis badminton squash tabletennis golf hockey
+rugby cricket baseball softball boxing wrestling judo karate taekwondo fencing archery shooting
+swimming diving surfing sailing rowing kayaking climbing hiking mountaineering skiing snowboarding
+skating cycling running marathon triathlon gymnastics weightlifting powerlifting bodybuilding
+yoga pilates dance ballet chess poker esports motorsport formula rally motocross skateboarding
+piano guitar violin cello viola flute clarinet oboe bassoon trumpet trombone horn tuba saxophone
+drums percussion harp organ accordion harmonica banjo mandolin ukulele oud tar setar santur daf
+tonbak ney kamancheh dutar tanbur rabab sitar tabla mridangam veena sarod bansuri harmonium
+dogs cats horses birds fish reptiles amphibians insects butterflies bees ants spiders snakes
+lions tigers elephants giraffes zebras monkeys pandas koalas kangaroos penguins owls eagles
+wolves bears deer rabbits turtles frogs sharks whales dolphins octopus jellyfish corals trees
+flowers roses tulips sunflowers orchids cacti mushrooms herbs spices vegetables fruits grains
+rice wheat corn potatoes tomatoes onions garlic peppers cucumbers carrots apples bananas oranges
+grapes strawberries lemons mangoes pineapples avocados coffee tea chocolate honey milk cheese
+bread pasta pizza burgers sushi kebab salads soups desserts cakes cookies icecream
+ 
+anatomy physiology pathology pharmacology toxicology radiology cardiology neurology dermatology
+ophthalmology pediatrics geriatrics oncology hematology endocrinology gastroenterology
+nephrology pulmonology rheumatology urology gynecology obstetrics 
+ ethics aesthetics logic metaphysics
+epistemology theology mythology folklore poetry prose drama comedy tragedy satire romance mystery
+thriller fantasy adventure biography memoir essay criticism rhetoric grammar
+vocabulary pronunciation conversation listening speaking calligraphy painting
+sculpture drawing sketching watercolor oilpainting digitalart pixelart vectorart collage pottery
+ceramics glassblowing woodworking metalworking jewelry textiles weaving knitting crocheting sewing
+embroidery quilting leatherwork papercraft origami scrapbooking
+ trigonometry 
+arithmetic fractions decimals percentages equations inequalities functions graphs matrices vectors
+ integrals derivatives limits series sequences sets relations proofs theorems 
+datastructures recursion sorting hashing stacks queues heaps tries
+compilers interpreters parsers lexers assemblers linkers debuggers profilers emulators simulators
+hypervisors virtualization networking protocols routing switching proxies
+loadbalancers dhcp nat tls ssh ftp smtp http https websocket grpc mqtt kafka
+rabbitmq elasticsearch solr lucene spark hadoop airflow dbt snowflake bigquery redshift
+databricks tableau powerbi looker metabase zabbix nagios splunk 
+jira confluence trello asana notion obsidian evernote todoist 
+zoom teams meet webex skype signal viber imessage facetime
+ 
+ mortgages loans creditcards bitcoin ethereum solana polygon
+cardano polkadot avalanche chainlink uniswap opensea nft defi staking wallets exchanges
+stocks bonds etfs mutualfunds futures options forex commodities derivatives hedging arbitrage
+valuation mergers acquisitions ipo venturecapital privateequity hedgefunds pensions annuities
+ sem ppc emailmarketing influencermarketing
+affiliatemarketing contentmarketing socialmedia communitymanagement publicrelations crisiscommunication
+ agile scrum kanban
+waterfall lean sixsigma kaizen okr kpi backlog 
+ compensation benefits diversity inclusion culture
+ management mentoring mediation arbitration litigation 
+ gdpr hipaa pci aria screenreaders 
+subtitles internationalization
+righttoleft bidirectional fonts logos illustrations transitions
+interactions gestures tables charts maps timelines galleries
+carousels modals tooltips dropdowns accordions tabs breadcrumbs pagination filters 
+ signatures certificates keymanagement 
+vault synchronization replication sharding partitioning 
+ queuing batchprocessing websockets polling webhooks sdks
+libraries runtimes engines marketplaces plugins extensions templates
+ widgets reports exports imports uploads downloads sharing notifications
+reminders tracing experimentation featureflags
+ recommendations searchranking relevance quality 
+unittesting integrationtesting e2etesting loadtesting stresstesting securitytesting 
+accessibilitytesting visualtesting snapshot mocking stubbing fixtures coverage linting
+formatting pairprogramming mobprogramming tdd bdd ddd cleancode solid
+designpatterns monolith eventdriven cqrs eventsourcing
+saga outbox circuitbreaker retries timeouts ratelimiting throttling backpressure idempotency
+consistency availability partitiontolerance scalability reliability observability maintainability
+portability interoperability extensibility modularity reusability testability deployability
+""".split()
 
 
 def build_categories(target: int = 1000) -> list[str]:
     seen: list[str] = []
-    for facet in FACETS:
+    for facet in FACETS + [EXTRA_SINGLE]:
         for cat in facet:
-            if cat not in seen:
-                seen.append(cat)
-    for domain in COMPOUND_DOMAINS:
-        for activity in COMPOUND_ACTIVITIES:
-            cat = f"{domain}-{activity}"
+            # No compound topics: skip anything hyphenated. A compound skill
+            # topic is classified into BOTH single categories instead.
+            if "-" in cat or "/" in cat:
+                continue
             if cat not in seen:
                 seen.append(cat)
             if len(seen) >= target:
                 return seen[:target]
-    # Final fallback compounds if still short
-    i = 1
-    while len(seen) < target:
-        cat = f"topic-{i}"
-        if cat not in seen:
-            seen.append(cat)
-        i += 1
-    return seen[:target]
+    raise ValueError(f"Only {len(seen)} single-word categories available, need {target}")
 
 
 def main() -> None:

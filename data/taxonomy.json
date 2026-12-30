@@ -257,9 +257,6 @@
       "id": "nutrition"
     },
     {
-      "id": "mental-health"
-    },
-    {
       "id": "parenting"
     },
     {
@@ -272,9 +269,6 @@
       "id": "beauty"
     },
     {
-      "id": "music-production"
-    },
-    {
       "id": "film"
     },
     {
@@ -285,9 +279,6 @@
     },
     {
       "id": "typography"
-    },
-    {
-      "id": "branding-design"
     },
     {
       "id": "python"
@@ -386,19 +377,10 @@
       "id": "less"
     },
     {
-      "id": "vue-js"
-    },
-    {
-      "id": "react-js"
-    },
-    {
       "id": "angular"
     },
     {
       "id": "svelte"
-    },
-    {
-      "id": "node-js"
     },
     {
       "id": "deno"
@@ -435,9 +417,6 @@
     },
     {
       "id": "vbnet"
-    },
-    {
-      "id": "objective-c"
     },
     {
       "id": "assembly"
@@ -530,9 +509,6 @@
       "id": "trpc"
     },
     {
-      "id": "graphql-rest"
-    },
-    {
       "id": "prisma"
     },
     {
@@ -566,9 +542,6 @@
       "id": "bootstrap"
     },
     {
-      "id": "material-ui"
-    },
-    {
       "id": "chakra"
     },
     {
@@ -599,27 +572,6 @@
       "id": "blender"
     },
     {
-      "id": "figma-plugin"
-    },
-    {
-      "id": "vscode-extension"
-    },
-    {
-      "id": "chrome-extension"
-    },
-    {
-      "id": "slack-app"
-    },
-    {
-      "id": "discord-bot"
-    },
-    {
-      "id": "telegram-bot"
-    },
-    {
-      "id": "whatsapp-bot"
-    },
-    {
       "id": "electron"
     },
     {
@@ -627,9 +579,6 @@
     },
     {
       "id": "flutter"
-    },
-    {
-      "id": "react-native"
     },
     {
       "id": "ionic"
@@ -653,9 +602,6 @@
       "id": "gtk"
     },
     {
-      "id": "electron-app"
-    },
-    {
       "id": "pwa"
     },
     {
@@ -671,9 +617,6 @@
       "id": "keras"
     },
     {
-      "id": "scikit-learn"
-    },
-    {
       "id": "huggingface"
     },
     {
@@ -683,15 +626,6 @@
       "id": "llamaindex"
     },
     {
-      "id": "openai-api"
-    },
-    {
-      "id": "anthropic-api"
-    },
-    {
-      "id": "gemini-api"
-    },
-    {
       "id": "ollama"
     },
     {
@@ -699,12 +633,6 @@
     },
     {
       "id": "whisper"
-    },
-    {
-      "id": "stable-diffusion"
-    },
-    {
-      "id": "midjourney-comfyui"
     },
     {
       "id": "ios"
@@ -788,9 +716,6 @@
       "id": "render"
     },
     {
-      "id": "fly-io"
-    },
-    {
       "id": "digitalocean"
     },
     {
@@ -800,25 +725,10 @@
       "id": "vultr"
     },
     {
-      "id": "oracle-cloud"
-    },
-    {
-      "id": "alibaba-cloud"
-    },
-    {
-      "id": "raspberry-pi"
-    },
-    {
       "id": "arduino"
     },
     {
       "id": "esp32"
-    },
-    {
-      "id": "nvidia-jetson"
-    },
-    {
-      "id": "apple-silicon"
     },
     {
       "id": "arm"
@@ -827,40 +737,16 @@
       "id": "x86"
     },
     {
-      "id": "web-browser"
-    },
-    {
       "id": "desktop"
-    },
-    {
-      "id": "mobile-web"
-    },
-    {
-      "id": "smart-tv"
     },
     {
       "id": "wearables"
     },
     {
-      "id": "vr-headset"
-    },
-    {
-      "id": "ar-glasses"
-    },
-    {
       "id": "smartwatch"
     },
     {
-      "id": "iot-device"
-    },
-    {
-      "id": "embedded-system"
-    },
-    {
       "id": "serverless"
-    },
-    {
-      "id": "edge-computing"
     },
     {
       "id": "healthcare"
@@ -891,9 +777,6 @@
     },
     {
       "id": "consulting"
-    },
-    {
-      "id": "law-enforcement"
     },
     {
       "id": "military"
@@ -938,34 +821,7 @@
       "id": "architecture"
     },
     {
-      "id": "interior-design"
-    },
-    {
-      "id": "civil-engineering"
-    },
-    {
-      "id": "electrical-engineering"
-    },
-    {
-      "id": "mechanical-engineering"
-    },
-    {
-      "id": "chemical-engineering"
-    },
-    {
       "id": "mining"
-    },
-    {
-      "id": "oil-gas"
-    },
-    {
-      "id": "renewable-energy"
-    },
-    {
-      "id": "water-management"
-    },
-    {
-      "id": "waste-management"
     },
     {
       "id": "agriculture"
@@ -1001,40 +857,16 @@
       "id": "eldercare"
     },
     {
-      "id": "funeral-services"
-    },
-    {
-      "id": "cleaning-services"
-    },
-    {
-      "id": "security-services"
-    },
-    {
       "id": "transportation"
-    },
-    {
-      "id": "public-transit"
     },
     {
       "id": "cycling"
     },
     {
-      "id": "automotive-repair"
-    },
-    {
-      "id": "home-renovation"
-    },
-    {
       "id": "plumbing"
     },
     {
-      "id": "electrician-services"
-    },
-    {
       "id": "landscaping"
-    },
-    {
-      "id": "moving-services"
     },
     {
       "id": "storage"
@@ -1052,49 +884,10 @@
       "id": "journalism"
     },
     {
-      "id": "advertising-agency"
-    },
-    {
-      "id": "public-relations"
-    },
-    {
-      "id": "event-management"
-    },
-    {
-      "id": "wedding-planning"
-    },
-    {
       "id": "developer"
     },
     {
       "id": "designer"
-    },
-    {
-      "id": "product-manager"
-    },
-    {
-      "id": "project-manager"
-    },
-    {
-      "id": "data-scientist"
-    },
-    {
-      "id": "data-analyst"
-    },
-    {
-      "id": "ml-engineer"
-    },
-    {
-      "id": "devops-engineer"
-    },
-    {
-      "id": "qa-engineer"
-    },
-    {
-      "id": "security-analyst"
-    },
-    {
-      "id": "ux-researcher"
     },
     {
       "id": "copywriter"
@@ -1139,16 +932,7 @@
       "id": "salesperson"
     },
     {
-      "id": "support-agent"
-    },
-    {
       "id": "recruiter"
-    },
-    {
-      "id": "hr-manager"
-    },
-    {
-      "id": "operations-manager"
     },
     {
       "id": "founder"
@@ -1199,21 +983,6 @@
       "id": "farmer"
     },
     {
-      "id": "real-estate-agent"
-    },
-    {
-      "id": "insurance-agent"
-    },
-    {
-      "id": "travel-agent"
-    },
-    {
-      "id": "event-planner"
-    },
-    {
-      "id": "fitness-trainer"
-    },
-    {
       "id": "nutritionist"
     },
     {
@@ -1229,16 +998,10 @@
       "id": "freelancer"
     },
     {
-      "id": "agency-owner"
-    },
-    {
       "id": "streamer"
     },
     {
       "id": "gamer"
-    },
-    {
-      "id": "content-creator"
     },
     {
       "id": "influencer"
@@ -1256,15 +1019,6 @@
       "id": "animator"
     },
     {
-      "id": "game-developer"
-    },
-    {
-      "id": "level-designer"
-    },
-    {
-      "id": "sound-designer"
-    },
-    {
       "id": "planning"
     },
     {
@@ -1280,16 +1034,7 @@
       "id": "refactoring"
     },
     {
-      "id": "code-review"
-    },
-    {
       "id": "documentation"
-    },
-    {
-      "id": "testing-unit"
-    },
-    {
-      "id": "testing-e2e"
     },
     {
       "id": "benchmarking"
@@ -1424,82 +1169,22 @@
       "id": "voiceover"
     },
     {
-      "id": "image-generation"
-    },
-    {
-      "id": "image-editing"
-    },
-    {
-      "id": "video-editing"
-    },
-    {
-      "id": "audio-editing"
-    },
-    {
-      "id": "photo-editing"
-    },
-    {
-      "id": "logo-design"
-    },
-    {
-      "id": "icon-design"
-    },
-    {
-      "id": "web-design"
-    },
-    {
-      "id": "app-design"
-    },
-    {
-      "id": "game-design"
-    },
-    {
-      "id": "level-design"
-    },
-    {
-      "id": "character-design"
-    },
-    {
-      "id": "world-building"
-    },
-    {
       "id": "storytelling"
     },
     {
       "id": "scriptwriting"
     },
     {
-      "id": "copy-editing"
-    },
-    {
       "id": "proofreading"
     },
     {
-      "id": "fact-checking"
-    },
-    {
-      "id": "citation-management"
-    },
-    {
-      "id": "note-taking"
-    },
-    {
       "id": "journaling"
-    },
-    {
-      "id": "task-management"
-    },
-    {
-      "id": "time-tracking"
     },
     {
       "id": "invoicing"
     },
     {
       "id": "budgeting"
-    },
-    {
-      "id": "expense-tracking"
     },
     {
       "id": "payroll"
@@ -1514,199 +1199,16 @@
       "id": "training"
     },
     {
-      "id": "performance-review"
-    },
-    {
-      "id": "customer-support"
-    },
-    {
-      "id": "ticket-triage"
-    },
-    {
-      "id": "lead-generation"
-    },
-    {
-      "id": "email-marketing"
-    },
-    {
-      "id": "social-posting"
-    },
-    {
-      "id": "ad-management"
-    },
-    {
-      "id": "analytics-reporting"
-    },
-    {
-      "id": "ab-testing"
-    },
-    {
-      "id": "user-research"
-    },
-    {
-      "id": "usability-testing"
-    },
-    {
-      "id": "accessibility-audit"
-    },
-    {
-      "id": "security-audit"
-    },
-    {
-      "id": "penetration-testing"
-    },
-    {
-      "id": "vulnerability-scanning"
-    },
-    {
-      "id": "compliance-checking"
-    },
-    {
-      "id": "contract-review"
-    },
-    {
-      "id": "legal-research"
-    },
-    {
-      "id": "market-research"
-    },
-    {
-      "id": "competitor-analysis"
-    },
-    {
-      "id": "pricing-strategy"
-    },
-    {
-      "id": "product-roadmap"
-    },
-    {
-      "id": "sprint-planning"
-    },
-    {
       "id": "retrospective"
-    },
-    {
-      "id": "standup-reporting"
-    },
-    {
-      "id": "meeting-notes"
-    },
-    {
-      "id": "presentation-design"
-    },
-    {
-      "id": "pitch-deck"
-    },
-    {
-      "id": "spreadsheet-modeling"
-    },
-    {
-      "id": "data-cleaning"
-    },
-    {
-      "id": "data-visualization"
-    },
-    {
-      "id": "dashboard-building"
-    },
-    {
-      "id": "report-generation"
-    },
-    {
-      "id": "alert-automation"
-    },
-    {
-      "id": "workflow-automation"
-    },
-    {
-      "id": "machine-learning"
-    },
-    {
-      "id": "deep-learning"
-    },
-    {
-      "id": "neural-networks"
     },
     {
       "id": "transformers"
     },
     {
-      "id": "diffusion-models"
-    },
-    {
-      "id": "generative-ai"
-    },
-    {
-      "id": "computer-vision"
-    },
-    {
-      "id": "object-detection"
-    },
-    {
-      "id": "image-classification"
-    },
-    {
-      "id": "face-recognition"
-    },
-    {
       "id": "ocr"
     },
     {
-      "id": "speech-recognition"
-    },
-    {
-      "id": "text-to-speech"
-    },
-    {
-      "id": "voice-cloning"
-    },
-    {
-      "id": "natural-language-processing"
-    },
-    {
-      "id": "sentiment-analysis"
-    },
-    {
-      "id": "named-entity-recognition"
-    },
-    {
-      "id": "text-classification"
-    },
-    {
-      "id": "summarization-ai"
-    },
-    {
-      "id": "translation-ai"
-    },
-    {
-      "id": "question-answering"
-    },
-    {
       "id": "chatbots"
-    },
-    {
-      "id": "virtual-assistants"
-    },
-    {
-      "id": "agent-orchestration"
-    },
-    {
-      "id": "multi-agent-systems"
-    },
-    {
-      "id": "tool-calling"
-    },
-    {
-      "id": "function-calling"
-    },
-    {
-      "id": "mcp-servers"
-    },
-    {
-      "id": "prompt-engineering"
-    },
-    {
-      "id": "fine-tuning"
     },
     {
       "id": "lora"
@@ -1715,49 +1217,7 @@
       "id": "quantization"
     },
     {
-      "id": "model-deployment"
-    },
-    {
-      "id": "model-evaluation"
-    },
-    {
       "id": "embeddings"
-    },
-    {
-      "id": "vector-search"
-    },
-    {
-      "id": "semantic-search"
-    },
-    {
-      "id": "knowledge-graphs"
-    },
-    {
-      "id": "recommender-systems"
-    },
-    {
-      "id": "anomaly-detection"
-    },
-    {
-      "id": "time-series"
-    },
-    {
-      "id": "forecasting-ai"
-    },
-    {
-      "id": "reinforcement-learning"
-    },
-    {
-      "id": "robotics-ai"
-    },
-    {
-      "id": "autonomous-vehicles"
-    },
-    {
-      "id": "drones-ai"
-    },
-    {
-      "id": "medical-imaging"
     },
     {
       "id": "bioinformatics"
@@ -1766,46 +1226,7 @@
       "id": "genomics"
     },
     {
-      "id": "drug-discovery"
-    },
-    {
-      "id": "materials-science"
-    },
-    {
-      "id": "climate-modeling"
-    },
-    {
-      "id": "weather-forecasting"
-    },
-    {
-      "id": "fraud-detection"
-    },
-    {
-      "id": "spam-detection"
-    },
-    {
-      "id": "content-moderation"
-    },
-    {
       "id": "personalization"
-    },
-    {
-      "id": "dynamic-pricing"
-    },
-    {
-      "id": "demand-forecasting"
-    },
-    {
-      "id": "predictive-maintenance"
-    },
-    {
-      "id": "quality-inspection"
-    },
-    {
-      "id": "action-adventure"
-    },
-    {
-      "id": "role-playing"
     },
     {
       "id": "strategy"
@@ -1844,34 +1265,10 @@
       "id": "metroidvania"
     },
     {
-      "id": "visual-novel"
-    },
-    {
-      "id": "idle-game"
-    },
-    {
       "id": "clicker"
     },
     {
-      "id": "tower-defense"
-    },
-    {
-      "id": "card-game"
-    },
-    {
-      "id": "board-game"
-    },
-    {
-      "id": "party-game"
-    },
-    {
-      "id": "rhythm-game"
-    },
-    {
       "id": "stealth"
-    },
-    {
-      "id": "battle-royale"
     },
     {
       "id": "mmo"
@@ -1889,163 +1286,13 @@
       "id": "rts"
     },
     {
-      "id": "turn-based"
-    },
-    {
-      "id": "real-time-strategy"
-    },
-    {
-      "id": "city-builder"
-    },
-    {
-      "id": "farming-sim"
-    },
-    {
-      "id": "dating-sim"
-    },
-    {
-      "id": "horror-game"
-    },
-    {
-      "id": "indie-game"
-    },
-    {
-      "id": "mobile-game"
-    },
-    {
-      "id": "browser-game"
-    },
-    {
-      "id": "vr-game"
-    },
-    {
-      "id": "ar-game"
-    },
-    {
       "id": "esports"
-    },
-    {
-      "id": "game-monetization"
-    },
-    {
-      "id": "game-analytics"
-    },
-    {
-      "id": "game-testing"
-    },
-    {
-      "id": "game-audio"
-    },
-    {
-      "id": "game-art"
-    },
-    {
-      "id": "pixel-art"
     },
     {
       "id": "voxel"
     },
     {
-      "id": "procedural-generation"
-    },
-    {
-      "id": "npc-behavior"
-    },
-    {
-      "id": "quest-design"
-    },
-    {
-      "id": "inventory-systems"
-    },
-    {
-      "id": "combat-systems"
-    },
-    {
-      "id": "physics-engine"
-    },
-    {
-      "id": "graphic-design"
-    },
-    {
-      "id": "web-design-ui"
-    },
-    {
-      "id": "mobile-ui"
-    },
-    {
-      "id": "dashboard-design"
-    },
-    {
-      "id": "landing-page"
-    },
-    {
-      "id": "email-design"
-    },
-    {
-      "id": "print-design"
-    },
-    {
-      "id": "packaging-design"
-    },
-    {
-      "id": "editorial-design"
-    },
-    {
       "id": "infographic"
-    },
-    {
-      "id": "poster-design"
-    },
-    {
-      "id": "banner-design"
-    },
-    {
-      "id": "thumbnail-design"
-    },
-    {
-      "id": "avatar-design"
-    },
-    {
-      "id": "emoji-design"
-    },
-    {
-      "id": "sticker-design"
-    },
-    {
-      "id": "wallpaper-design"
-    },
-    {
-      "id": "font-design"
-    },
-    {
-      "id": "color-theory"
-    },
-    {
-      "id": "layout-design"
-    },
-    {
-      "id": "grid-systems"
-    },
-    {
-      "id": "design-systems"
-    },
-    {
-      "id": "component-library"
-    },
-    {
-      "id": "icon-set"
-    },
-    {
-      "id": "illustration-style"
-    },
-    {
-      "id": "character-illustration"
-    },
-    {
-      "id": "background-art"
-    },
-    {
-      "id": "concept-art"
     },
     {
       "id": "storyboard"
@@ -2054,46 +1301,7 @@
       "id": "animatic"
     },
     {
-      "id": "motion-graphics"
-    },
-    {
-      "id": "explainer-video"
-    },
-    {
-      "id": "product-video"
-    },
-    {
-      "id": "tutorial-video"
-    },
-    {
-      "id": "livestream-overlay"
-    },
-    {
-      "id": "youtube-content"
-    },
-    {
-      "id": "tiktok-content"
-    },
-    {
-      "id": "instagram-content"
-    },
-    {
-      "id": "podcast-production"
-    },
-    {
       "id": "audiobook"
-    },
-    {
-      "id": "music-composition"
-    },
-    {
-      "id": "beat-making"
-    },
-    {
-      "id": "sound-effects"
-    },
-    {
-      "id": "voice-acting"
     },
     {
       "id": "mixing"
@@ -2102,19 +1310,7 @@
       "id": "mastering"
     },
     {
-      "id": "color-grading"
-    },
-    {
-      "id": "photo-retouching"
-    },
-    {
-      "id": "background-removal"
-    },
-    {
       "id": "upscaling"
-    },
-    {
-      "id": "style-transfer"
     },
     {
       "id": "physics"
@@ -2148,9 +1344,6 @@
     },
     {
       "id": "neuroscience"
-    },
-    {
-      "id": "psychology-sci"
     },
     {
       "id": "sociology"
@@ -2195,19 +1388,10 @@
       "id": "topology"
     },
     {
-      "id": "number-theory"
-    },
-    {
       "id": "combinatorics"
     },
     {
-      "id": "graph-theory"
-    },
-    {
       "id": "cryptography"
-    },
-    {
-      "id": "quantum-computing"
     },
     {
       "id": "relativity"
@@ -2223,15 +1407,6 @@
     },
     {
       "id": "acoustics"
-    },
-    {
-      "id": "fluid-dynamics"
-    },
-    {
-      "id": "materials-physics"
-    },
-    {
-      "id": "particle-physics"
     },
     {
       "id": "astrophysics"
@@ -2261,31 +1436,7 @@
       "id": "epidemiology"
     },
     {
-      "id": "public-health"
-    },
-    {
-      "id": "nutrition-science"
-    },
-    {
-      "id": "sports-science"
-    },
-    {
-      "id": "cognitive-science"
-    },
-    {
-      "id": "behavioral-science"
-    },
-    {
       "id": "economics"
-    },
-    {
-      "id": "political-science"
-    },
-    {
-      "id": "red-team"
-    },
-    {
-      "id": "blue-team"
     },
     {
       "id": "soc"
@@ -2294,31 +1445,7 @@
       "id": "siem"
     },
     {
-      "id": "threat-intelligence"
-    },
-    {
-      "id": "malware-analysis"
-    },
-    {
-      "id": "reverse-engineering"
-    },
-    {
       "id": "forensics"
-    },
-    {
-      "id": "incident-response"
-    },
-    {
-      "id": "vulnerability-management"
-    },
-    {
-      "id": "patch-management"
-    },
-    {
-      "id": "identity-access-management"
-    },
-    {
-      "id": "single-sign-on"
     },
     {
       "id": "oauth"
@@ -2327,52 +1454,13 @@
       "id": "jwt"
     },
     {
-      "id": "session-security"
-    },
-    {
-      "id": "api-security"
-    },
-    {
-      "id": "web-security"
-    },
-    {
-      "id": "mobile-security"
-    },
-    {
-      "id": "cloud-security"
-    },
-    {
-      "id": "network-security"
-    },
-    {
       "id": "firewall"
     },
     {
       "id": "vpn"
     },
     {
-      "id": "zero-trust"
-    },
-    {
-      "id": "secrets-management"
-    },
-    {
-      "id": "supply-chain-security"
-    },
-    {
       "id": "sbom"
-    },
-    {
-      "id": "dependency-scanning"
-    },
-    {
-      "id": "container-security"
-    },
-    {
-      "id": "kubernetes-security"
-    },
-    {
-      "id": "infrastructure-as-code"
     },
     {
       "id": "ansible"
@@ -2399,46 +1487,13 @@
       "id": "grafana"
     },
     {
-      "id": "elk-stack"
-    },
-    {
       "id": "sentry"
     },
     {
       "id": "datadog"
     },
     {
-      "id": "new-relic"
-    },
-    {
       "id": "pagerduty"
-    },
-    {
-      "id": "incident-management"
-    },
-    {
-      "id": "chaos-engineering"
-    },
-    {
-      "id": "site-reliability"
-    },
-    {
-      "id": "load-balancing"
-    },
-    {
-      "id": "cdn-management"
-    },
-    {
-      "id": "dns-management"
-    },
-    {
-      "id": "ssl-certificates"
-    },
-    {
-      "id": "backup-strategy"
-    },
-    {
-      "id": "disaster-recovery"
     },
     {
       "id": "cooking"
@@ -2447,91 +1502,16 @@
       "id": "recipes"
     },
     {
-      "id": "meal-planning"
-    },
-    {
-      "id": "grocery-shopping"
-    },
-    {
-      "id": "home-organization"
-    },
-    {
-      "id": "cleaning-schedules"
-    },
-    {
       "id": "gardening"
     },
     {
-      "id": "plant-care"
-    },
-    {
-      "id": "pet-care"
-    },
-    {
-      "id": "dog-training"
-    },
-    {
-      "id": "cat-care"
-    },
-    {
-      "id": "parenting-tips"
-    },
-    {
-      "id": "baby-care"
-    },
-    {
       "id": "pregnancy"
-    },
-    {
-      "id": "wedding-planning-life"
-    },
-    {
-      "id": "birthday-planning"
-    },
-    {
-      "id": "gift-ideas"
-    },
-    {
-      "id": "travel-planning"
-    },
-    {
-      "id": "flight-booking"
-    },
-    {
-      "id": "hotel-booking"
-    },
-    {
-      "id": "itinerary-design"
-    },
-    {
-      "id": "language-learning"
-    },
-    {
-      "id": "exam-preparation"
-    },
-    {
-      "id": "study-skills"
-    },
-    {
-      "id": "memory-training"
-    },
-    {
-      "id": "speed-reading"
-    },
-    {
-      "id": "public-speaking"
     },
     {
       "id": "negotiation"
     },
     {
       "id": "leadership"
-    },
-    {
-      "id": "communication-skills"
-    },
-    {
-      "id": "conflict-resolution"
     },
     {
       "id": "mindfulness"
@@ -2543,19 +1523,10 @@
       "id": "yoga"
     },
     {
-      "id": "strength-training"
-    },
-    {
       "id": "running"
     },
     {
-      "id": "cycling-life"
-    },
-    {
       "id": "swimming"
-    },
-    {
-      "id": "martial-arts"
     },
     {
       "id": "dance"
@@ -2567,442 +1538,1471 @@
       "id": "camping"
     },
     {
-      "id": "fishing-life"
-    },
-    {
       "id": "hunting"
-    },
-    {
-      "id": "survival-skills"
-    },
-    {
-      "id": "first-aid"
-    },
-    {
-      "id": "emergency-preparedness"
-    },
-    {
-      "id": "personal-finance"
-    },
-    {
-      "id": "investing-basics"
-    },
-    {
-      "id": "retirement-planning"
-    },
-    {
-      "id": "tax-planning"
-    },
-    {
-      "id": "insurance-planning"
-    },
-    {
-      "id": "estate-planning"
-    },
-    {
-      "id": "career-change"
-    },
-    {
-      "id": "resume-writing"
-    },
-    {
-      "id": "interview-preparation"
-    },
-    {
-      "id": "salary-negotiation"
-    },
-    {
-      "id": "remote-work"
-    },
-    {
-      "id": "digital-nomad"
     },
     {
       "id": "minimalism"
     },
     {
-      "id": "productivity-hacks"
+      "id": "persian"
     },
     {
-      "id": "game-automation"
+      "id": "english"
     },
     {
-      "id": "game-security"
+      "id": "arabic"
     },
     {
-      "id": "game-optimization"
+      "id": "french"
     },
     {
-      "id": "game-documentation"
+      "id": "german"
     },
     {
-      "id": "game-planning"
+      "id": "spanish"
     },
     {
-      "id": "game-research"
+      "id": "italian"
     },
     {
-      "id": "game-development"
+      "id": "portuguese"
     },
     {
-      "id": "game-deployment"
+      "id": "russian"
     },
     {
-      "id": "game-monitoring"
+      "id": "chinese"
     },
     {
-      "id": "game-accessibility"
+      "id": "japanese"
     },
     {
-      "id": "game-localization"
+      "id": "korean"
     },
     {
-      "id": "game-performance"
+      "id": "hindi"
     },
     {
-      "id": "game-integration"
+      "id": "urdu"
     },
     {
-      "id": "ui-testing"
+      "id": "turkish"
     },
     {
-      "id": "ui-design"
+      "id": "dutch"
     },
     {
-      "id": "ui-automation"
+      "id": "swedish"
     },
     {
-      "id": "ui-analytics"
+      "id": "norwegian"
     },
     {
-      "id": "ui-security"
+      "id": "danish"
     },
     {
-      "id": "ui-optimization"
+      "id": "finnish"
     },
     {
-      "id": "ui-documentation"
+      "id": "polish"
     },
     {
-      "id": "ui-planning"
+      "id": "czech"
     },
     {
-      "id": "ui-research"
+      "id": "slovak"
     },
     {
-      "id": "ui-development"
+      "id": "hungarian"
     },
     {
-      "id": "ui-deployment"
+      "id": "romanian"
     },
     {
-      "id": "ui-monitoring"
+      "id": "bulgarian"
     },
     {
-      "id": "ui-accessibility"
+      "id": "greek"
     },
     {
-      "id": "ui-localization"
+      "id": "hebrew"
     },
     {
-      "id": "ui-performance"
+      "id": "thai"
     },
     {
-      "id": "ui-integration"
+      "id": "vietnamese"
     },
     {
-      "id": "web-testing"
+      "id": "indonesian"
     },
     {
-      "id": "web-automation"
+      "id": "malay"
     },
     {
-      "id": "web-analytics"
+      "id": "filipino"
     },
     {
-      "id": "web-optimization"
+      "id": "bengali"
     },
     {
-      "id": "web-documentation"
+      "id": "tamil"
     },
     {
-      "id": "web-planning"
+      "id": "telugu"
     },
     {
-      "id": "web-research"
+      "id": "marathi"
     },
     {
-      "id": "web-development"
+      "id": "gujarati"
     },
     {
-      "id": "web-deployment"
+      "id": "punjabi"
     },
     {
-      "id": "web-monitoring"
+      "id": "kannada"
     },
     {
-      "id": "web-accessibility"
+      "id": "malayalam"
     },
     {
-      "id": "web-localization"
+      "id": "sinhala"
     },
     {
-      "id": "web-performance"
+      "id": "nepali"
     },
     {
-      "id": "web-integration"
+      "id": "pashto"
     },
     {
-      "id": "mobile-testing"
+      "id": "kurdish"
     },
     {
-      "id": "mobile-design"
+      "id": "azerbaijani"
     },
     {
-      "id": "mobile-automation"
+      "id": "uzbek"
     },
     {
-      "id": "mobile-analytics"
+      "id": "kazakh"
     },
     {
-      "id": "mobile-optimization"
+      "id": "kyrgyz"
     },
     {
-      "id": "mobile-documentation"
+      "id": "tajik"
     },
     {
-      "id": "mobile-planning"
+      "id": "turkmen"
     },
     {
-      "id": "mobile-research"
+      "id": "georgian"
     },
     {
-      "id": "mobile-development"
+      "id": "armenian"
     },
     {
-      "id": "mobile-deployment"
+      "id": "ukrainian"
     },
     {
-      "id": "mobile-monitoring"
+      "id": "belarusian"
     },
     {
-      "id": "mobile-accessibility"
+      "id": "lithuanian"
     },
     {
-      "id": "mobile-localization"
+      "id": "latvian"
     },
     {
-      "id": "mobile-performance"
+      "id": "estonian"
     },
     {
-      "id": "mobile-integration"
+      "id": "croatian"
     },
     {
-      "id": "ai-testing"
+      "id": "serbian"
     },
     {
-      "id": "ai-design"
+      "id": "bosnian"
     },
     {
-      "id": "ai-automation"
+      "id": "albanian"
     },
     {
-      "id": "ai-analytics"
+      "id": "macedonian"
     },
     {
-      "id": "ai-security"
+      "id": "slovenian"
     },
     {
-      "id": "ai-optimization"
+      "id": "icelandic"
     },
     {
-      "id": "ai-documentation"
+      "id": "irish"
     },
     {
-      "id": "ai-planning"
+      "id": "welsh"
     },
     {
-      "id": "ai-research"
+      "id": "catalan"
     },
     {
-      "id": "ai-development"
+      "id": "basque"
     },
     {
-      "id": "ai-deployment"
+      "id": "galician"
     },
     {
-      "id": "ai-monitoring"
+      "id": "swahili"
     },
     {
-      "id": "ai-accessibility"
+      "id": "amharic"
     },
     {
-      "id": "ai-localization"
+      "id": "hausa"
     },
     {
-      "id": "ai-performance"
+      "id": "yoruba"
     },
     {
-      "id": "ai-integration"
+      "id": "igbo"
     },
     {
-      "id": "data-testing"
+      "id": "zulu"
     },
     {
-      "id": "data-design"
+      "id": "xhosa"
     },
     {
-      "id": "data-automation"
+      "id": "somali"
     },
     {
-      "id": "data-analytics"
+      "id": "iran"
     },
     {
-      "id": "data-security"
+      "id": "iraq"
     },
     {
-      "id": "data-optimization"
+      "id": "turkey"
     },
     {
-      "id": "data-documentation"
+      "id": "egypt"
     },
     {
-      "id": "data-planning"
+      "id": "saudi"
     },
     {
-      "id": "data-research"
+      "id": "qatar"
     },
     {
-      "id": "data-development"
+      "id": "kuwait"
     },
     {
-      "id": "data-deployment"
+      "id": "oman"
     },
     {
-      "id": "data-monitoring"
+      "id": "bahrain"
     },
     {
-      "id": "data-accessibility"
+      "id": "jordan"
     },
     {
-      "id": "data-localization"
+      "id": "lebanon"
     },
     {
-      "id": "data-performance"
+      "id": "syria"
     },
     {
-      "id": "data-integration"
+      "id": "yemen"
     },
     {
-      "id": "security-testing"
+      "id": "israel"
     },
     {
-      "id": "security-design"
+      "id": "palestine"
     },
     {
-      "id": "security-automation"
+      "id": "afghanistan"
     },
     {
-      "id": "security-analytics"
+      "id": "pakistan"
     },
     {
-      "id": "security-security"
+      "id": "india"
     },
     {
-      "id": "security-optimization"
+      "id": "bangladesh"
     },
     {
-      "id": "security-documentation"
+      "id": "nepal"
     },
     {
-      "id": "security-planning"
+      "id": "bhutan"
     },
     {
-      "id": "security-research"
+      "id": "srilanka"
     },
     {
-      "id": "security-development"
+      "id": "maldives"
     },
     {
-      "id": "security-deployment"
+      "id": "china"
     },
     {
-      "id": "security-monitoring"
+      "id": "japan"
     },
     {
-      "id": "security-accessibility"
+      "id": "korea"
     },
     {
-      "id": "security-localization"
+      "id": "taiwan"
     },
     {
-      "id": "security-performance"
+      "id": "mongolia"
     },
     {
-      "id": "security-integration"
+      "id": "vietnam"
     },
     {
-      "id": "design-testing"
+      "id": "thailand"
     },
     {
-      "id": "design-design"
+      "id": "laos"
     },
     {
-      "id": "design-automation"
+      "id": "cambodia"
     },
     {
-      "id": "design-analytics"
+      "id": "myanmar"
     },
     {
-      "id": "design-security"
+      "id": "malaysia"
     },
     {
-      "id": "design-optimization"
+      "id": "singapore"
     },
     {
-      "id": "design-documentation"
+      "id": "indonesia"
     },
     {
-      "id": "design-planning"
+      "id": "philippines"
     },
     {
-      "id": "design-research"
+      "id": "brunei"
     },
     {
-      "id": "design-development"
+      "id": "australia"
     },
     {
-      "id": "design-deployment"
+      "id": "zealand"
     },
     {
-      "id": "design-monitoring"
+      "id": "fiji"
     },
     {
-      "id": "design-accessibility"
+      "id": "samoa"
     },
     {
-      "id": "design-localization"
+      "id": "tonga"
     },
     {
-      "id": "design-performance"
+      "id": "vanuatu"
     },
     {
-      "id": "design-integration"
+      "id": "solomon"
     },
     {
-      "id": "marketing-testing"
+      "id": "papua"
     },
     {
-      "id": "marketing-design"
+      "id": "germany"
     },
     {
-      "id": "marketing-automation"
+      "id": "france"
     },
     {
-      "id": "marketing-analytics"
+      "id": "italy"
     },
     {
-      "id": "marketing-security"
+      "id": "spain"
+    },
+    {
+      "id": "portugal"
+    },
+    {
+      "id": "britain"
+    },
+    {
+      "id": "ireland"
+    },
+    {
+      "id": "netherlands"
+    },
+    {
+      "id": "belgium"
+    },
+    {
+      "id": "luxembourg"
+    },
+    {
+      "id": "switzerland"
+    },
+    {
+      "id": "austria"
+    },
+    {
+      "id": "poland"
+    },
+    {
+      "id": "czechia"
+    },
+    {
+      "id": "slovakia"
+    },
+    {
+      "id": "hungary"
+    },
+    {
+      "id": "romania"
+    },
+    {
+      "id": "bulgaria"
+    },
+    {
+      "id": "greece"
+    },
+    {
+      "id": "croatia"
+    },
+    {
+      "id": "serbia"
+    },
+    {
+      "id": "bosnia"
+    },
+    {
+      "id": "albania"
+    },
+    {
+      "id": "macedonia"
+    },
+    {
+      "id": "montenegro"
+    },
+    {
+      "id": "slovenia"
+    },
+    {
+      "id": "ukraine"
+    },
+    {
+      "id": "belarus"
+    },
+    {
+      "id": "lithuania"
+    },
+    {
+      "id": "latvia"
+    },
+    {
+      "id": "estonia"
+    },
+    {
+      "id": "finland"
+    },
+    {
+      "id": "sweden"
+    },
+    {
+      "id": "norway"
+    },
+    {
+      "id": "denmark"
+    },
+    {
+      "id": "iceland"
+    },
+    {
+      "id": "russia"
+    },
+    {
+      "id": "georgia"
+    },
+    {
+      "id": "armenia"
+    },
+    {
+      "id": "azerbaijan"
+    },
+    {
+      "id": "kazakhstan"
+    },
+    {
+      "id": "uzbekistan"
+    },
+    {
+      "id": "turkmenistan"
+    },
+    {
+      "id": "kyrgyzstan"
+    },
+    {
+      "id": "tajikistan"
+    },
+    {
+      "id": "canada"
+    },
+    {
+      "id": "mexico"
+    },
+    {
+      "id": "guatemala"
+    },
+    {
+      "id": "honduras"
+    },
+    {
+      "id": "nicaragua"
+    },
+    {
+      "id": "costarica"
+    },
+    {
+      "id": "panama"
+    },
+    {
+      "id": "cuba"
+    },
+    {
+      "id": "jamaica"
+    },
+    {
+      "id": "haiti"
+    },
+    {
+      "id": "dominican"
+    },
+    {
+      "id": "bahamas"
+    },
+    {
+      "id": "barbados"
+    },
+    {
+      "id": "trinidad"
+    },
+    {
+      "id": "colombia"
+    },
+    {
+      "id": "venezuela"
+    },
+    {
+      "id": "ecuador"
+    },
+    {
+      "id": "peru"
+    },
+    {
+      "id": "bolivia"
+    },
+    {
+      "id": "paraguay"
+    },
+    {
+      "id": "uruguay"
+    },
+    {
+      "id": "argentina"
+    },
+    {
+      "id": "chile"
+    },
+    {
+      "id": "brazil"
+    },
+    {
+      "id": "guyana"
+    },
+    {
+      "id": "suriname"
+    },
+    {
+      "id": "morocco"
+    },
+    {
+      "id": "algeria"
+    },
+    {
+      "id": "tunisia"
+    },
+    {
+      "id": "libya"
+    },
+    {
+      "id": "sudan"
+    },
+    {
+      "id": "ethiopia"
+    },
+    {
+      "id": "eritrea"
+    },
+    {
+      "id": "djibouti"
+    },
+    {
+      "id": "somalia"
+    },
+    {
+      "id": "kenya"
+    },
+    {
+      "id": "tanzania"
+    },
+    {
+      "id": "uganda"
+    },
+    {
+      "id": "rwanda"
+    },
+    {
+      "id": "burundi"
+    },
+    {
+      "id": "mozambique"
+    },
+    {
+      "id": "zambia"
+    },
+    {
+      "id": "zimbabwe"
+    },
+    {
+      "id": "botswana"
+    },
+    {
+      "id": "namibia"
+    },
+    {
+      "id": "angola"
+    },
+    {
+      "id": "nigeria"
+    },
+    {
+      "id": "ghana"
+    },
+    {
+      "id": "cameroon"
+    },
+    {
+      "id": "senegal"
+    },
+    {
+      "id": "mali"
+    },
+    {
+      "id": "burkina"
+    },
+    {
+      "id": "niger"
+    },
+    {
+      "id": "chad"
+    },
+    {
+      "id": "gabon"
+    },
+    {
+      "id": "congo"
+    },
+    {
+      "id": "madagascar"
+    },
+    {
+      "id": "mauritius"
+    },
+    {
+      "id": "seychelles"
+    },
+    {
+      "id": "comoros"
+    },
+    {
+      "id": "football"
+    },
+    {
+      "id": "soccer"
+    },
+    {
+      "id": "basketball"
+    },
+    {
+      "id": "volleyball"
+    },
+    {
+      "id": "handball"
+    },
+    {
+      "id": "tennis"
+    },
+    {
+      "id": "badminton"
+    },
+    {
+      "id": "squash"
+    },
+    {
+      "id": "tabletennis"
+    },
+    {
+      "id": "golf"
+    },
+    {
+      "id": "hockey"
+    },
+    {
+      "id": "rugby"
+    },
+    {
+      "id": "cricket"
+    },
+    {
+      "id": "baseball"
+    },
+    {
+      "id": "softball"
+    },
+    {
+      "id": "boxing"
+    },
+    {
+      "id": "wrestling"
+    },
+    {
+      "id": "judo"
+    },
+    {
+      "id": "karate"
+    },
+    {
+      "id": "taekwondo"
+    },
+    {
+      "id": "fencing"
+    },
+    {
+      "id": "archery"
+    },
+    {
+      "id": "shooting"
+    },
+    {
+      "id": "diving"
+    },
+    {
+      "id": "surfing"
+    },
+    {
+      "id": "sailing"
+    },
+    {
+      "id": "rowing"
+    },
+    {
+      "id": "kayaking"
+    },
+    {
+      "id": "climbing"
+    },
+    {
+      "id": "mountaineering"
+    },
+    {
+      "id": "skiing"
+    },
+    {
+      "id": "snowboarding"
+    },
+    {
+      "id": "skating"
+    },
+    {
+      "id": "marathon"
+    },
+    {
+      "id": "triathlon"
+    },
+    {
+      "id": "gymnastics"
+    },
+    {
+      "id": "weightlifting"
+    },
+    {
+      "id": "powerlifting"
+    },
+    {
+      "id": "bodybuilding"
+    },
+    {
+      "id": "pilates"
+    },
+    {
+      "id": "ballet"
+    },
+    {
+      "id": "chess"
+    },
+    {
+      "id": "poker"
+    },
+    {
+      "id": "motorsport"
+    },
+    {
+      "id": "formula"
+    },
+    {
+      "id": "rally"
+    },
+    {
+      "id": "motocross"
+    },
+    {
+      "id": "skateboarding"
+    },
+    {
+      "id": "piano"
+    },
+    {
+      "id": "guitar"
+    },
+    {
+      "id": "violin"
+    },
+    {
+      "id": "cello"
+    },
+    {
+      "id": "viola"
+    },
+    {
+      "id": "flute"
+    },
+    {
+      "id": "clarinet"
+    },
+    {
+      "id": "oboe"
+    },
+    {
+      "id": "bassoon"
+    },
+    {
+      "id": "trumpet"
+    },
+    {
+      "id": "trombone"
+    },
+    {
+      "id": "horn"
+    },
+    {
+      "id": "tuba"
+    },
+    {
+      "id": "saxophone"
+    },
+    {
+      "id": "drums"
+    },
+    {
+      "id": "percussion"
+    },
+    {
+      "id": "harp"
+    },
+    {
+      "id": "organ"
+    },
+    {
+      "id": "accordion"
+    },
+    {
+      "id": "harmonica"
+    },
+    {
+      "id": "banjo"
+    },
+    {
+      "id": "mandolin"
+    },
+    {
+      "id": "ukulele"
+    },
+    {
+      "id": "oud"
+    },
+    {
+      "id": "tar"
+    },
+    {
+      "id": "setar"
+    },
+    {
+      "id": "santur"
+    },
+    {
+      "id": "daf"
+    },
+    {
+      "id": "tonbak"
+    },
+    {
+      "id": "ney"
+    },
+    {
+      "id": "kamancheh"
+    },
+    {
+      "id": "dutar"
+    },
+    {
+      "id": "tanbur"
+    },
+    {
+      "id": "rabab"
+    },
+    {
+      "id": "sitar"
+    },
+    {
+      "id": "tabla"
+    },
+    {
+      "id": "mridangam"
+    },
+    {
+      "id": "veena"
+    },
+    {
+      "id": "sarod"
+    },
+    {
+      "id": "bansuri"
+    },
+    {
+      "id": "harmonium"
+    },
+    {
+      "id": "dogs"
+    },
+    {
+      "id": "cats"
+    },
+    {
+      "id": "horses"
+    },
+    {
+      "id": "birds"
+    },
+    {
+      "id": "fish"
+    },
+    {
+      "id": "reptiles"
+    },
+    {
+      "id": "amphibians"
+    },
+    {
+      "id": "insects"
+    },
+    {
+      "id": "butterflies"
+    },
+    {
+      "id": "bees"
+    },
+    {
+      "id": "ants"
+    },
+    {
+      "id": "spiders"
+    },
+    {
+      "id": "snakes"
+    },
+    {
+      "id": "lions"
+    },
+    {
+      "id": "tigers"
+    },
+    {
+      "id": "elephants"
+    },
+    {
+      "id": "giraffes"
+    },
+    {
+      "id": "zebras"
+    },
+    {
+      "id": "monkeys"
+    },
+    {
+      "id": "pandas"
+    },
+    {
+      "id": "koalas"
+    },
+    {
+      "id": "kangaroos"
+    },
+    {
+      "id": "penguins"
+    },
+    {
+      "id": "owls"
+    },
+    {
+      "id": "eagles"
+    },
+    {
+      "id": "wolves"
+    },
+    {
+      "id": "bears"
+    },
+    {
+      "id": "deer"
+    },
+    {
+      "id": "rabbits"
+    },
+    {
+      "id": "turtles"
+    },
+    {
+      "id": "frogs"
+    },
+    {
+      "id": "sharks"
+    },
+    {
+      "id": "whales"
+    },
+    {
+      "id": "dolphins"
+    },
+    {
+      "id": "octopus"
+    },
+    {
+      "id": "jellyfish"
+    },
+    {
+      "id": "corals"
+    },
+    {
+      "id": "trees"
+    },
+    {
+      "id": "flowers"
+    },
+    {
+      "id": "roses"
+    },
+    {
+      "id": "tulips"
+    },
+    {
+      "id": "sunflowers"
+    },
+    {
+      "id": "orchids"
+    },
+    {
+      "id": "cacti"
+    },
+    {
+      "id": "mushrooms"
+    },
+    {
+      "id": "herbs"
+    },
+    {
+      "id": "spices"
+    },
+    {
+      "id": "vegetables"
+    },
+    {
+      "id": "fruits"
+    },
+    {
+      "id": "grains"
+    },
+    {
+      "id": "rice"
+    },
+    {
+      "id": "wheat"
+    },
+    {
+      "id": "corn"
+    },
+    {
+      "id": "potatoes"
+    },
+    {
+      "id": "tomatoes"
+    },
+    {
+      "id": "onions"
+    },
+    {
+      "id": "garlic"
+    },
+    {
+      "id": "peppers"
+    },
+    {
+      "id": "cucumbers"
+    },
+    {
+      "id": "carrots"
+    },
+    {
+      "id": "apples"
+    },
+    {
+      "id": "bananas"
+    },
+    {
+      "id": "oranges"
+    },
+    {
+      "id": "grapes"
+    },
+    {
+      "id": "strawberries"
+    },
+    {
+      "id": "lemons"
+    },
+    {
+      "id": "mangoes"
+    },
+    {
+      "id": "pineapples"
+    },
+    {
+      "id": "avocados"
+    },
+    {
+      "id": "coffee"
+    },
+    {
+      "id": "tea"
+    },
+    {
+      "id": "chocolate"
+    },
+    {
+      "id": "honey"
+    },
+    {
+      "id": "milk"
+    },
+    {
+      "id": "cheese"
+    },
+    {
+      "id": "bread"
+    },
+    {
+      "id": "pasta"
+    },
+    {
+      "id": "pizza"
+    },
+    {
+      "id": "burgers"
+    },
+    {
+      "id": "sushi"
+    },
+    {
+      "id": "kebab"
+    },
+    {
+      "id": "salads"
+    },
+    {
+      "id": "soups"
+    },
+    {
+      "id": "desserts"
+    },
+    {
+      "id": "cakes"
+    },
+    {
+      "id": "cookies"
+    },
+    {
+      "id": "icecream"
+    },
+    {
+      "id": "anatomy"
+    },
+    {
+      "id": "physiology"
+    },
+    {
+      "id": "pathology"
+    },
+    {
+      "id": "toxicology"
+    },
+    {
+      "id": "radiology"
+    },
+    {
+      "id": "cardiology"
+    },
+    {
+      "id": "neurology"
+    },
+    {
+      "id": "dermatology"
+    },
+    {
+      "id": "ophthalmology"
+    },
+    {
+      "id": "pediatrics"
+    },
+    {
+      "id": "geriatrics"
+    },
+    {
+      "id": "oncology"
+    },
+    {
+      "id": "hematology"
+    },
+    {
+      "id": "endocrinology"
+    },
+    {
+      "id": "gastroenterology"
+    },
+    {
+      "id": "nephrology"
+    },
+    {
+      "id": "pulmonology"
+    },
+    {
+      "id": "rheumatology"
+    },
+    {
+      "id": "urology"
+    },
+    {
+      "id": "gynecology"
+    },
+    {
+      "id": "obstetrics"
+    },
+    {
+      "id": "ethics"
+    },
+    {
+      "id": "aesthetics"
+    },
+    {
+      "id": "logic"
+    },
+    {
+      "id": "metaphysics"
+    },
+    {
+      "id": "epistemology"
+    },
+    {
+      "id": "theology"
+    },
+    {
+      "id": "mythology"
+    },
+    {
+      "id": "folklore"
+    },
+    {
+      "id": "poetry"
+    },
+    {
+      "id": "prose"
+    },
+    {
+      "id": "drama"
+    },
+    {
+      "id": "comedy"
+    },
+    {
+      "id": "tragedy"
+    },
+    {
+      "id": "satire"
+    },
+    {
+      "id": "romance"
+    },
+    {
+      "id": "mystery"
+    },
+    {
+      "id": "thriller"
+    },
+    {
+      "id": "fantasy"
+    },
+    {
+      "id": "adventure"
+    },
+    {
+      "id": "biography"
+    },
+    {
+      "id": "memoir"
+    },
+    {
+      "id": "essay"
+    },
+    {
+      "id": "criticism"
+    },
+    {
+      "id": "rhetoric"
+    },
+    {
+      "id": "grammar"
+    },
+    {
+      "id": "vocabulary"
+    },
+    {
+      "id": "pronunciation"
+    },
+    {
+      "id": "conversation"
+    },
+    {
+      "id": "listening"
+    },
+    {
+      "id": "speaking"
+    },
+    {
+      "id": "calligraphy"
+    },
+    {
+      "id": "painting"
+    },
+    {
+      "id": "sculpture"
+    },
+    {
+      "id": "drawing"
+    },
+    {
+      "id": "sketching"
+    },
+    {
+      "id": "watercolor"
+    },
+    {
+      "id": "oilpainting"
+    },
+    {
+      "id": "digitalart"
+    },
+    {
+      "id": "pixelart"
+    },
+    {
+      "id": "vectorart"
+    },
+    {
+      "id": "collage"
+    },
+    {
+      "id": "pottery"
+    },
+    {
+      "id": "ceramics"
+    },
+    {
+      "id": "glassblowing"
+    },
+    {
+      "id": "woodworking"
+    },
+    {
+      "id": "metalworking"
+    },
+    {
+      "id": "jewelry"
+    },
+    {
+      "id": "textiles"
+    },
+    {
+      "id": "weaving"
+    },
+    {
+      "id": "knitting"
+    },
+    {
+      "id": "crocheting"
+    },
+    {
+      "id": "sewing"
+    },
+    {
+      "id": "embroidery"
+    },
+    {
+      "id": "quilting"
+    },
+    {
+      "id": "leatherwork"
+    },
+    {
+      "id": "papercraft"
+    },
+    {
+      "id": "origami"
+    },
+    {
+      "id": "scrapbooking"
+    },
+    {
+      "id": "trigonometry"
+    },
+    {
+      "id": "arithmetic"
+    },
+    {
+      "id": "fractions"
     }
   ]
 }

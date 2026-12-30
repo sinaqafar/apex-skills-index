@@ -7,7 +7,7 @@
 - [agent-skills](https://github.com/TheQtCompanyRnD/agent-skills) — Official Qt AI engineering skills for Claude Code, Codex, Copilot, Gemini,and other AI coding tools
   - Source: `TheQtCompanyRnD/agent-skills` · License: NOASSERTION · Categories: `ai`, `engineering`, `skills`
 - [AI-Research-SKILLs](https://github.com/Orchestra-Research/AI-Research-SKILLs) — Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.
-  - Source: `Orchestra-Research/AI-Research-SKILLs` · License: MIT · Categories: `ai`, `ai-research`, `engineering`, `research`, `skills`
+  - Source: `Orchestra-Research/AI-Research-SKILLs` · License: MIT · Categories: `ai`, `engineering`, `research`, `skills`
 - [apexyard](https://github.com/me2resh/apexyard) — Your AI engineering org, governed. Ship agent-built code safely to production.
   - Source: `me2resh/apexyard` · License: MIT · Categories: `ai`, `engineering`, `skills`
 - [awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) — 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, engineering, product, data, customer success, procurement & document processing
@@ -17,27 +17,27 @@
 - [claude-skills](https://github.com/alirezarezvani/claude-skills) — 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.
   - Source: `alirezarezvani/claude-skills` · License: MIT · Categories: `agents`, `ai`, `business`, `engineering`, `finance`, `marketing`, `productivity`, `research`, `skills`
 - [Claude-Skills](https://github.com/borghei/Claude-Skills) — 411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.
-  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `agents`, `ai`, `ai-design`, `ai-research`, `automation`, `backend`, `business`, `design`, `design-design`, `design-research`, `engineering`, `level-design`, `marketing`, `marketing-design`, `python`, `research`, `skills`, `ui`, `ui-design`, `ui-research`, `ux`, `writing`
+  - Source: `borghei/Claude-Skills` · License: NOASSERTION · Categories: `agents`, `ai`, `automation`, `backend`, `business`, `design`, `engineering`, `marketing`, `python`, `research`, `skills`, `ui`, `ux`, `writing`
 - [construction-agent-skills](https://github.com/constructelligence-lab/construction-agent-skills) — 46 installable agent skills for construction: estimating, architecture, rendering, engineering, scheduling, site, safety, commercial and BD. Claude Code plugin, plain SKILL.md, CC BY 4.0.
   - Source: `constructelligence-lab/construction-agent-skills` · License: CC-BY-4.0 · Categories: `ai`, `architecture`, `construction`, `engineering`, `rendering`, `scheduling`, `skills`
 - [ctf-skills](https://github.com/ljagiello/ctf-skills) — Agent skills for solving CTF challenges - web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more
-  - Source: `ljagiello/ctf-skills` · License: MIT · Categories: `ai`, `crypto`, `engineering`, `forensics`, `reverse-engineering`, `security`, `skills`, `web`
+  - Source: `ljagiello/ctf-skills` · License: MIT · Categories: `ai`, `crypto`, `engineering`, `forensics`, `security`, `skills`, `web`
 - [instagram-skills](https://github.com/sergebulaev/instagram-skills) — Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.
-  - Source: `sergebulaev/instagram-skills` · License: MIT · Categories: `ai`, `automation`, `engineering`, `instagram-content`, `marketing`, `skills`, `strategy`
+  - Source: `sergebulaev/instagram-skills` · License: MIT · Categories: `ai`, `automation`, `engineering`, `marketing`, `skills`, `strategy`
 - [lattice](https://github.com/techygarg/lattice) — Install engineering discipline into any AI coding assistant. Composable skills for design, implementation, review, and team standards. Better process, not just better prompts.
-  - Source: `techygarg/lattice` · License: MIT · Categories: `ai`, `ai-design`, `automation`, `design`, `design-design`, `engineering`, `skills`
+  - Source: `techygarg/lattice` · License: MIT · Categories: `ai`, `automation`, `design`, `engineering`, `skills`
 - [linkedin-skills](https://github.com/sergebulaev/linkedin-skills) — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
   - Source: `sergebulaev/linkedin-skills` · License: MIT · Categories: `ai`, `automation`, `engineering`, `marketing`, `publishing`, `skills`
 - [marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) — Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp
   - Source: `Ryze-AI-Adgent/marketing-engineering-skills` · License: UNKNOWN · Categories: `ai`, `backend`, `engineering`, `marketing`, `seo`, `skills`
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) — Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `agents`, `ai`, `ai-analytics`, `automation`, `data`, `engineering`, `marketing`, `marketing-analytics`, `productivity`, `seo`, `skills`, `writing`
+  - Source: `coreyhaines31/marketingskills` · License: MIT · Categories: `agents`, `ai`, `automation`, `data`, `engineering`, `marketing`, `productivity`, `seo`, `skills`, `writing`
 - [matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) — The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready.
   - Source: `matlab/matlab-agentic-toolkit` · License: NOASSERTION · Categories: `agents`, `ai`, `backend`, `engineering`, `matlab`, `skills`
 - [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) — OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
-  - Source: `code-yeongyu/oh-my-openagent` · License: NOASSERTION · Categories: `ai`, `engineering`, `prompt-engineering`, `skills`
+  - Source: `code-yeongyu/oh-my-openagent` · License: NOASSERTION · Categories: `ai`, `engineering`, `skills`
 - [plinth](https://github.com/jabrena/plinth) — Plinth is an AI-native engineering toolkit for modern Java enterprise SDLC, built around reusable Commands, Agents, Skills, and MCP Servers.
-  - Source: `jabrena/plinth` · License: Apache-2.0 · Categories: `agents`, `ai`, `engineering`, `java`, `mcp-servers`, `skills`
+  - Source: `jabrena/plinth` · License: Apache-2.0 · Categories: `agents`, `ai`, `engineering`, `java`, `skills`
 - [pro-workflow](https://github.com/rohitg00/pro-workflow) — Claude Code learns from your corrections: self-correcting memory that compounds over 50+ sessions. Context engineering, parallel worktrees, agent teams, and 17 battle-tested skills.
   - Source: `rohitg00/pro-workflow` · License: UNKNOWN · Categories: `ai`, `automation`, `engineering`, `productivity`, `skills`
 - [pstack](https://github.com/backnotprop/pstack) — Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering

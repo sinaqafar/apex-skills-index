@@ -13,9 +13,9 @@
 - [ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) — 21 个题材的 AI 漫剧全流程 Skill：一句点子生成企划案、资产图提示词、分集剧本、分镜与视频提示词。可用于 Claude Code、WorkBuddy、DeepSeek
   - Source: `zhanghao123vip/ai-manju-skills` · License: MIT · Categories: `ai`, `media`, `skills`
 - [ai-research-os-workshop](https://github.com/iusztinpaul/ai-research-os-workshop) — How to turn your Second Brain into a living research memory that your agents maintain. Workshop with slides, video and code.
-  - Source: `iusztinpaul/ai-research-os-workshop` · License: MIT · Categories: `agents`, `ai`, `ai-research`, `automation`, `documents`, `media`, `research`, `skills`, `video`
+  - Source: `iusztinpaul/ai-research-os-workshop` · License: MIT · Categories: `agents`, `ai`, `automation`, `documents`, `media`, `research`, `skills`, `video`
 - [anatomy](https://github.com/wheresryan22/anatomy) — An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
-  - Source: `wheresryan22/anatomy` · License: MIT · Categories: `3d`, `ai`, `media`, `skills`
+  - Source: `wheresryan22/anatomy` · License: MIT · Categories: `3d`, `ai`, `anatomy`, `media`, `skills`
 - [archify](https://github.com/tt-a1i/archify) — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
   - Source: `tt-a1i/archify` · License: Apache-2.0 · Categories: `ai`, `architecture`, `data`, `design`, `media`, `skills`, `video`
 - [ark-cli](https://github.com/volcengine/ark-cli) — The fastest way to put Volcengine Ark in your terminal and your AI agent — go from prompt to generated   media, multimodal answer, or deployed endpoint in a single command, no API glue code.
@@ -23,19 +23,19 @@
 - [arvancloud-agent-skill](https://github.com/erfnzdeh/arvancloud-agent-skill) — Unofficial Agent Skill for Claude Code and other SKILL.md-compatible agents, driving ArvanCloud's APIs (CDN, DNS, IaaS, Object Storage, Edge, CaaS, VOD/Live/Video Ads) and Let's Encrypt DNS-01 certs via acme.sh.
   - Source: `erfnzdeh/arvancloud-agent-skill` · License: MIT · Categories: `agents`, `ai`, `edge`, `marketing`, `media`, `skills`, `storage`, `video`
 - [avenoxskills](https://github.com/avenoxai/avenoxskills) — Production agent skills for Claude Code, Cursor, and any SKILL.md harness — Codex fleets, video pipeline, monorepo review bundles, multi-chain explorer.
-  - Source: `avenoxai/avenoxskills` · License: MIT · Categories: `ai`, `code-review`, `media`, `skills`, `video`
+  - Source: `avenoxai/avenoxskills` · License: MIT · Categories: `ai`, `media`, `skills`, `video`
 - [Awesome-AITools](https://github.com/ikaijua/Awesome-AITools) — This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!
   - Source: `ikaijua/Awesome-AITools` · License: CC-BY-4.0 · Categories: `ai`, `media`, `research`, `skills`
 - [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) — Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.
-  - Source: `zhuyansen/awesome-claude-video-skills` · License: NOASSERTION · Categories: `agents`, `ai`, `media`, `research`, `security`, `security-security`, `skills`, `video`
+  - Source: `zhuyansen/awesome-claude-video-skills` · License: NOASSERTION · Categories: `agents`, `ai`, `english`, `media`, `research`, `security`, `skills`, `video`
 - [awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) — Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.
   - Source: `fengyiqicoder/awesome-fable-5.2` · License: CC0-1.0 · Categories: `3d`, `ai`, `media`, `research`, `skills`, `video`, `web`
 - [Awesome-Gaussian-Skills](https://github.com/jaccen/Awesome-Gaussian-Skills) — 1000+ arXiv-verified 3DGS methods · 15 AI agent skills · MCP server (34 tools) · open ebook — the AI-native entry to 3D Gaussian Splatting research
-  - Source: `jaccen/Awesome-Gaussian-Skills` · License: Apache-2.0 · Categories: `3d`, `ai`, `ai-research`, `backend`, `devops`, `media`, `research`, `skills`
+  - Source: `jaccen/Awesome-Gaussian-Skills` · License: Apache-2.0 · Categories: `3d`, `ai`, `backend`, `devops`, `media`, `research`, `skills`
 - [awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) — 🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語.
   - Source: `LearnPrompt/awesome-seedance` · License: MIT · Categories: `ai`, `media`, `research`, `skills`, `video`
 - [awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) — AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts
-  - Source: `UnderleveledBuilder/awesome-short-drama-skills` · License: CC0-1.0 · Categories: `ai`, `media`, `research`, `skills`, `video`
+  - Source: `UnderleveledBuilder/awesome-short-drama-skills` · License: CC0-1.0 · Categories: `ai`, `drama`, `media`, `research`, `skills`, `video`
 - [bambu-studio-ai](https://github.com/heyixuan2/bambu-studio-ai) — Bambu Lab AI (Bambu Studio AI): agent skill that takes an idea to a file ready for Bambu Studio. Finds models on MakerWorld & Printables or designs them, checks printability, prepares multi-color and slices with Bambu Studio's own engine. For Claude Code, Codex, Antigravity and any SKILL.md agent. Featured in 我的拓竹 Skill 大赏.
   - Source: `heyixuan2/bambu-studio-ai` · License: MIT · Categories: `ai`, `media`, `skills`
 - [baocut](https://github.com/JimLiu/baocut) — BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate.
@@ -49,11 +49,11 @@
 - [cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll) — Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.
   - Source: `Motionsites-AI/cinematic-scroll` · License: MIT · Categories: `ai`, `media`, `skills`, `web`
 - [cinetic](https://github.com/Leonxlnx/cinetic) — Cinematic launch films and motion design from code, directed by your coding agent.
-  - Source: `Leonxlnx/cinetic` · License: MIT · Categories: `ai`, `design`, `design-design`, `media`, `skills`
+  - Source: `Leonxlnx/cinetic` · License: MIT · Categories: `ai`, `design`, `media`, `skills`
 - [claude-ads](https://github.com/AgriciDaniel/claude-ads) — Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.
   - Source: `AgriciDaniel/claude-ads` · License: MIT · Categories: `ai`, `automation`, `marketing`, `media`, `skills`
 - [claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills) — Human + AI music production workflow for Suno - skills, templates, and tools
-  - Source: `bitwize-music-studio/claude-ai-music-skills` · License: CC0-1.0 · Categories: `ai`, `automation`, `media`, `music`, `music-production`, `skills`
+  - Source: `bitwize-music-studio/claude-ai-music-skills` · License: CC0-1.0 · Categories: `ai`, `automation`, `media`, `music`, `skills`
 - [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) — Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
   - Source: `artemnovitckii/claude-animation-skills` · License: MIT · Categories: `animation`, `media`, `skills`
 - [claude-skill](https://github.com/Motionsites-AI/claude-skill) — MotionSites Cinematic Web Builder: make Claude build websites that feel like a movie. 4 free skills, 39 designs with their full prompts.
@@ -69,13 +69,13 @@
 - [continuity-craft](https://github.com/WoYun520/continuity-craft) — 56 live 60fps UI continuity studies in WebGL2, Canvas, SVG & CSS + bilingual Agent Skill (SKILL.md) for Claude Code, Cursor, Codex & Antigravity.
   - Source: `WoYun520/continuity-craft` · License: UNKNOWN · Categories: `ai`, `css`, `design`, `media`, `skills`, `ui`, `web`
 - [designing-real-world-ai-agents-workshop](https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop) — Hands-on workshop: Build a multi-agent AI system from scratch — Deep Research Agent + Writing Workflow served as MCP servers. Includes code, slides, and video
-  - Source: `iusztinpaul/designing-real-world-ai-agents-workshop` · License: MIT · Categories: `agents`, `ai`, `ai-research`, `automation`, `documents`, `mcp-servers`, `media`, `research`, `skills`, `video`, `writing`
+  - Source: `iusztinpaul/designing-real-world-ai-agents-workshop` · License: MIT · Categories: `agents`, `ai`, `automation`, `documents`, `media`, `research`, `skills`, `video`, `writing`
 - [director](https://github.com/s1dashu/director) — Direct complete videos with multi-mode workflows for research, scripts, visual development, shot design, media generation, and delivery.
-  - Source: `s1dashu/director` · License: MIT · Categories: `ai`, `design`, `design-design`, `design-development`, `design-research`, `media`, `research`, `skills`
+  - Source: `s1dashu/director` · License: MIT · Categories: `ai`, `design`, `media`, `research`, `skills`
 - [drama-skills](https://github.com/zenstory-ai/drama-skills) — AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics
-  - Source: `zenstory-ai/drama-skills` · License: MIT · Categories: `ai`, `media`, `skills`
+  - Source: `zenstory-ai/drama-skills` · License: MIT · Categories: `ai`, `drama`, `media`, `skills`
 - [draw-ui](https://github.com/oil-oil/draw-ui) — UI design & mockup skill for Claude Code & Codex, from screenshot to code. 帮你出 UI 设计稿并还原成页面。
-  - Source: `oil-oil/draw-ui` · License: UNKNOWN · Categories: `ai`, `design`, `design-design`, `media`, `skills`, `ui`, `ui-design`
+  - Source: `oil-oil/draw-ui` · License: UNKNOWN · Categories: `ai`, `design`, `media`, `skills`, `ui`
 - [drawio-skill](https://github.com/Agents365-ai/drawio-skill) — Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift and PR diffs, CI architecture tests, git-history timelapse, whiteboard derasterize, HTML/PPTX/Mermaid exports.
   - Source: `Agents365-ai/drawio-skill` · License: NOASSERTION · Categories: `ai`, `architecture`, `backend`, `database`, `devops`, `docker`, `history`, `html`, `media`, `skills`, `sql`, `web`
 - [Easel](https://github.com/ZJU-REAL/Easel) — An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内容、一键发布至各大平台，并学习分析哪些内容真正有效，覆盖小红书、抖音、知乎、哔哩哔哩等平台。
@@ -87,19 +87,19 @@
 - [ecommerce-video-skills](https://github.com/xianyu110/ecommerce-video-skills) — 12 个电商短视频 Agent Skills：3秒钩子、卖点分镜、图生视频提示词、edge-tts 配音、字幕花字、ffmpeg 自动成片、抖音/TikTok Shop/视频号导出、直播切片、多语言配音、封面A/B · Claude Code / Codex / Cursor
   - Source: `xianyu110/ecommerce-video-skills` · License: MIT · Categories: `ai`, `ecommerce`, `edge`, `media`, `skills`, `video`
 - [ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) — 电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts.
-  - Source: `feichanggege/ecommerce-visual-copywriting-skill` · License: MIT · Categories: `ai`, `ai-localization`, `backend`, `design`, `ecommerce`, `image`, `media`, `skills`, `strategy`, `writing`
+  - Source: `feichanggege/ecommerce-visual-copywriting-skill` · License: MIT · Categories: `ai`, `backend`, `design`, `ecommerce`, `image`, `media`, `skills`, `strategy`, `writing`
 - [editor](https://github.com/pascalorg/editor) — Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
   - Source: `pascalorg/editor` · License: MIT · Categories: `3d`, `ai`, `architecture`, `backend`, `design`, `devops`, `editor`, `media`, `skills`
 - [explainer-video](https://github.com/doorlessai/explainer-video) — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
-  - Source: `doorlessai/explainer-video` · License: MIT · Categories: `3d`, `ai`, `animation`, `automation`, `backend`, `data`, `design`, `explainer-video`, `media`, `skills`, `video`
+  - Source: `doorlessai/explainer-video` · License: MIT · Categories: `3d`, `ai`, `animation`, `automation`, `backend`, `data`, `design`, `media`, `skills`, `video`
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.
-  - Source: `kajisho5/ffmpeg-skill` · License: NOASSERTION · Categories: `agents`, `ai`, `api`, `backend`, `cloud`, `devops`, `media`, `skills`, `video`, `video-editing`
+  - Source: `kajisho5/ffmpeg-skill` · License: NOASSERTION · Categories: `agents`, `ai`, `api`, `backend`, `cloud`, `devops`, `media`, `skills`, `video`
 - [fisher-moss-prompt-expander](https://github.com/Work-Fisher/fisher-moss-prompt-expander) — Expand ideas into detailed image prompts with a Chinese SKILL and ComfyUI templates.
-  - Source: `Work-Fisher/fisher-moss-prompt-expander` · License: Apache-2.0 · Categories: `ai`, `image`, `media`, `skills`
+  - Source: `Work-Fisher/fisher-moss-prompt-expander` · License: Apache-2.0 · Categories: `ai`, `chinese`, `image`, `media`, `skills`
 - [free-heygen-avatar](https://github.com/sanskarprajapati/free-heygen-avatar) — Train a talking-head avatar on your own video and render voiceovers locally. Hand SKILL.md to your AI agent. Not affiliated with HeyGen.
   - Source: `sanskarprajapati/free-heygen-avatar` · License: MIT · Categories: `ai`, `media`, `render`, `skills`, `video`
 - [gbro-collage-broll](https://github.com/pyang5166/gbro-collage-broll) — 半调纸拼贴 B-roll 生成 skill：三闸门审批，Gemini Omni Flash 首尾帧组装动画 | Editorial halftone paper-collage B-roll agent skill
-  - Source: `pyang5166/gbro-collage-broll` · License: MIT · Categories: `ai`, `media`, `skills`
+  - Source: `pyang5166/gbro-collage-broll` · License: MIT · Categories: `ai`, `collage`, `media`, `skills`
 - [geo-sleuth](https://github.com/Oldcircle/geo-sleuth) — An agent skill that finds where a photo was taken — OpenStreetMap geometry, elevation skylines, satellite imagery and street view — and shows its work. Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode and GitHub Copilot.
   - Source: `Oldcircle/geo-sleuth` · License: MIT · Categories: `ai`, `geometry`, `github`, `media`, `research`, `skills`
 - [gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills) — Clone any .pptx into your own deck — OpenAI gpt-image-2 mimics the layout, you supply the content. 10 bundled styles. | 把任何 .pptx 模板"抄"成你的 PPT：gpt-image-2 仿版式、你换内容，另含 10 套精选风格。Claude Code / OpenClaw skill.
@@ -107,23 +107,23 @@
 - [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) — 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对
   - Source: `op7418/guizang-social-card-skill` · License: AGPL-3.0 · Categories: `ai`, `design`, `html`, `media`, `skills`, `social`, `testing`, `web`
 - [guizang-yingzao-skill](https://github.com/op7418/guizang-yingzao-skill) — 🏯 Claude Code / Codex skill — transform Chinese architecture, cultural places & travel photos into art-directed editorial posters with GPT Image. 中国古建筑与在地文化照片 → 艺术指导海报
-  - Source: `op7418/guizang-yingzao-skill` · License: UNKNOWN · Categories: `ai`, `architecture`, `design`, `image`, `media`, `skills`, `travel`
+  - Source: `op7418/guizang-yingzao-skill` · License: UNKNOWN · Categories: `ai`, `architecture`, `chinese`, `design`, `image`, `media`, `skills`, `travel`
 - [hbg-classical-poem-silk-video](https://github.com/Mr-funny/hbg-classical-poem-silk-video) — Agent Skill for turning Chinese classical poems into vertical Chinese-art videos with ImageGen stills, Docker I2V, calligraphy captions, retained ambience, BGM and final MP4 QA.
-  - Source: `Mr-funny/hbg-classical-poem-silk-video` · License: MIT · Categories: `ai`, `devops`, `docker`, `media`, `skills`, `testing`, `video`
+  - Source: `Mr-funny/hbg-classical-poem-silk-video` · License: MIT · Categories: `ai`, `calligraphy`, `chinese`, `devops`, `docker`, `media`, `skills`, `testing`, `video`
 - [html-explainer](https://github.com/OneMoh/html-explainer) — 把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI 编程智能体的确定性 HTML → MP4 渲染流水线。
   - Source: `OneMoh/html-explainer` · License: MIT · Categories: `ai`, `html`, `media`, `skills`, `web`
 - [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) — 艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。
   - Source: `alchaincyf/huashu-art-motion` · License: MIT · Categories: `ai`, `media`, `skills`
 - [huashu-design](https://github.com/alchaincyf/huashu-design) — Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
-  - Source: `alchaincyf/huashu-design` · License: MIT · Categories: `ai`, `app-design`, `design`, `design-design`, `documents`, `html`, `media`, `skills`, `ui`, `ux`, `web`
+  - Source: `alchaincyf/huashu-design` · License: MIT · Categories: `ai`, `design`, `documents`, `html`, `media`, `skills`, `ui`, `ux`, `web`
 - [huashu-motion](https://github.com/alchaincyf/huashu-motion) — 让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.
   - Source: `alchaincyf/huashu-motion` · License: MIT · Categories: `ai`, `media`, `skills`
 - [hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
   - Source: `heygen-com/hyperframes` · License: Apache-2.0 · Categories: `ai`, `editor`, `html`, `media`, `render`, `skills`, `video`, `web`
 - [hyperframes-motion-director](https://github.com/geekjourneyx/hyperframes-motion-director) — Agent Skill for Chinese-first HyperFrames motion-video production from articles, products, websites, and README files.
-  - Source: `geekjourneyx/hyperframes-motion-director` · License: AGPL-3.0 · Categories: `ai`, `media`, `skills`, `video`, `web`
+  - Source: `geekjourneyx/hyperframes-motion-director` · License: AGPL-3.0 · Categories: `ai`, `chinese`, `media`, `skills`, `video`, `web`
 - [image-use](https://github.com/leeguooooo/image-use) — Use your ChatGPT subscription to generate images from the command line — no OPENAI_API_KEY, no gateway, no daemon. Zero-dep Python CLI + AI-agent skill.
-  - Source: `leeguooooo/image-use` · License: MIT · Categories: `ai`, `api`, `backend`, `image`, `media`, `openai-api`, `python`, `skills`
+  - Source: `leeguooooo/image-use` · License: MIT · Categories: `ai`, `api`, `backend`, `image`, `media`, `python`, `skills`
 - [lemo-animi](https://github.com/lemomo-ai/lemo-animi) — Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code. 一句话，用 Codex 做一支定格动画短片。
   - Source: `lemomo-ai/lemo-animi` · License: NOASSERTION · Categories: `ai`, `image`, `media`, `skills`
 - [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
@@ -141,25 +141,25 @@
 - [mono-color-skill](https://github.com/yanliudesign/mono-color-skill) — One-ink editorial print image skill — warm paper, halftone photography, active negative space, and restrained typography.
   - Source: `yanliudesign/mono-color-skill` · License: MIT · Categories: `ai`, `design`, `image`, `media`, `photography`, `skills`, `space`, `typography`
 - [motion-skills](https://github.com/iart-ai/motion-skills) — 56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.
-  - Source: `iart-ai/motion-skills` · License: MIT · Categories: `ai`, `animation`, `backend`, `data`, `design`, `media`, `motion-graphics`, `skills`, `typography`, `video`
+  - Source: `iart-ai/motion-skills` · License: MIT · Categories: `ai`, `animation`, `backend`, `data`, `design`, `media`, `skills`, `typography`, `video`
 - [music-composition](https://github.com/SJY051/music-composition) — Modular music-composition skill for AI assistants — harmony, melody, form, 24+ genres.
-  - Source: `SJY051/music-composition` · License: NOASSERTION · Categories: `ai`, `media`, `music`, `music-composition`, `skills`
+  - Source: `SJY051/music-composition` · License: NOASSERTION · Categories: `ai`, `media`, `music`, `skills`
 - [oil-cover](https://github.com/oil-oil/oil-cover) — Video cover & thumbnail skill for Claude Code & Codex. 帮你用视频画面做小红书和 B 站封面。
   - Source: `oil-oil/oil-cover` · License: NOASSERTION · Categories: `ai`, `design`, `media`, `skills`, `video`
 - [oil-icon](https://github.com/oil-oil/oil-icon) — AI icon set generator skill for Claude Code & Codex. 帮你生成整套风格统一的图标。
-  - Source: `oil-oil/oil-icon` · License: MIT · Categories: `ai`, `icon-set`, `media`, `skills`
+  - Source: `oil-oil/oil-icon` · License: MIT · Categories: `ai`, `media`, `skills`
 - [oil-motion](https://github.com/oil-oil/oil-motion) — Web animation skill for Claude Code & Codex. 帮你做跟着滚动和鼠标动的网页动画。
   - Source: `oil-oil/oil-motion` · License: MIT · Categories: `ai`, `animation`, `design`, `media`, `skills`, `web`
 - [onetake](https://github.com/feitangyuan/onetake) — Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.
   - Source: `feitangyuan/onetake` · License: NOASSERTION · Categories: `ai`, `media`, `skills`
 - [OpenCreator](https://github.com/krillinai/OpenCreator) — Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
-  - Source: `krillinai/OpenCreator` · License: Apache-2.0 · Categories: `agents`, `ai`, `dubbing`, `marketing`, `media`, `skills`, `social`, `translation-ai`, `video`, `writing`
+  - Source: `krillinai/OpenCreator` · License: Apache-2.0 · Categories: `agents`, `ai`, `dubbing`, `marketing`, `media`, `skills`, `social`, `video`, `writing`
 - [opengame](https://github.com/nexu-io/opengame) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
   - Source: `nexu-io/opengame` · License: Apache-2.0 · Categories: `3d`, `agents`, `ai`, `game`, `marketing`, `media`, `remix`, `skills`, `unity`, `unreal`
 - [openhop](https://github.com/naorsabag/openhop) — Interactive data-flow diagrams your AI agent can write. One SKILL.md — install in Claude Code, Cursor, Codex, and 11+ other clients via `npx openskills install naorsabag/openhop`.
   - Source: `naorsabag/openhop` · License: MIT · Categories: `ai`, `data`, `media`, `skills`
 - [openmotion](https://github.com/nexu-io/openmotion) — The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.
-  - Source: `nexu-io/openmotion` · License: Apache-2.0 · Categories: `agents`, `ai`, `media`, `motion-graphics`, `skills`, `support`, `video`, `web`
+  - Source: `nexu-io/openmotion` · License: Apache-2.0 · Categories: `agents`, `ai`, `media`, `skills`, `support`, `video`, `web`
 - [openshorts](https://github.com/mutonby/openshorts) — Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.
   - Source: `mutonby/openshorts` · License: MIT · Categories: `agents`, `ai`, `api`, `backend`, `cloud`, `devops`, `docker`, `dubbing`, `media`, `skills`
 - [OpenVideo](https://github.com/Bomx/OpenVideo) — AI video production skill for agents: HeyGen avatars, Seedance b-roll, OpenAI images, Remotion, HyperFrames, screen recording, FFmpeg captions and QC.
@@ -167,11 +167,11 @@
 - [Papermorph](https://github.com/DozenTwelve/Papermorph) — An AI skill that turns books into animated, narrated, interactive web experiences
   - Source: `DozenTwelve/Papermorph` · License: MIT · Categories: `ai`, `education`, `media`, `skills`, `web`
 - [pixelfx](https://github.com/patch-gg/pixelfx) — 244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
-  - Source: `patch-gg/pixelfx` · License: MIT · Categories: `ai`, `media`, `pixel-art`, `skills`
+  - Source: `patch-gg/pixelfx` · License: MIT · Categories: `ai`, `media`, `skills`
 - [popost](https://github.com/PopostAI/popost) — Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.
   - Source: `PopostAI/popost` · License: NOASSERTION · Categories: `agents`, `ai`, `automation`, `image`, `marketing`, `media`, `skills`, `support`
 - [PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) — Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pixel-perfect Build Mode control, AI image generation, and fully editable PPTX. 面向专业演示设计场景，帮助用户从需求分析、视觉方向选择到原生可编辑 PPTX 交付，打造高质量、可持续修改的演示文稿。
-  - Source: `sunchaokun/PPT-Design-Skill` · License: MIT · Categories: `ai`, `ai-design`, `design`, `design-design`, `documents`, `image`, `image-generation`, `media`, `skills`
+  - Source: `sunchaokun/PPT-Design-Skill` · License: MIT · Categories: `ai`, `design`, `documents`, `image`, `media`, `skills`
 - [ppt-effects](https://github.com/HY-hue113/ppt-effects) — 把调好的 PPT 动效存成可复用配方：10 个效果，每个含 spec 与参考件，给图给字即可出同款动画
   - Source: `HY-hue113/ppt-effects` · License: NOASSERTION · Categories: `ai`, `media`, `skills`
 - [product-launch-motion](https://github.com/AbubakrChan/product-launch-motion) — Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX, 60 fps motion blur. v2: use with Claude Opus 5.5.
@@ -199,7 +199,7 @@
 - [slidemuse](https://github.com/helloo1568/slidemuse) — 将 PDF、论文、报告与笔记制作成风格统一的图片 PPT，按需还原为可编辑 PPTX。用于工作汇报、教学培训、学术分享、竞赛答辩、产品路演与创意展示。
   - Source: `helloo1568/slidemuse` · License: MIT · Categories: `ai`, `documents`, `education`, `media`, `skills`
 - [social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) — AI agent skills for social media research. Outlier posts, comment mining, competitor teardowns, ad libraries & trends across TikTok, Instagram, YouTube, Reddit, X, LinkedIn & more. Powered by ScrapeCreators. Works with Claude Code, Cursor, Codex, Gemini CLI.
-  - Source: `ScrapeCreators/social-media-research-skills` · License: MIT · Categories: `ai`, `ai-research`, `automation`, `marketing`, `media`, `mining`, `research`, `skills`, `social`
+  - Source: `ScrapeCreators/social-media-research-skills` · License: MIT · Categories: `ai`, `automation`, `marketing`, `media`, `mining`, `research`, `skills`, `social`
 - [stickman-video-director](https://github.com/doorlessai/stickman-video-director) — AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
   - Source: `doorlessai/stickman-video-director` · License: MIT · Categories: `ai`, `automation`, `media`, `skills`, `video`, `voiceover`
 - [storyboard-to-video-system](https://github.com/0xSero/storyboard-to-video-system) — Story spec -> consistent Codex stills -> MiniMax H3 first/last-frame clips -> stitched silent videos. Agent SKILL.md included.
@@ -207,11 +207,11 @@
 - [taishang-laojun](https://github.com/liuhaisi2026212-maker/taishang-laojun) — 太上老君 · 你的 AI 短视频编导和操盘手。辛苦拍了一整天，别人一秒就划走了？把想拍的事告诉老君，帮你判断赛道、选热点、改开头，找出播放、收藏、关注和变现卡在哪一步。抖音、小红书、视频号创作者可直接下载。提供聊天 TXT 和 Agent Skill，附 WorkBuddy、豆包工作、DeepSeek Harness、Hermes Agent、反重力、Codex 等用法。
   - Source: `liuhaisi2026212-maker/taishang-laojun` · License: NOASSERTION · Categories: `ai`, `media`, `skills`, `writing`
 - [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) — AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
-  - Source: `Vincentwei1021/video-shotcraft` · License: Apache-2.0 · Categories: `ai`, `ai-design`, `design`, `design-design`, `media`, `product-video`, `skills`, `video`
+  - Source: `Vincentwei1021/video-shotcraft` · License: Apache-2.0 · Categories: `ai`, `design`, `media`, `skills`, `video`
 - [video-skills-toolkit](https://github.com/bozhouDev/video-skills-toolkit) — Video skills toolkit for Remotion talking-head, sketch story, and audio-to-subtitles workflows.
   - Source: `bozhouDev/video-skills-toolkit` · License: MIT · Categories: `ai`, `audio`, `media`, `skills`, `video`
 - [video-to-skill](https://github.com/brenoepics/video-to-skill) — Turn any tutorial video into a verified, installable AI-agent skill. Reads the screen, not the transcript. Runs locally. MIT.
-  - Source: `brenoepics/video-to-skill` · License: MIT · Categories: `ai`, `education`, `media`, `skills`, `tutorial-video`, `video`
+  - Source: `brenoepics/video-to-skill` · License: MIT · Categories: `ai`, `education`, `media`, `skills`, `video`
 - [Visualize](https://github.com/Aaryan1524/Visualize) — An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
   - Source: `Aaryan1524/Visualize` · License: MIT · Categories: `ai`, `data`, `design`, `education`, `media`, `running`, `skills`
 - [walk-in-skill](https://github.com/Motionsites-AI/walk-in-skill) — Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus seven open-source walk-in sites with their build prompts. By MotionSites.

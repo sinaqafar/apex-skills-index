@@ -5,37 +5,37 @@
 - [agent-skills](https://github.com/j4flmao/agent-skills) — 587 fact-checked agent skills (SKILL.md) for Claude Code, Codex, Cursor, Copilot, Gemini, Windsurf, OpenCode and Amp. Secure-by-default rules, a skill advisor with 78 tracks and bundles, BM25 skill routing and offline routing evals. Install with npx skills add.
   - Source: `j4flmao/agent-skills` · License: MIT · Categories: `ai`, `devops`, `skills`
 - [AI-Agent-Software-Engineer-Atlas](https://github.com/syahiidkamil/AI-Agent-Software-Engineer-Atlas) — SWE-ATLAS turns Claude Code into a senior AI software engineer agent, and runs from the same files in OpenAI Codex and Google Antigravity. Minimum lovable product by default, a fast loop with tests in the background, multi-project memory, prototype-first planning, secrets kept out of chat, CI/CD-aware deploys. One command: npx swe-atlas new-project
-  - Source: `syahiidkamil/AI-Agent-Software-Engineer-Atlas` · License: UNKNOWN · Categories: `ai`, `ai-planning`, `devops`, `engineer`, `planning`, `productivity`, `skills`, `ux`
+  - Source: `syahiidkamil/AI-Agent-Software-Engineer-Atlas` · License: UNKNOWN · Categories: `ai`, `devops`, `engineer`, `planning`, `productivity`, `skills`, `ux`
 - [AI-Skills](https://github.com/MarcoNasi/AI-Skills) — A curated collection of  150+ specialized AI Skills for software development, frontend, backend, automation, UI/UX, SEO, and DevOps. Each skill encapsulates a focused capability: generating code, templates, scripts, and production-ready workflows.
-  - Source: `MarcoNasi/AI-Skills` · License: NOASSERTION · Categories: `ai`, `ai-automation`, `ai-development`, `automation`, `backend`, `devops`, `frontend`, `marketing`, `seo`, `skills`, `ui`, `ui-automation`, `ui-development`, `ux`, `web`
+  - Source: `MarcoNasi/AI-Skills` · License: NOASSERTION · Categories: `ai`, `automation`, `backend`, `devops`, `frontend`, `marketing`, `seo`, `skills`, `ui`, `ux`, `web`
 - [ai-skills](https://github.com/sanjay3290/ai-skills) — 24 cross-platform agent skills for Claude Code, Cursor, Codex & Gemini CLI — databases, messaging, research, TTS, DevOps, and Google Workspace
-  - Source: `sanjay3290/ai-skills` · License: Apache-2.0 · Categories: `ai`, `ai-research`, `database`, `devops`, `research`, `skills`
+  - Source: `sanjay3290/ai-skills` · License: Apache-2.0 · Categories: `ai`, `database`, `devops`, `research`, `skills`
 - [app-store-connect-cli-skills](https://github.com/rorkai/app-store-connect-cli-skills) — Skills to automate app store deployed and everything related to it using the asc cli
   - Source: `rorkai/app-store-connect-cli-skills` · License: MIT · Categories: `ai`, `automation`, `devops`, `mobile`, `skills`
 - [Awesome-Gaussian-Skills](https://github.com/jaccen/Awesome-Gaussian-Skills) — 1000+ arXiv-verified 3DGS methods · 15 AI agent skills · MCP server (34 tools) · open ebook — the AI-native entry to 3D Gaussian Splatting research
-  - Source: `jaccen/Awesome-Gaussian-Skills` · License: Apache-2.0 · Categories: `3d`, `ai`, `ai-research`, `backend`, `devops`, `media`, `research`, `skills`
+  - Source: `jaccen/Awesome-Gaussian-Skills` · License: Apache-2.0 · Categories: `3d`, `ai`, `backend`, `devops`, `media`, `research`, `skills`
 - [bdpan-storage](https://github.com/baidu-netdisk/bdpan-storage) — Agent Skill for Baidu Netdisk (百度网盘) — upload, download, transfer,    share, search files via natural language. Works with Claude Code,   Cursor, Codex, Gemini CLI, OpenClaw.
   - Source: `baidu-netdisk/bdpan-storage` · License: Apache-2.0 · Categories: `ai`, `devops`, `research`, `skills`, `storage`
 - [claude-code-skills](https://github.com/levnikolaevich/claude-code-skills) — Standalone skills for Claude Code and Codex to plan features, implement fixes, review code, verify deployments and investigate incidents.
-  - Source: `levnikolaevich/claude-code-skills` · License: MIT · Categories: `ai`, `code-review`, `devops`, `productivity`, `research`, `security`, `skills`, `testing`
+  - Source: `levnikolaevich/claude-code-skills` · License: MIT · Categories: `ai`, `devops`, `productivity`, `research`, `security`, `skills`, `testing`
 - [docmd](https://github.com/docmd-io/docmd) — Documentation compiler for humans and AI agents. One Markdown source to website, search, AI context, and knowledge formats together.
-  - Source: `docmd-io/docmd` · License: MIT · Categories: `agents`, `ai`, `ai-documentation`, `backend`, `devops`, `documentation`, `marketing`, `research`, `skills`, `web`, `writing`
+  - Source: `docmd-io/docmd` · License: MIT · Categories: `agents`, `ai`, `backend`, `devops`, `documentation`, `marketing`, `research`, `skills`, `web`, `writing`
 - [drawio-skill](https://github.com/Agents365-ai/drawio-skill) — Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift and PR diffs, CI architecture tests, git-history timelapse, whiteboard derasterize, HTML/PPTX/Mermaid exports.
   - Source: `Agents365-ai/drawio-skill` · License: NOASSERTION · Categories: `ai`, `architecture`, `backend`, `database`, `devops`, `docker`, `history`, `html`, `media`, `skills`, `sql`, `web`
 - [editor](https://github.com/pascalorg/editor) — Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
   - Source: `pascalorg/editor` · License: MIT · Categories: `3d`, `ai`, `architecture`, `backend`, `design`, `devops`, `editor`, `media`, `skills`
 - [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.
-  - Source: `kajisho5/ffmpeg-skill` · License: NOASSERTION · Categories: `agents`, `ai`, `api`, `backend`, `cloud`, `devops`, `media`, `skills`, `video`, `video-editing`
+  - Source: `kajisho5/ffmpeg-skill` · License: NOASSERTION · Categories: `agents`, `ai`, `api`, `backend`, `cloud`, `devops`, `media`, `skills`, `video`
 - [forge](https://github.com/initializ/forge) — Forge is the open-source runtime for Anthropic's Agent Skills standard — built for the agent that runs next to a service, in your environment, on infrastructure you already operate. Write a SKILL.md. Compile to a portable, hardened agent. Deploy it anywhere containers run: Kubernetes, on-prem, air-gapped, embedded in CI, or as an A2A endpoint.
   - Source: `initializ/forge` · License: Apache-2.0 · Categories: `ai`, `devops`, `kubernetes`, `skills`
 - [Fusion-Setup-Configuration-Registry](https://github.com/oracle/Fusion-Setup-Configuration-Registry) — Sample skills, scripts, and reference workflows for AI-assisted planning, setup, and configuration of Oracle Fusion Cloud Applications.
-  - Source: `oracle/Fusion-Setup-Configuration-Registry` · License: UPL-1.0 · Categories: `ai`, `ai-planning`, `automation`, `cloud`, `devops`, `oracle-cloud`, `planning`, `productivity`, `skills`
+  - Source: `oracle/Fusion-Setup-Configuration-Registry` · License: UPL-1.0 · Categories: `ai`, `automation`, `cloud`, `devops`, `planning`, `productivity`, `skills`
 - [getspecstory](https://github.com/specstoryai/getspecstory) — Install our local first extensions for your favorite AI IDE or Terminal Agent. Process your histories into reusable skills with Lore. Sync your conversations to the cloud. File issues and requests.
   - Source: `specstoryai/getspecstory` · License: Apache-2.0 · Categories: `ai`, `cloud`, `devops`, `skills`
 - [golive-skill](https://github.com/mikehasa/golive-skill) — Take your agent-built product live: hosting, database, domain, email, payments — on your own accounts. Open-source Agent Skill + zero-dependency Node CLI: detect → plan → approve → apply → verify. No GoLive account, backend or telemetry.
   - Source: `mikehasa/golive-skill` · License: MIT · Categories: `ai`, `backend`, `database`, `devops`, `payments`, `productivity`, `skills`
 - [hbg-classical-poem-silk-video](https://github.com/Mr-funny/hbg-classical-poem-silk-video) — Agent Skill for turning Chinese classical poems into vertical Chinese-art videos with ImageGen stills, Docker I2V, calligraphy captions, retained ambience, BGM and final MP4 QA.
-  - Source: `Mr-funny/hbg-classical-poem-silk-video` · License: MIT · Categories: `ai`, `devops`, `docker`, `media`, `skills`, `testing`, `video`
+  - Source: `Mr-funny/hbg-classical-poem-silk-video` · License: MIT · Categories: `ai`, `calligraphy`, `chinese`, `devops`, `docker`, `media`, `skills`, `testing`, `video`
 - [kubesphere](https://github.com/kubesphere/kubesphere) — The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️
   - Source: `kubesphere/kubesphere` · License: NOASSERTION · Categories: `ai`, `cloud`, `devops`, `edge`, `kubernetes`, `skills`
 - [nanoclaw](https://github.com/nanocoai/nanoclaw) — Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.
@@ -47,11 +47,11 @@
 - [pinme](https://github.com/glitternetwork/pinme) — Deploy Your Frontend in a Single Command. Claude Code Skills supported.
   - Source: `glitternetwork/pinme` · License: MIT · Categories: `ai`, `devops`, `frontend`, `skills`, `web`
 - [project-blueprint](https://github.com/ZeeMaicee/project-blueprint) — Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.
-  - Source: `ZeeMaicee/project-blueprint` · License: MIT · Categories: `agents`, `ai`, `devops`, `security`, `security-security`, `skills`, `writing`
+  - Source: `ZeeMaicee/project-blueprint` · License: MIT · Categories: `agents`, `ai`, `devops`, `security`, `skills`, `writing`
 - [ros2-engineering-skills](https://github.com/dbwls99706/ros2-engineering-skills) — Agent skill for production-grade ROS 2 development. Progressive-disclosure SKILL.md covering workspace, nodes, executors, QoS, ros2_control, Nav2, MoveIt 2, real-time, and deployment. Works with Claude Code, Codex, Cursor, Gemini CLI.
   - Source: `dbwls99706/ros2-engineering-skills` · License: Apache-2.0 · Categories: `ai`, `deployment`, `devops`, `engineering`, `skills`
 - [sap-skills](https://github.com/secondsky/sap-skills) — Production-ready plugins for SAP development with AI coding assistants — BTP, CAP, Fiori, ABAP, HANA, Analytics Cloud, Datasphere, and more
-  - Source: `secondsky/sap-skills` · License: GPL-3.0 · Categories: `ai`, `ai-analytics`, `ai-development`, `cloud`, `data`, `devops`, `skills`
+  - Source: `secondsky/sap-skills` · License: GPL-3.0 · Categories: `ai`, `cloud`, `data`, `devops`, `skills`
 - [skillnote](https://github.com/luna-prompts/skillnote) — The open-source skill registry for AI coding agents. Create, manage, and distribute SKILL.md files across Openclaw, Claude Code, Cursor, Codex, OpenHands, Antigravity, and more.
   - Source: `luna-prompts/skillnote` · License: MIT · Categories: `agents`, `ai`, `devops`, `skills`
 - [terrashark](https://github.com/LukasNiessen/terrashark) — Terraform Skill for Claude Code and Codex. LLMs hallucinate a lot with Terraform - TerraShark fixes this. It eliminates hallucinations, is designed for modular and secure code and grounds your IaC in the official Hashicorp Terraform best practices.

@@ -5,9 +5,9 @@
 - [100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
   - Source: `DeadInternetStudios/100x-engineer-skill` · License: MIT · Categories: `ai`, `engineer`, `skills`, `testing`
 - [AI-Agent-Software-Engineer-Atlas](https://github.com/syahiidkamil/AI-Agent-Software-Engineer-Atlas) — SWE-ATLAS turns Claude Code into a senior AI software engineer agent, and runs from the same files in OpenAI Codex and Google Antigravity. Minimum lovable product by default, a fast loop with tests in the background, multi-project memory, prototype-first planning, secrets kept out of chat, CI/CD-aware deploys. One command: npx swe-atlas new-project
-  - Source: `syahiidkamil/AI-Agent-Software-Engineer-Atlas` · License: UNKNOWN · Categories: `ai`, `ai-planning`, `devops`, `engineer`, `planning`, `productivity`, `skills`, `ux`
+  - Source: `syahiidkamil/AI-Agent-Software-Engineer-Atlas` · License: UNKNOWN · Categories: `ai`, `devops`, `engineer`, `planning`, `productivity`, `skills`, `ux`
 - [product-engineer-skills](https://github.com/Trystan-SA/product-engineer-skills) — Agent skills for product engineers: count the clicks on your happy path, test flows against a UX budget, plan adoption, instrument analytics, and design and read A/B tests. For Claude Code, Codex and any SKILL.md agent.
-  - Source: `Trystan-SA/product-engineer-skills` · License: MIT · Categories: `ai`, `data`, `design`, `design-analytics`, `design-design`, `engineer`, `skills`, `testing`, `ux`
+  - Source: `Trystan-SA/product-engineer-skills` · License: MIT · Categories: `ai`, `data`, `design`, `engineer`, `skills`, `testing`, `ux`
 - [rea](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
   - Source: `morluto/rea` · License: MIT · Categories: `ai`, `engineer`, `mobile`, `skills`, `web`
 - [rea-video](https://github.com/JuneYaooo/rea-video) — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。

@@ -45,6 +45,7 @@ def test_taxonomy_is_exactly_1000_flat_main_categories():
     assert len(cats) == 1000
     assert len(set(cats)) == 1000
     assert all("/" not in c for c in cats)  # no subcategories
+    assert all("-" not in c for c in cats)  # no compound topics
     assert all("parent" not in c for c in data["categories"])
     assert "game" in cats and "ui" in cats
 

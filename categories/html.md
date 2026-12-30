@@ -11,17 +11,17 @@
 - [dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) — An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.
   - Source: `chuspeeism/dashi-ppt-skill` · License: AGPL-3.0 · Categories: `ai`, `design`, `documents`, `html`, `skills`, `web`
 - [diagram-design](https://github.com/cathrynlavery/diagram-design) — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-  - Source: `cathrynlavery/diagram-design` · License: MIT · Categories: `ai`, `data`, `design`, `design-design`, `editorial-design`, `github`, `html`, `skills`, `web`
+  - Source: `cathrynlavery/diagram-design` · License: MIT · Categories: `ai`, `data`, `design`, `github`, `html`, `skills`, `web`
 - [drawio-skill](https://github.com/Agents365-ai/drawio-skill) — Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift and PR diffs, CI architecture tests, git-history timelapse, whiteboard derasterize, HTML/PPTX/Mermaid exports.
   - Source: `Agents365-ai/drawio-skill` · License: NOASSERTION · Categories: `ai`, `architecture`, `backend`, `database`, `devops`, `docker`, `history`, `html`, `media`, `skills`, `sql`, `web`
 - [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) — 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对
   - Source: `op7418/guizang-social-card-skill` · License: AGPL-3.0 · Categories: `ai`, `design`, `html`, `media`, `skills`, `social`, `testing`, `web`
 - [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) — 把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeChat article HTML.
-  - Source: `isjiamu/gzh-design-skill` · License: NOASSERTION · Categories: `ai`, `ai-design`, `design`, `design-design`, `html`, `skills`, `web`
+  - Source: `isjiamu/gzh-design-skill` · License: NOASSERTION · Categories: `ai`, `design`, `html`, `skills`, `web`
 - [html-explainer](https://github.com/OneMoh/html-explainer) — 把一个主题做成有配音、字幕、封面的讲解分析类视频 —— 全本地、用 HTML 写画面，稳定音画同步。 面向 AI 编程智能体的确定性 HTML → MP4 渲染流水线。
   - Source: `OneMoh/html-explainer` · License: MIT · Categories: `ai`, `html`, `media`, `skills`, `web`
 - [huashu-design](https://github.com/alchaincyf/huashu-design) — Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent
-  - Source: `alchaincyf/huashu-design` · License: MIT · Categories: `ai`, `app-design`, `design`, `design-design`, `documents`, `html`, `media`, `skills`, `ui`, `ux`, `web`
+  - Source: `alchaincyf/huashu-design` · License: MIT · Categories: `ai`, `design`, `documents`, `html`, `media`, `skills`, `ui`, `ux`, `web`
 - [huashu-md-html](https://github.com/alchaincyf/huashu-md-html) — md/html 双向流水线 · 三个能力一站式：万物→md / md→精美html / html→md。封装 markitdown + Pandoc + html-to-markdown + trafilatura。4 套反 AI slop 主题。Claude Code skill.
   - Source: `alchaincyf/huashu-md-html` · License: MIT · Categories: `ai`, `documents`, `html`, `skills`, `web`
 - [hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.

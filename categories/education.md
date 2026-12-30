@@ -3,17 +3,17 @@
 25 skill(s) in this category.
 
 - [agent-skills](https://github.com/sno-ai/agent-skills) — Agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes: review by another vendor's AI, a handover before a usage limit stops the work, less code, and "done" proven by a real run.
-  - Source: `sno-ai/agent-skills` · License: Apache-2.0 · Categories: `ai`, `code-review`, `education`, `less`, `skills`
+  - Source: `sno-ai/agent-skills` · License: Apache-2.0 · Categories: `ai`, `education`, `less`, `skills`
 - [ai-learning-coach](https://github.com/chrichuang218/ai-learning-coach) — AI private learning coach for Codex: learn through real projects, adaptive dialogue, debugging, evidence-based mastery, and visible progress.
   - Source: `chrichuang218/ai-learning-coach` · License: MIT · Categories: `ai`, `coach`, `debugging`, `education`, `skills`
 - [Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) — ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.
-  - Source: `wanshuiyin/Auto-claude-code-research-in-sleep` · License: MIT · Categories: `ai`, `automation`, `backend`, `code-review`, `education`, `llm`, `research`, `skills`, `writing`
+  - Source: `wanshuiyin/Auto-claude-code-research-in-sleep` · License: MIT · Categories: `ai`, `automation`, `backend`, `education`, `llm`, `research`, `skills`, `writing`
 - [autoharness](https://github.com/tigerless-labs/autoharness) — Building the self-learning layer next-gen agents will ship with, learning skills from real work.
   - Source: `tigerless-labs/autoharness` · License: MIT · Categories: `agents`, `ai`, `education`, `skills`
 - [awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) — A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。
-  - Source: `WenyuChiou/awesome-agentic-ai-zh` · License: MIT · Categories: `ai`, `education`, `llm`, `multi-agent-systems`, `research`, `skills`
+  - Source: `WenyuChiou/awesome-agentic-ai-zh` · License: MIT · Categories: `ai`, `education`, `english`, `llm`, `research`, `skills`
 - [claude-code-my-workflow](https://github.com/pedrohcgs/claude-code-my-workflow) — A ready-to-fork Claude Code template for academic research — papers, data analysis (R, Stata, Python), slides and teaching — with multi-agent review, enforced quality gates and replication protocols. Codex and Antigravity can use it too.
-  - Source: `pedrohcgs/claude-code-my-workflow` · License: MIT · Categories: `ai`, `automation`, `code-review`, `data`, `data-research`, `documents`, `education`, `python`, `research`, `skills`, `writing`
+  - Source: `pedrohcgs/claude-code-my-workflow` · License: MIT · Categories: `ai`, `automation`, `data`, `documents`, `education`, `python`, `research`, `skills`, `writing`
 - [claude-code-pro-course](https://github.com/justxor/claude-code-pro-course) — Claude Code PRO — полный курс и гайд на русском: CLAUDE.md, settings, skills, subagents, hooks, MCP, плагины, CI. 8 лабораторных, библиотека промптов и готовый starter-kit. Здесь бесплатные курсы  по chatgpt -
   - Source: `justxor/claude-code-pro-course` · License: MIT · Categories: `ai`, `education`, `skills`
 - [Claude-Code-Quest](https://github.com/wesammustafa/Claude-Code-Quest) — Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with checked exercises, every volatile fact cited to its source. Independent community guide.
@@ -21,7 +21,7 @@
 - [claude-reflect-system](https://github.com/haddock-development/claude-reflect-system) — Continual Learning & Self-improving skills system for Claude Code - learn from corrections, never repeat mistakes
   - Source: `haddock-development/claude-reflect-system` · License: UNKNOWN · Categories: `ai`, `education`, `skills`
 - [nihaisha-nishi-tcm](https://github.com/JuneYaooo/nihaisha-nishi-tcm) — 倪海厦中医课程资料的 Agent Skill：支持课程检索、方证穴位辨析、学习笔记整理与板书截图证据索引。 |  An Agent Skill for Ni Haisha TCM course study, formula-pattern lookup, acupoint reference, and screenshot evidence indexing.
-  - Source: `JuneYaooo/nihaisha-nishi-tcm` · License: UNKNOWN · Categories: `ai`, `education`, `indexing`, `skills`
+  - Source: `JuneYaooo/nihaisha-nishi-tcm` · License: UNKNOWN · Categories: `ai`, `education`, `formula`, `indexing`, `skills`
 - [oral-paper-skill](https://github.com/Adkid-Zephyr/oral-paper-skill) — 向顶会优秀论文学科研｜Oral Paper Skill — 从 883 篇 Oral 论文摘要中“蒸馏”共通做法，用于论文对照改进与学习复盘 · Skill + prompt pack (CN/EN). Learn from 883 Oral paper abstracts to improve your research and writing.
   - Source: `Adkid-Zephyr/oral-paper-skill` · License: UNKNOWN · Categories: `ai`, `education`, `research`, `skills`, `writing`
 - [Papermorph](https://github.com/DozenTwelve/Papermorph) — An AI skill that turns books into animated, narrated, interactive web experiences
@@ -29,25 +29,25 @@
 - [RecSys-Industrial-Book](https://github.com/jhljx/RecSys-Industrial-Book) — 《推荐系统：工业架构与核心算法》AI Native 书稿｜章节 PDF、知识地图与本地学习 Agent，    网址：https://jhljx.github.io/RecSys-Industrial-Book/
   - Source: `jhljx/RecSys-Industrial-Book` · License: NOASSERTION · Categories: `ai`, `documents`, `education`, `github`, `skills`
 - [rederive](https://github.com/EricJujianZou/rederive) — Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.
-  - Source: `EricJujianZou/rederive` · License: MIT · Categories: `ai`, `ai-design`, `design`, `design-design`, `education`, `skills`
+  - Source: `EricJujianZou/rederive` · License: MIT · Categories: `ai`, `design`, `education`, `skills`
 - [robotics-agent-skills](https://github.com/arpitg1304/robotics-agent-skills) — Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a harness that verifies robot code in simulation. For Claude Code, Cursor, Copilot and any SKILL.md agent.
-  - Source: `arpitg1304/robotics-agent-skills` · License: Apache-2.0 · Categories: `ai`, `ai-security`, `ai-testing`, `education`, `reinforcement-learning`, `robotics`, `robotics-ai`, `security`, `security-security`, `security-testing`, `simulation`, `skills`, `testing`
+  - Source: `arpitg1304/robotics-agent-skills` · License: Apache-2.0 · Categories: `ai`, `education`, `robotics`, `security`, `simulation`, `skills`, `testing`
 - [skill](https://github.com/anbeime/skill) — 收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated workflows, and many more domains.
-  - Source: `anbeime/skill` · License: NOASSERTION · Categories: `ai`, `business`, `documents`, `education`, `github`, `machine-learning`, `skills`
+  - Source: `anbeime/skill` · License: NOASSERTION · Categories: `ai`, `business`, `documents`, `education`, `github`, `skills`
 - [SkillOpt](https://github.com/microsoft/SkillOpt) — SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
   - Source: `microsoft/SkillOpt` · License: MIT · Categories: `agents`, `ai`, `education`, `llm`, `skills`, `space`
 - [slidemuse](https://github.com/helloo1568/slidemuse) — 将 PDF、论文、报告与笔记制作成风格统一的图片 PPT，按需还原为可编辑 PPTX。用于工作汇报、教学培训、学术分享、竞赛答辩、产品路演与创意展示。
   - Source: `helloo1568/slidemuse` · License: MIT · Categories: `ai`, `documents`, `education`, `media`, `skills`
 - [sno-station](https://github.com/sno-ai/sno-station) — When Claude Code hits its usage limit, Codex picks the task up from the same memory. Sno Station puts Codex, Claude Code, Cursor, Hermes Agent and OpenClaw on one squad: they hand work to each other and review each other's code. Open source, runs on your computer.
-  - Source: `sno-ai/sno-station` · License: Apache-2.0 · Categories: `ai`, `code-review`, `education`, `skills`
+  - Source: `sno-ai/sno-station` · License: Apache-2.0 · Categories: `ai`, `education`, `skills`
 - [teacher-to-skills](https://github.com/JuneYaooo/teacher-to-skills) — Distill your teacher into a source-backed Skill that teaches you until you can work on your own.
   - Source: `JuneYaooo/teacher-to-skills` · License: Apache-2.0 · Categories: `ai`, `education`, `skills`, `teacher`
 - [universal-examprep-skill](https://github.com/ZeKaiNie/universal-examprep-skill) — Exam Cram Coach · 跨会话记忆与讲义溯源防幻觉的极速备考教练 | AI exam-prep tutor for Claude Code, Cursor, Codex, Antigravity: teaches from slides with page citations, crops figures, quizzes with real homework, runs smoothly on small cheap models. 期末复习·考前突击·刷题·错题本·小抄
   - Source: `ZeKaiNie/universal-examprep-skill` · License: MIT · Categories: `ai`, `coach`, `documents`, `education`, `skills`, `tutor`
 - [vexjoy-agent](https://github.com/notque/vexjoy-agent) — VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to the right specialist agent and gates the work with reviews, tests, and a learning loop.
-  - Source: `notque/vexjoy-agent` · License: MIT · Categories: `ai`, `education`, `skills`
+  - Source: `notque/vexjoy-agent` · License: MIT · Categories: `ai`, `education`, `english`, `skills`
 - [video-to-skill](https://github.com/brenoepics/video-to-skill) — Turn any tutorial video into a verified, installable AI-agent skill. Reads the screen, not the transcript. Runs locally. MIT.
-  - Source: `brenoepics/video-to-skill` · License: MIT · Categories: `ai`, `education`, `media`, `skills`, `tutorial-video`, `video`
+  - Source: `brenoepics/video-to-skill` · License: MIT · Categories: `ai`, `education`, `media`, `skills`, `video`
 - [Visualize](https://github.com/Aaryan1524/Visualize) — An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
   - Source: `Aaryan1524/Visualize` · License: MIT · Categories: `ai`, `data`, `design`, `education`, `media`, `running`, `skills`
 - [zhangxuefeng-skill](https://github.com/alchaincyf/zhangxuefeng-skill) — 张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。
