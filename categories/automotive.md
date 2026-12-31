@@ -1,6 +1,6 @@
 # automotive
 
-83 skill(s) in this category.
+84 skill(s) in this category.
 
 - [aaos-vhal-skills](https://github.com/feevlic/aaos-vhal-skills) — A collection of Android Automotive OS (AAOS) 14 & 15 VHAL properties, packaged as an AI skill. (`feevlic/aaos-vhal-skills`, ★5, MIT)
 - [agent_aurelio](https://github.com/gbenselum/agent_aurelio) — Agent skill that researches any car and keeps an auditable maintenance record (`gbenselum/agent_aurelio`, ★1, MIT)
@@ -52,6 +52,7 @@
 - [fatigue-agent](https://github.com/Phh1235/fatigue-agent) — 驾驶疲劳风险处置 Agent：MediaPipe 关键点特征 + 可配置风险决策表 + LangGraph 分级处置与行程报告，纯 Python 服务。 (`Phh1235/fatigue-agent`, ★0, UNKNOWN)
 - [geo-auto-export](https://github.com/adiready/geo-auto-export) — GEO (生成式引擎优化) toolkit tailored for China's automotive export industry — 中国汽车出口行业定制的 GEO 审计工具 (`adiready/geo-auto-export`, ★0, NOASSERTION)
 - [geo-data-atlas-skill](https://github.com/PDBen-Auto/geo-data-atlas-skill) — Agent Skill for building offline country-level data atlases from authorized JSON, with synthetic cases and English and Chinese map interfaces. (`PDBen-Auto/geo-data-atlas-skill`, ★0, UNKNOWN)
+- [hermes-automotive-skills](https://github.com/pangzhenying2025/hermes-automotive-skills) — Automotive domain skills (ADAS, AUTOSAR, BMS, Safety, Diagnostics, V2X, China GB Standards) converted from automotive-claude-code-agents into Hermes Agent SKILL (`pangzhenying2025/hermes-automotive-skills`, ★15, MIT)
 - [iconic-cars-showroom](https://github.com/puri-adityakumar/iconic-cars-showroom) — Interactive 3D showroom for four iconic cars, with exploded teardowns, X-ray and section views, and animated engines. Includes a reusable Codex skill for buildi (`puri-adityakumar/iconic-cars-showroom`, ★2, Apache-2.0)
 - [koubei-keyword-summary-skill](https://github.com/sh3rlockC/koubei-keyword-summary-skill) — OpenClaw skill for summarizing automotive review Excel files into keyword, direction, and business-summary workbooks. (`sh3rlockC/koubei-keyword-summary-skill`, ★0, MIT)
 - [koubei-wordcloud](https://github.com/sh3rlockC/koubei-wordcloud) — Generate report-ready Chinese wordcloud images and Excel term sheets from automotive review summary/raw Excel files. (`sh3rlockC/koubei-wordcloud`, ★0, MIT)
