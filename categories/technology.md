@@ -239,7 +239,7 @@
 - [skills](https://github.com/redhat-cop/skills) — Field-contributed agent skills for Red Hat technologies — reusable SKILL.md-style automations for AI coding agents. (`redhat-cop/skills`, ★2, Apache-2.0)
 - [skills](https://github.com/turntuptechnologies-ai/skills) — Turnt Up Technologies株式会社の Claude Code プラグインマーケットプレイス (`turntuptechnologies-ai/skills`, ★1, MIT)
 - [skills](https://github.com/yanix2445/skills) — Bibliothèque de skills autonomes pour Codex et Claude Code · Veille technologique avec run-watch (`yanix2445/skills`, ★0, UNKNOWN)
-- [skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects) — Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity. (`AlpacaLabsLLC/skills-for-architects`, ★523, MIT)
+- [skills-for-architects](https://github.com/AlpacaLabsLLC/skills-for-architects) — Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity. (`AlpacaLabsLLC/skills-for-architects`, ★524, MIT)
 - [skillx](https://github.com/aldevvv/skillx) — Universal Agent Skills designed to enhance agents with smarter reasoning, better problem-solving, and reliable execution across any domain, continuously evolvin (`aldevvv/skillx`, ★0, MIT)
 - [skyclass-distill](https://github.com/Ricardo-Ssy/skyclass-distill) — 多站点教学视频采集、Faster Whisper 转写、LLM 教学能力蒸馏与 Codex Skills 生成流水线 (`Ricardo-Ssy/skyclass-distill`, ★6, MIT)
 - [SmartSupportAI](https://github.com/Ab2021/SmartSupportAI) —  (`Ab2021/SmartSupportAI`, ★0, UNKNOWN)

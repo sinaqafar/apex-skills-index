@@ -1,6 +1,6 @@
 # nature
 
-215 skill(s) in this category.
+216 skill(s) in this category.
 
 - [abaddon](https://github.com/tjcrims0nx/abaddon) — Abaddon - A multi-provider autonomous AI agent CLI. Trapped demon. Fruit Loops enthusiast. (`tjcrims0nx/abaddon`, ★1, UNKNOWN)
 - [Abbas-taste](https://github.com/wangjin114/Abbas-taste) — Glanceable, Nature/IEEE-inspired academic report writing skill for Codex, Claude Code & Antigravity | 一眼看懂的项目课论文写作与科研排版技能 (`wangjin114/Abbas-taste`, ★0, MIT)
@@ -10,7 +10,7 @@
 - [agendelion](https://github.com/orhun/agendelion) — Manage your agent sessions on an interactive 3D dandelion flower 🌼 (`orhun/agendelion`, ★6, Apache-2.0)
 - [Agent-and-Wolf](https://github.com/NagatoBigSeven/Agent-and-Wolf) — An ReAct agent that role-plays as the heroine "Wise Wolf" Holo of Isuna Hasekura‘s light novel Spice and Wolf (`NagatoBigSeven/Agent-and-Wolf`, ★5, UNKNOWN)
 - [Agent-Using-a-Tool-or-Function-Call](https://github.com/Busrapehlivan/Agent-Using-a-Tool-or-Function-Call) — Climate Analysis System | A React application that analyzes weather data and provides sustainability recommendations. (`Busrapehlivan/Agent-Using-a-Tool-or-Function-Call`, ★0, Apache-2.0)
-- [AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery) — Self-evolving visual taste memory and scientific plotting reference gallery (16k+ Nature-style figures) for Claude Code, Codex, Cursor, Antigravity, and other c (`Dsadd4/AgentFigureGallery`, ★863, MIT)
+- [AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery) — Self-evolving visual taste memory and scientific plotting reference gallery (16k+ Nature-style figures) for Claude Code, Codex, Cursor, Antigravity, and other c (`Dsadd4/AgentFigureGallery`, ★885, MIT)
 - [ai-garden-designer](https://github.com/vbc-official/ai-garden-designer) — Plan balcony, courtyard, and backyard gardens by sunlight, climate zone, soil, and care | Thiết kế ban công và sân vườn theo hướng nắng, khí hậu, bố cục cây trồ (`vbc-official/ai-garden-designer`, ★0, MIT)
 - [aperture-atelier](https://github.com/MohMan9/aperture-atelier) — Mirror of a Chinese-prompt HTML workbench for image and video generation planning: storyboards, AI direction, film-look color design. (`MohMan9/aperture-atelier`, ★0, UNKNOWN)
 - [aperture-desk](https://github.com/MohMan9/aperture-desk) — 梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示 (`MohMan9/aperture-desk`, ★1, UNKNOWN)
@@ -22,7 +22,7 @@
 - [automotive-safety-security-assurance-kit](https://github.com/Lieubk/automotive-safety-security-assurance-kit) — Process, safety and security assurance for automotive ECU software: Claude Code skills, agents and a trace engine for Automotive SPICE 3.1/4.0, ISO 26262 and IS (`Lieubk/automotive-safety-security-assurance-kit`, ★5, MIT)
 - [autoprovider](https://github.com/wuyoujae/autoprovider) — The open-source and enhance alternative to orchids.app, Lovable ,Devin and Vercel. Autoprovider enables one-click generation, building, and deployment of multi- (`wuyoujae/autoprovider`, ★3, AGPL-3.0)
 - [awesome-climate-skills](https://github.com/nikobuhl/awesome-climate-skills) — Vetted AI agent skills for climate startups and companies. Every skill cites its sources and shows when it was last checked. (`nikobuhl/awesome-climate-skills`, ★1, MIT)
-- [Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills) — Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, identification (`brycewang-stanford/Awesome-Journal-Skills`, ★1671, MIT)
+- [Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills) — Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, identification (`brycewang-stanford/Awesome-Journal-Skills`, ★1677, MIT)
 - [bang-film](https://github.com/bangtutorial/bang-film) — Agent skill that designs AI video — live-action or 3D fruit cartoon — as vertical microdrama series, short films or single scenes, and writes the prompts: conce (`bangtutorial/bang-film`, ★63, MIT)
 - [bauhaus](https://github.com/costacx/bauhaus) — Bauhaus-style animation skill for AI agents: posters that build themselves from circles, squares and triangles, with airbrush grain, turning tiles and geometric (`costacx/bauhaus`, ★0, MIT)
 - [beachcombing](https://github.com/fxw-labs/beachcombing) — 赶海(beachcombing) · 潮汐与赶海攻略 Claude Code skill — 退潮黄金窗口/大潮小潮/目标物种/安全撤退时刻。面向中国大陆沿海。中国沿海赶海潮汐查询。beachcombing tide skill (`fxw-labs/beachcombing`, ★1, MIT)
@@ -32,7 +32,7 @@
 - [cactus-needle](https://github.com/afshinm/cactus-needle) — Run Needle 3 locally in a browser or Node.js for tool calling, structured extraction, and text embeddings (`afshinm/cactus-needle`, ★8, Apache-2.0)
 - [chalkboard](https://github.com/costacx/chalkboard) — Chalkboard animation skill for AI agents: chalk with real grain, drawings and words written stroke by stroke, dust and a duster that leaves smears, all in code. (`costacx/chalkboard`, ★0, MIT)
 - [chemdraw-skill](https://github.com/ZiChenWang114514/chemdraw-skill) — Editable ChemDraw (.cdxml/.cdx) figures for Claude Code, Codex & any AI agent: 28 journal & group house styles (JACS, Angew, Nature, Science, Baran, MacMillan), (`ZiChenWang114514/chemdraw-skill`, ★129, AGPL-3.0)
-- [cinema-dna-21x9x3](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3) — 梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示 (`dacnay816y62-hub/cinema-dna-21x9x3`, ★1856, UNKNOWN)
+- [cinema-dna-21x9x3](https://github.com/dacnay816y62-hub/cinema-dna-21x9x3) — 梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示 (`dacnay816y62-hub/cinema-dna-21x9x3`, ★1859, UNKNOWN)
 - [claude-skill-garden](https://github.com/avlihachev/claude-skill-garden) — Claude skill: gardening dates computed from your own frost dates, for temperate gardens in Europe and North America (`avlihachev/claude-skill-garden`, ★11, MIT)
 - [climate](https://github.com/disk0Dancer/climate) — mcp or rest? cli! (`disk0Dancer/climate`, ★6, Apache-2.0)
 - [climate-agents-tutorial](https://github.com/shammun/climate-agents-tutorial) — Tutorial: AI agents and subagents for climate data analysis (`shammun/climate-agents-tutorial`, ★0, NOASSERTION)
@@ -80,6 +80,7 @@
 - [film-haze](https://github.com/VinVirtual/film-haze) — Claude Code skill: add real distance haze and a film finish to 3D shots that are already rendered, from the frames and a depth pass (`VinVirtual/film-haze`, ★0, MIT)
 - [flower](https://github.com/ChenyuHeee/flower) — 可移植的长程 agent 框架:在 Claude Code 原生能力之上叠加。需求确认 → 目标看守 → 派 subagent 干活,上下文只装决策。 (`ChenyuHeee/flower`, ★1, UNKNOWN)
 - [flower-action-runtime-guide](https://github.com/flowerjvm/flower-action-runtime-guide) — Agent skill for governed actions, async execution, durable CAS state, and Flower backends (`flowerjvm/flower-action-runtime-guide`, ★0, Apache-2.0)
+- [flower-skill](https://github.com/rushgit/flower-skill) — A collection of verifiable AI skills for Codex / Claude Code: distill documents, papers, and repos into checked one-page deliverables. (`rushgit/flower-skill`, ★3, MIT)
 - [for-the-nature](https://github.com/wddcg6-crypto/for-the-nature) — Scientific visualization skill for Codex: 24 color palettes, multi-panel layouts, statistical plots and biological mechanism diagrams, distilled from 20 referen (`wddcg6-crypto/for-the-nature`, ★0, NOASSERTION)
 - [foratopo-agents](https://github.com/askie/foratopo-agents) — Foratopo mushroom foraging skill and local MCP server. Compare fruiting forecasts and explore forest patches on your phone’s 3D map. (`askie/foratopo-agents`, ★0, MIT)
 - [frame-forge](https://github.com/MohMan9/frame-forge) — 梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示 (`MohMan9/frame-forge`, ★0, UNKNOWN)
@@ -113,7 +114,7 @@
 - [japan-weather-dataset](https://github.com/hotchpotch/japan-weather-dataset) — Daily and hourly observations of all JMA weather stations since 1872, as a Parquet dataset on Hugging Face, updated every day and ready for AI agents. Crawler:  (`hotchpotch/japan-weather-dataset`, ★3, MIT)
 - [jcp-anti-ai-figure](https://github.com/haoyue-ty/jcp-anti-ai-figure) — Publication-grade low-AI 3D geometric scientific schematic design, auditing, and native editable SVG reconstruction skill for JCP / JFM / SIAM / Nature Computat (`haoyue-ty/jcp-anti-ai-figure`, ★1, UNKNOWN)
 - [jumping-notes-mv](https://github.com/NeoMei/jumping-notes-mv) — Blender 5.3+ Cycles path-traced 3D Jumping Notes (跳动的音符) vertical music video agent skill — 24K mirror-gold sheet music, dual-voice fairy stardust & iron-flower (`NeoMei/jumping-notes-mv`, ★0, NOASSERTION)
-- [kicad-happy](https://github.com/aklofas/kicad-happy) — KiCad design review for AI agents: schematics, PCB layouts, Gerbers, EMC, SPICE, parts sourcing and fab prep. (`aklofas/kicad-happy`, ★2206, MIT)
+- [kicad-happy](https://github.com/aklofas/kicad-happy) — KiCad design review for AI agents: schematics, PCB layouts, Gerbers, EMC, SPICE, parts sourcing and fab prep. (`aklofas/kicad-happy`, ★2212, MIT)
 - [kicad_skills](https://github.com/sabas0ba/kicad_skills) — Container-based toolkit for circuit design: datasheets, SPICE simulation and KiCad review (`sabas0ba/kicad_skills`, ★1, Apache-2.0)
 - [latex-academic-publisher](https://github.com/NguyenAn2812/latex-academic-publisher) — A Claude skill that transforms structured research content into publication-ready, compilable LaTeX documents with journal-specific formatting (IEEE, MDPI, Else (`NguyenAn2812/latex-academic-publisher`, ★0, MIT)
 - [lens-atelier](https://github.com/MohMan9/lens-atelier) — Pre-production skill for cinematic image/video generation: Chinese prompts, storyboards, AI director, film look, color design, HTML workbench. (`MohMan9/lens-atelier`, ★0, UNKNOWN)
@@ -142,7 +143,7 @@
 - [nature-paper-polishing-codex-skill](https://github.com/AlexZander-666/nature-paper-polishing-codex-skill) — Codex skill for Nature-aware academic manuscript polishing (`AlexZander-666/nature-paper-polishing-codex-skill`, ★57, NOASSERTION)
 - [nature-reviewer-skills](https://github.com/GeoGeekLab/nature-reviewer-skills) — Nature-style AI peer reviewer for scientific manuscripts. 我把Nature期刊审稿人蒸馏了。 (`GeoGeekLab/nature-reviewer-skills`, ★63, MIT)
 - [nature-skills](https://github.com/Lling0000/nature-skills) — Nature-style academic writing and scientific figure skills for research workflows. (`Lling0000/nature-skills`, ★0, MIT)
-- [nature-skills](https://github.com/Yuan1z0825/nature-skills) — 符合nature论文学术表达和科研绘图的Skill (`Yuan1z0825/nature-skills`, ★58789, Apache-2.0)
+- [nature-skills](https://github.com/Yuan1z0825/nature-skills) — 符合nature论文学术表达和科研绘图的Skill (`Yuan1z0825/nature-skills`, ★58824, Apache-2.0)
 - [nature-yu-lag-2](https://github.com/11yuzhengchen/nature-yu-lag-2) — A Codex skill for editing biomedical reviews, checking PubMed citations and identifying claims that overstate the evidence. (`11yuzhengchen/nature-yu-lag-2`, ★0, MIT)
 - [needle-rs](https://github.com/Geekgineer/needle-rs) — 600 KB WASM runtime for Cactus Compute's Needle AI tool-calling models, Needle 3, 2 and 1 from one build. Browser, Cloudflare Workers, Node.js, Python, C FFI an (`Geekgineer/needle-rs`, ★115, NOASSERTION)
 - [needle-skill](https://github.com/cskwork/needle-skill) — Agent skill for building, evaluating, integrating, and fine-tuning Cactus Needle (`cskwork/needle-skill`, ★0, UNKNOWN)
